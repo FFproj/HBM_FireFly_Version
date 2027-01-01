@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_pc"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "tag": "forge:wires/dense_niobium"
+      },
+      "count": 24
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:capacitor_niobium",
+    "count": 1
+  },
+  "duration": 100,
+  "power": 1000
+}

@@ -1,0 +1,12 @@
+{
+  "name": "原油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "从$(l:oil/oil)油田开采$()中获得的流体。作为所有石油产品的基础原料，在使用前必须先经过$(l:machines/boiler)加热$()和$(l:machines/refinery)精炼$()，以获得以下产品：$(br)$(l:fluids/heavy_oil)重油$()$(br)$(l:fluids/naphtha)石脑油$()$(br)$(l:fluids/light_oil)轻油$()$(br)$(l:fluids/petroleum_gas)石油气$()$(br2)还可以通过$(l:machines/crackingtower)裂化塔$()的处理获得$(l:fluids/cracked_oil)裂化油$()及其相关副产品。其他处理方式包括真空精炼、辐解、加氢处理以及固化。$(br2)另见：$(br)$(l:oil/oil1)基础石油处理$()$(br)$(l:oil/oil2)高级石油处理$()$(br)$(l:oil/oil3)真空石油处理$()"
+    }
+  ]
+}

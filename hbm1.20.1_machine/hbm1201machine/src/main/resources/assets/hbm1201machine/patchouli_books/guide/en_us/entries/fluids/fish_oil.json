@@ -1,0 +1,12 @@
+{
+  "name": "Fish Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fish oil can be made by mixing or liquifying any type of fish. It is primarily used to produce a variety of fluids such as $(l:fluids/nitroglycerin)nitroglycerin$(), $(l:fluids/engine_lubricant)engine lubricant$(), or $(l:fluids/biofuel)biofuel$() through mixing."
+    }
+  ]
+}

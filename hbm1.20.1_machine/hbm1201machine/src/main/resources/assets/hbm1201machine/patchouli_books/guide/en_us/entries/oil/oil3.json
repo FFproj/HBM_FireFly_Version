@@ -1,0 +1,28 @@
+{
+  "name": "Vacuum Oil Processing",
+  "category": "hbm1201machine:oil",
+  "icon": "hbm1201machine:machine_vacuum_distill",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Vacuum oil processing (\"Oil 3\") requires $(l:fluids/crude_oil)oil$() to be $(l:machines/compressor)compressed$() and then processed in a vacuum refinery. Due to the refinery requiring $(l:materials/bismuth)bismuth$() to be made, vacuum refining can only be done once an RBMK has been built.$(br2)For this you will need:$(br)Two $(l:machines/compressor)compressors$()$(br)Vacuum Refinery$(br)$(l:machines/fractioning)Fractioning Tower$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Connect your source of crude oil to a compressor, then connect that compressor to a second compressor configured to \"1 PU -> 2PU\". This compressed crude oil then has to be piped into the vacuum refinery. Like before, most of the results can be fractioned again using the fractioning towers."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "This process will yield the following fluids:$(br)$(l:fluids/heavy_heating_oil)Heavy Heating Oil$() for burning$(br)$(l:fluids/reformate)Reformate$() as blending stock for high-power fuels$(br)$(l:fluids/btx)BTX$() for making hard plastic and $(l:materials/cft)fullerite$()$(br)$(l:fluids/sour_gas)Sour Gas$() for TATB or as a source of $(l:materials/sulfur)sulfur$()$(br)$(l:fluids/reformate_gas)Reformate Gas$() as a powerful fuel, for saturnite and late-game welding"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "These resources enable the creation of some new materials:$(br)Hard Plastic made from BTX$(br)TATB as a better form of TNT used in nuclear bombs$(br)Saturnite for making weapon parts"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Once $(l:materials/bismuth)bismuth$() has been obtained, different paths to making vacuum oils become available (\"Oil 3.5\"). The hydrotreater can use hydrogen to turn cracked oil products into their non-cracked counterparts, or desulfurize oil which can be processed in a standard $(l:machines/refinery)refinery$() to make vacuum oil products. The catalytic reformer can process less valuable oils into more desirable ones like reformate, reformate gas, aromatic hydrocarbons and petroleum gas."
+    }
+  ]
+}

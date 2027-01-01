@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "hbm1201machine:lightstone_tile"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:lightstone_tile_slab",
+    "count": 6
+  }
+}

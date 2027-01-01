@@ -1,0 +1,12 @@
+{
+  "name": "聚变反应堆耦合器",
+  "category": "hbm1201machine:power",
+  "icon": "hbm1201machine:fusion_coupler",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:power/fusionreactor)聚变反应堆$()系统中最小，最不起眼却最强大的部件，可以将$(l:power/torus)环形容器$() 中等离子体的能量转换为调速管能量，并用作另一台聚变反应堆的能量源。 有些燃料组合需求的启动能量超过了四台$(l:power/klystron)速调管$()所能提供能量的上限，因此需要 耦合器才能点火。$(br2)耦合器会受端口分配机制的影响，因此需要注意，当与$(l:power/boiler)锅炉$()或$(l:power/mhdt)磁流体涡轮$() 在同一个聚变反应堆上使用时，其输出的能量会受到影响。"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Failed to place feature
+
+nml at 464 82 -224 biome=true surface=hbm1201nuclear:waste_earth
+Marked chunk [29, -14] in minecraft:overworld to be force loaded
+
+Stopping the server
+

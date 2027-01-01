@@ -1,0 +1,12 @@
+{
+  "name": "Arsenic Bronze",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_arsenic_bronze",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Derivative of $(l:materials/arsenic)arsenic$() made in the crucible, therefore available only after building an RBMK due to requiring $(l:fluids/high_performance_solvent)high-performance solvent$().$(br2)Fully interchangeable with $(l:materials/bismuth_bronze)bismuth bronze$()."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 3,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:stamp_desh_flat"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201resource:stamp_desh_plate",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

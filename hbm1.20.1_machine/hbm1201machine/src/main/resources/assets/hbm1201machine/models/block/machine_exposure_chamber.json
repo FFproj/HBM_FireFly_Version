@@ -1,0 +1,16 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "machine": "machine_exposure_chamber",
+  "namespace": "hbm1201machine",
+  "model": "hbm1201machine:models/machines/machine_exposure_chamber.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_exposure_chamber.mtl",
+  "automatic_culling": false,
+  "ambientocclusion": false,
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201machine:block/machine_exposure_chamber"
+  },
+  "render_type": "cutout",
+  "mode": "whole"
+}

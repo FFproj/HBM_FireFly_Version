@@ -1,0 +1,12 @@
+{
+  "name": "Coker Naphtha",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Coker naphtha can be obtained by $(l:machines/coker)coking$() $(l:fluids/naphtha)naphtha$() variants, various $(l:fluids/diesel)diesels$(), or $(l:fluids/reclaimed_industrial_oil)reclaimed industrial oil$(). It can be $(l:machines/fractioning)fractioned$() for $(l:fluids/cracked_light_oil)cracked light oil$() and $(l:fluids/cracked_naphtha)cracked naphtha$(). It may also be used as an ingredient in $(l:fluids/solvent)solvent$() or reformed for $(l:fluids/reformate)reformate$() and $(l:fluids/reformate_gas)reformate gas$()."
+    }
+  ]
+}

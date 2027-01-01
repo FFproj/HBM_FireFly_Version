@@ -1,0 +1,20 @@
+{
+  "name": "雷达卫星",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "雷达卫星可以探测目标位置周围 1,000 格半径内所有可被雷达检测的实体，例如玩家和导弹。它可以整理、过滤并给出探测到的对象列表，包括其类型和精确位置。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "* '$(e)survey$()' 扫描区域，并将结果保存到一个基础列表和一个过滤列表；初始时两者相同，都存储在卫星内。$(br)* '$(e)filter $(e)<name>$()' 会用新列表覆盖过滤列表，新列表只保留原列表中名称匹配该过滤条件的条目。原列表会保留，因此可以多次按不同类型过滤，无需重新扫描。$(br)* '$(e)count$()' 将过滤列表中的条目数量写入 RX。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "* '$(e)gettargetid $(e)<index>$()' 读取列表中该条目的唯一实体 ID，可供其他卫星用于精确实体瞄准。$(br)* '$(e)getposition $(e)<index>$()' 读取指定条目的精确 x/y/z 位置，坐标用分号分隔。$(br)* '$(e)getname $(e)<index>$()' 读取该条目的类名，过滤时使用的就是这个名称。"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "hbm1201machine:block/machine_battery_potato_side",
+    "up": "hbm1201machine:block/machine_battery_potato_top",
+    "north": "hbm1201machine:block/machine_battery_potato_side",
+    "south": "hbm1201machine:block/machine_battery_potato_front",
+    "west": "hbm1201machine:block/machine_battery_potato_side",
+    "east": "hbm1201machine:block/machine_battery_potato_side",
+    "particle": "hbm1201machine:block/machine_battery_potato_side"
+  }
+}

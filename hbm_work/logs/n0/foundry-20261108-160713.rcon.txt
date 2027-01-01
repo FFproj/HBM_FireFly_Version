@@ -1,0 +1,58 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [2, 2] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Changed the block at 10, -60, 4
+
+Changed the block at 10, -61, 6
+
+Changed the block at 11, -61, 6
+
+Modified block data of 4, -60, 4
+
+Modified block data of 10, -60, 4
+
+Changed the block at 12, -62, 4
+
+Modified block data of 12, -62, 4
+
+Changed the block at 20, -61, 4
+
+Changed the block at 20, -61, 3
+
+Changed the block at 20, -62, 4
+
+Modified block data of 20, -62, 4
+
+Modified block data of 20, -61, 3
+
+Changed the block at 24, -60, 4
+
+Changed the block at 24, -60, 3
+
+Changed the block at 24, -62, 4
+
+Changed the block at 24, -61, 4
+
+Modified block data of 24, -60, 3
+
+4, -60, 4 has the following block data: {heat: 48359, wasteStack: {Count: 1, S0: {Amount: 72, Material: "hbm1201resource:iron"}}, recipeStack: {Count: 0}, recipe: "null", progress: 0, inventory: {Size: 10, Items: []}}
+
+4, -60, 4 has the following block data: 48263
+
+11, -61, 6 has the following block data: 72
+
+12, -62, 4 has the following block data: {amount: 0, steamAmount: 3240, lastProgress: 125L, inventory: {Size: 7, Items: [{Slot: 0, id: "hbm1201resource:mold_ingot", Count: 1b}]}, waterAmount: 60760}
+
+12, -62, 4 has the following block data: 3240
+
+20, -62, 4 has the following block data: {amount: 144, cooloff: 200, type: "hbm1201resource:iron", inventory: {Size: 2, Items: [{Slot: 0, id: "hbm1201resource:mold_ingots", Count: 1b}]}}
+
+Test passed
+
+24, -61, 4 has the following block data: 144
+
+24, -60, 3 has the following block data: {amount: 0}
+
+Test failed
+

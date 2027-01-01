@@ -1,0 +1,37 @@
+{
+  "type": "hbm1201machine:precass",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_chip_quantum"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_cft"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_pcb"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "tag": "forge:wires/gold"
+      },
+      "count": 32
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201resource:orbital_assembly_crystal_circuit",
+      "count": 1
+    }
+  ],
+  "duration": 600,
+  "power": 20000
+}

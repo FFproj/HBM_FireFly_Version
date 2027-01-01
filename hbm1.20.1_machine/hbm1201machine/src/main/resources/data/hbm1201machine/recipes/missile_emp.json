@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201machine:missile_assembly"
+    },
+    {
+      "item": "hbm1201resource:ducttape"
+    },
+    {
+      "item": "hbm1201nuclear:emp_bomb"
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:missile_emp"
+  }
+}

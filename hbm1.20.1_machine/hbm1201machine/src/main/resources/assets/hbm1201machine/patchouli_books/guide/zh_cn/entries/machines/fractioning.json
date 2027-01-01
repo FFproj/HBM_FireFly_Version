@@ -1,0 +1,12 @@
+{
+  "name": "分馏塔",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_fraction_tower",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "用于多个原油精炼步骤，以扩展$(l:machines/refinery)炼油厂$()产物的种类。可将一种流体分离为刚好两种流体。使用流体识别码右键点击以 设置输入流体种类。多个分馏塔堆叠时会合并，此时需要在最底部的分馏塔处 设置流体种类。输入的流体会向上运动，而输出的流体会向下运动，因此建议 在分馏塔最下方一段连接管道。各段分馏塔之间可使用分馏塔分隔器分隔。$(br2)另见：$(br)$(l:oil/oil1)基础炼油$()$(br)$(l:oil/oil2)高级炼油$()$(br)$(l:oil/oil3)真空炼油$()"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "无线红石信号读取器",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:radio_torch_reader",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "高级的$(l:advanced/redstoneoverradio)无线红石信号$()发射装置，可以连接至特定的机器并配置为读取 至多8项数值，并将每项数值发送至单独的频率。将鼠标指针放置在[V]图标 上可以查看支持的数值的列表。红石比较器以及$(l:advanced/rorcounter)无线红石信号发射器$()  只能检测单个数值，且输出会被限制在0~15，而读取器可以同时发送多个 完全精确的数值。例如，将读取器连接至流体桶并读取其“fill”值，即 可使读取器发送此流体桶中流体mB数的精确值。"
+    }
+  ]
+}

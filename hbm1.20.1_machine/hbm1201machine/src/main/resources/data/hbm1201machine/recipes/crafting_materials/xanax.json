@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:dusts/coal"
+    },
+    {
+      "item": "hbm1201resource:niter"
+    },
+    {
+      "tag": "forge:dusts/quartz"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:xanax"
+  }
+}

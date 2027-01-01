@@ -1,0 +1,34 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [2, 2] to be force loaded
+
+No blocks were filled
+
+No blocks were filled
+
+Changed the block at 8, 60, 8
+
+Modified block data of 8, 60, 8
+
+Modified block data of 8, 60, 8
+
+Unknown block type 'hbm1201machine:redstone_block'
+...ck 8 60 6 hbm1201machine:redstone_block<--[HERE]
+
+Incorrect argument for command
+hbm compact probe 8 60 8<--[HERE]
+
+Test failed
+
+8, 60, 8 has the following block data: 100000L
+
+8, 60, 8 has the following block data: {Size: 8, Items: [{Slot: 0, id: "hbm1201machine:missile_test", Count: 1b}, {Slot: 1, id: "hbm1201machine:designator", Count: 1b, tag: {xCoord: 100, zCoord: 100}}]}
+
+Modified block data of 8, 60, 8
+
+8, 60, 8 has the following block data: 25000
+
+Modified block data of 8, 60, 8
+
+8, 60, 8 has the following block data: 25000
+
+Changed the block at 8, 60, 8
+

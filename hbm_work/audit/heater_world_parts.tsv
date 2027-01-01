@@ -1,0 +1,44 @@
+PALETTE hbm1201machine:machine_part_heater_oilburner chunk=3,1 sectionY=-4 count=8 props={"facing":"east"}
+  POS 56,-60,25 BE=hbm1201machine:sliced_machine_part {"masterZ":26,"offsetX":1,"offsetZ":-1,"offsetY":0,"keepPacked":0,"x":56,"y":-60,"z":25,"id":"hbm1201machine:sliced_machine_part","masterX":57,"masterY":-60}
+  POS 57,-60,25 BE=hbm1201machine:sliced_machine_part {"masterZ":26,"offsetX":1,"offsetZ":0,"offsetY":0,"keepPacked":0,"x":57,"y":-60,"z":25,"id":"hbm1201machine:sliced_machine_part","masterX":57,"masterY":-60}
+  POS 58,-60,25 BE=hbm1201machine:sliced_machine_part {"masterZ":26,"offsetX":1,"offsetZ":1,"offsetY":0,"keepPacked":0,"x":58,"y":-60,"z":25,"id":"hbm1201machine:sliced_machine_part","masterX":57,"masterY":-60}
+  POS 56,-60,26 BE=hbm1201machine:sliced_machine_part {"masterZ":26,"offsetX":0,"offsetZ":-1,"offsetY":0,"keepPacked":0,"x":56,"y":-60,"z":26,"id":"hbm1201machine:sliced_machine_part","masterX":57,"masterY":-60}
+  POS 58,-60,26 BE=hbm1201machine:sliced_machine_part {"masterZ":26,"offsetX":0,"offsetZ":1,"offsetY":0,"keepPacked":0,"x":58,"y":-60,"z":26,"id":"hbm1201machine:sliced_machine_part","masterX":57,"masterY":-60}
+  POS 56,-60,27 BE=hbm1201machine:sliced_machine_part {"masterZ":26,"offsetX":-1,"offsetZ":-1,"offsetY":0,"keepPacked":0,"x":56,"y":-60,"z":27,"id":"hbm1201machine:sliced_machine_part","masterX":57,"masterY":-60}
+  POS 57,-60,27 BE=hbm1201machine:sliced_machine_part {"masterZ":26,"offsetX":-1,"offsetZ":0,"offsetY":0,"keepPacked":0,"x":57,"y":-60,"z":27,"id":"hbm1201machine:sliced_machine_part","masterX":57,"masterY":-60}
+  POS 58,-60,27 BE=hbm1201machine:sliced_machine_part {"masterZ":26,"offsetX":-1,"offsetZ":1,"offsetY":0,"keepPacked":0,"x":58,"y":-60,"z":27,"id":"hbm1201machine:sliced_machine_part","masterX":57,"masterY":-60}
+PALETTE hbm1201machine:machine_part_heater_oilburner chunk=4,1 sectionY=-4 count=8 props={"facing":"east"}
+  POS 68,-60,28 BE=hbm1201machine:sliced_machine_part {"masterZ":29,"offsetX":1,"offsetZ":-1,"offsetY":0,"keepPacked":0,"x":68,"y":-60,"z":28,"id":"hbm1201machine:sliced_machine_part","masterX":69,"masterY":-60}
+  POS 69,-60,28 BE=hbm1201machine:sliced_machine_part {"masterZ":29,"offsetX":1,"offsetZ":0,"offsetY":0,"keepPacked":0,"x":69,"y":-60,"z":28,"id":"hbm1201machine:sliced_machine_part","masterX":69,"masterY":-60}
+  POS 70,-60,28 BE=hbm1201machine:sliced_machine_part {"masterZ":29,"offsetX":1,"offsetZ":1,"offsetY":0,"keepPacked":0,"x":70,"y":-60,"z":28,"id":"hbm1201machine:sliced_machine_part","masterX":69,"masterY":-60}
+  POS 68,-60,29 BE=hbm1201machine:sliced_machine_part {"masterZ":29,"offsetX":0,"offsetZ":-1,"offsetY":0,"keepPacked":0,"x":68,"y":-60,"z":29,"id":"hbm1201machine:sliced_machine_part","masterX":69,"masterY":-60}
+  POS 70,-60,29 BE=hbm1201machine:sliced_machine_part {"masterZ":29,"offsetX":0,"offsetZ":1,"offsetY":0,"keepPacked":0,"x":70,"y":-60,"z":29,"id":"hbm1201machine:sliced_machine_part","masterX":69,"masterY":-60}
+  POS 68,-60,30 BE=hbm1201machine:sliced_machine_part {"masterZ":29,"offsetX":-1,"offsetZ":-1,"offsetY":0,"keepPacked":0,"x":68,"y":-60,"z":30,"id":"hbm1201machine:sliced_machine_part","masterX":69,"masterY":-60}
+  POS 69,-60,30 BE=hbm1201machine:sliced_machine_part {"masterZ":29,"offsetX":-1,"offsetZ":0,"offsetY":0,"keepPacked":0,"x":69,"y":-60,"z":30,"id":"hbm1201machine:sliced_machine_part","masterX":69,"masterY":-60}
+  POS 70,-60,30 BE=hbm1201machine:sliced_machine_part {"masterZ":29,"offsetX":-1,"offsetZ":1,"offsetY":0,"keepPacked":0,"x":70,"y":-60,"z":30,"id":"hbm1201machine:sliced_machine_part","masterX":69,"masterY":-60}
+PALETTE hbm1201machine:machine_part_heater_oilburner chunk=5,1 sectionY=-4 count=8 props={"facing":"east"}
+  POS 84,-60,27 BE=hbm1201machine:sliced_machine_part {"masterZ":28,"offsetX":1,"offsetZ":-1,"offsetY":0,"keepPacked":0,"x":84,"y":-60,"z":27,"id":"hbm1201machine:sliced_machine_part","masterX":85,"masterY":-60}
+  POS 85,-60,27 BE=hbm1201machine:sliced_machine_part {"masterZ":28,"offsetX":1,"offsetZ":0,"offsetY":0,"keepPacked":0,"x":85,"y":-60,"z":27,"id":"hbm1201machine:sliced_machine_part","masterX":85,"masterY":-60}
+  POS 86,-60,27 BE=hbm1201machine:sliced_machine_part {"masterZ":28,"offsetX":1,"offsetZ":1,"offsetY":0,"keepPacked":0,"x":86,"y":-60,"z":27,"id":"hbm1201machine:sliced_machine_part","masterX":85,"masterY":-60}
+  POS 84,-60,28 BE=hbm1201machine:sliced_machine_part {"masterZ":28,"offsetX":0,"offsetZ":-1,"offsetY":0,"keepPacked":0,"x":84,"y":-60,"z":28,"id":"hbm1201machine:sliced_machine_part","masterX":85,"masterY":-60}
+  POS 86,-60,28 BE=hbm1201machine:sliced_machine_part {"masterZ":28,"offsetX":0,"offsetZ":1,"offsetY":0,"keepPacked":0,"x":86,"y":-60,"z":28,"id":"hbm1201machine:sliced_machine_part","masterX":85,"masterY":-60}
+  POS 84,-60,29 BE=hbm1201machine:sliced_machine_part {"masterZ":28,"offsetX":-1,"offsetZ":-1,"offsetY":0,"keepPacked":0,"x":84,"y":-60,"z":29,"id":"hbm1201machine:sliced_machine_part","masterX":85,"masterY":-60}
+  POS 85,-60,29 BE=hbm1201machine:sliced_machine_part {"masterZ":28,"offsetX":-1,"offsetZ":0,"offsetY":0,"keepPacked":0,"x":85,"y":-60,"z":29,"id":"hbm1201machine:sliced_machine_part","masterX":85,"masterY":-60}
+  POS 86,-60,29 BE=hbm1201machine:sliced_machine_part {"masterZ":28,"offsetX":-1,"offsetZ":1,"offsetY":0,"keepPacked":0,"x":86,"y":-60,"z":29,"id":"hbm1201machine:sliced_machine_part","masterX":85,"masterY":-60}
+PALETTE hbm1201machine:machine_part_heater_oilburner chunk=4,2 sectionY=-4 count=15 props={"facing":"north"}
+  POS 67,-60,39 BE=hbm1201machine:sliced_machine_part {"masterZ":40,"offsetX":1,"offsetZ":1,"offsetY":0,"keepPacked":0,"x":67,"y":-60,"z":39,"id":"hbm1201machine:sliced_machine_part","masterX":68,"masterY":-60}
+  POS 68,-60,39 BE=hbm1201machine:sliced_machine_part {"masterZ":40,"offsetX":0,"offsetZ":1,"offsetY":0,"keepPacked":0,"x":68,"y":-60,"z":39,"id":"hbm1201machine:sliced_machine_part","masterX":68,"masterY":-60}
+  POS 69,-60,39 BE=hbm1201machine:sliced_machine_part {"masterZ":40,"offsetX":-1,"offsetZ":1,"offsetY":0,"keepPacked":0,"x":69,"y":-60,"z":39,"id":"hbm1201machine:sliced_machine_part","masterX":68,"masterY":-60}
+  POS 67,-60,40 BE=hbm1201machine:sliced_machine_part {"masterZ":40,"offsetX":1,"offsetZ":0,"offsetY":0,"keepPacked":0,"x":67,"y":-60,"z":40,"id":"hbm1201machine:sliced_machine_part","masterX":68,"masterY":-60}
+  POS 69,-60,40 BE=hbm1201machine:sliced_machine_part {"masterZ":40,"offsetX":-1,"offsetZ":0,"offsetY":0,"keepPacked":0,"x":69,"y":-60,"z":40,"id":"hbm1201machine:sliced_machine_part","masterX":68,"masterY":-60}
+  POS 67,-60,41 BE=hbm1201machine:sliced_machine_part {"masterZ":40,"offsetX":1,"offsetZ":-1,"offsetY":0,"keepPacked":0,"x":67,"y":-60,"z":41,"id":"hbm1201machine:sliced_machine_part","masterX":68,"masterY":-60}
+  POS 69,-60,41 BE=hbm1201machine:sliced_machine_part {"masterZ":40,"offsetX":-1,"offsetZ":-1,"offsetY":0,"keepPacked":0,"x":69,"y":-60,"z":41,"id":"hbm1201machine:sliced_machine_part","masterX":68,"masterY":-60}
+  POS 69,-60,43 BE=hbm1201machine:sliced_machine_part {"masterZ":44,"offsetX":1,"offsetZ":1,"offsetY":0,"keepPacked":0,"x":69,"y":-60,"z":43,"id":"hbm1201machine:sliced_machine_part","masterX":70,"masterY":-60}
+  POS 70,-60,43 BE=hbm1201machine:sliced_machine_part {"masterZ":44,"offsetX":0,"offsetZ":1,"offsetY":0,"keepPacked":0,"x":70,"y":-60,"z":43,"id":"hbm1201machine:sliced_machine_part","masterX":70,"masterY":-60}
+  POS 71,-60,43 BE=hbm1201machine:sliced_machine_part {"masterZ":44,"offsetX":-1,"offsetZ":1,"offsetY":0,"keepPacked":0,"x":71,"y":-60,"z":43,"id":"hbm1201machine:sliced_machine_part","masterX":70,"masterY":-60}
+  POS 69,-60,44 BE=hbm1201machine:sliced_machine_part {"masterZ":44,"offsetX":1,"offsetZ":0,"offsetY":0,"keepPacked":0,"x":69,"y":-60,"z":44,"id":"hbm1201machine:sliced_machine_part","masterX":70,"masterY":-60}
+  POS 71,-60,44 BE=hbm1201machine:sliced_machine_part {"masterZ":44,"offsetX":-1,"offsetZ":0,"offsetY":0,"keepPacked":0,"x":71,"y":-60,"z":44,"id":"hbm1201machine:sliced_machine_part","masterX":70,"masterY":-60}
+  POS 69,-60,45 BE=hbm1201machine:sliced_machine_part {"masterZ":44,"offsetX":1,"offsetZ":-1,"offsetY":0,"keepPacked":0,"x":69,"y":-60,"z":45,"id":"hbm1201machine:sliced_machine_part","masterX":70,"masterY":-60}
+  POS 70,-60,45 BE=hbm1201machine:sliced_machine_part {"masterZ":44,"offsetX":0,"offsetZ":-1,"offsetY":0,"keepPacked":0,"x":70,"y":-60,"z":45,"id":"hbm1201machine:sliced_machine_part","masterX":70,"masterY":-60}
+  POS 71,-60,45 BE=hbm1201machine:sliced_machine_part {"masterZ":44,"offsetX":-1,"offsetZ":-1,"offsetY":0,"keepPacked":0,"x":71,"y":-60,"z":45,"id":"hbm1201machine:sliced_machine_part","masterX":70,"masterY":-60}
+hits=39

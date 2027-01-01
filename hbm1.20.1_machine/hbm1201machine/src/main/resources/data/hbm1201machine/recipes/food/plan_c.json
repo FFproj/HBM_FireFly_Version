@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PFP"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:powder_poison"
+    },
+    "F": {
+      "item": "hbm1201resource:powder_fluorite"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:plan_c"
+  }
+}

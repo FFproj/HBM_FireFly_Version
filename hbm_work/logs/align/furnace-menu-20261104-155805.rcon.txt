@@ -1,0 +1,13 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 1] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+[gui] custom menu FurnaceIronMenu data=6:63,160,1937,2000,1,0
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

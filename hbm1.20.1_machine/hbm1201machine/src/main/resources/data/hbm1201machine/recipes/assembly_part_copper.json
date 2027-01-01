@@ -1,0 +1,17 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:dusts/copper"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:part_copper",
+    "count": 8
+  },
+  "duration": 40,
+  "power": 100
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:iv_empty"
+    },
+    {
+      "item": "hbm1201resource:powder_magic"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:iv_xp_empty",
+    "count": 1
+  }
+}

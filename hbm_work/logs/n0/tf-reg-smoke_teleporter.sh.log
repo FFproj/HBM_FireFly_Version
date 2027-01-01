@@ -1,0 +1,8 @@
+  PASS entity teleported to x=24.5
+  PASS teleport spent 1M FE (remaining 500000)
+  PASS teleporter behaviour registered
+  PASS status shows the destination
+  PASS no destination left the entity in place (x=40.5)
+  PASS no energy spent without a destination
+  PASS insufficient FE left the entity in place (x=8.5)
+===== teleporter smoke: 0 failure(s) =====

@@ -1,0 +1,12 @@
+{
+  "name": "硫",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:sulfur",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "常见矿物，在下界的生成量更多。用于多种配方，例如制作$(l:fluids/sulfuric_acid)硫酸$()和 $(l:materials/rubber)橡胶$()，也用于制作黄饼，作为合成六氟化$(l:materials/uranium)铀$()的原料。 也可用于制作火药、火柴，以及用作黄色染料。"
+    }
+  ]
+}

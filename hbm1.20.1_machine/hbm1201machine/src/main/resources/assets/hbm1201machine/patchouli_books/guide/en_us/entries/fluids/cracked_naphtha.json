@@ -1,0 +1,12 @@
+{
+  "name": "Cracked Naphtha",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Obtained after $(l:machines/refinery)refining$() $(l:machines/boiler)heated$() cracked crude oil. It is a key ingredient in the production of $(l:fluids/solvent)solvent$(). Through $(l:machines/fractioning)fractioning$(), cracked naphtha can additionally produce $(l:fluids/cracked_diesel)cracked diesel$(), a high fuel grade combustible. Cracked naphtha may also be reformed to obtain $(l:fluids/reformate)reformate$() and other byproducts."
+    }
+  ]
+}

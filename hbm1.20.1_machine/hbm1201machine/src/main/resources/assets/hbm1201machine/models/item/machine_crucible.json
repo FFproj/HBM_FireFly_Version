@@ -1,0 +1,99 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/machine_crucible.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_crucible.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": {
+    "particle": "hbm1201machine:block/machine_crucible"
+  },
+  "render_type": "cutout",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -0.9815,
+        -0.5667
+      ],
+      "scale": [
+        0.2833,
+        0.2833,
+        0.2833
+      ]
+    },
+    "ground": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -0.9815,
+        -0.5667
+      ],
+      "scale": [
+        0.2833,
+        0.2833,
+        0.2833
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -0.9815,
+        -0.5667
+      ],
+      "scale": [
+        0.2833,
+        0.2833,
+        0.2833
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -0.9815,
+        -0.5667
+      ],
+      "scale": [
+        0.2833,
+        0.2833,
+        0.2833
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -0.9815,
+        -0.5667
+      ],
+      "scale": [
+        0.2833,
+        0.2833,
+        0.2833
+      ]
+    }
+  }
+}

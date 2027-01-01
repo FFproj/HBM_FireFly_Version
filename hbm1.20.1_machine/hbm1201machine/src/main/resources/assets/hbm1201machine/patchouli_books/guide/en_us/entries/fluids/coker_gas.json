@@ -1,0 +1,12 @@
+{
+  "name": "Coker Gas",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Coker gas can be obtained by $(l:machines/coker)coking$() various fluids. It is primarily used to create $(l:materials/weaponsteel)weapon steel$() in the $(l:machines/rotaryfurnace)rotary furnace$(). It may also be $(l:machines/fractioning)fractioned$() for $(l:fluids/aromatic_hydrocarbons)aromatic hydrocarbons$() and carbon dioxide."
+    }
+  ]
+}

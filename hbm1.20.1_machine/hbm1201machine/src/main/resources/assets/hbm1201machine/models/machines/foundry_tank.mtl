@@ -1,0 +1,11 @@
+newmtl foundry_tank_top
+map_Kd hbm1201machine:block/foundry_tank_top
+
+newmtl foundry_tank_bottom
+map_Kd hbm1201machine:block/foundry_tank_bottom
+
+newmtl foundry_tank_side
+map_Kd hbm1201machine:block/foundry_tank_side
+
+newmtl foundry_tank_inner
+map_Kd hbm1201machine:block/foundry_tank_inner

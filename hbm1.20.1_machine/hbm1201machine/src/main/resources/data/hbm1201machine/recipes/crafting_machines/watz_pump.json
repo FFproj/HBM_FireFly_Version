@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MPM",
+    "PCP",
+    "PSP"
+  ],
+  "key": {
+    "C": {
+      "item": "hbm1201resource:circuit_bismoid"
+    },
+    "M": {
+      "item": "hbm1201resource:motor_desh"
+    },
+    "P": {
+      "tag": "forge:plates/cast_tcalloy"
+    },
+    "S": {
+      "item": "hbm1201resource:pipe_dura"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:watz_pump"
+  }
+}

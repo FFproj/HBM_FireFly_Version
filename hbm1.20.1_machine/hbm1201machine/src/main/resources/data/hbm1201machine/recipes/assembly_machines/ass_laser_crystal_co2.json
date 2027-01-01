@@ -1,0 +1,33 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:glass_quartz"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/desh"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/niobium"
+      },
+      "count": 2
+    }
+  ],
+  "fluid_input": {
+    "fluid": "hbm1201resource:carbondioxide",
+    "amount": 1000
+  },
+  "result": {
+    "item": "hbm1201machine:laser_crystal_co2",
+    "count": 1
+  },
+  "duration": 100,
+  "power": 100
+}

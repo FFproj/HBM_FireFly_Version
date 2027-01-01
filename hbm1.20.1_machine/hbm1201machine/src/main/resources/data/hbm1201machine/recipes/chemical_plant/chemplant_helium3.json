@@ -1,0 +1,19 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 25,
+  "power": 2000,
+  "item_inputs": [
+    {
+      "item": "hbm1201resource:moon_turf",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [],
+  "item_outputs": [],
+  "fluid_outputs": [
+    {
+      "fluid": "hbm1201resource:helium3",
+      "amount": 500
+    }
+  ]
+}

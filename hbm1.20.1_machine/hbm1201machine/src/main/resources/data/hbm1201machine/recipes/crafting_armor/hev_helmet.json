@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPC",
+    "PBP",
+    "IFI"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:plate_armor_hev"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_basic"
+    },
+    "B": {
+      "item": "hbm1201nuclear:titanium_helmet"
+    },
+    "I": {
+      "item": "hbm1201resource:ingot_polymer"
+    },
+    "F": {
+      "item": "hbm1201nuclear:gas_mask_filter"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:hev_helmet"
+  }
+}

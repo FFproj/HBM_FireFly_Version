@@ -1,0 +1,19 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 50,
+  "power": 100,
+  "item_inputs": [],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 1000
+    }
+  ],
+  "item_outputs": [],
+  "fluid_outputs": [
+    {
+      "fluid": "hbm1201resource:peroxide",
+      "amount": 1000
+    }
+  ]
+}

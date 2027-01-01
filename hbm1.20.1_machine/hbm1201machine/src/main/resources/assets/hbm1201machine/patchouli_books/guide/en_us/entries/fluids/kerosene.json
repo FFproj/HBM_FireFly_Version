@@ -1,0 +1,12 @@
+{
+  "name": "Kerosene",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Kerosene can be produced by $(l:machines/fractioning)fractioning$() $(l:fluids/light_oil)light oil variants$(), $(l:machines/crackingtower)cracking$() or performing radiolysis on $(l:fluids/diesel)diesel variants$(). Kerosene is used for a variety of functions including balefire plasma, as a solvent for depleted, radioactive fuels in the purex, refueling most jetpacks, or as a combustion $(l:fluids/type_fuels)fuel$()."
+    }
+  ]
+}

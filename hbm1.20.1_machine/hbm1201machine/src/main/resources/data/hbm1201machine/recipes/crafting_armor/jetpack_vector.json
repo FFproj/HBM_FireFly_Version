@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TCT",
+    "MJM",
+    "B B"
+  ],
+  "key": {
+    "C": {
+      "item": "hbm1201resource:circuit_advanced"
+    },
+    "T": {
+      "item": "hbm1201resource:tank_steel"
+    },
+    "J": {
+      "item": "hbm1201nuclear:jetpack_break"
+    },
+    "M": {
+      "item": "hbm1201resource:motor"
+    },
+    "B": {
+      "item": "hbm1201resource:bolt_dura"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:jetpack_vector"
+  }
+}

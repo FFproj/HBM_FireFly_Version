@@ -1,0 +1,7 @@
+{
+  "textures": {
+    "particle": "hbm1201resource:block/fluid_crackoil_ds_still",
+    "still": "hbm1201resource:block/fluid_crackoil_ds_still",
+    "flowing": "hbm1201resource:block/fluid_crackoil_ds_still"
+  }
+}

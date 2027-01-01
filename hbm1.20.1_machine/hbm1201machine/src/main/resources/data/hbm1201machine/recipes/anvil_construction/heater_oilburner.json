@@ -1,0 +1,37 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 2,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:tank_steel"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:pipe_steel"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_titanium"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_copper"
+      },
+      "count": 8
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201machine:heater_oilburner",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

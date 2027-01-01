@@ -1,0 +1,46 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_welded_steel"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_copper"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:shell_steel"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:pipe_steel"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_polymer"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_analog"
+      },
+      "count": 3
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:machine_refinery"
+  },
+  "duration": 200,
+  "power": 100
+}

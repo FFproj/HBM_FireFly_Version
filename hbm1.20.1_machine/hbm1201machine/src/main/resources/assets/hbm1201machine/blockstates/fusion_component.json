@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "variant=base": {
+      "model": "hbm1201machine:block/fusion/fusion_component_base"
+    },
+    "variant=bscco_welded": {
+      "model": "hbm1201machine:block/fusion/fusion_component_bscco_welded"
+    },
+    "variant=blanket": {
+      "model": "hbm1201machine:block/fusion/fusion_component_blanket"
+    },
+    "variant=motor": {
+      "model": "hbm1201machine:block/fusion/fusion_component_motor"
+    }
+  }
+}

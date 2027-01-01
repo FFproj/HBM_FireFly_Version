@@ -1,0 +1,19 @@
+{
+  "type": "hbm1201machine:electrolyser_metal",
+  "input": "hbm1201resource:bedrock_ore_primary_first_crystal",
+  "byproducts": [
+    {
+      "item": "hbm1201resource:fragment_cinnabar",
+      "count": 16
+    },
+    {
+      "item": "hbm1201resource:bedrock_ore_crumbs_crystal",
+      "count": 1
+    }
+  ],
+  "duration": 20,
+  "output1": [
+    "redstone",
+    576
+  ]
+}

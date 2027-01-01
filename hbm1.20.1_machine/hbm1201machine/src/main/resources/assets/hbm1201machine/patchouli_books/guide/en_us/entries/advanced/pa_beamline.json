@@ -1,0 +1,12 @@
+{
+  "name": "Beamline",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:pa_beamline",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Passive component of the $(l:advanced/pa_particleaccelerator)particle accelerator$(). Does not need cooling or electricity, simply allows the particle to travel. mainly used for cosmetic reasons, or to fulfill the side length requirement of higher $(l:advanced/pa_coil)coil tiers$().$(br2)This component is one-way only, make sure the particle follows the red arrows!"
+    }
+  ]
+}

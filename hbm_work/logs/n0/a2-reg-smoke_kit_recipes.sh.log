@@ -1,0 +1,11 @@
+[kit-recipes] running addon runData (log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/p5/kit-recipes-20261107-202607.log)
+  PASS  runData exits 0
+  PASS  recipe provider ran
+  PASS  demo_machine recipe generated
+  PASS  demo_processing_machine recipe generated
+  PASS  unlock advancement generated
+  PASS  recipe references the kit item
+  PASS  no datagen error
+  PASS  generated recipes parse as JSON
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/p5/kit-recipes-20261107-202607.log
+[kit-recipes] PASS

@@ -1,0 +1,311 @@
+acceptance 20261209-140708
+=== smoke_breeder 14:07:08 ===
+  PASS no server/recipe exceptions
+  PASS cobalt rod bred into cobalt-60
+  PASS no flux left the rod unchanged
+  PASS breeder menu uses MenuDataBuilder (data=2:120,0)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/breeder-20261209-140708.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/breeder-20261209-140708.rcon.txt
+[breeder] PASS
+=== smoke_reactor_control 14:08:51 ===
+  PASS no server/recipe exceptions
+  PASS controller drove the reactor target to ~75%
+  PASS linked controller menu reports linked=1 (data=9:1,29892,0,75,0,100,0,800,0)
+  PASS sensorless controller reports linked=0
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/reactor-control-20261209-140852.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/reactor-control-20261209-140852.rcon.txt
+[reactor-control] PASS
+=== smoke_tools 14:10:05 ===
+  PASS recipe hbm1201machine:tools_steel_pickaxe = hbm1201machine:steel_pickaxe x1
+  PASS recipe hbm1201machine:tools_steel_axe = hbm1201machine:steel_axe x1
+  PASS recipe hbm1201machine:tools_steel_shovel = hbm1201machine:steel_shovel x1
+  PASS recipe hbm1201machine:tools_steel_hoe = hbm1201machine:steel_hoe x1
+  PASS recipe hbm1201machine:tools_titanium_pickaxe = hbm1201machine:titanium_pickaxe x1
+  PASS recipe hbm1201machine:tools_titanium_axe = hbm1201machine:titanium_axe x1
+  PASS recipe hbm1201machine:tools_titanium_shovel = hbm1201machine:titanium_shovel x1
+  PASS recipe hbm1201machine:tools_titanium_hoe = hbm1201machine:titanium_hoe x1
+  PASS recipe hbm1201machine:tools_cmb_pickaxe = hbm1201machine:cmb_pickaxe x1
+  PASS recipe hbm1201machine:tools_cmb_axe = hbm1201machine:cmb_axe x1
+  PASS recipe hbm1201machine:tools_cmb_shovel = hbm1201machine:cmb_shovel x1
+  PASS recipe hbm1201machine:tools_cmb_hoe = hbm1201machine:cmb_hoe x1
+  PASS recipe hbm1201machine:tools_desh_pickaxe = hbm1201machine:desh_pickaxe x1
+  PASS recipe hbm1201machine:tools_desh_axe = hbm1201machine:desh_axe x1
+  PASS recipe hbm1201machine:tools_desh_shovel = hbm1201machine:desh_shovel x1
+  PASS recipe hbm1201machine:tools_desh_hoe = hbm1201machine:desh_hoe x1
+  PASS recipe hbm1201machine:tools_schrabidium_pickaxe = hbm1201machine:schrabidium_pickaxe x1
+  PASS recipe hbm1201machine:tools_schrabidium_axe = hbm1201machine:schrabidium_axe x1
+  PASS recipe hbm1201machine:tools_schrabidium_shovel = hbm1201machine:schrabidium_shovel x1
+  PASS recipe hbm1201machine:tools_schrabidium_hoe = hbm1201machine:schrabidium_hoe x1
+  PASS recipe hbm1201machine:tools_cobalt_pickaxe = hbm1201machine:cobalt_pickaxe x1
+  PASS recipe hbm1201machine:tools_cobalt_axe = hbm1201machine:cobalt_axe x1
+  PASS recipe hbm1201machine:tools_cobalt_shovel = hbm1201machine:cobalt_shovel x1
+  PASS recipe hbm1201machine:tools_cobalt_hoe = hbm1201machine:cobalt_hoe x1
+  PASS recipe hbm1201machine:tools_cobalt_decorated_pickaxe = hbm1201machine:cobalt_decorated_pickaxe x1
+  PASS recipe hbm1201machine:tools_cobalt_decorated_axe = hbm1201machine:cobalt_decorated_axe x1
+  PASS recipe hbm1201machine:tools_cobalt_decorated_shovel = hbm1201machine:cobalt_decorated_shovel x1
+  PASS recipe hbm1201machine:tools_cobalt_decorated_hoe = hbm1201machine:cobalt_decorated_hoe x1
+  PASS recipe hbm1201machine:tools_starmetal_pickaxe = hbm1201machine:starmetal_pickaxe x1
+  PASS recipe hbm1201machine:tools_starmetal_axe = hbm1201machine:starmetal_axe x1
+  PASS recipe hbm1201machine:tools_starmetal_shovel = hbm1201machine:starmetal_shovel x1
+  PASS recipe hbm1201machine:tools_starmetal_hoe = hbm1201machine:starmetal_hoe x1
+  PASS cobalt preset 1 = recursion
+  PASS cobalt preset 2 = silk
+  PASS cobalt preset 3 = fortune 1
+  PASS starmetal preset 5 = fortune 5
+  PASS cobalt right-click cycle x2
+  PASS cobalt recursion radius 4
+  PASS starmetal hammer range 2
+  PASS starmetal stun
+  PASS cobalt axe beheader
+  PASS recipe hbm1201machine:tools_bismuth_pickaxe = hbm1201machine:bismuth_pickaxe x1
+  PASS recipe hbm1201machine:tools_bismuth_axe = hbm1201machine:bismuth_axe x1
+  PASS recipe hbm1201machine:tools_volcanic_pickaxe = hbm1201machine:volcanic_pickaxe x1
+  PASS recipe hbm1201machine:tools_volcanic_axe = hbm1201machine:volcanic_axe x1
+  PASS recipe hbm1201machine:tools_chlorophyte_pickaxe = hbm1201machine:chlorophyte_pickaxe x1
+  PASS recipe hbm1201machine:tools_chlorophyte_axe = hbm1201machine:chlorophyte_axe x1
+  PASS recipe hbm1201machine:tools_mese_pickaxe = hbm1201machine:mese_pickaxe x1
+  PASS recipe hbm1201machine:tools_mese_axe = hbm1201machine:mese_axe x1
+  PASS volcanic preset 4 = smelter
+  PASS mese preset 7 = fortune 9
+  PASS volcanic smelt iron ore
+  PASS bismuth shredder iron block
+  PASS chlorophyte centrifuge iron ore
+  PASS mese crystallizer iron ore
+  PASS mese hammer range 3
+  PASS volcanic axe vampire
+  PASS volcanic axe fire
+  PASS mese phosphorus
+  PASS recipe hbm1201machine:tools_elec_pickaxe = hbm1201machine:elec_pickaxe x1
+  PASS recipe hbm1201machine:tools_elec_axe = hbm1201machine:elec_axe x1
+  PASS recipe hbm1201machine:tools_elec_shovel = hbm1201machine:elec_shovel x1
+  PASS recipe hbm1201machine:tools_dwarven_pickaxe = hbm1201machine:dwarven_pickaxe x1
+  PASS recipe hbm1201machine:tools_smashing_hammer = hbm1201machine:smashing_hammer x1
+  PASS elec tool uncharged
+  PASS elec tool charged
+  PASS regular tool not powered
+  PASS elec recursion burns FE
+  PASS dwarven hammer range 1
+  PASS centrifuge stick iron ore
+  PASS smashing hammer iron block
+  PASS recipe hbm1201machine:tools_chainsaw = hbm1201machine:chainsaw x1
+  PASS chainsaw empty tank
+  PASS chainsaw full tank
+  PASS chainsaw recursion burns fuel
+  PASS chainsaw beheader
+===== tools smoke: 0 failure(s) =====
+=== smoke_food 14:11:26 ===
+  PASS no server/recipe exceptions
+  PASS lemon food properties
+  PASS fooditem food properties
+  PASS mucho mango is always-edible with one effect
+  PASS static sandwich food properties
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/food-20261209-141126.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/food-20261209-141126.rcon.txt
+[food] PASS
+=== smoke_cans 14:12:19 ===
+  PASS no server/recipe exceptions
+  PASS canned beef properties
+  PASS canned slime properties
+  PASS canned recursion properties
+  PASS astronaut food tube properties
+  PASS can_key is registered as a non-food item
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/cans-20261209-141219.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/cans-20261209-141219.rcon.txt
+[cans] PASS
+=== smoke_medical 14:13:37 ===
+  PASS no server/recipe exceptions
+  PASS stimpak registered
+  PASS med-x registered
+  PASS taint syringe registered
+  PASS med bag registered
+  PASS empty syringe is a plain item
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/medical-20261209-141337.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/medical-20261209-141337.rcon.txt
+[medical] PASS
+=== smoke_pills 14:14:41 ===
+  PASS no server/recipe exceptions
+  PASS herbal pill is always-edible
+  PASS red pill is always-edible
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/pills-20261209-141441.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/pills-20261209-141441.rcon.txt
+[pills] PASS
+=== smoke_drinks 14:15:43 ===
+  PASS no server/recipe exceptions
+  PASS nuka cola registered
+  PASS quantum registered
+  PASS fritz cola registered
+  PASS empty bottle is a plain item
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/drinks-20261209-141543.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/drinks-20261209-141543.rcon.txt
+[drinks] PASS
+=== smoke_can_drinks 14:16:39 ===
+  PASS no server/recipe exceptions
+  PASS smart drink registered
+  PASS luna drink registered
+  PASS breen drink registered
+  PASS empty can is a plain item
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/can-drinks-20261209-141639.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/can-drinks-20261209-141639.rcon.txt
+[can-drinks] PASS
+=== smoke_food_recipes 14:18:15 ===
+  PASS recipe hbm1201machine:food/can_empty
+  PASS recipe hbm1201machine:food/bottle_empty
+  PASS recipe hbm1201machine:food/bottle2_empty
+  PASS recipe hbm1201machine:food/quesadilla
+  PASS recipe hbm1201machine:food/syringe_empty
+  PASS recipe hbm1201machine:food/syringe_metal_empty
+  PASS recipe hbm1201machine:food/syringe_metal_stimpak
+  PASS recipe hbm1201machine:food/syringe_metal_medx
+  PASS recipe hbm1201machine:food/syringe_metal_psycho
+  PASS recipe hbm1201machine:food/syringe_metal_super
+  PASS recipe hbm1201machine:food/med_bag
+  PASS recipe hbm1201machine:food/can_smart
+  PASS recipe hbm1201machine:food/can_mrsugar
+  PASS recipe hbm1201machine:food/can_overcharge
+  PASS recipe hbm1201machine:food/bottle_nuka
+  PASS recipe hbm1201machine:food/bottle_cherry
+  PASS recipe hbm1201machine:food/bottle_quantum
+  PASS recipe hbm1201machine:food/bottle_sparkle
+  PASS recipe hbm1201machine:food/bottle_rad
+  PASS recipe hbm1201machine:food/bottle2_korl
+  PASS recipe hbm1201machine:food/bottle2_fritz
+  PASS no server/recipe exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/food-recipes-20261209-141815.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/food-recipes-20261209-141815.rcon.txt
+[food-recipes] PASS
+=== smoke_special_food 14:19:19 ===
+  PASS no server/recipe exceptions
+  PASS cotton candy
+  PASS tem flakes
+  PASS pancake
+  PASS loop stew
+  PASS vegan schnitzel
+  PASS marshmallow is a plain item
+  PASS recipe hbm1201machine:food/cotton_candy
+  PASS recipe hbm1201machine:food/pancake
+  PASS recipe hbm1201machine:food/loop_stew
+  PASS recipe hbm1201machine:food/marshmallow
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/special-food-20261209-141919.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/special-food-20261209-141919.rcon.txt
+[special-food] PASS
+=== smoke_apples 14:20:27 ===
+  PASS no server/recipe exceptions
+  PASS lead apple
+  PASS schrabidium ingot apple
+  PASS euphemium apple
+  PASS recipe hbm1201machine:food/apple_lead
+  PASS recipe hbm1201machine:food/apple_lead_ingot
+  PASS recipe hbm1201machine:food/apple_lead_block
+  PASS recipe hbm1201machine:food/apple_schrabidium
+  PASS recipe hbm1201machine:food/apple_schrabidium_ingot
+  PASS recipe hbm1201machine:food/apple_schrabidium_block
+  PASS recipe hbm1201machine:food/apple_euphemium
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/apples-20261209-142027.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/apples-20261209-142027.rcon.txt
+[apples] PASS
+=== smoke_coffee 14:21:25 ===
+  PASS no server/recipe exceptions
+  PASS coffee
+  PASS radium coffee
+  PASS chocolate milk
+  PASS recipe hbm1201machine:food/coffee
+  PASS recipe hbm1201machine:food/coffee_radium
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/coffee-20261209-142125.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/coffee-20261209-142125.rcon.txt
+[coffee] PASS
+=== smoke_crates 14:22:34 ===
+  PASS crate_iron inventory size 36
+  PASS crate_iron menu
+  PASS crate_steel inventory size 54
+  PASS crate_steel menu
+  PASS crate_tungsten inventory size 27
+  PASS crate_tungsten menu
+  PASS crate_desh inventory size 104
+  PASS crate_desh menu
+  PASS no server/recipe exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/crates-20261209-142234.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/crates-20261209-142234.rcon.txt
+[crates] PASS
+=== smoke_loot_crates 14:24:19 ===
+  PASS no server/recipe exceptions
+  PASS can crate dropped 5-8 items and was removed
+  PASS jungle crate generated gold loot and was removed
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/loot-crates-20261209-142419.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/loot-crates-20261209-142419.rcon.txt
+[loot-crates] PASS
+=== smoke_doors 14:26:10 ===
+  PASS door_metal places both halves
+  PASS door_office places both halves
+  PASS door_bunker places both halves
+  PASS door_red places both halves
+  PASS no server/recipe exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/doors-20261209-142610.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/doors-20261209-142610.rcon.txt
+[doors] PASS
+=== smoke_deco 14:28:13 ===
+  PASS deco_aluminium
+  PASS deco_beryllium
+  PASS deco_lead
+  PASS deco_red_copper
+  PASS deco_rusty_steel
+  PASS deco_steel
+  PASS deco_titanium
+  PASS deco_tungsten
+  PASS no server/recipe exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/deco-20261209-142813.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/deco-20261209-142813.rcon.txt
+[deco] PASS
+=== smoke_glass 14:29:44 ===
+  PASS glass_boron
+  PASS glass_lead
+  PASS glass_uranium
+  PASS glass_trinitite
+  PASS glass_polonium
+  PASS glass_ash
+  PASS glass_quartz
+  PASS glass_polarized
+  PASS no server/recipe exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/glass-20261209-142945.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/glass-20261209-142945.rcon.txt
+[glass] PASS
+=== smoke_deco_models 14:31:22 ===
+  PASS no server/recipe exceptions
+  PASS deco computer
+  PASS tape recorder
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/deco-models-20261209-143122.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/deco-models-20261209-143122.rcon.txt
+[deco-models] PASS
+=== smoke_crt_toaster 14:32:47 ===
+  PASS deco_crt
+  PASS deco_crt_broken
+  PASS deco_crt_blinking
+  PASS deco_crt_bsod
+  PASS deco_toaster
+  PASS deco_toaster_steel
+  PASS deco_toaster_wood
+  PASS no server/recipe exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/crt-toaster-20261209-143247.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/crt-toaster-20261209-143247.rcon.txt
+[crt-toaster] PASS
+=== smoke_concrete 14:34:23 ===
+  PASS concrete_asbestos
+  PASS concrete_rebar
+  PASS concrete_super
+  PASS concrete_super_broken
+  PASS brick_concrete
+  PASS brick_concrete_mossy
+  PASS brick_concrete_cracked
+  PASS brick_concrete_broken
+  PASS brick_concrete_marked
+  PASS ducrete_smooth
+  PASS ducrete
+  PASS brick_ducrete
+  PASS reinforced_ducrete
+  PASS asphalt
+  PASS asphalt_light
+  PASS concrete_pillar
+  PASS no server/recipe exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/concrete-20261209-143423.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/concrete-20261209-143423.rcon.txt
+[concrete] PASS
+=== smoke_steel 14:36:09 ===

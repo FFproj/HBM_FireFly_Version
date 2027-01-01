@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:soyuz_launcher",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/soyuz_launcher.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "launcher_leg": {
+      "texture": "hbm1201machine:block/launcher_leg",
+      "render_type": "cutout",
+      "cull": false
+    },
+    "launcher_table": {
+      "texture": "hbm1201machine:block/launcher_table",
+      "render_type": "cutout",
+      "cull": false
+    },
+    "launcher_tower_base": {
+      "texture": "hbm1201machine:block/launcher_tower_base",
+      "render_type": "cutout",
+      "cull": false
+    },
+    "launcher_tower": {
+      "texture": "hbm1201machine:block/launcher_tower",
+      "render_type": "cutout",
+      "cull": false
+    },
+    "launcher_support_base": {
+      "texture": "hbm1201machine:block/launcher_support_base",
+      "render_type": "cutout",
+      "cull": false
+    },
+    "launcher_support": {
+      "texture": "hbm1201machine:block/launcher_support",
+      "render_type": "cutout",
+      "cull": false
+    }
+  },
+  "static_groups": [
+    "legs",
+    "table",
+    "tower_base",
+    "support_base"
+  ],
+  "animated_groups": [
+    {
+      "group": "tower",
+      "pivot": [0.5, 1.5, 6.0],
+      "axis": "X",
+      "mode": "CUSTOM",
+      "state": "lid",
+      "controller": "hbm1201machine:soyuz_launcher_tower"
+    },
+    {
+      "group": "support",
+      "pivot": [0.5, 1.5, -6.0],
+      "axis": "X",
+      "mode": "CUSTOM",
+      "state": "lid",
+      "controller": "hbm1201machine:soyuz_launcher_support"
+    }
+  ],
+  "display_item": {
+    "translation": [0.5, 1.0, 0.5],
+    "rotation": [0.0, 0.0, 0.0],
+    "scale": 1.0
+  },
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

@@ -1,0 +1,25 @@
+# S0 asset inventory — 1.0.27_X5687 jar vs current machine module (2026-11-09)
+# new_path is relative to hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/
+# status: EXIST (already present) / EXIST_DIFF (present but not byte-identical to jar) / IMPORT (missing, copy from jar)
+stage	old_path	new_path	status	notes
+S2	assets/hbm/textures/gui/gui_linker.png	textures/gui/gui_linker.png	EXIST	md5 identical
+S2	assets/hbm/textures/items/sat_chip.png	textures/item/sat_chip.png	IMPORT	chip item texture
+S2	assets/hbm/textures/blocks/machine_satlinker_top.png	textures/block/machine_satlinker_top.png	IMPORT	current block model is cube_all using the side texture
+S2	assets/hbm/textures/blocks/machine_satlinker_side.png	textures/block/machine_satlinker_side.png	IMPORT	equals existing machine_satlinker.png (md5 same)
+S3	assets/hbm/textures/gui/gui_dock.png	textures/gui/gui_dock.png	EXIST	md5 identical
+S3	assets/hbm/textures/models/sat_dock.png	textures/block/sat_dock.png	EXIST	md5 identical (old OBJ MTL texture)
+S3	assets/hbm/models/sat_dock.obj	models/machines/sat_dock.obj	EXIST_DIFF	old jar also has no `g` groups (only `o Cube_Cube.001`); new copy is 1 line longer (normalized) -> mode whole is correct
+S3	assets/hbm/models/minerRocket.obj	models/machines/minerRocket.obj	IMPORT	EntityMinerRocket model
+S3	assets/hbm/textures/models/minerRocket.png	textures/models/minerRocket.png	IMPORT	EntityMinerRocket texture
+S3	assets/hbm/textures/items/sat_miner.png	textures/item/sat_miner.png	IMPORT	miner satellite item
+S3	assets/hbm/sounds/block/minerOperate.ogg	sounds/block/minerOperate.ogg	IMPORT	dock/rocket loop (optional MVP)
+S3	- (code ItemPool POOL_SAT_MINER)	data/hbm1201machine/item_pools/POOL_SAT_MINER.json	IMPORT	10..15 rolls per landing; MVP may seed a small pool
+S4	assets/hbm/textures/items/sat_{base,coord,designator,interface,relay,foeq,gerald,laser,lunar_miner,mapper,radar,resonator,scanner,head_*}.png	textures/item/sat_*.png	IMPORT	16 more item textures; gerald has .mcmeta + _mask
+S4	assets/hbm/textures/gui/satellites/gui_sat_interface.png	textures/gui/satellites/gui_sat_interface.png	EXIST	md5 identical
+S4	assets/hbm/textures/gui/satellites/gui_sat_coord.png	textures/gui/satellites/gui_sat_coord.png	EXIST	md5 identical
+S4	assets/hbm/textures/gui/gui_designator.png	textures/gui/gui_designator.png	EXIST	md5 check pending; file present
+S4	assets/hbm/textures/blocks/sat_disabled.png	-	-	not needed for MVP; deco blocks of satellites use item/block textures (see S5)
+S4	assets/hbm/models/sat_foeq_burning.obj + sat_foeq_fire.obj	models/machines/	IMPORT	FOEQ relay deco variant (S4/S5)
+S5	assets/hbm/textures/blocks/deco_satellite_receiver.png	textures/block/deco_satellite_receiver.png	IMPORT	Satellite Dish deco block
+S5	assets/hbm/textures/models/PoleSatelliteReceiver.png	textures/models/PoleSatelliteReceiver.png	IMPORT	dish model texture
+S5	- (ModelSatelliteReceiver / RenderPoleSatelliteReceiver)	models/machines/pole_satellite_receiver.obj	IMPORT	old renderer is java model; needs OBJ conversion or custom BER

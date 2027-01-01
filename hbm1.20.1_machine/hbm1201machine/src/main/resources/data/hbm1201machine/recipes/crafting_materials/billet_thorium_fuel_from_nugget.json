@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "hbm1201resource:nugget_thorium_fuel"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:billet_thorium_fuel",
+    "count": 1
+  }
+}

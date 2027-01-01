@@ -1,0 +1,37 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 5,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:missile_doomsday_rusted"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_polymer"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_welded_aluminium"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:billet_pu239"
+      },
+      "count": 3
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201machine:missile_doomsday",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

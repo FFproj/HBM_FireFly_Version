@@ -1,0 +1,26 @@
+Compiled from "ItemPoolsSatellite.java"
+public class com.hbm.itempool.ItemPoolsSatellite {
+  public static final java.lang.String POOL_SAT_MINER;
+
+  public static final java.lang.String POOL_SAT_LUNAR;
+
+  public com.hbm.itempool.ItemPoolsSatellite();
+    Code:
+       0: aload_0
+       1: invokespecial #18                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void init();
+    Code:
+       0: new           #9                  // class com/hbm/itempool/ItemPoolsSatellite$1
+       3: dup
+       4: ldc           #12                 // String POOL_SAT_MINER
+       6: invokespecial #24                 // Method com/hbm/itempool/ItemPoolsSatellite$1."<init>":(Ljava/lang/String;)V
+       9: pop
+      10: new           #7                  // class com/hbm/itempool/ItemPoolsSatellite$2
+      13: dup
+      14: ldc           #14                 // String POOL_SAT_LUNAR
+      16: invokespecial #25                 // Method com/hbm/itempool/ItemPoolsSatellite$2."<init>":(Ljava/lang/String;)V
+      19: pop
+      20: return
+}

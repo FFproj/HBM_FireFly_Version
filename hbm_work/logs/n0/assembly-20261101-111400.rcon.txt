@@ -1,0 +1,53 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 1] to be force loaded
+
+Changed the block at 0, -60, 0
+
+Modified block data of 0, -60, 0
+
+Changed the block at 5, -60, 0
+
+Modified block data of 5, -60, 0
+
+Changed the block at 10, -60, 0
+
+Modified block data of 10, -60, 0
+
+10, -60, 0 has the following block data: {in_type: "hbm1201resource:oxygen", in_p: 0s, progress: 0.0d, inventory: {Size: 17, Items: [{Slot: 4, id: "minecraft:diamond", Count: 1b}]}, out_p: 0s, autoRecipe: 0b}
+
+0, -60, 0 has the following block data: {Size: 17, Items: [{Slot: 16, id: "hbm1201resource:plate_iron", Count: 1b}]}
+
+5, -60, 0 has the following block data: {Size: 17, Items: [{Slot: 16, id: "hbm1201resource:circuit_basic", Count: 1b}]}
+
+Found no elements matching behavior.recipe
+
+Found no elements matching behavior.in
+
+10, -60, 0 has the following block data: "hbm1201resource:oxygen"
+
+Found no elements matching behavior.recipe
+
+Modified block data of 0, -60, 0
+
+0, -60, 0 has the following block data: {Size: 17, Items: [{Slot: 2, id: "hbm1201resource:upgrade_speed_3", Count: 1b}, {Slot: 16, id: "hbm1201resource:plate_iron", Count: 1b}]}
+
+10, -60, 0 has the following block data: {Size: 17, Items: [{Slot: 4, id: "minecraft:diamond", Count: 1b}]}
+
+Found no elements matching behavior.out
+
+Found no elements matching behavior.out_type
+
+Found no elements matching behavior.in
+
+Modified block data of 10, -60, 0
+
+Changed the block at 13, -60, 0
+
+Changed the block at 12, -60, 0
+
+10, -60, 0 has the following block data: 25000000L
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

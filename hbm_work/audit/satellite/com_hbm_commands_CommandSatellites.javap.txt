@@ -1,0 +1,367 @@
+Compiled from "CommandSatellites.java"
+public class com.hbm.commands.CommandSatellites extends net.minecraft.command.CommandBase {
+  public com.hbm.commands.CommandSatellites();
+    Code:
+       0: aload_0
+       1: invokespecial #14                 // Method net/minecraft/command/CommandBase."<init>":()V
+       4: return
+
+  public java.lang.String func_71517_b();
+    Code:
+       0: ldc           #20                 // String ntmsatellites
+       2: areturn
+
+  public java.lang.String func_71518_a(net.minecraft.command.ICommandSender);
+    Code:
+       0: getstatic     #28                 // Field java/util/Locale.US:Ljava/util/Locale;
+       3: ldc           #30                 // String %s/%s orbit %s- Launch the held satellite.\n%s/%s descend <frequency> %s- Deletes satellite by frequency.\n%s/%s list %s- Lists all active satellites.
+       5: bipush        9
+       7: anewarray     #32                 // class java/lang/Object
+      10: dup
+      11: iconst_0
+      12: getstatic     #38                 // Field net/minecraft/util/EnumChatFormatting.GREEN:Lnet/minecraft/util/EnumChatFormatting;
+      15: aastore
+      16: dup
+      17: iconst_1
+      18: aload_0
+      19: invokevirtual #40                 // Method func_71517_b:()Ljava/lang/String;
+      22: aastore
+      23: dup
+      24: iconst_2
+      25: getstatic     #43                 // Field net/minecraft/util/EnumChatFormatting.LIGHT_PURPLE:Lnet/minecraft/util/EnumChatFormatting;
+      28: aastore
+      29: dup
+      30: iconst_3
+      31: getstatic     #38                 // Field net/minecraft/util/EnumChatFormatting.GREEN:Lnet/minecraft/util/EnumChatFormatting;
+      34: aastore
+      35: dup
+      36: iconst_4
+      37: aload_0
+      38: invokevirtual #40                 // Method func_71517_b:()Ljava/lang/String;
+      41: aastore
+      42: dup
+      43: iconst_5
+      44: getstatic     #43                 // Field net/minecraft/util/EnumChatFormatting.LIGHT_PURPLE:Lnet/minecraft/util/EnumChatFormatting;
+      47: aastore
+      48: dup
+      49: bipush        6
+      51: getstatic     #38                 // Field net/minecraft/util/EnumChatFormatting.GREEN:Lnet/minecraft/util/EnumChatFormatting;
+      54: aastore
+      55: dup
+      56: bipush        7
+      58: aload_0
+      59: invokevirtual #40                 // Method func_71517_b:()Ljava/lang/String;
+      62: aastore
+      63: dup
+      64: bipush        8
+      66: getstatic     #43                 // Field net/minecraft/util/EnumChatFormatting.LIGHT_PURPLE:Lnet/minecraft/util/EnumChatFormatting;
+      69: aastore
+      70: invokestatic  #49                 // Method java/lang/String.format:(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      73: areturn
+
+  public void func_71515_b(net.minecraft.command.ICommandSender, java.lang.String[]);
+    Code:
+       0: aload_1
+       1: instanceof    #55                 // class net/minecraft/entity/player/EntityPlayer
+       4: ifne          43
+       7: aload_1
+       8: new           #57                 // class net/minecraft/util/ChatComponentTranslation
+      11: dup
+      12: ldc           #59                 // String commands.satellite.should_be_run_as_player
+      14: iconst_0
+      15: anewarray     #32                 // class java/lang/Object
+      18: invokespecial #62                 // Method net/minecraft/util/ChatComponentTranslation."<init>":(Ljava/lang/String;[Ljava/lang/Object;)V
+      21: new           #64                 // class net/minecraft/util/ChatStyle
+      24: dup
+      25: invokespecial #65                 // Method net/minecraft/util/ChatStyle."<init>":()V
+      28: getstatic     #68                 // Field net/minecraft/util/EnumChatFormatting.RED:Lnet/minecraft/util/EnumChatFormatting;
+      31: invokevirtual #72                 // Method net/minecraft/util/ChatStyle.func_150238_a:(Lnet/minecraft/util/EnumChatFormatting;)Lnet/minecraft/util/ChatStyle;
+      34: invokevirtual #76                 // Method net/minecraft/util/ChatComponentTranslation.func_150255_a:(Lnet/minecraft/util/ChatStyle;)Lnet/minecraft/util/IChatComponent;
+      37: invokeinterface #82,  2           // InterfaceMethod net/minecraft/command/ICommandSender.func_145747_a:(Lnet/minecraft/util/IChatComponent;)V
+      42: return
+      43: aload_2
+      44: iconst_0
+      45: aaload
+      46: astore_3
+      47: iconst_m1
+      48: istore        4
+      50: aload_3
+      51: invokevirtual #86                 // Method java/lang/String.hashCode:()I
+      54: lookupswitch  { // 3
+
+               3322014: 118
+
+             106004554: 88
+
+            1556853930: 103
+               default: 130
+          }
+      88: aload_3
+      89: ldc           #88                 // String orbit
+      91: invokevirtual #92                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      94: ifeq          130
+      97: iconst_0
+      98: istore        4
+     100: goto          130
+     103: aload_3
+     104: ldc           #94                 // String descend
+     106: invokevirtual #92                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     109: ifeq          130
+     112: iconst_1
+     113: istore        4
+     115: goto          130
+     118: aload_3
+     119: ldc           #96                 // String list
+     121: invokevirtual #92                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     124: ifeq          130
+     127: iconst_2
+     128: istore        4
+     130: iload         4
+     132: tableswitch   { // 0 to 2
+
+                     0: 160
+
+                     1: 326
+
+                     2: 457
+               default: 531
+          }
+     160: aload_1
+     161: invokestatic  #100                // Method func_71521_c:(Lnet/minecraft/command/ICommandSender;)Lnet/minecraft/entity/player/EntityPlayerMP;
+     164: astore        5
+     166: aload         5
+     168: invokevirtual #104                // Method net/minecraft/entity/player/EntityPlayer.func_70694_bm:()Lnet/minecraft/item/ItemStack;
+     171: invokevirtual #110                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+     174: instanceof    #112                // class com/hbm/items/ISatChip
+     177: ifeq          288
+     180: aload         5
+     182: invokevirtual #104                // Method net/minecraft/entity/player/EntityPlayer.func_70694_bm:()Lnet/minecraft/item/ItemStack;
+     185: invokevirtual #110                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+     188: getstatic     #118                // Field com/hbm/items/ModItems.sat_chip:Lnet/minecraft/item/Item;
+     191: if_acmpeq     288
+     194: aload         5
+     196: getfield      #122                // Field net/minecraft/entity/player/EntityPlayer.field_70170_p:Lnet/minecraft/world/World;
+     199: aload         5
+     201: invokevirtual #104                // Method net/minecraft/entity/player/EntityPlayer.func_70694_bm:()Lnet/minecraft/item/ItemStack;
+     204: invokevirtual #110                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+     207: invokestatic  #128                // Method com/hbm/saveddata/satellites/Satellite.getIDFromItem:(Lnet/minecraft/item/Item;)I
+     210: aload         5
+     212: invokevirtual #104                // Method net/minecraft/entity/player/EntityPlayer.func_70694_bm:()Lnet/minecraft/item/ItemStack;
+     215: invokestatic  #132                // InterfaceMethod com/hbm/items/ISatChip.getFreqS:(Lnet/minecraft/item/ItemStack;)I
+     218: aload         5
+     220: getfield      #136                // Field net/minecraft/entity/player/EntityPlayer.field_70165_t:D
+     223: aload         5
+     225: getfield      #139                // Field net/minecraft/entity/player/EntityPlayer.field_70163_u:D
+     228: aload         5
+     230: getfield      #142                // Field net/minecraft/entity/player/EntityPlayer.field_70161_v:D
+     233: invokestatic  #145                // Method com/hbm/saveddata/satellites/Satellite.orbit:(Lnet/minecraft/world/World;IIDDD)V
+     236: aload         5
+     238: invokevirtual #104                // Method net/minecraft/entity/player/EntityPlayer.func_70694_bm:()Lnet/minecraft/item/ItemStack;
+     241: dup
+     242: getfield      #149                // Field net/minecraft/item/ItemStack.field_77994_a:I
+     245: iconst_1
+     246: isub
+     247: putfield      #149                // Field net/minecraft/item/ItemStack.field_77994_a:I
+     250: aload_1
+     251: new           #57                 // class net/minecraft/util/ChatComponentTranslation
+     254: dup
+     255: ldc           #151                // String commands.satellite.satellite_orbited
+     257: iconst_0
+     258: anewarray     #32                 // class java/lang/Object
+     261: invokespecial #62                 // Method net/minecraft/util/ChatComponentTranslation."<init>":(Ljava/lang/String;[Ljava/lang/Object;)V
+     264: new           #64                 // class net/minecraft/util/ChatStyle
+     267: dup
+     268: invokespecial #65                 // Method net/minecraft/util/ChatStyle."<init>":()V
+     271: getstatic     #38                 // Field net/minecraft/util/EnumChatFormatting.GREEN:Lnet/minecraft/util/EnumChatFormatting;
+     274: invokevirtual #72                 // Method net/minecraft/util/ChatStyle.func_150238_a:(Lnet/minecraft/util/EnumChatFormatting;)Lnet/minecraft/util/ChatStyle;
+     277: invokevirtual #76                 // Method net/minecraft/util/ChatComponentTranslation.func_150255_a:(Lnet/minecraft/util/ChatStyle;)Lnet/minecraft/util/IChatComponent;
+     280: invokeinterface #82,  2           // InterfaceMethod net/minecraft/command/ICommandSender.func_145747_a:(Lnet/minecraft/util/IChatComponent;)V
+     285: goto          531
+     288: aload_1
+     289: new           #57                 // class net/minecraft/util/ChatComponentTranslation
+     292: dup
+     293: ldc           #153                // String commands.satellite.not_a_satellite
+     295: iconst_0
+     296: anewarray     #32                 // class java/lang/Object
+     299: invokespecial #62                 // Method net/minecraft/util/ChatComponentTranslation."<init>":(Ljava/lang/String;[Ljava/lang/Object;)V
+     302: new           #64                 // class net/minecraft/util/ChatStyle
+     305: dup
+     306: invokespecial #65                 // Method net/minecraft/util/ChatStyle."<init>":()V
+     309: getstatic     #68                 // Field net/minecraft/util/EnumChatFormatting.RED:Lnet/minecraft/util/EnumChatFormatting;
+     312: invokevirtual #72                 // Method net/minecraft/util/ChatStyle.func_150238_a:(Lnet/minecraft/util/EnumChatFormatting;)Lnet/minecraft/util/ChatStyle;
+     315: invokevirtual #76                 // Method net/minecraft/util/ChatComponentTranslation.func_150255_a:(Lnet/minecraft/util/ChatStyle;)Lnet/minecraft/util/IChatComponent;
+     318: invokeinterface #82,  2           // InterfaceMethod net/minecraft/command/ICommandSender.func_145747_a:(Lnet/minecraft/util/IChatComponent;)V
+     323: goto          531
+     326: aload_1
+     327: aload_2
+     328: iconst_1
+     329: aaload
+     330: invokestatic  #157                // Method func_71526_a:(Lnet/minecraft/command/ICommandSender;Ljava/lang/String;)I
+     333: istore        6
+     335: aload_1
+     336: invokeinterface #161,  1          // InterfaceMethod net/minecraft/command/ICommandSender.func_130014_f_:()Lnet/minecraft/world/World;
+     341: invokestatic  #167                // Method com/hbm/saveddata/SatelliteSavedData.getData:(Lnet/minecraft/world/World;)Lcom/hbm/saveddata/SatelliteSavedData;
+     344: astore        7
+     346: aload         7
+     348: getfield      #171                // Field com/hbm/saveddata/SatelliteSavedData.sats:Ljava/util/HashMap;
+     351: iload         6
+     353: invokestatic  #177                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     356: invokevirtual #182                // Method java/util/HashMap.containsKey:(Ljava/lang/Object;)Z
+     359: ifeq          419
+     362: aload         7
+     364: getfield      #171                // Field com/hbm/saveddata/SatelliteSavedData.sats:Ljava/util/HashMap;
+     367: iload         6
+     369: invokestatic  #177                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     372: invokevirtual #186                // Method java/util/HashMap.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+     375: pop
+     376: aload         7
+     378: invokevirtual #189                // Method com/hbm/saveddata/SatelliteSavedData.func_76185_a:()V
+     381: aload_1
+     382: new           #57                 // class net/minecraft/util/ChatComponentTranslation
+     385: dup
+     386: ldc           #191                // String commands.satellite.satellite_descended
+     388: iconst_0
+     389: anewarray     #32                 // class java/lang/Object
+     392: invokespecial #62                 // Method net/minecraft/util/ChatComponentTranslation."<init>":(Ljava/lang/String;[Ljava/lang/Object;)V
+     395: new           #64                 // class net/minecraft/util/ChatStyle
+     398: dup
+     399: invokespecial #65                 // Method net/minecraft/util/ChatStyle."<init>":()V
+     402: getstatic     #38                 // Field net/minecraft/util/EnumChatFormatting.GREEN:Lnet/minecraft/util/EnumChatFormatting;
+     405: invokevirtual #72                 // Method net/minecraft/util/ChatStyle.func_150238_a:(Lnet/minecraft/util/EnumChatFormatting;)Lnet/minecraft/util/ChatStyle;
+     408: invokevirtual #76                 // Method net/minecraft/util/ChatComponentTranslation.func_150255_a:(Lnet/minecraft/util/ChatStyle;)Lnet/minecraft/util/IChatComponent;
+     411: invokeinterface #82,  2           // InterfaceMethod net/minecraft/command/ICommandSender.func_145747_a:(Lnet/minecraft/util/IChatComponent;)V
+     416: goto          531
+     419: aload_1
+     420: new           #57                 // class net/minecraft/util/ChatComponentTranslation
+     423: dup
+     424: ldc           #193                // String commands.satellite.no_satellite
+     426: iconst_0
+     427: anewarray     #32                 // class java/lang/Object
+     430: invokespecial #62                 // Method net/minecraft/util/ChatComponentTranslation."<init>":(Ljava/lang/String;[Ljava/lang/Object;)V
+     433: new           #64                 // class net/minecraft/util/ChatStyle
+     436: dup
+     437: invokespecial #65                 // Method net/minecraft/util/ChatStyle."<init>":()V
+     440: getstatic     #68                 // Field net/minecraft/util/EnumChatFormatting.RED:Lnet/minecraft/util/EnumChatFormatting;
+     443: invokevirtual #72                 // Method net/minecraft/util/ChatStyle.func_150238_a:(Lnet/minecraft/util/EnumChatFormatting;)Lnet/minecraft/util/ChatStyle;
+     446: invokevirtual #76                 // Method net/minecraft/util/ChatComponentTranslation.func_150255_a:(Lnet/minecraft/util/ChatStyle;)Lnet/minecraft/util/IChatComponent;
+     449: invokeinterface #82,  2           // InterfaceMethod net/minecraft/command/ICommandSender.func_145747_a:(Lnet/minecraft/util/IChatComponent;)V
+     454: goto          531
+     457: aload_1
+     458: invokeinterface #161,  1          // InterfaceMethod net/minecraft/command/ICommandSender.func_130014_f_:()Lnet/minecraft/world/World;
+     463: invokestatic  #167                // Method com/hbm/saveddata/SatelliteSavedData.getData:(Lnet/minecraft/world/World;)Lcom/hbm/saveddata/SatelliteSavedData;
+     466: astore        7
+     468: aload         7
+     470: getfield      #171                // Field com/hbm/saveddata/SatelliteSavedData.sats:Ljava/util/HashMap;
+     473: invokevirtual #197                // Method java/util/HashMap.isEmpty:()Z
+     476: ifeq          517
+     479: new           #57                 // class net/minecraft/util/ChatComponentTranslation
+     482: dup
+     483: ldc           #199                // String commands.satellite.no_active_satellites
+     485: iconst_0
+     486: anewarray     #32                 // class java/lang/Object
+     489: invokespecial #62                 // Method net/minecraft/util/ChatComponentTranslation."<init>":(Ljava/lang/String;[Ljava/lang/Object;)V
+     492: astore        8
+     494: aload         8
+     496: invokevirtual #203                // Method net/minecraft/util/ChatComponentTranslation.func_150256_b:()Lnet/minecraft/util/ChatStyle;
+     499: getstatic     #68                 // Field net/minecraft/util/EnumChatFormatting.RED:Lnet/minecraft/util/EnumChatFormatting;
+     502: invokevirtual #72                 // Method net/minecraft/util/ChatStyle.func_150238_a:(Lnet/minecraft/util/EnumChatFormatting;)Lnet/minecraft/util/ChatStyle;
+     505: pop
+     506: aload_1
+     507: aload         8
+     509: invokeinterface #82,  2           // InterfaceMethod net/minecraft/command/ICommandSender.func_145747_a:(Lnet/minecraft/util/IChatComponent;)V
+     514: goto          531
+     517: aload         7
+     519: getfield      #171                // Field com/hbm/saveddata/SatelliteSavedData.sats:Ljava/util/HashMap;
+     522: aload_1
+     523: invokedynamic #223,  0            // InvokeDynamic #0:accept:(Lnet/minecraft/command/ICommandSender;)Ljava/util/function/BiConsumer;
+     528: invokevirtual #227                // Method java/util/HashMap.forEach:(Ljava/util/function/BiConsumer;)V
+     531: return
+
+  public java.util.List func_71516_a(net.minecraft.command.ICommandSender, java.lang.String[]);
+    Code:
+       0: aload_1
+       1: instanceof    #55                 // class net/minecraft/entity/player/EntityPlayer
+       4: ifne          11
+       7: invokestatic  #246                // Method java/util/Collections.emptyList:()Ljava/util/List;
+      10: areturn
+      11: aload_2
+      12: arraylength
+      13: iconst_1
+      14: if_icmpge     21
+      17: invokestatic  #246                // Method java/util/Collections.emptyList:()Ljava/util/List;
+      20: areturn
+      21: aload_2
+      22: arraylength
+      23: iconst_1
+      24: if_icmpne     51
+      27: aload_2
+      28: iconst_3
+      29: anewarray     #45                 // class java/lang/String
+      32: dup
+      33: iconst_0
+      34: ldc           #88                 // String orbit
+      36: aastore
+      37: dup
+      38: iconst_1
+      39: ldc           #94                 // String descend
+      41: aastore
+      42: dup
+      43: iconst_2
+      44: ldc           #96                 // String list
+      46: aastore
+      47: invokestatic  #250                // Method func_71530_a:([Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+      50: areturn
+      51: aload_2
+      52: iconst_0
+      53: aaload
+      54: ldc           #94                 // String descend
+      56: invokevirtual #92                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      59: ifeq          108
+      62: aload_2
+      63: aload_1
+      64: invokeinterface #161,  1          // InterfaceMethod net/minecraft/command/ICommandSender.func_130014_f_:()Lnet/minecraft/world/World;
+      69: invokestatic  #167                // Method com/hbm/saveddata/SatelliteSavedData.getData:(Lnet/minecraft/world/World;)Lcom/hbm/saveddata/SatelliteSavedData;
+      72: getfield      #171                // Field com/hbm/saveddata/SatelliteSavedData.sats:Ljava/util/HashMap;
+      75: invokevirtual #254                // Method java/util/HashMap.keySet:()Ljava/util/Set;
+      78: invokeinterface #260,  1          // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+      83: invokedynamic #271,  0            // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+      88: invokeinterface #277,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      93: invokestatic  #283                // Method java/util/stream/Collectors.toList:()Ljava/util/stream/Collector;
+      96: invokeinterface #287,  2          // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+     101: checkcast     #289                // class java/lang/Iterable
+     104: invokestatic  #293                // Method func_71531_a:([Ljava/lang/String;Ljava/lang/Iterable;)Ljava/util/List;
+     107: areturn
+     108: invokestatic  #246                // Method java/util/Collections.emptyList:()Ljava/util/List;
+     111: areturn
+
+  private static void lambda$processCommand$0(net.minecraft.command.ICommandSender, java.lang.Integer, com.hbm.saveddata.satellites.Satellite);
+    Code:
+       0: new           #295                // class java/lang/StringBuilder
+       3: dup
+       4: invokespecial #296                // Method java/lang/StringBuilder."<init>":()V
+       7: aload_1
+       8: invokestatic  #264                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      11: invokevirtual #300                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      14: ldc_w         #302                // String  -
+      17: invokevirtual #300                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      20: aload_2
+      21: invokevirtual #306                // Method java/lang/Object.getClass:()Ljava/lang/Class;
+      24: invokevirtual #311                // Method java/lang/Class.getSimpleName:()Ljava/lang/String;
+      27: invokevirtual #300                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      30: invokevirtual #314                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      33: astore_3
+      34: new           #316                // class net/minecraft/util/ChatComponentText
+      37: dup
+      38: aload_3
+      39: invokespecial #319                // Method net/minecraft/util/ChatComponentText."<init>":(Ljava/lang/String;)V
+      42: astore        4
+      44: aload         4
+      46: invokevirtual #320                // Method net/minecraft/util/ChatComponentText.func_150256_b:()Lnet/minecraft/util/ChatStyle;
+      49: getstatic     #38                 // Field net/minecraft/util/EnumChatFormatting.GREEN:Lnet/minecraft/util/EnumChatFormatting;
+      52: invokevirtual #72                 // Method net/minecraft/util/ChatStyle.func_150238_a:(Lnet/minecraft/util/EnumChatFormatting;)Lnet/minecraft/util/ChatStyle;
+      55: pop
+      56: aload_0
+      57: aload         4
+      59: invokeinterface #82,  2           // InterfaceMethod net/minecraft/command/ICommandSender.func_145747_a:(Lnet/minecraft/util/IChatComponent;)V
+      64: return
+}

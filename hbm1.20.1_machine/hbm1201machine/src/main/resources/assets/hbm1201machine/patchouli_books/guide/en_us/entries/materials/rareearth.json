@@ -1,0 +1,12 @@
+{
+  "name": "Rare Earths",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:chunk_ore_rare",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A type of ore, found especially common in schist layers. Can be shredded into powder to be used for making $(l:materials/desh)desh$(), or hammered into fragments using an $(l:machines/anvil)anvil$() to be shredded and then smelted.$(br2)Contains:$(br)$(l:materials/boron)Boron$()$(br)Lanthanium$(br)$(l:materials/cobalt)Cobalt$()$(br)Cerium$(br)Neodymium$(br)Niobium$(br2)Also yields zirconium when $(l:machines/centrifuge)centrifuged$()."
+    }
+  ]
+}

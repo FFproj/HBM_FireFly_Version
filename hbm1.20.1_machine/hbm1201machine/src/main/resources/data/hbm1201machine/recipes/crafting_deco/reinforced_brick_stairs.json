@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "hbm1201machine:reinforced_brick"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:reinforced_brick_stairs",
+    "count": 4
+  }
+}

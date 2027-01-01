@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PGP",
+    "L L",
+    "PGP"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:ingot_pc"
+    },
+    "G": {
+      "tag": "forge:wires/gold"
+    },
+    "L": {
+      "tag": "forge:plates/lead"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:battery_sc_empty"
+  }
+}

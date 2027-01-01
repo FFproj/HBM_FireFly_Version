@@ -1,0 +1,43 @@
+{
+  "anchor": "MASTER",
+  "animated_groups": [
+    {
+      "controller": "hbmaddontemplate:demo_rotor",
+      "distance": 0.0,
+      "group": "Rotor",
+      "mode": "custom",
+      "offset": 0.0,
+      "phase": 0.0,
+      "pivot": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "speed": 1.0
+    }
+  ],
+  "backend": "HYBRID",
+  "item_pose": {
+    "groups": [],
+    "pose": "static"
+  },
+  "machine": "hbmaddontemplate:demo_processing_machine",
+  "materials": {
+    "base": {
+      "cull": true,
+      "render_type": "minecraft:cutout",
+      "texture": "hbmaddontemplate:block/demo_machine"
+    },
+    "rotor": {
+      "cull": true,
+      "render_type": "minecraft:cutout",
+      "texture": "hbmaddontemplate:block/demo_machine_rotor"
+    }
+  },
+  "model": "hbmaddontemplate:models/machines/demo_machine.obj",
+  "passes": [],
+  "schema_version": 1,
+  "static_groups": [
+    "Base"
+  ]
+}

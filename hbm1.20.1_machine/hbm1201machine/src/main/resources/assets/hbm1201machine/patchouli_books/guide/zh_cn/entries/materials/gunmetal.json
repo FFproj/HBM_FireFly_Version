@@ -1,0 +1,12 @@
+{
+  "name": "炮铜",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_gunmetal",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:materials/aluminium)铝$()和$(l:materials/copper)铜$()的合金。可在砧中制作，也可在$(l:machines/rotaryfurnace)回转炉$()中更高效地制作。主要用于制作武器部件，也用于制作大部分弹壳。"
+    }
+  ]
+}

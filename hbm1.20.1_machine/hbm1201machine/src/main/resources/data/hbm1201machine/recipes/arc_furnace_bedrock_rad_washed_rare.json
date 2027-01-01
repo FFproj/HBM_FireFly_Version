@@ -1,0 +1,22 @@
+{
+  "type": "hbm1201machine:arc_furnace",
+  "ingredient": {
+    "item": "hbm1201resource:bedrock_ore_rad_washed_rare"
+  },
+  "molten_outputs": [
+    {
+      "material": "niobium",
+      "amount": 120
+    },
+    {
+      "material": "neodymium",
+      "amount": 120
+    },
+    {
+      "material": "strontium",
+      "amount": 72
+    }
+  ],
+  "energy": 1000,
+  "processingTime": 400
+}

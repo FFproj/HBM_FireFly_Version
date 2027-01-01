@@ -1,0 +1,8 @@
+{
+  "type": "hbm1201machine:blast_furnace",
+  "inputs": [
+    { "tag": "forge:ores/iron" },
+    { "item": "minecraft:coal" }
+  ],
+  "result": { "item": "hbm1201resource:ingot_steel", "count": 2 }
+}

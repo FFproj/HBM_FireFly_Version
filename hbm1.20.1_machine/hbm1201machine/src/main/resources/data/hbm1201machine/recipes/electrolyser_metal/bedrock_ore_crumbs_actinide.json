@@ -1,0 +1,14 @@
+{
+  "type": "hbm1201machine:electrolyser_metal",
+  "input": "hbm1201resource:bedrock_ore_crumbs_actinide",
+  "byproducts": [],
+  "duration": 20,
+  "output1": [
+    "uranium",
+    64
+  ],
+  "output2": [
+    "thorium",
+    64
+  ]
+}

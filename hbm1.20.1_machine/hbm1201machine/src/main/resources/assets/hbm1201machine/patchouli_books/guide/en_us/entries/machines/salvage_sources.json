@@ -1,0 +1,16 @@
+{
+  "name": "Salvage & Collectibles",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201resource:scrap",
+  "sortnum": 103,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Scrap comes from recycling old decoration blocks on an anvil: computer, CRT variants, toasters and filing cabinets. Glyphid eggs come from dungeon and mineshaft chests and can be recycled into glyphid meat on an anvil. Rare coins, heart pieces and morning glory are also found in vanilla chests, and hostile mobs killed by a player rarely drop heart pieces."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Collectible bobbleheads appear randomly in dungeon-type chests (12% per chest). Shred any bobblehead to recover its typed plastic scrap (scrap_plastic_*); the Clawd bobblehead can be assembled from a drive_klaus, PC ingots, an advanced circuit, dyes and slop. Nuclear creepers drop a coin 1 in 3 times."
+    }
+  ]
+}

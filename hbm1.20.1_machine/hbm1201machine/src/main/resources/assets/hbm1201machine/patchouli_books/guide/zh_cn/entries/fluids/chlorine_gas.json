@@ -1,0 +1,12 @@
+{
+  "name": "氯气",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "早期获取氯气的方法包括在$(l:machines/comboven)组合炉$()中使用荧石或从青金石矿获得的方钠石。也可以通过电解机或使用氯气风车随时间缓慢制取。用途很多，包括基岩矿处理和制造$(l:fluids/high_performance_solvent)高性能溶剂$()。主要用途之一是通过光气生产 PVC 或硬质塑料。$(br2)另见：$(br)$(l:oil/oil3)真空石油处理$()"
+    }
+  ]
+}

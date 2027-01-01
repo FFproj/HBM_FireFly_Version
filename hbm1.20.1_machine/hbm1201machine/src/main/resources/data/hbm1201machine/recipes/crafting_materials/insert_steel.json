@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DPD",
+    "PSP",
+    "DPD"
+  ],
+  "key": {
+    "D": {
+      "item": "hbm1201resource:ducttape"
+    },
+    "P": {
+      "item": "hbm1201resource:plate_iron"
+    },
+    "S": {
+      "item": "hbm1201resource:block_steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:insert_steel"
+  }
+}

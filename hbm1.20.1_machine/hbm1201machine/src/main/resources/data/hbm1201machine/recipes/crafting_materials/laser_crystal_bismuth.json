@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QUQ",
+    "BCB",
+    "QTQ"
+  ],
+  "key": {
+    "Q": {
+      "item": "hbm1201machine:glass_quartz"
+    },
+    "U": {
+      "tag": "forge:ingots/uranium"
+    },
+    "T": {
+      "tag": "forge:ingots/thorium"
+    },
+    "B": {
+      "item": "hbm1201resource:nugget_bismuth"
+    },
+    "C": {
+      "item": "hbm1201resource:crystal_rare"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:laser_crystal_bismuth"
+  }
+}

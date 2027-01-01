@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D",
+    "S ",
+    " S"
+  ],
+  "key": {
+    "D": {
+      "tag": "forge:ingots/dura_steel"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:hand_drill"
+  }
+}

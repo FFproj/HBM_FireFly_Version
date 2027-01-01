@@ -1,0 +1,8 @@
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -59, 4
+
+Test passed
+
+Stopping the server
+

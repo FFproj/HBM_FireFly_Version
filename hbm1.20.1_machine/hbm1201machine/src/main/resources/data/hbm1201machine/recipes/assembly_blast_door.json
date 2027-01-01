@@ -1,0 +1,41 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/steel"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/lead"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/rubber"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:bolt_dura"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:motor"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:blast_door",
+    "count": 1
+  },
+  "duration": 200,
+  "power": 100
+}

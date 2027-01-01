@@ -1,0 +1,169 @@
+{
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "hbm1201machine:block/reinforced_glass_pane"
+  },
+  "elements": [
+    {
+      "from": [
+        7,
+        0,
+        7
+      ],
+      "to": [
+        9,
+        16,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "south": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "east": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "west": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "up": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "down": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        0,
+        0
+      ],
+      "to": [
+        9,
+        16,
+        7
+      ],
+      "faces": {
+        "north": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "south": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "east": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "west": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "up": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "down": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        0,
+        9
+      ],
+      "to": [
+        9,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "south": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "east": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "west": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "up": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "down": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        }
+      }
+    },
+    {
+      "from": [
+        9,
+        0,
+        7
+      ],
+      "to": [
+        16,
+        16,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "south": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "east": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "west": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "up": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "down": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        7
+      ],
+      "to": [
+        7,
+        16,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "south": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "east": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "west": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "up": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        },
+        "down": {
+          "texture": "hbm1201machine:block/reinforced_glass_pane"
+        }
+      }
+    }
+  ]
+}

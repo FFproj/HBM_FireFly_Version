@@ -1,0 +1,16 @@
+{
+  "name": "RBMK Pellet Recycling & SILEX Stages",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_fuel_heu235",
+  "sortnum": 100,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A used RBMK fuel rod can be taken apart in a crafting grid. Put exactly one rod in the grid. It must be cool (core and hull heat below 50) and no more than 99% enriched; a brand-new rod cannot be recycled. The craft returns eight fuel pellets of the matching type and leaves an empty RBMK fuel rod in the grid slot."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The pellets keep the old depletion stage in their tooltip and icon overlay: stages 0-4 show how much fuel was burned (brand new to fully depleted), and stages 5-9 are the same depletion with xenon-135 poison. In the SILEX, each pellet stage has its own recipe: fresher pellets yield more fissile nuggets, while burned and poisoned pellets turn into more nuclear waste and may give tiny xenon-135 powder. See $(l:machines/silex)SILEX$()."
+    }
+  ]
+}

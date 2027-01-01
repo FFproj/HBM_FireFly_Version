@@ -1,0 +1,12 @@
+{
+  "name": "Press",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_press",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "One of the earliest machines, used for making things like plates and wires. A burner press requires a solid fuel like coal to run, as well as a stamp of the desired shape. Stamps are crafted as flat stamps, which are only used in a few recipes, most recipes require the stamp to be turned into a plate or wire stamp using the template folder.$(br2)Electric presses are much faster and require electricity to run instead of fuel.$(br2)Conveyor presses also run on electricity, and can press single items that pass on its conveyor belt. The conveyor press has no GUI, stamps can be removed with a screwdriver."
+    }
+  ]
+}

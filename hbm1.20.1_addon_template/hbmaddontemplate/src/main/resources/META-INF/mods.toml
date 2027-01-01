@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="hbmaddontemplate"
+version="0.1.0"
+displayName="HBM Render Addon Template"
+authors="ffp"
+description='''Minimal addon template: one OBJ, one RenderDescriptor, one AnimationController and one item model. Built on FireFlyTechCore; no content module dependency.'''
+
+[[dependencies.hbmaddontemplate]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.hbmaddontemplate]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.hbmaddontemplate]]
+modId="fireflytechcore"
+mandatory=true
+versionRange="[0.1.0,0.2)"
+ordering="AFTER"
+side="BOTH"

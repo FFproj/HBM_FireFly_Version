@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,lit=false": { "model": "hbm1201machine:block/machine_detector" },
+    "facing=east,lit=false":  { "model": "hbm1201machine:block/machine_detector" },
+    "facing=south,lit=false": { "model": "hbm1201machine:block/machine_detector" },
+    "facing=west,lit=false":  { "model": "hbm1201machine:block/machine_detector" },
+    "facing=north,lit=true":  { "model": "hbm1201machine:block/machine_detector_on" },
+    "facing=east,lit=true":   { "model": "hbm1201machine:block/machine_detector_on" },
+    "facing=south,lit=true":  { "model": "hbm1201machine:block/machine_detector_on" },
+    "facing=west,lit=true":   { "model": "hbm1201machine:block/machine_detector_on" }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:amat",
+    "hbm1201resource:aschrab",
+    "hbm1201resource:stellar_flux"
+  ]
+}

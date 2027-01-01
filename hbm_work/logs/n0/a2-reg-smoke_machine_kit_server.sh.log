@@ -1,0 +1,12 @@
+[machine-kit] starting addon server (log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/p1/machine-kit-server-20261107-193650.log)
+PLACED: 20, 150, 20 has the following block data: {x: 20, y: 150, z: 20, id: "hbmaddontemplate:machine", behavior: {ticks: 67, inventory: {Size: 1, Items: []}}}
+LATER:  20, 150, 20 has the following block data: {x: 20, y: 150, z: 20, id: "hbmaddontemplate:machine", behavior: {ticks: 112, inventory: {Size: 1, Items: []}}}
+LOOT:   Demo Machine has the following entity data: {id: "hbmaddontemplate:demo_machine", Count: 1b}
+GONE:   Changed the block at 20, 150, 20
+  PASS  machine placed with block entity
+  PASS  behaviour ticked
+  PASS  loot table drops the machine item
+  PASS  block removed
+  PASS  no tick/class errors
+[machine-kit] log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/p1/machine-kit-server-20261107-193650.log
+[machine-kit] PASS

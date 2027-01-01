@@ -1,0 +1,14 @@
+{
+  "type": "hbm1201machine:combination",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_sulfuric_byproduct_crystal"
+  },
+  "output": {
+    "item": "hbm1201resource:bedrock_ore_sulfuric_roasted_crystal",
+    "count": 1
+  },
+  "fluid": {
+    "fluid": "hbm1201resource:vitriol",
+    "amount": 50
+  }
+}

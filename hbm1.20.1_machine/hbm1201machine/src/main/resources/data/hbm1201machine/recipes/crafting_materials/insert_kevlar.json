@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "KIK",
+    "IDI",
+    "KIK"
+  ],
+  "key": {
+    "K": {
+      "item": "hbm1201resource:plate_kevlar"
+    },
+    "I": {
+      "item": "hbm1201resource:ingot_rubber"
+    },
+    "D": {
+      "item": "hbm1201resource:ducttape"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:insert_kevlar"
+  }
+}

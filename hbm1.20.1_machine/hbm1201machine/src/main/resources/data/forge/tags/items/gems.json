@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:gem_emerald",
+    "hbm1201resource:gem_tantalium",
+    "hbm1201resource:gem_alexandrite",
+    "hbm1201resource:gem_cinnabar",
+    "hbm1201resource:crystal_cinnebar",
+    "hbm1201resource:gem_rad",
+    "hbm1201resource:gem_sodalite",
+    "hbm1201resource:gem_volcanic"
+  ]
+}

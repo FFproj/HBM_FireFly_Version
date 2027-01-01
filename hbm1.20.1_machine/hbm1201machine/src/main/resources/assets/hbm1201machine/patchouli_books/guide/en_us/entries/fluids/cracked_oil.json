@@ -1,0 +1,12 @@
+{
+  "name": "Cracked Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cracked oil can first be obtained through $(l:machines/crackingtower)cracking$() $(l:machines/boiler)heated$() $(l:fluids/crude_oil)crude oil$(). When $(l:machines/refinery)refined$(), it produces byproducts such as: $(br)$(l:fluids/cracked_naphtha)Cracked Naphtha$() $(br)$(l:fluids/cracked_light_oil)Cracked Light Oil$() $(br)$(l:fluids/aromatic_hydrocarbons)Aromatic Hydrocarbons$() $(br)$(l:fluids/unsaturated_hydrocarbons)Unsaturated Hydrocarbons$()$(br2)It may also later be hydrotreated to obtain $(l:fluids/desulfurized_cracked_oil)desfulfurized cracked oil$() for further processing."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "conditions": [
+        { "condition": "minecraft:survives_explosion" },
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "hbm1201machine:mass_storage",
+          "properties": { "variant": "wood" }
+        }
+      ],
+      "entries": [
+        { "type": "minecraft:item", "name": "hbm1201machine:mass_storage_wood" }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "conditions": [
+        { "condition": "minecraft:survives_explosion" },
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "hbm1201machine:mass_storage",
+          "properties": { "variant": "iron" }
+        }
+      ],
+      "entries": [
+        { "type": "minecraft:item", "name": "hbm1201machine:mass_storage_iron" }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "conditions": [
+        { "condition": "minecraft:survives_explosion" },
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "hbm1201machine:mass_storage",
+          "properties": { "variant": "steel" }
+        }
+      ],
+      "entries": [
+        { "type": "minecraft:item", "name": "hbm1201machine:mass_storage_steel" }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "conditions": [
+        { "condition": "minecraft:survives_explosion" },
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "hbm1201machine:mass_storage",
+          "properties": { "variant": "desh" }
+        }
+      ],
+      "entries": [
+        { "type": "minecraft:item", "name": "hbm1201machine:mass_storage_desh" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Heavy Heating Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Heavy heating oil can be obtained by $(l:machines/fractioning)fractioning$() $(l:fluids/vacuum_heavy_oil)vacuum heavy oil$(). It is used to produce additional $(l:fluids/heating_oil)heating oil$() and $(l:fluids/reformate_gas)reformate gas$() through $(l:machines/crackingtower)cracking$() or radiolysis. It is also commonly used as a $(l:fluids/type_fuels)fuel$() source for supplemental power production."
+    }
+  ]
+}

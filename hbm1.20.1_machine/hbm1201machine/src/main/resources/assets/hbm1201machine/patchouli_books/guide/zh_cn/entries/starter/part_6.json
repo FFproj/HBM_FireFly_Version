@@ -1,0 +1,16 @@
+{
+  "name": "早期机械",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201machine:machine_blast_furnace",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "首先应该制造的两台机器是$(l)高炉$()和$(l)装配机$()。高炉可以用铁/铜材料和煤或焦炭炼出$(l)钢$()和$(l)紫铜$()（Minecraft Grade Copper），这些金属用于机器外壳、线路和电路。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "该$(l)装配机$()可以制造本指南中几乎所有的其他机器，应尽早搭好。它需要供电：前期可用的电源有$(l)燃烧发电机$()或$(l)太阳能锅炉$()，它们产生 FE，通过$(l)电缆$()送入机器。注意发电机的燃料和锅炉的水/蒸汽供应。"
+    }
+  ]
+}

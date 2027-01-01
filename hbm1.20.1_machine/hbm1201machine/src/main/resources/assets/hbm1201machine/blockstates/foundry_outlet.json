@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hbm1201machine:block/foundry_outlet",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "hbm1201machine:block/foundry_outlet",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "hbm1201machine:block/foundry_outlet",
+      "y": 0
+    },
+    "facing=west": {
+      "model": "hbm1201machine:block/foundry_outlet",
+      "y": 90
+    }
+  }
+}

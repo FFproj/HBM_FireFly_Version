@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  A",
+    "#B#",
+    "#B#"
+  ],
+  "key": {
+    "#": { "tag": "forge:ingots/polymer" },
+    "A": { "tag": "forge:plates/steel" },
+    "B": { "item": "hbm1201resource:circuit_basic" }
+  },
+  "result": {
+    "item": "hbm1201machine:designator"
+  }
+}

@@ -1,0 +1,8 @@
+newmtl base
+map_Kd hbm1201machine:block/legacy_blast_door_base
+newmtl block
+map_Kd hbm1201machine:block/legacy_blast_door_block
+newmtl tooth
+map_Kd hbm1201machine:block/legacy_blast_door_tooth
+newmtl slider
+map_Kd hbm1201machine:block/legacy_blast_door_slider

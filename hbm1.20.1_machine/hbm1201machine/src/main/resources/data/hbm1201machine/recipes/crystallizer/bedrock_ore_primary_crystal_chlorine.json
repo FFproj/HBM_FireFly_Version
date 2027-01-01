@@ -1,0 +1,15 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_primary_crystal"
+  },
+  "fluid": {
+    "id": "chlorine",
+    "amount": 250
+  },
+  "result": {
+    "item": "hbm1201resource:bedrock_ore_primary_second_crystal",
+    "count": 1
+  },
+  "duration": 200
+}

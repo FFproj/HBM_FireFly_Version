@@ -1,0 +1,14 @@
+{
+  "type": "hbm1201machine:silex",
+  "input": { "item": "hbm1201resource:crystal_trixite" },
+  "fluid_produced": 1200,
+  "fluid_consumed": 100,
+  "laser": "UV",
+  "outputs": [
+    { "item": "hbm1201resource:powder_plutonium", "count": 1, "weight": 2 },
+    { "item": "hbm1201resource:powder_cobalt", "count": 1, "weight": 3 },
+    { "item": "hbm1201resource:powder_niobium", "count": 1, "weight": 3 },
+    { "item": "hbm1201resource:powder_nitan_mix", "count": 1, "weight": 1 },
+    { "item": "hbm1201resource:powder_spark_mix", "count": 1, "weight": 1 }
+  ]
+}

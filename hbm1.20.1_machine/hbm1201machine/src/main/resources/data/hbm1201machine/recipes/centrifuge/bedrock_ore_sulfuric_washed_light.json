@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_sulfuric_washed_light"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:fragment_ilmenite",
+      "count": 6
+    },
+    {
+      "item": "hbm1201resource:fragment_bauxite",
+      "count": 9
+    },
+    {
+      "item": "hbm1201resource:fragment_cryolite",
+      "count": 3
+    },
+    {
+      "item": "hbm1201resource:bedrock_ore_crumbs_light",
+      "count": 1
+    }
+  ]
+}

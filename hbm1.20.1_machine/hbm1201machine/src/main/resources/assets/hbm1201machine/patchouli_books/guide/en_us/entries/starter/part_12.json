@@ -1,0 +1,16 @@
+{
+  "name": "Radiation",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201nuclear:hazmat_helmet",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(o)The rest of this book will deal with matters that involve $(o)radiation. For the safety of you and others, I will give $(o)advice on how to mitigate and deal with exposure to it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Enough exposure to radiation can and will cause bodily harm. The first step is prevention; be sure to limit your exposure, and wear protective gear, such as a $(l)Hazmat Suit$(), or apply $(l)Cladding$() to your clothing or armor; you can also take $(l)Rad-X$() to limit your intake. Thanks to modern medicine, the second step can be removal if necessary; for example, a $(l)Player $(l)Decontaminator$() will slowly reduce the radiation absorbed by your body. $(l)Rad-Away$() can also be used as a post-exposure prophylaxis, quickly and effectively reversing damage caused to your body by ionizing radiation."
+    }
+  ]
+}

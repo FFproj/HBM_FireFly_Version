@@ -1,0 +1,28 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded
+
+Successfully filled 55 block(s)
+
+Changed the block at 0, -58, 5
+
+Changed the block at 4, -58, 4
+
+Changed the block at 1, -58, 5
+
+Changed the block at 2, -58, 5
+
+Modified block data of 0, -58, 5
+
+Found no elements matching rbmkProduct
+
+0, -58, 5 has the following block data: {FluidName: "minecraft:water", Amount: 1000}
+
+4, -58, 4 has the following block data: 158L
+
+4, -58, 4 has the following block data: {spent_p: 0s, spent: {FluidName: "hbm1201resource:spentsteam", Amount: 9000}, steam_p: 0s, inventory: {Size: 7, Items: []}, steam_type: "hbm1201resource:steam", spent_type: "hbm1201resource:spentsteam"}
+
+1, -58, 5 has the following block data: {x: 1, y: -58, z: 5, id: "hbm1201machine:fluid_pipe"}
+
+2, -58, 5 has the following block data: {x: 2, y: -58, z: 5, id: "hbm1201machine:fluid_pipe"}
+
+Stopping the server
+

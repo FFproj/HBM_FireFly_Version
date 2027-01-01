@@ -1,0 +1,826 @@
+Compiled from "TileEntitySoyuzStruct.java"
+public class com.hbm.tileentity.machine.TileEntitySoyuzStruct extends net.minecraft.tileentity.TileEntity {
+  int age;
+
+  public com.hbm.tileentity.machine.TileEntitySoyuzStruct();
+    Code:
+       0: aload_0
+       1: invokespecial #11                 // Method net/minecraft/tileentity/TileEntity."<init>":()V
+       4: return
+
+  public void func_145845_h();
+    Code:
+       0: aload_0
+       1: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+       4: getfield      #24                 // Field net/minecraft/world/World.field_72995_K:Z
+       7: ifeq          11
+      10: return
+      11: aload_0
+      12: dup
+      13: getfield      #26                 // Field age:I
+      16: iconst_1
+      17: iadd
+      18: putfield      #26                 // Field age:I
+      21: aload_0
+      22: getfield      #26                 // Field age:I
+      25: bipush        20
+      27: if_icmpge     31
+      30: return
+      31: aload_0
+      32: iconst_0
+      33: putfield      #26                 // Field age:I
+      36: bipush        -6
+      38: istore_1
+      39: iload_1
+      40: bipush        6
+      42: if_icmpgt     111
+      45: iconst_3
+      46: istore_2
+      47: iload_2
+      48: iconst_4
+      49: if_icmpgt     105
+      52: bipush        -6
+      54: istore_3
+      55: iload_3
+      56: bipush        6
+      58: if_icmpgt     99
+      61: aload_0
+      62: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+      65: aload_0
+      66: getfield      #29                 // Field field_145851_c:I
+      69: iload_1
+      70: iadd
+      71: aload_0
+      72: getfield      #32                 // Field field_145848_d:I
+      75: iload_2
+      76: iadd
+      77: aload_0
+      78: getfield      #35                 // Field field_145849_e:I
+      81: iload_3
+      82: iadd
+      83: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+      86: getstatic     #45                 // Field com/hbm/blocks/ModBlocks.struct_launcher:Lnet/minecraft/block/Block;
+      89: if_acmpeq     93
+      92: return
+      93: iinc          3, 1
+      96: goto          55
+      99: iinc          2, 1
+     102: goto          47
+     105: iinc          1, 1
+     108: goto          39
+     111: iconst_m1
+     112: istore_1
+     113: iload_1
+     114: iconst_1
+     115: if_icmpgt     184
+     118: iconst_3
+     119: istore_2
+     120: iload_2
+     121: iconst_4
+     122: if_icmpgt     178
+     125: bipush        -8
+     127: istore_3
+     128: iload_3
+     129: bipush        -7
+     131: if_icmpgt     172
+     134: aload_0
+     135: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+     138: aload_0
+     139: getfield      #29                 // Field field_145851_c:I
+     142: iload_1
+     143: iadd
+     144: aload_0
+     145: getfield      #32                 // Field field_145848_d:I
+     148: iload_2
+     149: iadd
+     150: aload_0
+     151: getfield      #35                 // Field field_145849_e:I
+     154: iload_3
+     155: iadd
+     156: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     159: getstatic     #45                 // Field com/hbm/blocks/ModBlocks.struct_launcher:Lnet/minecraft/block/Block;
+     162: if_acmpeq     166
+     165: return
+     166: iinc          3, 1
+     169: goto          128
+     172: iinc          2, 1
+     175: goto          120
+     178: iinc          1, 1
+     181: goto          113
+     184: bipush        -2
+     186: istore_1
+     187: iload_1
+     188: iconst_2
+     189: if_icmpgt     258
+     192: iconst_3
+     193: istore_2
+     194: iload_2
+     195: iconst_4
+     196: if_icmpgt     252
+     199: bipush        7
+     201: istore_3
+     202: iload_3
+     203: bipush        9
+     205: if_icmpgt     246
+     208: aload_0
+     209: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+     212: aload_0
+     213: getfield      #29                 // Field field_145851_c:I
+     216: iload_1
+     217: iadd
+     218: aload_0
+     219: getfield      #32                 // Field field_145848_d:I
+     222: iload_2
+     223: iadd
+     224: aload_0
+     225: getfield      #35                 // Field field_145849_e:I
+     228: iload_3
+     229: iadd
+     230: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     233: getstatic     #45                 // Field com/hbm/blocks/ModBlocks.struct_launcher:Lnet/minecraft/block/Block;
+     236: if_acmpeq     240
+     239: return
+     240: iinc          3, 1
+     243: goto          202
+     246: iinc          2, 1
+     249: goto          194
+     252: iinc          1, 1
+     255: goto          187
+     258: bipush        -2
+     260: istore_1
+     261: iload_1
+     262: iconst_2
+     263: if_icmpgt     319
+     266: iconst_5
+     267: istore_2
+     268: iload_2
+     269: bipush        9
+     271: if_icmpgt     313
+     274: aload_0
+     275: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+     278: aload_0
+     279: getfield      #29                 // Field field_145851_c:I
+     282: iload_1
+     283: iadd
+     284: aload_0
+     285: getfield      #32                 // Field field_145848_d:I
+     288: bipush        51
+     290: iadd
+     291: aload_0
+     292: getfield      #35                 // Field field_145849_e:I
+     295: iload_2
+     296: iadd
+     297: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     300: getstatic     #45                 // Field com/hbm/blocks/ModBlocks.struct_launcher:Lnet/minecraft/block/Block;
+     303: if_acmpeq     307
+     306: return
+     307: iinc          2, 1
+     310: goto          268
+     313: iinc          1, 1
+     316: goto          261
+     319: iconst_m1
+     320: istore_1
+     321: iload_1
+     322: iconst_1
+     323: if_icmpgt     380
+     326: bipush        -8
+     328: istore_2
+     329: iload_2
+     330: bipush        -6
+     332: if_icmpgt     374
+     335: aload_0
+     336: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+     339: aload_0
+     340: getfield      #29                 // Field field_145851_c:I
+     343: iload_1
+     344: iadd
+     345: aload_0
+     346: getfield      #32                 // Field field_145848_d:I
+     349: bipush        38
+     351: iadd
+     352: aload_0
+     353: getfield      #35                 // Field field_145849_e:I
+     356: iload_2
+     357: iadd
+     358: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     361: getstatic     #45                 // Field com/hbm/blocks/ModBlocks.struct_launcher:Lnet/minecraft/block/Block;
+     364: if_acmpeq     368
+     367: return
+     368: iinc          2, 1
+     371: goto          329
+     374: iinc          1, 1
+     377: goto          321
+     380: iconst_3
+     381: istore_1
+     382: iload_1
+     383: bipush        6
+     385: if_icmpgt     484
+     388: iconst_0
+     389: istore_2
+     390: iload_2
+     391: iconst_2
+     392: if_icmpgt     478
+     395: iconst_3
+     396: istore_3
+     397: iload_3
+     398: bipush        6
+     400: if_icmpgt     472
+     403: aload_0
+     404: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+     407: aload_0
+     408: getfield      #29                 // Field field_145851_c:I
+     411: iload_1
+     412: iadd
+     413: aload_0
+     414: getfield      #32                 // Field field_145848_d:I
+     417: iload_2
+     418: iadd
+     419: aload_0
+     420: getfield      #35                 // Field field_145849_e:I
+     423: iload_3
+     424: iadd
+     425: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     428: getstatic     #48                 // Field com/hbm/blocks/ModBlocks.concrete:Lnet/minecraft/block/Block;
+     431: if_acmpeq     466
+     434: aload_0
+     435: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+     438: aload_0
+     439: getfield      #29                 // Field field_145851_c:I
+     442: iload_1
+     443: iadd
+     444: aload_0
+     445: getfield      #32                 // Field field_145848_d:I
+     448: iload_2
+     449: iadd
+     450: aload_0
+     451: getfield      #35                 // Field field_145849_e:I
+     454: iload_3
+     455: iadd
+     456: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     459: getstatic     #51                 // Field com/hbm/blocks/ModBlocks.concrete_smooth:Lnet/minecraft/block/Block;
+     462: if_acmpeq     466
+     465: return
+     466: iinc          3, 1
+     469: goto          397
+     472: iinc          2, 1
+     475: goto          390
+     478: iinc          1, 1
+     481: goto          382
+     484: bipush        -6
+     486: istore_1
+     487: iload_1
+     488: bipush        -3
+     490: if_icmpgt     589
+     493: iconst_0
+     494: istore_2
+     495: iload_2
+     496: iconst_2
+     497: if_icmpgt     583
+     500: iconst_3
+     501: istore_3
+     502: iload_3
+     503: bipush        6
+     505: if_icmpgt     577
+     508: aload_0
+     509: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+     512: aload_0
+     513: getfield      #29                 // Field field_145851_c:I
+     516: iload_1
+     517: iadd
+     518: aload_0
+     519: getfield      #32                 // Field field_145848_d:I
+     522: iload_2
+     523: iadd
+     524: aload_0
+     525: getfield      #35                 // Field field_145849_e:I
+     528: iload_3
+     529: iadd
+     530: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     533: getstatic     #48                 // Field com/hbm/blocks/ModBlocks.concrete:Lnet/minecraft/block/Block;
+     536: if_acmpeq     571
+     539: aload_0
+     540: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+     543: aload_0
+     544: getfield      #29                 // Field field_145851_c:I
+     547: iload_1
+     548: iadd
+     549: aload_0
+     550: getfield      #32                 // Field field_145848_d:I
+     553: iload_2
+     554: iadd
+     555: aload_0
+     556: getfield      #35                 // Field field_145849_e:I
+     559: iload_3
+     560: iadd
+     561: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     564: getstatic     #51                 // Field com/hbm/blocks/ModBlocks.concrete_smooth:Lnet/minecraft/block/Block;
+     567: if_acmpeq     571
+     570: return
+     571: iinc          3, 1
+     574: goto          502
+     577: iinc          2, 1
+     580: goto          495
+     583: iinc          1, 1
+     586: goto          487
+     589: bipush        -6
+     591: istore_1
+     592: iload_1
+     593: bipush        -3
+     595: if_icmpgt     695
+     598: iconst_0
+     599: istore_2
+     600: iload_2
+     601: iconst_2
+     602: if_icmpgt     689
+     605: bipush        -6
+     607: istore_3
+     608: iload_3
+     609: bipush        -3
+     611: if_icmpgt     683
+     614: aload_0
+     615: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+     618: aload_0
+     619: getfield      #29                 // Field field_145851_c:I
+     622: iload_1
+     623: iadd
+     624: aload_0
+     625: getfield      #32                 // Field field_145848_d:I
+     628: iload_2
+     629: iadd
+     630: aload_0
+     631: getfield      #35                 // Field field_145849_e:I
+     634: iload_3
+     635: iadd
+     636: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     639: getstatic     #48                 // Field com/hbm/blocks/ModBlocks.concrete:Lnet/minecraft/block/Block;
+     642: if_acmpeq     677
+     645: aload_0
+     646: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+     649: aload_0
+     650: getfield      #29                 // Field field_145851_c:I
+     653: iload_1
+     654: iadd
+     655: aload_0
+     656: getfield      #32                 // Field field_145848_d:I
+     659: iload_2
+     660: iadd
+     661: aload_0
+     662: getfield      #35                 // Field field_145849_e:I
+     665: iload_3
+     666: iadd
+     667: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     670: getstatic     #51                 // Field com/hbm/blocks/ModBlocks.concrete_smooth:Lnet/minecraft/block/Block;
+     673: if_acmpeq     677
+     676: return
+     677: iinc          3, 1
+     680: goto          608
+     683: iinc          2, 1
+     686: goto          600
+     689: iinc          1, 1
+     692: goto          592
+     695: iconst_3
+     696: istore_1
+     697: iload_1
+     698: bipush        6
+     700: if_icmpgt     800
+     703: iconst_0
+     704: istore_2
+     705: iload_2
+     706: iconst_2
+     707: if_icmpgt     794
+     710: bipush        -6
+     712: istore_3
+     713: iload_3
+     714: bipush        -3
+     716: if_icmpgt     788
+     719: aload_0
+     720: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+     723: aload_0
+     724: getfield      #29                 // Field field_145851_c:I
+     727: iload_1
+     728: iadd
+     729: aload_0
+     730: getfield      #32                 // Field field_145848_d:I
+     733: iload_2
+     734: iadd
+     735: aload_0
+     736: getfield      #35                 // Field field_145849_e:I
+     739: iload_3
+     740: iadd
+     741: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     744: getstatic     #48                 // Field com/hbm/blocks/ModBlocks.concrete:Lnet/minecraft/block/Block;
+     747: if_acmpeq     782
+     750: aload_0
+     751: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+     754: aload_0
+     755: getfield      #29                 // Field field_145851_c:I
+     758: iload_1
+     759: iadd
+     760: aload_0
+     761: getfield      #32                 // Field field_145848_d:I
+     764: iload_2
+     765: iadd
+     766: aload_0
+     767: getfield      #35                 // Field field_145849_e:I
+     770: iload_3
+     771: iadd
+     772: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     775: getstatic     #51                 // Field com/hbm/blocks/ModBlocks.concrete_smooth:Lnet/minecraft/block/Block;
+     778: if_acmpeq     782
+     781: return
+     782: iinc          3, 1
+     785: goto          713
+     788: iinc          2, 1
+     791: goto          705
+     794: iinc          1, 1
+     797: goto          697
+     800: iconst_m1
+     801: istore_1
+     802: iload_1
+     803: iconst_1
+     804: if_icmpgt     904
+     807: iconst_0
+     808: istore_2
+     809: iload_2
+     810: iconst_2
+     811: if_icmpgt     898
+     814: bipush        -8
+     816: istore_3
+     817: iload_3
+     818: bipush        -6
+     820: if_icmpgt     892
+     823: aload_0
+     824: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+     827: aload_0
+     828: getfield      #29                 // Field field_145851_c:I
+     831: iload_1
+     832: iadd
+     833: aload_0
+     834: getfield      #32                 // Field field_145848_d:I
+     837: iload_2
+     838: iadd
+     839: aload_0
+     840: getfield      #35                 // Field field_145849_e:I
+     843: iload_3
+     844: iadd
+     845: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     848: getstatic     #48                 // Field com/hbm/blocks/ModBlocks.concrete:Lnet/minecraft/block/Block;
+     851: if_acmpeq     886
+     854: aload_0
+     855: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+     858: aload_0
+     859: getfield      #29                 // Field field_145851_c:I
+     862: iload_1
+     863: iadd
+     864: aload_0
+     865: getfield      #32                 // Field field_145848_d:I
+     868: iload_2
+     869: iadd
+     870: aload_0
+     871: getfield      #35                 // Field field_145849_e:I
+     874: iload_3
+     875: iadd
+     876: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     879: getstatic     #51                 // Field com/hbm/blocks/ModBlocks.concrete_smooth:Lnet/minecraft/block/Block;
+     882: if_acmpeq     886
+     885: return
+     886: iinc          3, 1
+     889: goto          817
+     892: iinc          2, 1
+     895: goto          809
+     898: iinc          1, 1
+     901: goto          802
+     904: bipush        -2
+     906: istore_1
+     907: iload_1
+     908: iconst_2
+     909: if_icmpgt     1008
+     912: iconst_0
+     913: istore_2
+     914: iload_2
+     915: iconst_2
+     916: if_icmpgt     1002
+     919: iconst_5
+     920: istore_3
+     921: iload_3
+     922: bipush        9
+     924: if_icmpgt     996
+     927: aload_0
+     928: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+     931: aload_0
+     932: getfield      #29                 // Field field_145851_c:I
+     935: iload_1
+     936: iadd
+     937: aload_0
+     938: getfield      #32                 // Field field_145848_d:I
+     941: iload_2
+     942: iadd
+     943: aload_0
+     944: getfield      #35                 // Field field_145849_e:I
+     947: iload_3
+     948: iadd
+     949: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     952: getstatic     #48                 // Field com/hbm/blocks/ModBlocks.concrete:Lnet/minecraft/block/Block;
+     955: if_acmpeq     990
+     958: aload_0
+     959: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+     962: aload_0
+     963: getfield      #29                 // Field field_145851_c:I
+     966: iload_1
+     967: iadd
+     968: aload_0
+     969: getfield      #32                 // Field field_145848_d:I
+     972: iload_2
+     973: iadd
+     974: aload_0
+     975: getfield      #35                 // Field field_145849_e:I
+     978: iload_3
+     979: iadd
+     980: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     983: getstatic     #51                 // Field com/hbm/blocks/ModBlocks.concrete_smooth:Lnet/minecraft/block/Block;
+     986: if_acmpeq     990
+     989: return
+     990: iinc          3, 1
+     993: goto          921
+     996: iinc          2, 1
+     999: goto          914
+    1002: iinc          1, 1
+    1005: goto          907
+    1008: iconst_m1
+    1009: istore_1
+    1010: iload_1
+    1011: iconst_1
+    1012: if_icmpgt     1082
+    1015: iconst_5
+    1016: istore_2
+    1017: iload_2
+    1018: bipush        50
+    1020: if_icmpgt     1076
+    1023: bipush        6
+    1025: istore_3
+    1026: iload_3
+    1027: bipush        8
+    1029: if_icmpgt     1070
+    1032: aload_0
+    1033: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+    1036: aload_0
+    1037: getfield      #29                 // Field field_145851_c:I
+    1040: iload_1
+    1041: iadd
+    1042: aload_0
+    1043: getfield      #32                 // Field field_145848_d:I
+    1046: iload_2
+    1047: iadd
+    1048: aload_0
+    1049: getfield      #35                 // Field field_145849_e:I
+    1052: iload_3
+    1053: iadd
+    1054: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+    1057: getstatic     #54                 // Field com/hbm/blocks/ModBlocks.struct_scaffold:Lnet/minecraft/block/Block;
+    1060: if_acmpeq     1064
+    1063: return
+    1064: iinc          3, 1
+    1067: goto          1026
+    1070: iinc          2, 1
+    1073: goto          1017
+    1076: iinc          1, 1
+    1079: goto          1010
+    1082: iconst_5
+    1083: istore_1
+    1084: iload_1
+    1085: bipush        37
+    1087: if_icmpgt     1127
+    1090: aload_0
+    1091: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+    1094: aload_0
+    1095: getfield      #29                 // Field field_145851_c:I
+    1098: aload_0
+    1099: getfield      #32                 // Field field_145848_d:I
+    1102: iload_1
+    1103: iadd
+    1104: aload_0
+    1105: getfield      #35                 // Field field_145849_e:I
+    1108: bipush        7
+    1110: isub
+    1111: invokevirtual #39                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+    1114: getstatic     #54                 // Field com/hbm/blocks/ModBlocks.struct_scaffold:Lnet/minecraft/block/Block;
+    1117: if_acmpeq     1121
+    1120: return
+    1121: iinc          1, 1
+    1124: goto          1084
+    1127: bipush        -2
+    1129: istore_1
+    1130: iload_1
+    1131: iconst_2
+    1132: if_icmpgt     1185
+    1135: iconst_5
+    1136: istore_2
+    1137: iload_2
+    1138: bipush        9
+    1140: if_icmpgt     1179
+    1143: aload_0
+    1144: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+    1147: aload_0
+    1148: getfield      #29                 // Field field_145851_c:I
+    1151: iload_1
+    1152: iadd
+    1153: aload_0
+    1154: getfield      #32                 // Field field_145848_d:I
+    1157: bipush        51
+    1159: iadd
+    1160: aload_0
+    1161: getfield      #35                 // Field field_145849_e:I
+    1164: iload_2
+    1165: iadd
+    1166: getstatic     #59                 // Field net/minecraft/init/Blocks.field_150350_a:Lnet/minecraft/block/Block;
+    1169: invokevirtual #63                 // Method net/minecraft/world/World.func_147449_b:(IIILnet/minecraft/block/Block;)Z
+    1172: pop
+    1173: iinc          2, 1
+    1176: goto          1137
+    1179: iinc          1, 1
+    1182: goto          1130
+    1185: iconst_m1
+    1186: istore_1
+    1187: iload_1
+    1188: iconst_1
+    1189: if_icmpgt     1243
+    1192: bipush        -8
+    1194: istore_2
+    1195: iload_2
+    1196: bipush        -6
+    1198: if_icmpgt     1237
+    1201: aload_0
+    1202: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+    1205: aload_0
+    1206: getfield      #29                 // Field field_145851_c:I
+    1209: iload_1
+    1210: iadd
+    1211: aload_0
+    1212: getfield      #32                 // Field field_145848_d:I
+    1215: bipush        38
+    1217: iadd
+    1218: aload_0
+    1219: getfield      #35                 // Field field_145849_e:I
+    1222: iload_2
+    1223: iadd
+    1224: getstatic     #59                 // Field net/minecraft/init/Blocks.field_150350_a:Lnet/minecraft/block/Block;
+    1227: invokevirtual #63                 // Method net/minecraft/world/World.func_147449_b:(IIILnet/minecraft/block/Block;)Z
+    1230: pop
+    1231: iinc          2, 1
+    1234: goto          1195
+    1237: iinc          1, 1
+    1240: goto          1187
+    1243: bipush        -2
+    1245: istore_1
+    1246: iload_1
+    1247: iconst_2
+    1248: if_icmpgt     1313
+    1251: iconst_0
+    1252: istore_2
+    1253: iload_2
+    1254: iconst_2
+    1255: if_icmpgt     1307
+    1258: iconst_5
+    1259: istore_3
+    1260: iload_3
+    1261: bipush        9
+    1263: if_icmpgt     1301
+    1266: aload_0
+    1267: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+    1270: aload_0
+    1271: getfield      #29                 // Field field_145851_c:I
+    1274: iload_1
+    1275: iadd
+    1276: aload_0
+    1277: getfield      #32                 // Field field_145848_d:I
+    1280: iload_2
+    1281: iadd
+    1282: aload_0
+    1283: getfield      #35                 // Field field_145849_e:I
+    1286: iload_3
+    1287: iadd
+    1288: getstatic     #59                 // Field net/minecraft/init/Blocks.field_150350_a:Lnet/minecraft/block/Block;
+    1291: invokevirtual #63                 // Method net/minecraft/world/World.func_147449_b:(IIILnet/minecraft/block/Block;)Z
+    1294: pop
+    1295: iinc          3, 1
+    1298: goto          1260
+    1301: iinc          2, 1
+    1304: goto          1253
+    1307: iinc          1, 1
+    1310: goto          1246
+    1313: iconst_m1
+    1314: istore_1
+    1315: iload_1
+    1316: iconst_1
+    1317: if_icmpgt     1384
+    1320: iconst_5
+    1321: istore_2
+    1322: iload_2
+    1323: bipush        50
+    1325: if_icmpgt     1378
+    1328: bipush        6
+    1330: istore_3
+    1331: iload_3
+    1332: bipush        8
+    1334: if_icmpgt     1372
+    1337: aload_0
+    1338: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+    1341: aload_0
+    1342: getfield      #29                 // Field field_145851_c:I
+    1345: iload_1
+    1346: iadd
+    1347: aload_0
+    1348: getfield      #32                 // Field field_145848_d:I
+    1351: iload_2
+    1352: iadd
+    1353: aload_0
+    1354: getfield      #35                 // Field field_145849_e:I
+    1357: iload_3
+    1358: iadd
+    1359: getstatic     #59                 // Field net/minecraft/init/Blocks.field_150350_a:Lnet/minecraft/block/Block;
+    1362: invokevirtual #63                 // Method net/minecraft/world/World.func_147449_b:(IIILnet/minecraft/block/Block;)Z
+    1365: pop
+    1366: iinc          3, 1
+    1369: goto          1331
+    1372: iinc          2, 1
+    1375: goto          1322
+    1378: iinc          1, 1
+    1381: goto          1315
+    1384: iconst_5
+    1385: istore_1
+    1386: iload_1
+    1387: bipush        37
+    1389: if_icmpgt     1426
+    1392: aload_0
+    1393: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+    1396: aload_0
+    1397: getfield      #29                 // Field field_145851_c:I
+    1400: aload_0
+    1401: getfield      #32                 // Field field_145848_d:I
+    1404: iload_1
+    1405: iadd
+    1406: aload_0
+    1407: getfield      #35                 // Field field_145849_e:I
+    1410: bipush        7
+    1412: isub
+    1413: getstatic     #59                 // Field net/minecraft/init/Blocks.field_150350_a:Lnet/minecraft/block/Block;
+    1416: invokevirtual #63                 // Method net/minecraft/world/World.func_147449_b:(IIILnet/minecraft/block/Block;)Z
+    1419: pop
+    1420: iinc          1, 1
+    1423: goto          1386
+    1426: getstatic     #69                 // Field net/minecraftforge/common/util/ForgeDirection.EAST:Lnet/minecraftforge/common/util/ForgeDirection;
+    1429: astore_1
+    1430: aload_0
+    1431: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+    1434: aload_0
+    1435: getfield      #29                 // Field field_145851_c:I
+    1438: aload_0
+    1439: getfield      #32                 // Field field_145848_d:I
+    1442: aload_0
+    1443: getfield      #35                 // Field field_145849_e:I
+    1446: getstatic     #59                 // Field net/minecraft/init/Blocks.field_150350_a:Lnet/minecraft/block/Block;
+    1449: invokevirtual #63                 // Method net/minecraft/world/World.func_147449_b:(IIILnet/minecraft/block/Block;)Z
+    1452: pop
+    1453: aload_0
+    1454: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+    1457: aload_0
+    1458: getfield      #29                 // Field field_145851_c:I
+    1461: aload_0
+    1462: getfield      #32                 // Field field_145848_d:I
+    1465: iconst_4
+    1466: iadd
+    1467: aload_0
+    1468: getfield      #35                 // Field field_145849_e:I
+    1471: getstatic     #72                 // Field com/hbm/blocks/ModBlocks.soyuz_launcher:Lnet/minecraft/block/Block;
+    1474: aload_1
+    1475: invokevirtual #76                 // Method net/minecraftforge/common/util/ForgeDirection.ordinal:()I
+    1478: bipush        10
+    1480: iadd
+    1481: iconst_3
+    1482: invokevirtual #80                 // Method net/minecraft/world/World.func_147465_d:(IIILnet/minecraft/block/Block;II)Z
+    1485: pop
+    1486: getstatic     #72                 // Field com/hbm/blocks/ModBlocks.soyuz_launcher:Lnet/minecraft/block/Block;
+    1489: checkcast     #82                 // class com/hbm/blocks/machine/SoyuzLauncher
+    1492: aload_0
+    1493: getfield      #18                 // Field field_145850_b:Lnet/minecraft/world/World;
+    1496: aload_0
+    1497: getfield      #29                 // Field field_145851_c:I
+    1500: aload_0
+    1501: getfield      #32                 // Field field_145848_d:I
+    1504: aload_0
+    1505: getfield      #35                 // Field field_145849_e:I
+    1508: aload_1
+    1509: iconst_0
+    1510: invokevirtual #86                 // Method com/hbm/blocks/machine/SoyuzLauncher.fillSpace:(Lnet/minecraft/world/World;IIILnet/minecraftforge/common/util/ForgeDirection;I)V
+    1513: return
+
+  public net.minecraft.util.AxisAlignedBB getRenderBoundingBox();
+    Code:
+       0: getstatic     #96                 // Field net/minecraft/tileentity/TileEntity.INFINITE_EXTENT_AABB:Lnet/minecraft/util/AxisAlignedBB;
+       3: areturn
+
+  public double func_145833_n();
+    Code:
+       0: ldc2_w        #103                // double 65536.0d
+       3: dreturn
+}

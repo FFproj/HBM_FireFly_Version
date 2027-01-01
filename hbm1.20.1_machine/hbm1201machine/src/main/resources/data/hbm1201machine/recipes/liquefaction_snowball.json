@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:liquefaction",
+  "input": {
+    "item": "minecraft:snowball"
+  },
+  "output": {
+    "fluid": "minecraft:water",
+    "amount": 125
+  }
+}

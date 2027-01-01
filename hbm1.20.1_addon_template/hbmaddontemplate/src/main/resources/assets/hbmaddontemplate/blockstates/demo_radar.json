@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hbmaddontemplate:block/demo_radar", "y": 180 },
+    "facing=east":  { "model": "hbmaddontemplate:block/demo_radar", "y": 270 },
+    "facing=south": { "model": "hbmaddontemplate:block/demo_radar", "y": 0 },
+    "facing=west":  { "model": "hbmaddontemplate:block/demo_radar", "y": 90 }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Fusion Reactor Breeding Chamber",
+  "category": "hbm1201machine:power",
+  "icon": "hbm1201machine:fusion_breeder",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Uses neutron flux from a fusion reactor's $(l:power/torus)torus$() in order to process materials. Can perform any recipe from the RBMK irradiation channel, plus a few unique recipes with liquid inputs. Neutron flux output is not affected by port sharing rules, the neutron flux output level on a torus is constant across all ports no matter how many components are attached to it."
+    }
+  ]
+}

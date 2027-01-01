@@ -1,0 +1,40 @@
+{
+  "textures": {
+    "particle": "hbm1201machine:block/boxduct_exhaust_straight",
+    "all": "hbm1201machine:block/boxduct_exhaust_straight"
+  },
+  "elements": [
+    {
+      "from": [
+        11,
+        6,
+        6
+      ],
+      "to": [
+        16,
+        10,
+        10
+      ],
+      "faces": {
+        "north": {
+          "texture": "#all"
+        },
+        "east": {
+          "texture": "#all"
+        },
+        "south": {
+          "texture": "#all"
+        },
+        "west": {
+          "texture": "#all"
+        },
+        "up": {
+          "texture": "#all"
+        },
+        "down": {
+          "texture": "#all"
+        }
+      }
+    }
+  ]
+}

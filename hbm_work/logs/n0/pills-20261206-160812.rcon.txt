@@ -1,0 +1,6 @@
+[food] hbm1201resource:pill_herbal nutrition=0 saturation=0.0 alwaysEat=true effects=0
+
+[food] hbm1201resource:pill_red nutrition=0 saturation=0.0 alwaysEat=true effects=0
+
+Stopping the server
+

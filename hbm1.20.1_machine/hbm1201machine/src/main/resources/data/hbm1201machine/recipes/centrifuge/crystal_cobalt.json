@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:crystal_cobalt"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:powder_cobalt",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:powder_iron",
+      "count": 3
+    },
+    {
+      "item": "hbm1201resource:powder_copper",
+      "count": 3
+    },
+    {
+      "item": "hbm1201resource:powder_lithium_tiny",
+      "count": 1
+    }
+  ]
+}

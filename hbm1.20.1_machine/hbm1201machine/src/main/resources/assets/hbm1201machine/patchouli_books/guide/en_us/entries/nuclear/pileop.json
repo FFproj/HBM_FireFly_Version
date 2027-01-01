@@ -1,0 +1,32 @@
+{
+  "name": "Chicago Pile Operation",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:block_graphite",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The $(l:nuclear/pile)Chicago Pile$() requires at least one fuel channel with some sort of neutron source, being radium-226-beryllium or polonium-210-beryllium rods. It's safest and easiest to simply have one fuel channel dedicated to the neutron sources, although mixing neutron sources in with the regular fuel is also an option. $(l:nuclear/pilevent)Ventilation$() is also required before actually using fuel, the amount of compressed air used over time is static no matter how hot the reactor is, so doing a dry-run to see if the $(l:machines/compressor)compressor$() setup is sufficient is recommended."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Once ventilation and neutron sources are in place, fuel can be added, usually in the form of natural uranium which is bred into plutonium-239. The $(l:nuclear/pileloader)fuel loader$() will only load one rod at a time, simply load as many rods as the channel can hold. Any extra rod loaded will cause the last rod in the channel to be pushed out the other end, where it can be collected with a hopper."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The supplied fuel will be bred as long as its in the reactor. Pu-239 can also be bred into RGP, which can be further bred into nuclear waste. Therefore, leaving fuel in the reactor for too long is undesirable. For this, the fuel loader can be read with an $(l:advanced/rorreader)RoR reader$(), which will report the fuel's lifetime and current type in the form of the numeric metadata of the item. For example, Plutonium-239 rods have a meta of 4. Using an $(l:advanced/rorlogic)RoR logic receiver$(), this meta can be detected, causing a redstone signal to be sent to the fuel loader, pushing that fuel rod out."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It is not only desirable to eject the fuel in time due to the purity, but also because nuclear waste has a high heat output, which might destroy Piles not prepared for it. If no new fuel is available and the existing loaded fuel is intended to be ejected, rods made from zirconium are ideal, since they are cheap, inert, and transparent to neutrons, not adding any heat while not interfering with the Pile's reaction either."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In an emergency, should the Pile overheat, it will catch fire, explode, and eject many flaming graphite bricks which also explode into fire, setting the surroundings ablaze. It is recommended to keep the Pile in a small room, away from flammable material, and to keep a fire extinguisher nearby."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "For people who want to make the most out of their fuel, using $(l:advanced/rorcontroller)RoR controllers$() to adjust the control rod settings automatically may be desirable. Especially in larger setups, control rods are important to prevent the Pile from quickly overheating, and having an adaptive system controlled either by RoR logic receivers or an AUTOCAL unit can allow the Pile to run reasonably hot without exploding."
+    }
+  ]
+}

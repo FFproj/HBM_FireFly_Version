@@ -1,0 +1,29 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/ferrouranium"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/tcalloy"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/bismuth"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:drillbit_ferro",
+    "count": 1
+  },
+  "duration": 100,
+  "power": 100
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "hbm1201resource:part_generic_glass_polarized"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:glass_polarized",
+    "count": 4
+  }
+}

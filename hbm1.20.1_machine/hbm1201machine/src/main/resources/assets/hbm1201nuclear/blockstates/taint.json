@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "level=0": {
+      "model": "hbm1201nuclear:block/taint"
+    },
+    "level=1": {
+      "model": "hbm1201nuclear:block/taint"
+    },
+    "level=2": {
+      "model": "hbm1201nuclear:block/taint"
+    },
+    "level=3": {
+      "model": "hbm1201nuclear:block/taint"
+    },
+    "level=4": {
+      "model": "hbm1201nuclear:block/taint"
+    },
+    "level=5": {
+      "model": "hbm1201nuclear:block/taint"
+    },
+    "level=6": {
+      "model": "hbm1201nuclear:block/taint"
+    },
+    "level=7": {
+      "model": "hbm1201nuclear:block/taint"
+    },
+    "level=8": {
+      "model": "hbm1201nuclear:block/taint"
+    },
+    "level=9": {
+      "model": "hbm1201nuclear:block/taint"
+    },
+    "level=10": {
+      "model": "hbm1201nuclear:block/taint"
+    },
+    "level=11": {
+      "model": "hbm1201nuclear:block/taint"
+    },
+    "level=12": {
+      "model": "hbm1201nuclear:block/taint"
+    },
+    "level=13": {
+      "model": "hbm1201nuclear:block/taint"
+    },
+    "level=14": {
+      "model": "hbm1201nuclear:block/taint"
+    },
+    "level=15": {
+      "model": "hbm1201nuclear:block/taint"
+    }
+  }
+}

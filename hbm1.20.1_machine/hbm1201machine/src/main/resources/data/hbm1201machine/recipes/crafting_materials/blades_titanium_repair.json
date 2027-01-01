@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PIP"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:plate_titanium"
+    },
+    "I": {
+      "item": "hbm1201resource:blades_titanium"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:blades_titanium",
+    "count": 1
+  }
+}

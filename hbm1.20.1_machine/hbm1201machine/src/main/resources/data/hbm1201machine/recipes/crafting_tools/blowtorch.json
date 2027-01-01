@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CC ",
+    " I ",
+    "CCC"
+  ],
+  "key": {
+    "C": {
+      "item": "hbm1201resource:plate_copper"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:blowtorch"
+  }
+}

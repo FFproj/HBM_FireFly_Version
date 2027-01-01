@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:shredder",
+  "ingredient": {
+    "item": "minecraft:wither_skeleton_skull"
+  },
+  "result": {
+    "item": "hbm1201resource:biomass",
+    "count": 4
+  }
+}

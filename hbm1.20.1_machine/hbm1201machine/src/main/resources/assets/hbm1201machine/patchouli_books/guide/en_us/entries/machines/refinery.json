@@ -1,0 +1,12 @@
+{
+  "name": "Oil Refinery",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_refinery",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Used for $(l:oil/oil1)processing$() either $(l:fluids/crude_oil)crude oil$() or $(l:fluids/cracked_oil)cracked oil$(). Oil needs to be heated in a $(l:machines/boiler)boiler$() beforehand. Has four fluid outputs and one solid output."
+    }
+  ]
+}

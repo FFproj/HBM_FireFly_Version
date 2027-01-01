@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "hbm1201machine:block/machine_deuterium_extractor_side",
+    "up": "hbm1201machine:block/machine_deuterium_extractor_top",
+    "north": "hbm1201machine:block/machine_deuterium_extractor_side",
+    "south": "hbm1201machine:block/machine_deuterium_extractor_side",
+    "west": "hbm1201machine:block/machine_deuterium_extractor_side",
+    "east": "hbm1201machine:block/machine_deuterium_extractor_side",
+    "particle": "hbm1201machine:block/machine_deuterium_extractor_side"
+  }
+}

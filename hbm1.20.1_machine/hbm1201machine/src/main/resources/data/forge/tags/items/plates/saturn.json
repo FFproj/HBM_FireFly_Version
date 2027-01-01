@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:plate_saturn",
+    "hbm1201resource:plate_saturnite"
+  ]
+}

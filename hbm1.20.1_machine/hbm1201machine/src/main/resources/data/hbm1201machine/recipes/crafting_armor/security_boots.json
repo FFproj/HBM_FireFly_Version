@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P P",
+    "I I"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:plate_steel"
+    },
+    "I": {
+      "item": "hbm1201resource:ingot_rubber"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:security_boots"
+  }
+}

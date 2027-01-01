@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "hbm1201resource:fragment_niobium"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:powder_niobium",
+    "count": 1
+  }
+}

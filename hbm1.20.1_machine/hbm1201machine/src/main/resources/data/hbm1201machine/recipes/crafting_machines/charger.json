@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G",
+    "S",
+    "C"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glowstone_dust"
+    },
+    "S": {
+      "item": "hbm1201resource:ingot_steel"
+    },
+    "C": {
+      "item": "hbm1201resource:coil_copper"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:charger",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "铀-235",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_u235",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "浓缩铀。可裂变，可直接作为高浓缩燃料用于某些反应堆，或与$(l:materials/uranium-238)铀-238$()混合回配成中浓缩铀燃料。武器级。最初通过四级气体离心机级联处理六氟化铀获得；后期可通过 SILEX 分离$(l:materials/uranium)天然铀$()获得。$(br2)中等放射性。"
+    }
+  ]
+}

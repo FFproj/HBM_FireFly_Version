@@ -1,0 +1,12 @@
+{
+  "name": "Coal Gasoline",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Coal gasoline is first obtained by $(l:machines/fractioning)fractioning$() $(l:fluids/coal_oil)coal oil$(). It is primarily used as a $(l:fluids/type_fuels)fuel$() although it can be converted into $(l:fluids/leaded_coal_gasoline)leaded coal gasoline$() for additional power output. It can also be obtained by performing $(l:machines/pyrooven)pyrolysis$() on $(l:fluids/heavy_oil)heavy oil$() and coal.$(br2)See also:$(br)$(l:oil/oil1)Basic Oil Processing$()"
+    }
+  ]
+}

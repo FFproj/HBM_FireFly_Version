@@ -1,0 +1,47 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:seg_10"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/weaponsteel"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:billet_pu239"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:neutron_reflector"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/c4"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_controller"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:mp_warhead_10_nuclear_large",
+    "count": 1
+  },
+  "duration": 200,
+  "power": 100
+}

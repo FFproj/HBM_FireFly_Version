@@ -1,0 +1,903 @@
+Compiled from "BlastFurnaceRecipes.java"
+public class com.hbm.inventory.recipes.BlastFurnaceRecipes extends com.hbm.inventory.recipes.loader.SerializableRecipe {
+  private static final java.util.ArrayList<com.hbm.util.Tuple$Triplet<java.lang.Object, java.lang.Object, net.minecraft.item.ItemStack>> blastFurnaceRecipes;
+
+  private static final java.util.ArrayList<com.hbm.inventory.RecipesCommon$ComparableStack> hiddenRecipes;
+
+  public com.hbm.inventory.recipes.BlastFurnaceRecipes();
+    Code:
+       0: aload_0
+       1: invokespecial #35                 // Method com/hbm/inventory/recipes/loader/SerializableRecipe."<init>":()V
+       4: return
+
+  public void registerDefaults();
+    Code:
+       0: getstatic     #42                 // Field com/hbm/inventory/OreDictManager.IRON:Lcom/hbm/inventory/OreDictManager$DictFrame;
+       3: getstatic     #45                 // Field com/hbm/inventory/OreDictManager.COAL:Lcom/hbm/inventory/OreDictManager$DictFrame;
+       6: new           #47                 // class net/minecraft/item/ItemStack
+       9: dup
+      10: getstatic     #53                 // Field com/hbm/items/ModItems.ingot_steel:Lnet/minecraft/item/Item;
+      13: iconst_1
+      14: invokespecial #56                 // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;I)V
+      17: invokestatic  #60                 // Method addRecipe:(Ljava/lang/Object;Ljava/lang/Object;Lnet/minecraft/item/ItemStack;)V
+      20: getstatic     #42                 // Field com/hbm/inventory/OreDictManager.IRON:Lcom/hbm/inventory/OreDictManager$DictFrame;
+      23: getstatic     #63                 // Field com/hbm/inventory/OreDictManager.ANY_COKE:Lcom/hbm/inventory/OreDictManager$DictFrame;
+      26: new           #47                 // class net/minecraft/item/ItemStack
+      29: dup
+      30: getstatic     #53                 // Field com/hbm/items/ModItems.ingot_steel:Lnet/minecraft/item/Item;
+      33: iconst_1
+      34: invokespecial #56                 // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;I)V
+      37: invokestatic  #60                 // Method addRecipe:(Ljava/lang/Object;Ljava/lang/Object;Lnet/minecraft/item/ItemStack;)V
+      40: getstatic     #42                 // Field com/hbm/inventory/OreDictManager.IRON:Lcom/hbm/inventory/OreDictManager$DictFrame;
+      43: invokevirtual #67                 // Method com/hbm/inventory/OreDictManager$DictFrame.ore:()Ljava/lang/String;
+      46: getstatic     #45                 // Field com/hbm/inventory/OreDictManager.COAL:Lcom/hbm/inventory/OreDictManager$DictFrame;
+      49: new           #47                 // class net/minecraft/item/ItemStack
+      52: dup
+      53: getstatic     #53                 // Field com/hbm/items/ModItems.ingot_steel:Lnet/minecraft/item/Item;
+      56: iconst_2
+      57: invokespecial #56                 // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;I)V
+      60: invokestatic  #60                 // Method addRecipe:(Ljava/lang/Object;Ljava/lang/Object;Lnet/minecraft/item/ItemStack;)V
+      63: getstatic     #42                 // Field com/hbm/inventory/OreDictManager.IRON:Lcom/hbm/inventory/OreDictManager$DictFrame;
+      66: invokevirtual #67                 // Method com/hbm/inventory/OreDictManager$DictFrame.ore:()Ljava/lang/String;
+      69: getstatic     #63                 // Field com/hbm/inventory/OreDictManager.ANY_COKE:Lcom/hbm/inventory/OreDictManager$DictFrame;
+      72: new           #47                 // class net/minecraft/item/ItemStack
+      75: dup
+      76: getstatic     #53                 // Field com/hbm/items/ModItems.ingot_steel:Lnet/minecraft/item/Item;
+      79: iconst_3
+      80: invokespecial #56                 // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;I)V
+      83: invokestatic  #60                 // Method addRecipe:(Ljava/lang/Object;Ljava/lang/Object;Lnet/minecraft/item/ItemStack;)V
+      86: getstatic     #42                 // Field com/hbm/inventory/OreDictManager.IRON:Lcom/hbm/inventory/OreDictManager$DictFrame;
+      89: invokevirtual #67                 // Method com/hbm/inventory/OreDictManager$DictFrame.ore:()Ljava/lang/String;
+      92: new           #12                 // class com/hbm/inventory/RecipesCommon$ComparableStack
+      95: dup
+      96: getstatic     #70                 // Field com/hbm/items/ModItems.powder_flux:Lnet/minecraft/item/Item;
+      99: invokespecial #73                 // Method com/hbm/inventory/RecipesCommon$ComparableStack."<init>":(Lnet/minecraft/item/Item;)V
+     102: new           #47                 // class net/minecraft/item/ItemStack
+     105: dup
+     106: getstatic     #53                 // Field com/hbm/items/ModItems.ingot_steel:Lnet/minecraft/item/Item;
+     109: iconst_3
+     110: invokespecial #56                 // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;I)V
+     113: invokestatic  #60                 // Method addRecipe:(Ljava/lang/Object;Ljava/lang/Object;Lnet/minecraft/item/ItemStack;)V
+     116: getstatic     #76                 // Field com/hbm/inventory/OreDictManager.CU:Lcom/hbm/inventory/OreDictManager$DictFrame;
+     119: getstatic     #79                 // Field com/hbm/inventory/OreDictManager.REDSTONE:Lcom/hbm/inventory/OreDictManager$DictFrame;
+     122: new           #47                 // class net/minecraft/item/ItemStack
+     125: dup
+     126: getstatic     #82                 // Field com/hbm/items/ModItems.ingot_red_copper:Lnet/minecraft/item/Item;
+     129: iconst_2
+     130: invokespecial #56                 // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;I)V
+     133: invokestatic  #60                 // Method addRecipe:(Ljava/lang/Object;Ljava/lang/Object;Lnet/minecraft/item/ItemStack;)V
+     136: getstatic     #85                 // Field com/hbm/inventory/OreDictManager.STEEL:Lcom/hbm/inventory/OreDictManager$DictFrame;
+     139: getstatic     #88                 // Field com/hbm/inventory/OreDictManager.MINGRADE:Lcom/hbm/inventory/OreDictManager$DictFrame;
+     142: new           #47                 // class net/minecraft/item/ItemStack
+     145: dup
+     146: getstatic     #91                 // Field com/hbm/items/ModItems.ingot_advanced_alloy:Lnet/minecraft/item/Item;
+     149: iconst_2
+     150: invokespecial #56                 // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;I)V
+     153: invokestatic  #60                 // Method addRecipe:(Ljava/lang/Object;Ljava/lang/Object;Lnet/minecraft/item/ItemStack;)V
+     156: new           #12                 // class com/hbm/inventory/RecipesCommon$ComparableStack
+     159: dup
+     160: getstatic     #94                 // Field com/hbm/items/ModItems.canister_full:Lnet/minecraft/item/Item;
+     163: iconst_1
+     164: getstatic     #100                // Field com/hbm/inventory/fluid/Fluids.GASOLINE:Lcom/hbm/inventory/fluid/FluidType;
+     167: invokevirtual #106                // Method com/hbm/inventory/fluid/FluidType.getID:()I
+     170: invokespecial #109                // Method com/hbm/inventory/RecipesCommon$ComparableStack."<init>":(Lnet/minecraft/item/Item;II)V
+     173: ldc           #111                // String slimeball
+     175: new           #47                 // class net/minecraft/item/ItemStack
+     178: dup
+     179: getstatic     #114                // Field com/hbm/items/ModItems.canister_napalm:Lnet/minecraft/item/Item;
+     182: invokespecial #115                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     185: invokestatic  #60                 // Method addRecipe:(Ljava/lang/Object;Ljava/lang/Object;Lnet/minecraft/item/ItemStack;)V
+     188: getstatic     #118                // Field com/hbm/inventory/OreDictManager.W:Lcom/hbm/inventory/OreDictManager$DictFrame;
+     191: getstatic     #121                // Field com/hbm/inventory/OreDictManager.SA326:Lcom/hbm/inventory/OreDictManager$DictFrame;
+     194: invokevirtual #124                // Method com/hbm/inventory/OreDictManager$DictFrame.nugget:()Ljava/lang/String;
+     197: new           #47                 // class net/minecraft/item/ItemStack
+     200: dup
+     201: getstatic     #127                // Field com/hbm/items/ModItems.ingot_magnetized_tungsten:Lnet/minecraft/item/Item;
+     204: invokespecial #115                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     207: invokestatic  #60                 // Method addRecipe:(Ljava/lang/Object;Ljava/lang/Object;Lnet/minecraft/item/ItemStack;)V
+     210: getstatic     #85                 // Field com/hbm/inventory/OreDictManager.STEEL:Lcom/hbm/inventory/OreDictManager$DictFrame;
+     213: getstatic     #130                // Field com/hbm/inventory/OreDictManager.TC99:Lcom/hbm/inventory/OreDictManager$DictFrame;
+     216: invokevirtual #124                // Method com/hbm/inventory/OreDictManager$DictFrame.nugget:()Ljava/lang/String;
+     219: new           #47                 // class net/minecraft/item/ItemStack
+     222: dup
+     223: getstatic     #133                // Field com/hbm/items/ModItems.ingot_tcalloy:Lnet/minecraft/item/Item;
+     226: invokespecial #115                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     229: invokestatic  #60                 // Method addRecipe:(Ljava/lang/Object;Ljava/lang/Object;Lnet/minecraft/item/ItemStack;)V
+     232: getstatic     #136                // Field com/hbm/inventory/OreDictManager.GOLD:Lcom/hbm/inventory/OreDictManager$DictFrame;
+     235: invokevirtual #139                // Method com/hbm/inventory/OreDictManager$DictFrame.plate:()Ljava/lang/String;
+     238: getstatic     #142                // Field com/hbm/items/ModItems.plate_mixed:Lnet/minecraft/item/Item;
+     241: new           #47                 // class net/minecraft/item/ItemStack
+     244: dup
+     245: getstatic     #145                // Field com/hbm/items/ModItems.plate_paa:Lnet/minecraft/item/Item;
+     248: iconst_2
+     249: invokespecial #56                 // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;I)V
+     252: invokestatic  #60                 // Method addRecipe:(Ljava/lang/Object;Ljava/lang/Object;Lnet/minecraft/item/ItemStack;)V
+     255: getstatic     #148                // Field com/hbm/inventory/OreDictManager.BIGMT:Lcom/hbm/inventory/OreDictManager$DictFrame;
+     258: getstatic     #151                // Field com/hbm/items/ModItems.ingot_meteorite:Lnet/minecraft/item/Item;
+     261: new           #47                 // class net/minecraft/item/ItemStack
+     264: dup
+     265: getstatic     #154                // Field com/hbm/items/ModItems.ingot_starmetal:Lnet/minecraft/item/Item;
+     268: iconst_2
+     269: invokespecial #56                 // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;I)V
+     272: invokestatic  #60                 // Method addRecipe:(Ljava/lang/Object;Ljava/lang/Object;Lnet/minecraft/item/ItemStack;)V
+     275: getstatic     #157                // Field com/hbm/inventory/OreDictManager.CO:Lcom/hbm/inventory/OreDictManager$DictFrame;
+     278: getstatic     #160                // Field com/hbm/items/ModItems.powder_meteorite:Lnet/minecraft/item/Item;
+     281: new           #47                 // class net/minecraft/item/ItemStack
+     284: dup
+     285: getstatic     #151                // Field com/hbm/items/ModItems.ingot_meteorite:Lnet/minecraft/item/Item;
+     288: invokespecial #115                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     291: invokestatic  #60                 // Method addRecipe:(Ljava/lang/Object;Ljava/lang/Object;Lnet/minecraft/item/ItemStack;)V
+     294: getstatic     #163                // Field com/hbm/items/ModItems.meteorite_sword_hardened:Lnet/minecraft/item/Item;
+     297: getstatic     #157                // Field com/hbm/inventory/OreDictManager.CO:Lcom/hbm/inventory/OreDictManager$DictFrame;
+     300: new           #47                 // class net/minecraft/item/ItemStack
+     303: dup
+     304: getstatic     #166                // Field com/hbm/items/ModItems.meteorite_sword_alloyed:Lnet/minecraft/item/Item;
+     307: invokespecial #115                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     310: invokestatic  #60                 // Method addRecipe:(Ljava/lang/Object;Ljava/lang/Object;Lnet/minecraft/item/ItemStack;)V
+     313: getstatic     #172                // Field com/hbm/config/GeneralConfig.enableLBSM:Z
+     316: ifeq          351
+     319: getstatic     #175                // Field com/hbm/config/GeneralConfig.enableLBSMSimpleChemsitry:Z
+     322: ifeq          351
+     325: getstatic     #178                // Field com/hbm/items/ModItems.canister_empty:Lnet/minecraft/item/Item;
+     328: getstatic     #45                 // Field com/hbm/inventory/OreDictManager.COAL:Lcom/hbm/inventory/OreDictManager$DictFrame;
+     331: new           #47                 // class net/minecraft/item/ItemStack
+     334: dup
+     335: getstatic     #94                 // Field com/hbm/items/ModItems.canister_full:Lnet/minecraft/item/Item;
+     338: iconst_1
+     339: getstatic     #181                // Field com/hbm/inventory/fluid/Fluids.OIL:Lcom/hbm/inventory/fluid/FluidType;
+     342: invokevirtual #106                // Method com/hbm/inventory/fluid/FluidType.getID:()I
+     345: invokespecial #182                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;II)V
+     348: invokestatic  #60                 // Method addRecipe:(Ljava/lang/Object;Ljava/lang/Object;Lnet/minecraft/item/ItemStack;)V
+     351: getstatic     #187                // Field com/hbm/handler/imc/IMCBlastFurnace.buffer:Ljava/util/ArrayList;
+     354: invokevirtual #193                // Method java/util/ArrayList.isEmpty:()Z
+     357: ifne          413
+     360: getstatic     #195                // Field blastFurnaceRecipes:Ljava/util/ArrayList;
+     363: getstatic     #187                // Field com/hbm/handler/imc/IMCBlastFurnace.buffer:Ljava/util/ArrayList;
+     366: invokevirtual #199                // Method java/util/ArrayList.addAll:(Ljava/util/Collection;)Z
+     369: pop
+     370: getstatic     #205                // Field com/hbm/main/MainRegistry.logger:Lorg/apache/logging/log4j/Logger;
+     373: new           #207                // class java/lang/StringBuilder
+     376: dup
+     377: invokespecial #208                // Method java/lang/StringBuilder."<init>":()V
+     380: ldc           #210                // String Fetched
+     382: invokevirtual #214                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     385: getstatic     #187                // Field com/hbm/handler/imc/IMCBlastFurnace.buffer:Ljava/util/ArrayList;
+     388: invokevirtual #217                // Method java/util/ArrayList.size:()I
+     391: invokevirtual #220                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     394: ldc           #222                // String  IMC blast furnace recipes!
+     396: invokevirtual #214                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     399: invokevirtual #225                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     402: invokeinterface #231,  2          // InterfaceMethod org/apache/logging/log4j/Logger.info:(Ljava/lang/String;)V
+     407: getstatic     #187                // Field com/hbm/handler/imc/IMCBlastFurnace.buffer:Ljava/util/ArrayList;
+     410: invokevirtual #234                // Method java/util/ArrayList.clear:()V
+     413: getstatic     #236                // Field hiddenRecipes:Ljava/util/ArrayList;
+     416: new           #12                 // class com/hbm/inventory/RecipesCommon$ComparableStack
+     419: dup
+     420: getstatic     #166                // Field com/hbm/items/ModItems.meteorite_sword_alloyed:Lnet/minecraft/item/Item;
+     423: invokespecial #73                 // Method com/hbm/inventory/RecipesCommon$ComparableStack."<init>":(Lnet/minecraft/item/Item;)V
+     426: invokevirtual #240                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     429: pop
+     430: return
+
+  public static void addRecipe(java.lang.Object, java.lang.Object, net.minecraft.item.ItemStack);
+    Code:
+       0: aload_0
+       1: instanceof    #242                // class net/minecraft/item/Item
+       4: ifeq          19
+       7: new           #12                 // class com/hbm/inventory/RecipesCommon$ComparableStack
+      10: dup
+      11: aload_0
+      12: checkcast     #242                // class net/minecraft/item/Item
+      15: invokespecial #73                 // Method com/hbm/inventory/RecipesCommon$ComparableStack."<init>":(Lnet/minecraft/item/Item;)V
+      18: astore_0
+      19: aload_0
+      20: instanceof    #244                // class net/minecraft/block/Block
+      23: ifeq          38
+      26: new           #12                 // class com/hbm/inventory/RecipesCommon$ComparableStack
+      29: dup
+      30: aload_0
+      31: checkcast     #244                // class net/minecraft/block/Block
+      34: invokespecial #247                // Method com/hbm/inventory/RecipesCommon$ComparableStack."<init>":(Lnet/minecraft/block/Block;)V
+      37: astore_0
+      38: aload_1
+      39: instanceof    #242                // class net/minecraft/item/Item
+      42: ifeq          57
+      45: new           #12                 // class com/hbm/inventory/RecipesCommon$ComparableStack
+      48: dup
+      49: aload_1
+      50: checkcast     #242                // class net/minecraft/item/Item
+      53: invokespecial #73                 // Method com/hbm/inventory/RecipesCommon$ComparableStack."<init>":(Lnet/minecraft/item/Item;)V
+      56: astore_1
+      57: aload_1
+      58: instanceof    #244                // class net/minecraft/block/Block
+      61: ifeq          76
+      64: new           #12                 // class com/hbm/inventory/RecipesCommon$ComparableStack
+      67: dup
+      68: aload_1
+      69: checkcast     #244                // class net/minecraft/block/Block
+      72: invokespecial #247                // Method com/hbm/inventory/RecipesCommon$ComparableStack."<init>":(Lnet/minecraft/block/Block;)V
+      75: astore_1
+      76: getstatic     #195                // Field blastFurnaceRecipes:Ljava/util/ArrayList;
+      79: new           #7                  // class com/hbm/util/Tuple$Triplet
+      82: dup
+      83: aload_0
+      84: aload_1
+      85: aload_2
+      86: invokespecial #250                // Method com/hbm/util/Tuple$Triplet."<init>":(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+      89: invokevirtual #240                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+      92: pop
+      93: return
+
+  public static net.minecraft.item.ItemStack getOutput(net.minecraft.item.ItemStack, net.minecraft.item.ItemStack);
+    Code:
+       0: getstatic     #195                // Field blastFurnaceRecipes:Ljava/util/ArrayList;
+       3: invokevirtual #262                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+       6: astore_2
+       7: aload_2
+       8: invokeinterface #267,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      13: ifeq          91
+      16: aload_2
+      17: invokeinterface #271,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      22: checkcast     #7                  // class com/hbm/util/Tuple$Triplet
+      25: astore_3
+      26: aload_3
+      27: invokevirtual #274                // Method com/hbm/util/Tuple$Triplet.getX:()Ljava/lang/Object;
+      30: invokestatic  #278                // Method getRecipeStacks:(Ljava/lang/Object;)[Lcom/hbm/inventory/RecipesCommon$AStack;
+      33: astore        4
+      35: aload_3
+      36: invokevirtual #281                // Method com/hbm/util/Tuple$Triplet.getY:()Ljava/lang/Object;
+      39: invokestatic  #278                // Method getRecipeStacks:(Ljava/lang/Object;)[Lcom/hbm/inventory/RecipesCommon$AStack;
+      42: astore        5
+      44: aload         4
+      46: aload_0
+      47: invokestatic  #285                // Method doStacksMatch:([Lcom/hbm/inventory/RecipesCommon$AStack;Lnet/minecraft/item/ItemStack;)Z
+      50: ifeq          62
+      53: aload         5
+      55: aload_1
+      56: invokestatic  #285                // Method doStacksMatch:([Lcom/hbm/inventory/RecipesCommon$AStack;Lnet/minecraft/item/ItemStack;)Z
+      59: ifne          80
+      62: aload         5
+      64: aload_0
+      65: invokestatic  #285                // Method doStacksMatch:([Lcom/hbm/inventory/RecipesCommon$AStack;Lnet/minecraft/item/ItemStack;)Z
+      68: ifeq          7
+      71: aload         4
+      73: aload_1
+      74: invokestatic  #285                // Method doStacksMatch:([Lcom/hbm/inventory/RecipesCommon$AStack;Lnet/minecraft/item/ItemStack;)Z
+      77: ifeq          7
+      80: aload_3
+      81: invokevirtual #290                // Method com/hbm/util/Tuple$Triplet.getZ:()Ljava/lang/Object;
+      84: checkcast     #47                 // class net/minecraft/item/ItemStack
+      87: invokevirtual #294                // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+      90: areturn
+      91: aconst_null
+      92: areturn
+
+  private static boolean doStacksMatch(com.hbm.inventory.RecipesCommon$AStack[], net.minecraft.item.ItemStack);
+    Code:
+       0: iconst_0
+       1: istore_2
+       2: iconst_0
+       3: istore_3
+       4: iload_2
+       5: ifne          31
+       8: iload_3
+       9: aload_0
+      10: arraylength
+      11: if_icmpge     31
+      14: aload_0
+      15: iload_3
+      16: aaload
+      17: aload_1
+      18: iconst_1
+      19: invokevirtual #303                // Method com/hbm/inventory/RecipesCommon$AStack.matchesRecipe:(Lnet/minecraft/item/ItemStack;Z)Z
+      22: istore_2
+      23: iload_3
+      24: iconst_1
+      25: iadd
+      26: i2b
+      27: istore_3
+      28: goto          4
+      31: iload_2
+      32: ireturn
+
+  private static com.hbm.inventory.RecipesCommon$AStack[] getRecipeStacks(java.lang.Object);
+    Code:
+       0: iconst_0
+       1: anewarray     #17                 // class com/hbm/inventory/RecipesCommon$AStack
+       4: astore_1
+       5: aload_0
+       6: instanceof    #20                 // class com/hbm/inventory/OreDictManager$DictFrame
+       9: ifeq          81
+      12: aload_0
+      13: checkcast     #20                 // class com/hbm/inventory/OreDictManager$DictFrame
+      16: astore_2
+      17: iconst_4
+      18: anewarray     #17                 // class com/hbm/inventory/RecipesCommon$AStack
+      21: dup
+      22: iconst_0
+      23: new           #25                 // class com/hbm/inventory/RecipesCommon$OreDictStack
+      26: dup
+      27: aload_2
+      28: invokevirtual #310                // Method com/hbm/inventory/OreDictManager$DictFrame.ingot:()Ljava/lang/String;
+      31: invokespecial #312                // Method com/hbm/inventory/RecipesCommon$OreDictStack."<init>":(Ljava/lang/String;)V
+      34: aastore
+      35: dup
+      36: iconst_1
+      37: new           #25                 // class com/hbm/inventory/RecipesCommon$OreDictStack
+      40: dup
+      41: aload_2
+      42: invokevirtual #139                // Method com/hbm/inventory/OreDictManager$DictFrame.plate:()Ljava/lang/String;
+      45: invokespecial #312                // Method com/hbm/inventory/RecipesCommon$OreDictStack."<init>":(Ljava/lang/String;)V
+      48: aastore
+      49: dup
+      50: iconst_2
+      51: new           #25                 // class com/hbm/inventory/RecipesCommon$OreDictStack
+      54: dup
+      55: aload_2
+      56: invokevirtual #315                // Method com/hbm/inventory/OreDictManager$DictFrame.gem:()Ljava/lang/String;
+      59: invokespecial #312                // Method com/hbm/inventory/RecipesCommon$OreDictStack."<init>":(Ljava/lang/String;)V
+      62: aastore
+      63: dup
+      64: iconst_3
+      65: new           #25                 // class com/hbm/inventory/RecipesCommon$OreDictStack
+      68: dup
+      69: aload_2
+      70: invokevirtual #318                // Method com/hbm/inventory/OreDictManager$DictFrame.dust:()Ljava/lang/String;
+      73: invokespecial #312                // Method com/hbm/inventory/RecipesCommon$OreDictStack."<init>":(Ljava/lang/String;)V
+      76: aastore
+      77: astore_1
+      78: goto          129
+      81: aload_0
+      82: instanceof    #17                 // class com/hbm/inventory/RecipesCommon$AStack
+      85: ifeq          103
+      88: iconst_1
+      89: anewarray     #17                 // class com/hbm/inventory/RecipesCommon$AStack
+      92: dup
+      93: iconst_0
+      94: aload_0
+      95: checkcast     #17                 // class com/hbm/inventory/RecipesCommon$AStack
+      98: aastore
+      99: astore_1
+     100: goto          129
+     103: aload_0
+     104: instanceof    #320                // class java/lang/String
+     107: ifeq          129
+     110: iconst_1
+     111: anewarray     #17                 // class com/hbm/inventory/RecipesCommon$AStack
+     114: dup
+     115: iconst_0
+     116: new           #25                 // class com/hbm/inventory/RecipesCommon$OreDictStack
+     119: dup
+     120: aload_0
+     121: checkcast     #320                // class java/lang/String
+     124: invokespecial #312                // Method com/hbm/inventory/RecipesCommon$OreDictStack."<init>":(Ljava/lang/String;)V
+     127: aastore
+     128: astore_1
+     129: aload_1
+     130: areturn
+
+  public static java.util.Map<java.util.List<net.minecraft.item.ItemStack>[], net.minecraft.item.ItemStack> getRecipesForNEI();
+    Code:
+       0: new           #326                // class java/util/HashMap
+       3: dup
+       4: invokespecial #327                // Method java/util/HashMap."<init>":()V
+       7: astore_0
+       8: getstatic     #195                // Field blastFurnaceRecipes:Ljava/util/ArrayList;
+      11: invokevirtual #262                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+      14: astore_1
+      15: aload_1
+      16: invokeinterface #267,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      21: ifeq          394
+      24: aload_1
+      25: invokeinterface #271,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      30: checkcast     #7                  // class com/hbm/util/Tuple$Triplet
+      33: astore_2
+      34: getstatic     #236                // Field hiddenRecipes:Ljava/util/ArrayList;
+      37: new           #12                 // class com/hbm/inventory/RecipesCommon$ComparableStack
+      40: dup
+      41: aload_2
+      42: invokevirtual #290                // Method com/hbm/util/Tuple$Triplet.getZ:()Ljava/lang/Object;
+      45: checkcast     #47                 // class net/minecraft/item/ItemStack
+      48: invokespecial #330                // Method com/hbm/inventory/RecipesCommon$ComparableStack."<init>":(Lnet/minecraft/item/ItemStack;)V
+      51: invokevirtual #333                // Method java/util/ArrayList.contains:(Ljava/lang/Object;)Z
+      54: ifne          391
+      57: new           #47                 // class net/minecraft/item/ItemStack
+      60: dup
+      61: getstatic     #336                // Field com/hbm/items/ModItems.nothing:Lnet/minecraft/item/Item;
+      64: invokespecial #115                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+      67: ldc_w         #338                // String If you\'re reading this, an error has occured! Check the console.
+      70: invokevirtual #342                // Method net/minecraft/item/ItemStack.func_151001_c:(Ljava/lang/String;)Lnet/minecraft/item/ItemStack;
+      73: astore_3
+      74: new           #189                // class java/util/ArrayList
+      77: dup
+      78: invokespecial #343                // Method java/util/ArrayList."<init>":()V
+      81: astore        4
+      83: new           #189                // class java/util/ArrayList
+      86: dup
+      87: invokespecial #343                // Method java/util/ArrayList."<init>":()V
+      90: astore        5
+      92: aload         4
+      94: aload_3
+      95: invokeinterface #346,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     100: pop
+     101: aload         5
+     103: aload_3
+     104: invokeinterface #346,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     109: pop
+     110: aload_2
+     111: invokevirtual #274                // Method com/hbm/util/Tuple$Triplet.getX:()Ljava/lang/Object;
+     114: invokestatic  #278                // Method getRecipeStacks:(Ljava/lang/Object;)[Lcom/hbm/inventory/RecipesCommon$AStack;
+     117: astore        6
+     119: aload         6
+     121: arraylength
+     122: istore        7
+     124: iconst_0
+     125: istore        8
+     127: iload         8
+     129: iload         7
+     131: if_icmpge     188
+     134: aload         6
+     136: iload         8
+     138: aaload
+     139: astore        9
+     141: aload         9
+     143: invokevirtual #350                // Method com/hbm/inventory/RecipesCommon$AStack.extractForNEI:()Ljava/util/List;
+     146: invokeinterface #351,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+     151: ifeq          157
+     154: goto          182
+     157: aload         4
+     159: aload_3
+     160: invokeinterface #354,  2          // InterfaceMethod java/util/List.remove:(Ljava/lang/Object;)Z
+     165: pop
+     166: aload         4
+     168: aload         9
+     170: invokevirtual #350                // Method com/hbm/inventory/RecipesCommon$AStack.extractForNEI:()Ljava/util/List;
+     173: invokeinterface #355,  2          // InterfaceMethod java/util/List.addAll:(Ljava/util/Collection;)Z
+     178: pop
+     179: goto          188
+     182: iinc          8, 1
+     185: goto          127
+     188: aload         4
+     190: aload_3
+     191: invokeinterface #356,  2          // InterfaceMethod java/util/List.contains:(Ljava/lang/Object;)Z
+     196: ifeq          236
+     199: getstatic     #205                // Field com/hbm/main/MainRegistry.logger:Lorg/apache/logging/log4j/Logger;
+     202: new           #207                // class java/lang/StringBuilder
+     205: dup
+     206: invokespecial #208                // Method java/lang/StringBuilder."<init>":()V
+     209: ldc_w         #358                // String Blast furnace cannot compile recipes for NEI: apparent nonexistent item #1 in recipe for item:
+     212: invokevirtual #214                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     215: aload_2
+     216: invokevirtual #290                // Method com/hbm/util/Tuple$Triplet.getZ:()Ljava/lang/Object;
+     219: checkcast     #47                 // class net/minecraft/item/ItemStack
+     222: invokevirtual #361                // Method net/minecraft/item/ItemStack.func_82833_r:()Ljava/lang/String;
+     225: invokevirtual #214                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     228: invokevirtual #225                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     231: invokeinterface #364,  2          // InterfaceMethod org/apache/logging/log4j/Logger.error:(Ljava/lang/String;)V
+     236: aload_2
+     237: invokevirtual #281                // Method com/hbm/util/Tuple$Triplet.getY:()Ljava/lang/Object;
+     240: invokestatic  #278                // Method getRecipeStacks:(Ljava/lang/Object;)[Lcom/hbm/inventory/RecipesCommon$AStack;
+     243: astore        6
+     245: aload         6
+     247: arraylength
+     248: istore        7
+     250: iconst_0
+     251: istore        8
+     253: iload         8
+     255: iload         7
+     257: if_icmpge     314
+     260: aload         6
+     262: iload         8
+     264: aaload
+     265: astore        9
+     267: aload         9
+     269: invokevirtual #350                // Method com/hbm/inventory/RecipesCommon$AStack.extractForNEI:()Ljava/util/List;
+     272: invokeinterface #351,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+     277: ifeq          283
+     280: goto          308
+     283: aload         5
+     285: aload_3
+     286: invokeinterface #354,  2          // InterfaceMethod java/util/List.remove:(Ljava/lang/Object;)Z
+     291: pop
+     292: aload         5
+     294: aload         9
+     296: invokevirtual #350                // Method com/hbm/inventory/RecipesCommon$AStack.extractForNEI:()Ljava/util/List;
+     299: invokeinterface #355,  2          // InterfaceMethod java/util/List.addAll:(Ljava/util/Collection;)Z
+     304: pop
+     305: goto          314
+     308: iinc          8, 1
+     311: goto          253
+     314: aload         5
+     316: aload_3
+     317: invokeinterface #356,  2          // InterfaceMethod java/util/List.contains:(Ljava/lang/Object;)Z
+     322: ifeq          362
+     325: getstatic     #205                // Field com/hbm/main/MainRegistry.logger:Lorg/apache/logging/log4j/Logger;
+     328: new           #207                // class java/lang/StringBuilder
+     331: dup
+     332: invokespecial #208                // Method java/lang/StringBuilder."<init>":()V
+     335: ldc_w         #366                // String Blast furnace cannot compile recipes for NEI: apparent nonexistent item #2 in recipe for item:
+     338: invokevirtual #214                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     341: aload_2
+     342: invokevirtual #290                // Method com/hbm/util/Tuple$Triplet.getZ:()Ljava/lang/Object;
+     345: checkcast     #47                 // class net/minecraft/item/ItemStack
+     348: invokevirtual #361                // Method net/minecraft/item/ItemStack.func_82833_r:()Ljava/lang/String;
+     351: invokevirtual #214                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     354: invokevirtual #225                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     357: invokeinterface #364,  2          // InterfaceMethod org/apache/logging/log4j/Logger.error:(Ljava/lang/String;)V
+     362: iconst_2
+     363: anewarray     #345                // class java/util/List
+     366: astore        6
+     368: aload         6
+     370: iconst_0
+     371: aload         4
+     373: aastore
+     374: aload         6
+     376: iconst_1
+     377: aload         5
+     379: aastore
+     380: aload_0
+     381: aload         6
+     383: aload_2
+     384: invokevirtual #290                // Method com/hbm/util/Tuple$Triplet.getZ:()Ljava/lang/Object;
+     387: invokevirtual #370                // Method java/util/HashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     390: pop
+     391: goto          15
+     394: aload_0
+     395: invokestatic  #376                // Method com/google/common/collect/ImmutableMap.copyOf:(Ljava/util/Map;)Lcom/google/common/collect/ImmutableMap;
+     398: areturn
+
+  public static java.util.List<com.hbm.util.Tuple$Triplet<com.hbm.inventory.RecipesCommon$AStack[], com.hbm.inventory.RecipesCommon$AStack[], net.minecraft.item.ItemStack>> getRecipes();
+    Code:
+       0: new           #189                // class java/util/ArrayList
+       3: dup
+       4: invokespecial #343                // Method java/util/ArrayList."<init>":()V
+       7: astore_0
+       8: getstatic     #195                // Field blastFurnaceRecipes:Ljava/util/ArrayList;
+      11: invokevirtual #262                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+      14: astore_1
+      15: aload_1
+      16: invokeinterface #267,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      21: ifeq          69
+      24: aload_1
+      25: invokeinterface #271,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      30: checkcast     #7                  // class com/hbm/util/Tuple$Triplet
+      33: astore_2
+      34: aload_0
+      35: new           #7                  // class com/hbm/util/Tuple$Triplet
+      38: dup
+      39: aload_2
+      40: invokevirtual #274                // Method com/hbm/util/Tuple$Triplet.getX:()Ljava/lang/Object;
+      43: invokestatic  #278                // Method getRecipeStacks:(Ljava/lang/Object;)[Lcom/hbm/inventory/RecipesCommon$AStack;
+      46: aload_2
+      47: invokevirtual #281                // Method com/hbm/util/Tuple$Triplet.getY:()Ljava/lang/Object;
+      50: invokestatic  #278                // Method getRecipeStacks:(Ljava/lang/Object;)[Lcom/hbm/inventory/RecipesCommon$AStack;
+      53: aload_2
+      54: invokevirtual #290                // Method com/hbm/util/Tuple$Triplet.getZ:()Ljava/lang/Object;
+      57: invokespecial #250                // Method com/hbm/util/Tuple$Triplet."<init>":(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+      60: invokeinterface #346,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      65: pop
+      66: goto          15
+      69: aload_0
+      70: invokestatic  #393                // Method com/google/common/collect/ImmutableList.copyOf:(Ljava/util/Collection;)Lcom/google/common/collect/ImmutableList;
+      73: areturn
+
+  public java.lang.String getFileName();
+    Code:
+       0: ldc_w         #398                // String hbmBlastFurnace.json
+       3: areturn
+
+  public java.lang.String getComment();
+    Code:
+       0: ldc_w         #401                // String Inputs can use the unique \'dictframe\' type which is an ore dictionary material suffix. The recipes will accept most ore dictionary entries equivalent to one ingot (gems, dust, plates, etc).
+       3: areturn
+
+  public java.lang.Object getRecipeObject();
+    Code:
+       0: getstatic     #195                // Field blastFurnaceRecipes:Ljava/util/ArrayList;
+       3: areturn
+
+  public void readRecipe(com.google.gson.JsonElement);
+    Code:
+       0: aload_1
+       1: checkcast     #406                // class com/google/gson/JsonObject
+       4: astore_2
+       5: aload_0
+       6: pop
+       7: aload_2
+       8: ldc_w         #408                // String output
+      11: invokevirtual #412                // Method com/google/gson/JsonObject.get:(Ljava/lang/String;)Lcom/google/gson/JsonElement;
+      14: invokevirtual #418                // Method com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+      17: invokestatic  #422                // Method readItemStack:(Lcom/google/gson/JsonArray;)Lnet/minecraft/item/ItemStack;
+      20: astore_3
+      21: aconst_null
+      22: astore        4
+      24: aconst_null
+      25: astore        5
+      27: aload_2
+      28: ldc_w         #424                // String input1
+      31: invokevirtual #412                // Method com/google/gson/JsonObject.get:(Ljava/lang/String;)Lcom/google/gson/JsonElement;
+      34: invokevirtual #418                // Method com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+      37: astore        6
+      39: aload         6
+      41: iconst_0
+      42: invokevirtual #429                // Method com/google/gson/JsonArray.get:(I)Lcom/google/gson/JsonElement;
+      45: invokevirtual #432                // Method com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+      48: ldc_w         #434                // String item
+      51: invokevirtual #437                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      54: ifeq          66
+      57: aload_0
+      58: pop
+      59: aload         6
+      61: invokestatic  #441                // Method readAStack:(Lcom/google/gson/JsonArray;)Lcom/hbm/inventory/RecipesCommon$AStack;
+      64: astore        4
+      66: aload         6
+      68: iconst_0
+      69: invokevirtual #429                // Method com/google/gson/JsonArray.get:(I)Lcom/google/gson/JsonElement;
+      72: invokevirtual #432                // Method com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+      75: ldc_w         #445                // String dict
+      78: invokevirtual #437                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      81: ifeq          99
+      84: aload_0
+      85: pop
+      86: aload         6
+      88: invokestatic  #441                // Method readAStack:(Lcom/google/gson/JsonArray;)Lcom/hbm/inventory/RecipesCommon$AStack;
+      91: checkcast     #25                 // class com/hbm/inventory/RecipesCommon$OreDictStack
+      94: getfield      #449                // Field com/hbm/inventory/RecipesCommon$OreDictStack.name:Ljava/lang/String;
+      97: astore        4
+      99: aload         6
+     101: iconst_0
+     102: invokevirtual #429                // Method com/google/gson/JsonArray.get:(I)Lcom/google/gson/JsonElement;
+     105: invokevirtual #432                // Method com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+     108: ldc_w         #451                // String dictframe
+     111: invokevirtual #437                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     114: ifeq          124
+     117: aload         6
+     119: invokestatic  #455                // Method readDictFrame:(Lcom/google/gson/JsonArray;)Lcom/hbm/inventory/OreDictManager$DictFrame;
+     122: astore        4
+     124: aload_2
+     125: ldc_w         #457                // String input2
+     128: invokevirtual #412                // Method com/google/gson/JsonObject.get:(Ljava/lang/String;)Lcom/google/gson/JsonElement;
+     131: invokevirtual #418                // Method com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+     134: astore        7
+     136: aload         7
+     138: iconst_0
+     139: invokevirtual #429                // Method com/google/gson/JsonArray.get:(I)Lcom/google/gson/JsonElement;
+     142: invokevirtual #432                // Method com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+     145: ldc_w         #434                // String item
+     148: invokevirtual #437                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     151: ifeq          163
+     154: aload_0
+     155: pop
+     156: aload         7
+     158: invokestatic  #441                // Method readAStack:(Lcom/google/gson/JsonArray;)Lcom/hbm/inventory/RecipesCommon$AStack;
+     161: astore        5
+     163: aload         7
+     165: iconst_0
+     166: invokevirtual #429                // Method com/google/gson/JsonArray.get:(I)Lcom/google/gson/JsonElement;
+     169: invokevirtual #432                // Method com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+     172: ldc_w         #445                // String dict
+     175: invokevirtual #437                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     178: ifeq          196
+     181: aload_0
+     182: pop
+     183: aload         7
+     185: invokestatic  #441                // Method readAStack:(Lcom/google/gson/JsonArray;)Lcom/hbm/inventory/RecipesCommon$AStack;
+     188: checkcast     #25                 // class com/hbm/inventory/RecipesCommon$OreDictStack
+     191: getfield      #449                // Field com/hbm/inventory/RecipesCommon$OreDictStack.name:Ljava/lang/String;
+     194: astore        5
+     196: aload         7
+     198: iconst_0
+     199: invokevirtual #429                // Method com/google/gson/JsonArray.get:(I)Lcom/google/gson/JsonElement;
+     202: invokevirtual #432                // Method com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+     205: ldc_w         #451                // String dictframe
+     208: invokevirtual #437                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     211: ifeq          221
+     214: aload         7
+     216: invokestatic  #455                // Method readDictFrame:(Lcom/google/gson/JsonArray;)Lcom/hbm/inventory/OreDictManager$DictFrame;
+     219: astore        5
+     221: aload         4
+     223: ifnull        279
+     226: aload         5
+     228: ifnull        279
+     231: aload         4
+     233: aload         5
+     235: aload_3
+     236: invokestatic  #60                 // Method addRecipe:(Ljava/lang/Object;Ljava/lang/Object;Lnet/minecraft/item/ItemStack;)V
+     239: aload_2
+     240: ldc_w         #459                // String hidden
+     243: invokevirtual #463                // Method com/google/gson/JsonObject.has:(Ljava/lang/String;)Z
+     246: ifeq          279
+     249: aload_2
+     250: ldc_w         #459                // String hidden
+     253: invokevirtual #412                // Method com/google/gson/JsonObject.get:(Ljava/lang/String;)Lcom/google/gson/JsonElement;
+     256: invokevirtual #466                // Method com/google/gson/JsonElement.getAsBoolean:()Z
+     259: ifeq          279
+     262: aload_0
+     263: pop
+     264: getstatic     #236                // Field hiddenRecipes:Ljava/util/ArrayList;
+     267: new           #12                 // class com/hbm/inventory/RecipesCommon$ComparableStack
+     270: dup
+     271: aload_3
+     272: invokespecial #330                // Method com/hbm/inventory/RecipesCommon$ComparableStack."<init>":(Lnet/minecraft/item/ItemStack;)V
+     275: invokevirtual #240                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     278: pop
+     279: return
+
+  public void writeRecipe(java.lang.Object, com.google.gson.stream.JsonWriter) throws java.io.IOException;
+    Code:
+       0: aload_1
+       1: checkcast     #7                  // class com/hbm/util/Tuple$Triplet
+       4: astore_3
+       5: aload_2
+       6: ldc_w         #408                // String output
+       9: invokevirtual #481                // Method com/google/gson/stream/JsonWriter.name:(Ljava/lang/String;)Lcom/google/gson/stream/JsonWriter;
+      12: pop
+      13: aload_0
+      14: pop
+      15: aload_3
+      16: invokevirtual #290                // Method com/hbm/util/Tuple$Triplet.getZ:()Ljava/lang/Object;
+      19: checkcast     #47                 // class net/minecraft/item/ItemStack
+      22: aload_2
+      23: invokestatic  #485                // Method writeItemStack:(Lnet/minecraft/item/ItemStack;Lcom/google/gson/stream/JsonWriter;)V
+      26: aload_2
+      27: ldc_w         #424                // String input1
+      30: invokevirtual #481                // Method com/google/gson/stream/JsonWriter.name:(Ljava/lang/String;)Lcom/google/gson/stream/JsonWriter;
+      33: pop
+      34: aload_3
+      35: invokevirtual #274                // Method com/hbm/util/Tuple$Triplet.getX:()Ljava/lang/Object;
+      38: instanceof    #12                 // class com/hbm/inventory/RecipesCommon$ComparableStack
+      41: ifeq          57
+      44: aload_0
+      45: pop
+      46: aload_3
+      47: invokevirtual #274                // Method com/hbm/util/Tuple$Triplet.getX:()Ljava/lang/Object;
+      50: checkcast     #12                 // class com/hbm/inventory/RecipesCommon$ComparableStack
+      53: aload_2
+      54: invokestatic  #489                // Method writeAStack:(Lcom/hbm/inventory/RecipesCommon$AStack;Lcom/google/gson/stream/JsonWriter;)V
+      57: aload_3
+      58: invokevirtual #274                // Method com/hbm/util/Tuple$Triplet.getX:()Ljava/lang/Object;
+      61: instanceof    #320                // class java/lang/String
+      64: ifeq          87
+      67: aload_0
+      68: pop
+      69: new           #25                 // class com/hbm/inventory/RecipesCommon$OreDictStack
+      72: dup
+      73: aload_3
+      74: invokevirtual #274                // Method com/hbm/util/Tuple$Triplet.getX:()Ljava/lang/Object;
+      77: checkcast     #320                // class java/lang/String
+      80: invokespecial #312                // Method com/hbm/inventory/RecipesCommon$OreDictStack."<init>":(Ljava/lang/String;)V
+      83: aload_2
+      84: invokestatic  #489                // Method writeAStack:(Lcom/hbm/inventory/RecipesCommon$AStack;Lcom/google/gson/stream/JsonWriter;)V
+      87: aload_3
+      88: invokevirtual #274                // Method com/hbm/util/Tuple$Triplet.getX:()Ljava/lang/Object;
+      91: instanceof    #20                 // class com/hbm/inventory/OreDictManager$DictFrame
+      94: ifeq          110
+      97: aload_0
+      98: pop
+      99: aload_3
+     100: invokevirtual #274                // Method com/hbm/util/Tuple$Triplet.getX:()Ljava/lang/Object;
+     103: checkcast     #20                 // class com/hbm/inventory/OreDictManager$DictFrame
+     106: aload_2
+     107: invokestatic  #493                // Method writeDictFrame:(Lcom/hbm/inventory/OreDictManager$DictFrame;Lcom/google/gson/stream/JsonWriter;)V
+     110: aload_2
+     111: ldc_w         #457                // String input2
+     114: invokevirtual #481                // Method com/google/gson/stream/JsonWriter.name:(Ljava/lang/String;)Lcom/google/gson/stream/JsonWriter;
+     117: pop
+     118: aload_3
+     119: invokevirtual #281                // Method com/hbm/util/Tuple$Triplet.getY:()Ljava/lang/Object;
+     122: instanceof    #12                 // class com/hbm/inventory/RecipesCommon$ComparableStack
+     125: ifeq          141
+     128: aload_0
+     129: pop
+     130: aload_3
+     131: invokevirtual #281                // Method com/hbm/util/Tuple$Triplet.getY:()Ljava/lang/Object;
+     134: checkcast     #12                 // class com/hbm/inventory/RecipesCommon$ComparableStack
+     137: aload_2
+     138: invokestatic  #489                // Method writeAStack:(Lcom/hbm/inventory/RecipesCommon$AStack;Lcom/google/gson/stream/JsonWriter;)V
+     141: aload_3
+     142: invokevirtual #281                // Method com/hbm/util/Tuple$Triplet.getY:()Ljava/lang/Object;
+     145: instanceof    #320                // class java/lang/String
+     148: ifeq          171
+     151: aload_0
+     152: pop
+     153: new           #25                 // class com/hbm/inventory/RecipesCommon$OreDictStack
+     156: dup
+     157: aload_3
+     158: invokevirtual #281                // Method com/hbm/util/Tuple$Triplet.getY:()Ljava/lang/Object;
+     161: checkcast     #320                // class java/lang/String
+     164: invokespecial #312                // Method com/hbm/inventory/RecipesCommon$OreDictStack."<init>":(Ljava/lang/String;)V
+     167: aload_2
+     168: invokestatic  #489                // Method writeAStack:(Lcom/hbm/inventory/RecipesCommon$AStack;Lcom/google/gson/stream/JsonWriter;)V
+     171: aload_3
+     172: invokevirtual #281                // Method com/hbm/util/Tuple$Triplet.getY:()Ljava/lang/Object;
+     175: instanceof    #20                 // class com/hbm/inventory/OreDictManager$DictFrame
+     178: ifeq          194
+     181: aload_0
+     182: pop
+     183: aload_3
+     184: invokevirtual #281                // Method com/hbm/util/Tuple$Triplet.getY:()Ljava/lang/Object;
+     187: checkcast     #20                 // class com/hbm/inventory/OreDictManager$DictFrame
+     190: aload_2
+     191: invokestatic  #493                // Method writeDictFrame:(Lcom/hbm/inventory/OreDictManager$DictFrame;Lcom/google/gson/stream/JsonWriter;)V
+     194: aload_0
+     195: pop
+     196: getstatic     #236                // Field hiddenRecipes:Ljava/util/ArrayList;
+     199: new           #12                 // class com/hbm/inventory/RecipesCommon$ComparableStack
+     202: dup
+     203: aload_3
+     204: invokevirtual #290                // Method com/hbm/util/Tuple$Triplet.getZ:()Ljava/lang/Object;
+     207: checkcast     #47                 // class net/minecraft/item/ItemStack
+     210: invokespecial #330                // Method com/hbm/inventory/RecipesCommon$ComparableStack."<init>":(Lnet/minecraft/item/ItemStack;)V
+     213: invokevirtual #333                // Method java/util/ArrayList.contains:(Ljava/lang/Object;)Z
+     216: ifeq          231
+     219: aload_2
+     220: ldc_w         #459                // String hidden
+     223: invokevirtual #481                // Method com/google/gson/stream/JsonWriter.name:(Ljava/lang/String;)Lcom/google/gson/stream/JsonWriter;
+     226: iconst_1
+     227: invokevirtual #497                // Method com/google/gson/stream/JsonWriter.value:(Z)Lcom/google/gson/stream/JsonWriter;
+     230: pop
+     231: return
+
+  public static void writeDictFrame(com.hbm.inventory.OreDictManager$DictFrame, com.google.gson.stream.JsonWriter) throws java.io.IOException;
+    Code:
+       0: aload_1
+       1: invokevirtual #503                // Method com/google/gson/stream/JsonWriter.beginArray:()Lcom/google/gson/stream/JsonWriter;
+       4: pop
+       5: aload_1
+       6: ldc_w         #505                // String
+       9: invokevirtual #508                // Method com/google/gson/stream/JsonWriter.setIndent:(Ljava/lang/String;)V
+      12: aload_1
+      13: ldc_w         #451                // String dictframe
+      16: invokevirtual #510                // Method com/google/gson/stream/JsonWriter.value:(Ljava/lang/String;)Lcom/google/gson/stream/JsonWriter;
+      19: pop
+      20: aload_1
+      21: aload_0
+      22: getfield      #514                // Field com/hbm/inventory/OreDictManager$DictFrame.mats:[Ljava/lang/String;
+      25: iconst_0
+      26: aaload
+      27: invokevirtual #510                // Method com/google/gson/stream/JsonWriter.value:(Ljava/lang/String;)Lcom/google/gson/stream/JsonWriter;
+      30: pop
+      31: aload_1
+      32: invokevirtual #517                // Method com/google/gson/stream/JsonWriter.endArray:()Lcom/google/gson/stream/JsonWriter;
+      35: pop
+      36: aload_1
+      37: ldc_w         #519                // String
+      40: invokevirtual #508                // Method com/google/gson/stream/JsonWriter.setIndent:(Ljava/lang/String;)V
+      43: return
+
+  public static com.hbm.inventory.OreDictManager$DictFrame readDictFrame(com.google.gson.JsonArray);
+    Code:
+       0: new           #20                 // class com/hbm/inventory/OreDictManager$DictFrame
+       3: dup
+       4: iconst_1
+       5: anewarray     #320                // class java/lang/String
+       8: dup
+       9: iconst_0
+      10: aload_0
+      11: iconst_1
+      12: invokevirtual #429                // Method com/google/gson/JsonArray.get:(I)Lcom/google/gson/JsonElement;
+      15: invokevirtual #432                // Method com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+      18: aastore
+      19: invokespecial #523                // Method com/hbm/inventory/OreDictManager$DictFrame."<init>":([Ljava/lang/String;)V
+      22: areturn
+
+  public void deleteRecipes();
+    Code:
+       0: getstatic     #195                // Field blastFurnaceRecipes:Ljava/util/ArrayList;
+       3: invokevirtual #234                // Method java/util/ArrayList.clear:()V
+       6: getstatic     #236                // Field hiddenRecipes:Ljava/util/ArrayList;
+       9: invokevirtual #234                // Method java/util/ArrayList.clear:()V
+      12: return
+
+  static {};
+    Code:
+       0: new           #189                // class java/util/ArrayList
+       3: dup
+       4: invokespecial #343                // Method java/util/ArrayList."<init>":()V
+       7: putstatic     #195                // Field blastFurnaceRecipes:Ljava/util/ArrayList;
+      10: new           #189                // class java/util/ArrayList
+      13: dup
+      14: invokespecial #343                // Method java/util/ArrayList."<init>":()V
+      17: putstatic     #236                // Field hiddenRecipes:Ljava/util/ArrayList;
+      20: return
+}

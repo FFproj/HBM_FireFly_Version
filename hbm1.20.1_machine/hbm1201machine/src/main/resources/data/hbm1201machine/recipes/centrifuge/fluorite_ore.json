@@ -1,0 +1,9 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": { "tag": "forge:ores/fluorite" },
+  "results": [
+    { "item": "hbm1201resource:fluorite", "count": 3 },
+    { "item": "hbm1201resource:fluorite", "count": 3 },
+    { "item": "minecraft:gravel", "count": 1 }
+  ]
+}

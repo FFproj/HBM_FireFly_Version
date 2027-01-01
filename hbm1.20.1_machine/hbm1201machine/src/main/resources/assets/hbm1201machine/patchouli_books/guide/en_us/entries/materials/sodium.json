@@ -1,0 +1,12 @@
+{
+  "name": "Sodium",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:powder_sodium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Mainly derived from sodalite, a gem which is found as a $(l:machines/centrifuge)centrifuge$() byproduct of many ores. Used in liquid form as a powerful PWR coolant."
+    }
+  ]
+}

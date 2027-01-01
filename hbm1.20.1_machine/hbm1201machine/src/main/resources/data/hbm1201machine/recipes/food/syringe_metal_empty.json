@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P",
+    "C",
+    "B"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:iron_bars"
+    },
+    "C": {
+      "item": "hbm1201nuclear:rod_empty"
+    },
+    "P": {
+      "item": "hbm1201resource:plate_iron"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:syringe_metal_empty",
+    "count": 6
+  }
+}

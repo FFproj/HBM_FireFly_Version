@@ -1,0 +1,14 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "model": "hbm1201machine:models/machines/barrel_antimatter.obj",
+  "mtl_override": "hbm1201machine:models/machines/barrel_antimatter.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201machine:block/barrel_antimatter"
+  },
+  "ambientocclusion": false,
+  "mode": "whole",
+  "machine": "barrel_antimatter",
+  "namespace": "hbm1201machine"
+}

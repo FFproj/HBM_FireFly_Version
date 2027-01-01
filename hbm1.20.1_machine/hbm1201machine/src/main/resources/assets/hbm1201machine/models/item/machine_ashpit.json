@@ -1,0 +1,100 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/machine_ashpit.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_ashpit.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": {
+    "hbm": "hbm1201machine:block/machine_ashpit",
+    "particle": "hbm1201machine:block/machine_ashpit"
+  },
+  "render_type": "cutout",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0.2828,
+        -0.1414,
+        0.2449
+      ],
+      "scale": [
+        0.2667,
+        0.2667,
+        0.2667
+      ]
+    },
+    "ground": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0.2828,
+        -0.1414,
+        0.2449
+      ],
+      "scale": [
+        0.2667,
+        0.2667,
+        0.2667
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0.2828,
+        -0.1414,
+        0.2449
+      ],
+      "scale": [
+        0.2667,
+        0.2667,
+        0.2667
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0.2828,
+        -0.1414,
+        0.2449
+      ],
+      "scale": [
+        0.2667,
+        0.2667,
+        0.2667
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0.2828,
+        -0.1414,
+        0.2449
+      ],
+      "scale": [
+        0.2667,
+        0.2667,
+        0.2667
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+id	file	expected	actual	result
+TANK-PRESSURE	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/HbmFluidTank.java	field	4	PASS
+TANK-GET	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/HbmFluidTank.java	getter	1	PASS
+TANK-WITH	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/HbmFluidTank.java	setter	2	PASS
+TANK-NBT	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/HbmFluidTank.java	NBT	2	PASS
+STORAGE-PRESSURE	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/HbmFluidStorage.java	API	2	PASS
+STORAGE-VIEW	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/HbmFluidStorage.java	API	1	PASS
+NET-LAYERS	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidNetwork.java	0..5 layers	1	PASS
+NET-VIEW	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidNetwork.java	pressure view	1	PASS
+NET-FOREIGN	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidNetwork.java	foreign p0	1	PASS
+TANK-FILL-GATE	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/HbmFluidTank.java	external p0 fill	1	PASS
+TANK-DRAIN-GATE	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/HbmFluidTank.java	external p0 drain	2	PASS
+TANK-FILL-INTERNAL	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/HbmFluidTank.java	internal fill	3	PASS
+TANK-DRAIN-INTERNAL	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/HbmFluidTank.java	internal drain	5	PASS
+NET-INTERNAL	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidNetwork.java	net uses internal	5	PASS
+SIDE-MODE	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/FluidSideMode.java	enum	1	PASS
+SIDE-VIEW	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/FluidSideView.java	view	1	PASS
+SIDE-INTERNAL	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/InternalFluidHandler.java	internal API	1	PASS
+TANK-SIDE-HOOK	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/FluidTankBehavior.java	tank hook	2	PASS
+COMP-SIDE-HOOK	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/CompressorBehavior.java	compressor hook	2	PASS
+CONFIG-ITEM	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/item/FluidConfiguratorItem.java	item	1	PASS
+CONFIG-USE	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/MachineBlock.java	block use	2	PASS
+CONFIG-REG	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/ModItems.java	item registration	1	PASS
+CONFIG-TEX	hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/textures/item/fluid_configurator.png	exists	yes	PASS
+TANK-PRESSURE-SET	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/FluidTankBehavior.java	pressure setter	2	PASS
+TANK-PRESSURE-DIRTY	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/FluidTankBehavior.java	dirty tracking	3	PASS
+TANK-PRESSURE-HANDLER	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/FluidTankBehavior.java	pressure-aware handler	3	PASS
+TANKMENU-BUTTON	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/menu/FluidTankMenu.java	pressure button	3	PASS
+TANKSCREEN-BUTTON	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/screen/FluidTankScreen.java	pressure UI	4	PASS
+PORT-COMP	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachinePorts.java	3 cells	1	PASS
+PORT-COMPACT	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachinePorts.java	6 cells	1	PASS
+PORT-DIR-COMP	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachinePortDirections.java	dirs	1	PASS
+PORT-DIR-COMPACT	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachinePortDirections.java	dirs	1	PASS
+RECIPE	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/recipe/CompressorRecipe.java	class	1	PASS
+RECIPE-TYPE	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/ModRecipeTypes.java	type	3	PASS
+RECIPE-JSON	hbm1.20.1_machine/hbm1201machine/src/main/resources/data/hbm1201machine/recipes	5 (compressor_*.json)	5	PASS
+BEHAVIOR	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/CompressorBehavior.java	class	1	PASS
+BEHAVIOR-COMPRESSION	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/CompressorBehavior.java	selector	1	PASS
+BEHAVIOR-TANKS	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/CompressorBehavior.java	pressure view	1	PASS
+BEHAVIOR-RECIPE	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/CompressorBehavior.java	recipe lookup	1	PASS
+BEHAVIOR-GENERIC	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/CompressorBehavior.java	generic boost	4	PASS
+BEHAVIOR-UPGRADES	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/CompressorBehavior.java	upgrades	4	PASS
+BEHAVIOR-REG	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/CommonSetupEvents.java	registration	1	PASS
+DEF-COMP	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachineRegistry.java	100k	1	PASS
+DEF-COMPACT	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachineRegistry.java	100k	1	PASS
+MENU	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/menu/CompressorMenu.java	class	1	PASS
+MENU-SLOTS	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/menu/CompressorMenu.java	slots/player	5	PASS
+MENU-BUTTON	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/menu/CompressorMenu.java	compression button	1	PASS
+MENU-REG	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/ModMenus.java	menu type	1	PASS
+SCREEN	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/screen/CompressorScreen.java	class	1	PASS
+SCREEN-SIZE	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/screen/CompressorScreen.java	204 px	1	PASS
+SCREEN-TANKS	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/screen/CompressorScreen.java	tank gauges	3	PASS
+SCREEN-SELECTOR	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/screen/CompressorScreen.java	pressure selector	1	PASS
+SCREEN-REG	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/ClientSetupEvents.java	screen	1	PASS
+GUI-TEX	hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/textures/gui/processing/gui_compressor.png	exists	yes	PASS
+DIFF-COMP	分析/机器差异/machine_compressor.md	exists	yes	PASS
+DIFF-COMPACT	分析/机器差异/machine_compressor_compact.md	exists	yes	PASS
+FAMILY	分析/家族批次/压缩机家族.md	exists	yes	PASS
+DESIGN	分析/84_流体压力系统架构与显示.md	exists	yes	PASS
+LOG-pressure-core-compile.log	hbm_work/logs/n0/pressure-core-compile.log	BUILD SUCCESSFUL	-	PASS
+LOG-pressure-core-publish.log	hbm_work/logs/n0/pressure-core-publish.log	BUILD SUCCESSFUL	-	PASS
+LOG-pressure-machine-compile.log	hbm_work/logs/n0/pressure-machine-compile.log	BUILD SUCCESSFUL	-	PASS
+LOG-pressure-machine-publish.log	hbm_work/logs/n0/pressure-machine-publish.log	BUILD SUCCESSFUL	-	PASS
+LOG-pressure-nuclear-compile.log	hbm_work/logs/n0/pressure-nuclear-compile.log	BUILD SUCCESSFUL	-	PASS
+LOG-pressure-client-smoke.log	hbm_work/logs/n0/pressure-client-smoke.log	BUILD SUCCESSFUL	-	PASS
+LOG-server-smoke	hbm_work/logs/n0/pressure-server-smoke.log	Done (startup)	-	PASS
+LOG-client-assets	hbm_work/logs/n0/pressure-client-smoke.log	resource_missing=0	0	PASS
+DEVMONITOR	hbm1.20.1_machine/hbm1201machine/run/devmonitor-profile.json	0,0,0,0	0,0,0,0	PASS

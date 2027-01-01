@@ -1,0 +1,16 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 1] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -61, 6
+
+Modified block data of 4, -61, 6
+
+Modified block data of 4, -60, 4
+
+4, -60, 4 has the following block data: {heat: 1000000, wasteStack: {Count: 0}, recipeStack: {Count: 0}, recipe: "null", progress: 0, inventory: {Size: 10, Items: []}}
+
+4, -61, 6 has the following block data: {Size: 2, Items: [{Slot: 0, id: "hbm1201resource:mold_plates_cast", Count: 1b}, {Slot: 1, id: "hbm1201resource:plate_cast_steel", Count: 3b}]}
+
+4, -61, 6 has the following block data: {amount: 0, cooloff: 200, inventory: {Size: 2, Items: [{Slot: 0, id: "hbm1201resource:mold_plates_cast", Count: 1b}, {Slot: 1, id: "hbm1201resource:plate_cast_steel", Count: 3b}]}}
+

@@ -1,0 +1,90 @@
+Marked [-2, -1] chunks in minecraft:overworld from [-2, -1] to [8, 3] to be force loaded
+
+Changed the block at 0, -60, 8
+
+Changed the block at 20, -60, 8
+
+Changed the block at 40, -60, 8
+
+Changed the block at 60, -60, 8
+
+Changed the block at 80, -60, 8
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+[shape] 0, -60, 8 Supercomputer shape=[0.000,0.000,0.000..1.000,1.000,1.000] collision=[0.000,0.000,0.000..1.000,1.000,1.000]
+
+[shape] -3, -60, 5 block.hbm1201machine.machine_part_machine_supercomputer shape=[0.000,0.000,0.000..1.000,1.000,1.000] collision=[0.000,0.000,0.000..1.000,1.000,1.000]
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+[shape] 20, -60, 8 Big-Ass Tank shape=[0.000,0.000,0.000..1.000,1.000,1.000] collision=[0.000,0.000,0.000..1.000,1.000,1.000]
+
+[shape] 25, -56, 10 block.hbm1201machine.machine_part_machine_bigasstank shape=[0.000,0.000,0.000..1.000,1.000,1.000] collision=[0.000,0.000,0.000..1.000,1.000,1.000]
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+[shape] 40, -60, 8 Annihilator shape=[0.000,0.000,0.000..1.000,1.000,1.000] collision=[0.000,0.000,0.000..1.000,1.000,1.000]
+
+[shape] 40, -52, 5 block.hbm1201machine.machine_part_machine_annihilator shape=[0.000,0.000,0.000..1.000,1.000,1.000] collision=[0.000,0.000,0.000..1.000,1.000,1.000]
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+[shape] 60, -60, 8 Soldering Station shape=[0.000,0.000,0.000..1.000,1.000,1.000] collision=[0.000,0.000,0.000..1.000,1.000,1.000]
+
+[shape] 59, -60, 7 block.hbm1201machine.machine_part_machine_soldering_station shape=[0.000,0.000,0.000..1.000,1.000,1.000] collision=[0.000,0.000,0.000..1.000,1.000,1.000]
+
+Changed the block at 81, -60, 12
+
+Test passed
+
+Test passed
+
+Stopping the server
+

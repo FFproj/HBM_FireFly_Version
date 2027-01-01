@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:pump_steam",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/pump_steam.obj",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/pump_steam",
+      "render_type": "cutout",
+      "cull": false
+    }
+  },
+  "static_groups": [
+    "Base"
+  ],
+  "animated_groups": [
+    {
+      "group": "Rotor",
+      "pivot": [0.5, 2.25, 0.5],
+      "axis": "X",
+      "mode": "custom",
+      "controller": "hbm1201machine:pump_rotor"
+    },
+    {
+      "group": "Arms",
+      "pivot": [0.5, 4.75, 0.5],
+      "axis": "X",
+      "mode": "custom",
+      "controller": "hbm1201machine:pump_arms"
+    },
+    {
+      "group": "Piston",
+      "pivot": [0.5, 4.25, 0.5],
+      "axis": "Y",
+      "mode": "custom",
+      "controller": "hbm1201machine:pump_piston"
+    }
+  ],
+  "passes": [
+    {
+      "group": "Rotor",
+      "blend": "cutout",
+      "lighting": "block",
+      "cull": false
+    },
+    {
+      "group": "Arms",
+      "blend": "cutout",
+      "lighting": "block",
+      "cull": false
+    },
+    {
+      "group": "Piston",
+      "blend": "cutout",
+      "lighting": "block",
+      "cull": false
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/pump_steam.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

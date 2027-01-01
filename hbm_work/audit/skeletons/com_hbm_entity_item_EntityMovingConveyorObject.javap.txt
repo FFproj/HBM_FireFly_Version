@@ -1,0 +1,489 @@
+Compiled from "EntityMovingConveyorObject.java"
+public abstract class com.hbm.entity.item.EntityMovingConveyorObject extends net.minecraft.entity.Entity {
+  protected int turnProgress;
+
+  protected double syncPosX;
+
+  protected double syncPosY;
+
+  protected double syncPosZ;
+
+  protected double velocityX;
+
+  protected double velocityY;
+
+  protected double velocityZ;
+
+  public com.hbm.entity.item.EntityMovingConveyorObject(net.minecraft.world.World);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #22                 // Method net/minecraft/entity/Entity."<init>":(Lnet/minecraft/world/World;)V
+       5: aload_0
+       6: iconst_1
+       7: putfield      #26                 // Field field_70145_X:Z
+      10: return
+
+  public boolean func_70067_L();
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public boolean func_70075_an();
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public boolean func_85031_j(net.minecraft.entity.Entity);
+    Code:
+       0: aload_1
+       1: instanceof    #37                 // class net/minecraft/entity/player/EntityPlayer
+       4: ifeq          11
+       7: aload_0
+       8: invokevirtual #41                 // Method func_70106_y:()V
+      11: iconst_0
+      12: ireturn
+
+  protected boolean func_70041_e_();
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public void func_70071_h_();
+    Code:
+       0: aload_0
+       1: getfield      #48                 // Field field_70170_p:Lnet/minecraft/world/World;
+       4: getfield      #53                 // Field net/minecraft/world/World.field_72995_K:Z
+       7: ifeq          118
+      10: aload_0
+      11: getfield      #55                 // Field turnProgress:I
+      14: ifle          102
+      17: aload_0
+      18: getfield      #58                 // Field field_70165_t:D
+      21: aload_0
+      22: getfield      #60                 // Field syncPosX:D
+      25: aload_0
+      26: getfield      #58                 // Field field_70165_t:D
+      29: dsub
+      30: aload_0
+      31: getfield      #55                 // Field turnProgress:I
+      34: i2d
+      35: ddiv
+      36: dadd
+      37: dstore_1
+      38: aload_0
+      39: getfield      #63                 // Field field_70163_u:D
+      42: aload_0
+      43: getfield      #65                 // Field syncPosY:D
+      46: aload_0
+      47: getfield      #63                 // Field field_70163_u:D
+      50: dsub
+      51: aload_0
+      52: getfield      #55                 // Field turnProgress:I
+      55: i2d
+      56: ddiv
+      57: dadd
+      58: dstore_3
+      59: aload_0
+      60: getfield      #68                 // Field field_70161_v:D
+      63: aload_0
+      64: getfield      #70                 // Field syncPosZ:D
+      67: aload_0
+      68: getfield      #68                 // Field field_70161_v:D
+      71: dsub
+      72: aload_0
+      73: getfield      #55                 // Field turnProgress:I
+      76: i2d
+      77: ddiv
+      78: dadd
+      79: dstore        5
+      81: aload_0
+      82: dup
+      83: getfield      #55                 // Field turnProgress:I
+      86: iconst_1
+      87: isub
+      88: putfield      #55                 // Field turnProgress:I
+      91: aload_0
+      92: dload_1
+      93: dload_3
+      94: dload         5
+      96: invokevirtual #74                 // Method func_70107_b:(DDD)V
+      99: goto          118
+     102: aload_0
+     103: aload_0
+     104: getfield      #58                 // Field field_70165_t:D
+     107: aload_0
+     108: getfield      #63                 // Field field_70163_u:D
+     111: aload_0
+     112: getfield      #68                 // Field field_70161_v:D
+     115: invokevirtual #74                 // Method func_70107_b:(DDD)V
+     118: aload_0
+     119: getfield      #48                 // Field field_70170_p:Lnet/minecraft/world/World;
+     122: getfield      #53                 // Field net/minecraft/world/World.field_72995_K:Z
+     125: ifne          793
+     128: aload_0
+     129: dup
+     130: getfield      #77                 // Field field_70173_aa:I
+     133: iconst_1
+     134: iadd
+     135: putfield      #77                 // Field field_70173_aa:I
+     138: aload_0
+     139: getfield      #77                 // Field field_70173_aa:I
+     142: iconst_5
+     143: if_icmpgt     147
+     146: return
+     147: aload_0
+     148: getfield      #58                 // Field field_70165_t:D
+     151: invokestatic  #83                 // Method java/lang/Math.floor:(D)D
+     154: d2i
+     155: istore_1
+     156: aload_0
+     157: getfield      #63                 // Field field_70163_u:D
+     160: invokestatic  #83                 // Method java/lang/Math.floor:(D)D
+     163: d2i
+     164: istore_2
+     165: aload_0
+     166: getfield      #68                 // Field field_70161_v:D
+     169: invokestatic  #83                 // Method java/lang/Math.floor:(D)D
+     172: d2i
+     173: istore_3
+     174: aload_0
+     175: getfield      #48                 // Field field_70170_p:Lnet/minecraft/world/World;
+     178: iload_1
+     179: iload_2
+     180: iload_3
+     181: invokevirtual #87                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     184: astore        4
+     186: aload         4
+     188: instanceof    #89                 // class api/hbm/conveyor/IConveyorBelt
+     191: ifeq          233
+     194: aload         4
+     196: checkcast     #89                 // class api/hbm/conveyor/IConveyorBelt
+     199: aload_0
+     200: getfield      #48                 // Field field_70170_p:Lnet/minecraft/world/World;
+     203: iload_1
+     204: iload_2
+     205: iload_3
+     206: aload_0
+     207: getfield      #58                 // Field field_70165_t:D
+     210: aload_0
+     211: getfield      #63                 // Field field_70163_u:D
+     214: aload_0
+     215: getfield      #68                 // Field field_70161_v:D
+     218: invokestatic  #95                 // Method net/minecraft/util/Vec3.func_72443_a:(DDD)Lnet/minecraft/util/Vec3;
+     221: invokeinterface #99,  6           // InterfaceMethod api/hbm/conveyor/IConveyorBelt.canItemStay:(Lnet/minecraft/world/World;IIILnet/minecraft/util/Vec3;)Z
+     226: ifeq          233
+     229: iconst_1
+     230: goto          234
+     233: iconst_0
+     234: istore        5
+     236: iload         5
+     238: ifne          249
+     241: aload_0
+     242: invokevirtual #104                // Method onLeaveConveyor:()Z
+     245: ifeq          329
+     248: return
+     249: aload         4
+     251: checkcast     #89                 // class api/hbm/conveyor/IConveyorBelt
+     254: aload_0
+     255: getfield      #48                 // Field field_70170_p:Lnet/minecraft/world/World;
+     258: iload_1
+     259: iload_2
+     260: iload_3
+     261: aload_0
+     262: getfield      #58                 // Field field_70165_t:D
+     265: aload_0
+     266: getfield      #63                 // Field field_70163_u:D
+     269: aload_0
+     270: getfield      #68                 // Field field_70161_v:D
+     273: invokestatic  #95                 // Method net/minecraft/util/Vec3.func_72443_a:(DDD)Lnet/minecraft/util/Vec3;
+     276: aload_0
+     277: invokevirtual #108                // Method getMoveSpeed:()D
+     280: invokeinterface #112,  8          // InterfaceMethod api/hbm/conveyor/IConveyorBelt.getTravelLocation:(Lnet/minecraft/world/World;IIILnet/minecraft/util/Vec3;D)Lnet/minecraft/util/Vec3;
+     285: astore        6
+     287: aload_0
+     288: aload         6
+     290: getfield      #115                // Field net/minecraft/util/Vec3.field_72450_a:D
+     293: aload_0
+     294: getfield      #58                 // Field field_70165_t:D
+     297: dsub
+     298: putfield      #118                // Field field_70159_w:D
+     301: aload_0
+     302: aload         6
+     304: getfield      #121                // Field net/minecraft/util/Vec3.field_72448_b:D
+     307: aload_0
+     308: getfield      #63                 // Field field_70163_u:D
+     311: dsub
+     312: putfield      #124                // Field field_70181_x:D
+     315: aload_0
+     316: aload         6
+     318: getfield      #127                // Field net/minecraft/util/Vec3.field_72449_c:D
+     321: aload_0
+     322: getfield      #68                 // Field field_70161_v:D
+     325: dsub
+     326: putfield      #130                // Field field_70179_y:D
+     329: new           #132                // class com/hbm/util/fauxpointtwelve/BlockPos
+     332: dup
+     333: aload_0
+     334: getfield      #58                 // Field field_70165_t:D
+     337: aload_0
+     338: getfield      #63                 // Field field_70163_u:D
+     341: aload_0
+     342: getfield      #68                 // Field field_70161_v:D
+     345: invokespecial #134                // Method com/hbm/util/fauxpointtwelve/BlockPos."<init>":(DDD)V
+     348: astore        6
+     350: aload_0
+     351: aload_0
+     352: getfield      #118                // Field field_70159_w:D
+     355: aload_0
+     356: getfield      #124                // Field field_70181_x:D
+     359: aload_0
+     360: getfield      #130                // Field field_70179_y:D
+     363: invokevirtual #137                // Method func_70091_d:(DDD)V
+     366: new           #132                // class com/hbm/util/fauxpointtwelve/BlockPos
+     369: dup
+     370: aload_0
+     371: getfield      #58                 // Field field_70165_t:D
+     374: aload_0
+     375: getfield      #63                 // Field field_70163_u:D
+     378: aload_0
+     379: getfield      #68                 // Field field_70161_v:D
+     382: invokespecial #134                // Method com/hbm/util/fauxpointtwelve/BlockPos."<init>":(DDD)V
+     385: astore        7
+     387: aload         6
+     389: aload         7
+     391: invokevirtual #141                // Method com/hbm/util/fauxpointtwelve/BlockPos.equals:(Ljava/lang/Object;)Z
+     394: ifne          793
+     397: aload_0
+     398: getfield      #48                 // Field field_70170_p:Lnet/minecraft/world/World;
+     401: aload         7
+     403: invokevirtual #145                // Method com/hbm/util/fauxpointtwelve/BlockPos.getX:()I
+     406: aload         7
+     408: invokevirtual #148                // Method com/hbm/util/fauxpointtwelve/BlockPos.getY:()I
+     411: aload         7
+     413: invokevirtual #151                // Method com/hbm/util/fauxpointtwelve/BlockPos.getZ:()I
+     416: invokevirtual #87                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     419: astore        8
+     421: aload         8
+     423: instanceof    #153                // class api/hbm/conveyor/IEnterableBlock
+     426: ifeq          733
+     429: getstatic     #159                // Field net/minecraftforge/common/util/ForgeDirection.UNKNOWN:Lnet/minecraftforge/common/util/ForgeDirection;
+     432: astore        9
+     434: aload         6
+     436: invokevirtual #145                // Method com/hbm/util/fauxpointtwelve/BlockPos.getX:()I
+     439: aload         7
+     441: invokevirtual #145                // Method com/hbm/util/fauxpointtwelve/BlockPos.getX:()I
+     444: if_icmple     481
+     447: aload         6
+     449: invokevirtual #148                // Method com/hbm/util/fauxpointtwelve/BlockPos.getY:()I
+     452: aload         7
+     454: invokevirtual #148                // Method com/hbm/util/fauxpointtwelve/BlockPos.getY:()I
+     457: if_icmpne     481
+     460: aload         6
+     462: invokevirtual #151                // Method com/hbm/util/fauxpointtwelve/BlockPos.getZ:()I
+     465: aload         7
+     467: invokevirtual #151                // Method com/hbm/util/fauxpointtwelve/BlockPos.getZ:()I
+     470: if_icmpne     481
+     473: getstatic     #164                // Field com/hbm/lib/Library.POS_X:Lnet/minecraftforge/common/util/ForgeDirection;
+     476: astore        9
+     478: goto          713
+     481: aload         6
+     483: invokevirtual #145                // Method com/hbm/util/fauxpointtwelve/BlockPos.getX:()I
+     486: aload         7
+     488: invokevirtual #145                // Method com/hbm/util/fauxpointtwelve/BlockPos.getX:()I
+     491: if_icmpge     528
+     494: aload         6
+     496: invokevirtual #148                // Method com/hbm/util/fauxpointtwelve/BlockPos.getY:()I
+     499: aload         7
+     501: invokevirtual #148                // Method com/hbm/util/fauxpointtwelve/BlockPos.getY:()I
+     504: if_icmpne     528
+     507: aload         6
+     509: invokevirtual #151                // Method com/hbm/util/fauxpointtwelve/BlockPos.getZ:()I
+     512: aload         7
+     514: invokevirtual #151                // Method com/hbm/util/fauxpointtwelve/BlockPos.getZ:()I
+     517: if_icmpne     528
+     520: getstatic     #167                // Field com/hbm/lib/Library.NEG_X:Lnet/minecraftforge/common/util/ForgeDirection;
+     523: astore        9
+     525: goto          713
+     528: aload         6
+     530: invokevirtual #145                // Method com/hbm/util/fauxpointtwelve/BlockPos.getX:()I
+     533: aload         7
+     535: invokevirtual #145                // Method com/hbm/util/fauxpointtwelve/BlockPos.getX:()I
+     538: if_icmpne     575
+     541: aload         6
+     543: invokevirtual #148                // Method com/hbm/util/fauxpointtwelve/BlockPos.getY:()I
+     546: aload         7
+     548: invokevirtual #148                // Method com/hbm/util/fauxpointtwelve/BlockPos.getY:()I
+     551: if_icmple     575
+     554: aload         6
+     556: invokevirtual #151                // Method com/hbm/util/fauxpointtwelve/BlockPos.getZ:()I
+     559: aload         7
+     561: invokevirtual #151                // Method com/hbm/util/fauxpointtwelve/BlockPos.getZ:()I
+     564: if_icmpne     575
+     567: getstatic     #170                // Field com/hbm/lib/Library.POS_Y:Lnet/minecraftforge/common/util/ForgeDirection;
+     570: astore        9
+     572: goto          713
+     575: aload         6
+     577: invokevirtual #145                // Method com/hbm/util/fauxpointtwelve/BlockPos.getX:()I
+     580: aload         7
+     582: invokevirtual #145                // Method com/hbm/util/fauxpointtwelve/BlockPos.getX:()I
+     585: if_icmpne     622
+     588: aload         6
+     590: invokevirtual #148                // Method com/hbm/util/fauxpointtwelve/BlockPos.getY:()I
+     593: aload         7
+     595: invokevirtual #148                // Method com/hbm/util/fauxpointtwelve/BlockPos.getY:()I
+     598: if_icmpge     622
+     601: aload         6
+     603: invokevirtual #151                // Method com/hbm/util/fauxpointtwelve/BlockPos.getZ:()I
+     606: aload         7
+     608: invokevirtual #151                // Method com/hbm/util/fauxpointtwelve/BlockPos.getZ:()I
+     611: if_icmpne     622
+     614: getstatic     #173                // Field com/hbm/lib/Library.NEG_Y:Lnet/minecraftforge/common/util/ForgeDirection;
+     617: astore        9
+     619: goto          713
+     622: aload         6
+     624: invokevirtual #145                // Method com/hbm/util/fauxpointtwelve/BlockPos.getX:()I
+     627: aload         7
+     629: invokevirtual #145                // Method com/hbm/util/fauxpointtwelve/BlockPos.getX:()I
+     632: if_icmpne     669
+     635: aload         6
+     637: invokevirtual #148                // Method com/hbm/util/fauxpointtwelve/BlockPos.getY:()I
+     640: aload         7
+     642: invokevirtual #148                // Method com/hbm/util/fauxpointtwelve/BlockPos.getY:()I
+     645: if_icmpne     669
+     648: aload         6
+     650: invokevirtual #151                // Method com/hbm/util/fauxpointtwelve/BlockPos.getZ:()I
+     653: aload         7
+     655: invokevirtual #151                // Method com/hbm/util/fauxpointtwelve/BlockPos.getZ:()I
+     658: if_icmple     669
+     661: getstatic     #176                // Field com/hbm/lib/Library.POS_Z:Lnet/minecraftforge/common/util/ForgeDirection;
+     664: astore        9
+     666: goto          713
+     669: aload         6
+     671: invokevirtual #145                // Method com/hbm/util/fauxpointtwelve/BlockPos.getX:()I
+     674: aload         7
+     676: invokevirtual #145                // Method com/hbm/util/fauxpointtwelve/BlockPos.getX:()I
+     679: if_icmpne     713
+     682: aload         6
+     684: invokevirtual #148                // Method com/hbm/util/fauxpointtwelve/BlockPos.getY:()I
+     687: aload         7
+     689: invokevirtual #148                // Method com/hbm/util/fauxpointtwelve/BlockPos.getY:()I
+     692: if_icmpne     713
+     695: aload         6
+     697: invokevirtual #151                // Method com/hbm/util/fauxpointtwelve/BlockPos.getZ:()I
+     700: aload         7
+     702: invokevirtual #151                // Method com/hbm/util/fauxpointtwelve/BlockPos.getZ:()I
+     705: if_icmpge     713
+     708: getstatic     #179                // Field com/hbm/lib/Library.NEG_Z:Lnet/minecraftforge/common/util/ForgeDirection;
+     711: astore        9
+     713: aload         8
+     715: checkcast     #153                // class api/hbm/conveyor/IEnterableBlock
+     718: astore        10
+     720: aload_0
+     721: aload         10
+     723: aload         7
+     725: aload         9
+     727: invokevirtual #183                // Method enterBlock:(Lapi/hbm/conveyor/IEnterableBlock;Lcom/hbm/util/fauxpointtwelve/BlockPos;Lnet/minecraftforge/common/util/ForgeDirection;)V
+     730: goto          793
+     733: aload         8
+     735: invokevirtual #187                // Method net/minecraft/block/Block.func_149688_o:()Lnet/minecraft/block/material/Material;
+     738: invokevirtual #192                // Method net/minecraft/block/material/Material.func_76220_a:()Z
+     741: ifne          793
+     744: aload_0
+     745: getfield      #48                 // Field field_70170_p:Lnet/minecraft/world/World;
+     748: aload         7
+     750: invokevirtual #145                // Method com/hbm/util/fauxpointtwelve/BlockPos.getX:()I
+     753: aload         7
+     755: invokevirtual #148                // Method com/hbm/util/fauxpointtwelve/BlockPos.getY:()I
+     758: iconst_1
+     759: isub
+     760: aload         7
+     762: invokevirtual #151                // Method com/hbm/util/fauxpointtwelve/BlockPos.getZ:()I
+     765: invokevirtual #87                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     768: astore        8
+     770: aload         8
+     772: instanceof    #153                // class api/hbm/conveyor/IEnterableBlock
+     775: ifeq          793
+     778: aload         8
+     780: checkcast     #153                // class api/hbm/conveyor/IEnterableBlock
+     783: astore        9
+     785: aload_0
+     786: aload         9
+     788: aload         7
+     790: invokevirtual #196                // Method enterBlockFalling:(Lapi/hbm/conveyor/IEnterableBlock;Lcom/hbm/util/fauxpointtwelve/BlockPos;)V
+     793: return
+
+  public abstract void enterBlock(api.hbm.conveyor.IEnterableBlock, com.hbm.util.fauxpointtwelve.BlockPos, net.minecraftforge.common.util.ForgeDirection);
+
+  public void enterBlockFalling(api.hbm.conveyor.IEnterableBlock, com.hbm.util.fauxpointtwelve.BlockPos);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: iconst_0
+       4: iconst_m1
+       5: iconst_0
+       6: invokevirtual #218                // Method com/hbm/util/fauxpointtwelve/BlockPos.add:(III)Lcom/hbm/util/fauxpointtwelve/BlockPos;
+       9: getstatic     #221                // Field net/minecraftforge/common/util/ForgeDirection.UP:Lnet/minecraftforge/common/util/ForgeDirection;
+      12: invokevirtual #183                // Method enterBlock:(Lapi/hbm/conveyor/IEnterableBlock;Lcom/hbm/util/fauxpointtwelve/BlockPos;Lnet/minecraftforge/common/util/ForgeDirection;)V
+      15: return
+
+  public abstract boolean onLeaveConveyor();
+
+  public double getMoveSpeed();
+    Code:
+       0: ldc2_w        #223                // double 0.0625d
+       3: dreturn
+
+  public void func_70016_h(double, double, double);
+    Code:
+       0: aload_0
+       1: aload_0
+       2: dload_1
+       3: dup2_x1
+       4: putfield      #118                // Field field_70159_w:D
+       7: putfield      #227                // Field velocityX:D
+      10: aload_0
+      11: aload_0
+      12: dload_3
+      13: dup2_x1
+      14: putfield      #124                // Field field_70181_x:D
+      17: putfield      #229                // Field velocityY:D
+      20: aload_0
+      21: aload_0
+      22: dload         5
+      24: dup2_x1
+      25: putfield      #130                // Field field_70179_y:D
+      28: putfield      #231                // Field velocityZ:D
+      31: return
+
+  public void func_70056_a(double, double, double, float, float, int);
+    Code:
+       0: aload_0
+       1: dload_1
+       2: putfield      #60                 // Field syncPosX:D
+       5: aload_0
+       6: dload_3
+       7: putfield      #65                 // Field syncPosY:D
+      10: aload_0
+      11: dload         5
+      13: putfield      #70                 // Field syncPosZ:D
+      16: aload_0
+      17: iload         9
+      19: iconst_2
+      20: iadd
+      21: putfield      #55                 // Field turnProgress:I
+      24: aload_0
+      25: aload_0
+      26: getfield      #227                // Field velocityX:D
+      29: putfield      #118                // Field field_70159_w:D
+      32: aload_0
+      33: aload_0
+      34: getfield      #229                // Field velocityY:D
+      37: putfield      #124                // Field field_70181_x:D
+      40: aload_0
+      41: aload_0
+      42: getfield      #231                // Field velocityZ:D
+      45: putfield      #130                // Field field_70179_y:D
+      48: return
+}

@@ -1,0 +1,62 @@
+Marked [2, 0] chunks in minecraft:overworld from [2, 0] to [4, 1] to be force loaded
+
+Changed the block at 40, -60, 0
+
+Changed the block at 40, -61, 0
+
+Changed the block at 40, -62, 0
+
+Modified block data of 40, -60, 0
+
+Changed the block at 44, -60, 0
+
+Changed the block at 44, -61, 0
+
+Changed the block at 44, -62, 0
+
+Modified block data of 44, -60, 0
+
+Changed the block at 48, -60, 0
+
+Changed the block at 48, -61, 0
+
+Changed the block at 48, -62, 0
+
+Modified block data of 48, -60, 0
+
+Changed the block at 52, -60, 0
+
+Changed the block at 52, -61, 0
+
+Changed the block at 52, -62, 0
+
+Modified block data of 52, -60, 0
+
+Changed the block at 56, -60, 0
+
+Changed the block at 56, -61, 0
+
+Changed the block at 56, -62, 0
+
+Modified block data of 56, -60, 0
+
+Changed the block at 60, -60, 0
+
+Changed the block at 60, -61, 0
+
+Changed the block at 60, -62, 0
+
+Modified block data of 60, -60, 0
+
+40, -62, 0 has the following block data: [{Slot: 0b, id: "hbm1201machine:foundry_basin", Count: 1b}]
+
+44, -62, 0 has the following block data: [{Slot: 0b, id: "hbm1201machine:foundry_mold", Count: 1b}]
+
+48, -62, 0 has the following block data: [{Slot: 0b, id: "hbm1201machine:foundry_channel", Count: 4b}]
+
+52, -62, 0 has the following block data: [{Slot: 0b, id: "hbm1201machine:foundry_tank", Count: 1b}]
+
+56, -62, 0 has the following block data: [{Slot: 0b, id: "hbm1201machine:foundry_outlet", Count: 1b}]
+
+60, -62, 0 has the following block data: [{Slot: 0b, id: "hbm1201machine:foundry_slagtap", Count: 1b}]
+

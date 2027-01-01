@@ -1,0 +1,5 @@
+compile	PASS	17:54:36
+dev_gate	PASS	17:55:03
+smoke_power	PASS	17:57:19	exit=0
+smoke_p0g	PASS	17:58:47	exit=0
+smoke_processing_batch	FAIL	17:59:33	exit=1

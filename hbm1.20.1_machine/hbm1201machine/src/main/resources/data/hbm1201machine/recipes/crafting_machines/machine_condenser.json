@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SIS",
+    "ICI",
+    "SIS"
+  ],
+  "key": {
+    "S": {
+      "item": "hbm1201resource:ingot_steel"
+    },
+    "I": {
+      "item": "hbm1201resource:plate_iron"
+    },
+    "C": {
+      "item": "hbm1201resource:plate_cast_copper"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:machine_condenser"
+  }
+}

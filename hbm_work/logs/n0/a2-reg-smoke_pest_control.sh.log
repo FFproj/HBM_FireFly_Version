@@ -1,0 +1,7 @@
+  PASS enervation damaged the zombie (health 960.0)
+  PASS radiobox behaviour registered
+  PASS energy drained (0/500000)
+  PASS inactive box dealt no damage (health 1000.0)
+  PASS infinite mode damaged the zombie without FE (health 900.0)
+  PASS infinite box refunded battery_spark
+===== pest-control smoke: 0 failure(s) =====

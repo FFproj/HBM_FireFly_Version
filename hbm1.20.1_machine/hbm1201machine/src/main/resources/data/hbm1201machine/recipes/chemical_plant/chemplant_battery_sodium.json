@@ -1,0 +1,33 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 100,
+  "power": 10000,
+  "item_inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:dusts/sodium"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "tag": "forge:dusts/iron"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_polymer"
+      },
+      "count": 12
+    }
+  ],
+  "fluid_inputs": [],
+  "item_outputs": [
+    {
+      "item": "hbm1201resource:battery_sodium",
+      "count": 1
+    }
+  ],
+  "fluid_outputs": []
+}

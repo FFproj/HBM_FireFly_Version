@@ -1,0 +1,12 @@
+  PASS GUI texture present: processing/gui_shredder.png
+  PASS no server/recipe exceptions
+  PASS iron ore shredded into powder_iron
+  PASS left blade wore down
+  PASS missing blades left the input untouched
+  PASS unknown item fell back to scrap
+  PASS blades broke at their durability limit
+  PASS broken blades stopped processing (one item consumed, one left)
+  PASS cable on the shell charged the shredder
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/shredder-20261104-133506.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/shredder-20261104-133506.rcon.txt
+[shredder] PASS

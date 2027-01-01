@@ -1,0 +1,310 @@
+Compiled from "SatelliteHandler.java"
+public class com.hbm.handler.nei.SatelliteHandler extends codechicken.nei.recipe.TemplateRecipeHandler implements com.hbm.handler.imc.ICompatNHNEI {
+  public com.hbm.handler.nei.SatelliteHandler();
+    Code:
+       0: aload_0
+       1: invokespecial #19                 // Method codechicken/nei/recipe/TemplateRecipeHandler."<init>":()V
+       4: return
+
+  public net.minecraft.item.ItemStack[] getMachinesForRecipe();
+    Code:
+       0: iconst_1
+       1: anewarray     #25                 // class net/minecraft/item/ItemStack
+       4: dup
+       5: iconst_0
+       6: new           #25                 // class net/minecraft/item/ItemStack
+       9: dup
+      10: getstatic     #31                 // Field com/hbm/blocks/ModBlocks.sat_dock:Lnet/minecraft/block/Block;
+      13: invokespecial #34                 // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/block/Block;)V
+      16: aastore
+      17: areturn
+
+  public java.lang.String getRecipeID();
+    Code:
+       0: ldc           #38                 // String ntmSatellite
+       2: areturn
+
+  public java.lang.String getRecipeName();
+    Code:
+       0: ldc           #41                 // String Satellite
+       2: areturn
+
+  public java.lang.String getGuiTexture();
+    Code:
+       0: ldc           #44                 // String hbm:textures/gui/nei/gui_nei_anvil.png
+       2: areturn
+
+  public void loadCraftingRecipes(java.lang.String, java.lang.Object...);
+    Code:
+       0: aload_1
+       1: ldc           #38                 // String ntmSatellite
+       3: invokevirtual #52                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+       6: ifeq          81
+       9: iconst_2
+      10: anewarray     #54                 // class net/minecraft/item/Item
+      13: dup
+      14: iconst_0
+      15: getstatic     #60                 // Field com/hbm/items/ModItems.sat_miner:Lnet/minecraft/item/Item;
+      18: aastore
+      19: dup
+      20: iconst_1
+      21: getstatic     #63                 // Field com/hbm/items/ModItems.sat_lunar_miner:Lnet/minecraft/item/Item;
+      24: aastore
+      25: astore_3
+      26: aload_3
+      27: arraylength
+      28: istore        4
+      30: iconst_0
+      31: istore        5
+      33: iload         5
+      35: iload         4
+      37: if_icmpge     78
+      40: aload_3
+      41: iload         5
+      43: aaload
+      44: astore        6
+      46: aload         6
+      48: invokestatic  #71                 // Method com/hbm/saveddata/satellites/SatelliteMiner.getCargoForItem:(Lnet/minecraft/item/Item;)Ljava/lang/String;
+      51: astore        7
+      53: aload         7
+      55: ifnonnull     61
+      58: goto          72
+      61: aload_0
+      62: aload         6
+      64: aload         7
+      66: invokestatic  #77                 // Method com/hbm/itempool/ItemPool.getPool:(Ljava/lang/String;)[Lnet/minecraft/util/WeightedRandomChestContent;
+      69: invokespecial #81                 // Method addRecipeToList:(Lnet/minecraft/item/Item;[Lnet/minecraft/util/WeightedRandomChestContent;)V
+      72: iinc          5, 1
+      75: goto          33
+      78: goto          87
+      81: aload_0
+      82: aload_1
+      83: aload_2
+      84: invokespecial #83                 // Method codechicken/nei/recipe/TemplateRecipeHandler.loadCraftingRecipes:(Ljava/lang/String;[Ljava/lang/Object;)V
+      87: return
+
+  public void loadCraftingRecipes(net.minecraft.item.ItemStack);
+    Code:
+       0: iconst_2
+       1: anewarray     #54                 // class net/minecraft/item/Item
+       4: dup
+       5: iconst_0
+       6: getstatic     #60                 // Field com/hbm/items/ModItems.sat_miner:Lnet/minecraft/item/Item;
+       9: aastore
+      10: dup
+      11: iconst_1
+      12: getstatic     #63                 // Field com/hbm/items/ModItems.sat_lunar_miner:Lnet/minecraft/item/Item;
+      15: aastore
+      16: astore_2
+      17: aload_2
+      18: arraylength
+      19: istore_3
+      20: iconst_0
+      21: istore        4
+      23: iload         4
+      25: iload_3
+      26: if_icmpge     118
+      29: aload_2
+      30: iload         4
+      32: aaload
+      33: astore        5
+      35: aload         5
+      37: invokestatic  #71                 // Method com/hbm/saveddata/satellites/SatelliteMiner.getCargoForItem:(Lnet/minecraft/item/Item;)Ljava/lang/String;
+      40: astore        6
+      42: aload         6
+      44: ifnonnull     50
+      47: goto          112
+      50: aload         6
+      52: invokestatic  #77                 // Method com/hbm/itempool/ItemPool.getPool:(Ljava/lang/String;)[Lnet/minecraft/util/WeightedRandomChestContent;
+      55: astore        7
+      57: aload         7
+      59: astore        8
+      61: aload         8
+      63: arraylength
+      64: istore        9
+      66: iconst_0
+      67: istore        10
+      69: iload         10
+      71: iload         9
+      73: if_icmpge     112
+      76: aload         8
+      78: iload         10
+      80: aaload
+      81: astore        11
+      83: aload         11
+      85: getfield      #98                 // Field net/minecraft/util/WeightedRandomChestContent.field_76297_b:Lnet/minecraft/item/ItemStack;
+      88: aload_1
+      89: invokestatic  #104                // Method codechicken/nei/NEIServerUtils.areStacksSameTypeCrafting:(Lnet/minecraft/item/ItemStack;Lnet/minecraft/item/ItemStack;)Z
+      92: ifeq          106
+      95: aload_0
+      96: aload         5
+      98: aload         7
+     100: invokespecial #81                 // Method addRecipeToList:(Lnet/minecraft/item/Item;[Lnet/minecraft/util/WeightedRandomChestContent;)V
+     103: goto          112
+     106: iinc          10, 1
+     109: goto          69
+     112: iinc          4, 1
+     115: goto          23
+     118: return
+
+  public void loadUsageRecipes(java.lang.String, java.lang.Object...);
+    Code:
+       0: aload_1
+       1: ldc           #38                 // String ntmSatellite
+       3: invokevirtual #52                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+       6: ifeq          22
+       9: aload_0
+      10: ldc           #38                 // String ntmSatellite
+      12: iconst_0
+      13: anewarray     #111                // class java/lang/Object
+      16: invokevirtual #112                // Method loadCraftingRecipes:(Ljava/lang/String;[Ljava/lang/Object;)V
+      19: goto          28
+      22: aload_0
+      23: aload_1
+      24: aload_2
+      25: invokespecial #114                // Method codechicken/nei/recipe/TemplateRecipeHandler.loadUsageRecipes:(Ljava/lang/String;[Ljava/lang/Object;)V
+      28: return
+
+  public void loadUsageRecipes(net.minecraft.item.ItemStack);
+    Code:
+       0: aload_1
+       1: invokevirtual #120                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+       4: getstatic     #60                 // Field com/hbm/items/ModItems.sat_miner:Lnet/minecraft/item/Item;
+       7: if_acmpne     25
+      10: aload_0
+      11: getstatic     #60                 // Field com/hbm/items/ModItems.sat_miner:Lnet/minecraft/item/Item;
+      14: ldc           #122                // String POOL_SAT_MINER
+      16: invokestatic  #77                 // Method com/hbm/itempool/ItemPool.getPool:(Ljava/lang/String;)[Lnet/minecraft/util/WeightedRandomChestContent;
+      19: invokespecial #81                 // Method addRecipeToList:(Lnet/minecraft/item/Item;[Lnet/minecraft/util/WeightedRandomChestContent;)V
+      22: goto          47
+      25: aload_1
+      26: invokevirtual #120                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+      29: getstatic     #63                 // Field com/hbm/items/ModItems.sat_lunar_miner:Lnet/minecraft/item/Item;
+      32: if_acmpne     47
+      35: aload_0
+      36: getstatic     #63                 // Field com/hbm/items/ModItems.sat_lunar_miner:Lnet/minecraft/item/Item;
+      39: ldc           #124                // String POOL_SAT_LUNAR
+      41: invokestatic  #77                 // Method com/hbm/itempool/ItemPool.getPool:(Ljava/lang/String;)[Lnet/minecraft/util/WeightedRandomChestContent;
+      44: invokespecial #81                 // Method addRecipeToList:(Lnet/minecraft/item/Item;[Lnet/minecraft/util/WeightedRandomChestContent;)V
+      47: return
+
+  private void addRecipeToList(net.minecraft.item.Item, net.minecraft.util.WeightedRandomChestContent[]);
+    Code:
+       0: new           #127                // class java/util/ArrayList
+       3: dup
+       4: invokespecial #128                // Method java/util/ArrayList."<init>":()V
+       7: astore_3
+       8: aload_2
+       9: invokestatic  #134                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+      12: invokedynamic #153,  0            // InvokeDynamic #0:applyAsInt:()Ljava/util/function/ToIntFunction;
+      17: invokeinterface #159,  2          // InterfaceMethod java/util/stream/Stream.mapToInt:(Ljava/util/function/ToIntFunction;)Ljava/util/stream/IntStream;
+      22: invokeinterface #165,  1          // InterfaceMethod java/util/stream/IntStream.sum:()I
+      27: istore        4
+      29: aload_2
+      30: astore        5
+      32: aload         5
+      34: arraylength
+      35: istore        6
+      37: iconst_0
+      38: istore        7
+      40: iload         7
+      42: iload         6
+      44: if_icmpge     146
+      47: aload         5
+      49: iload         7
+      51: aaload
+      52: astore        8
+      54: aload         8
+      56: getfield      #98                 // Field net/minecraft/util/WeightedRandomChestContent.field_76297_b:Lnet/minecraft/item/ItemStack;
+      59: invokevirtual #171                // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+      62: astore        9
+      64: ldc           #172                // float 100.0f
+      66: aload         8
+      68: getfield      #176                // Field net/minecraft/util/WeightedRandomChestContent.field_76292_a:I
+      71: i2f
+      72: fmul
+      73: iload         4
+      75: i2f
+      76: fdiv
+      77: fstore        10
+      79: aload         9
+      81: iconst_1
+      82: anewarray     #48                 // class java/lang/String
+      85: dup
+      86: iconst_0
+      87: new           #178                // class java/lang/StringBuilder
+      90: dup
+      91: invokespecial #179                // Method java/lang/StringBuilder."<init>":()V
+      94: getstatic     #185                // Field net/minecraft/util/EnumChatFormatting.RED:Lnet/minecraft/util/EnumChatFormatting;
+      97: invokevirtual #189                // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     100: ldc           #191                // String
+     102: invokevirtual #194                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     105: fload         10
+     107: ldc           #195                // float 10.0f
+     109: fmul
+     110: f2i
+     111: i2f
+     112: ldc           #195                // float 10.0f
+     114: fdiv
+     115: invokevirtual #198                // Method java/lang/StringBuilder.append:(F)Ljava/lang/StringBuilder;
+     118: ldc           #200                // String %
+     120: invokevirtual #194                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     123: invokevirtual #203                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     126: aastore
+     127: invokestatic  #209                // Method com/hbm/util/ItemStackUtil.addTooltipToStack:(Lnet/minecraft/item/ItemStack;[Ljava/lang/String;)Lnet/minecraft/item/ItemStack;
+     130: pop
+     131: aload_3
+     132: aload         9
+     134: invokeinterface #212,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     139: pop
+     140: iinc          7, 1
+     143: goto          40
+     146: aload_0
+     147: getfield      #216                // Field arecipes:Ljava/util/ArrayList;
+     150: new           #9                  // class com/hbm/handler/nei/SatelliteHandler$RecipeSet
+     153: dup
+     154: aload_0
+     155: new           #25                 // class net/minecraft/item/ItemStack
+     158: dup
+     159: aload_1
+     160: invokespecial #219                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     163: aload_3
+     164: invokespecial #222                // Method com/hbm/handler/nei/SatelliteHandler$RecipeSet."<init>":(Lcom/hbm/handler/nei/SatelliteHandler;Ljava/lang/Object;Ljava/util/List;)V
+     167: invokevirtual #223                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     170: pop
+     171: return
+
+  public void drawBackground(int);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: invokespecial #236                // Method codechicken/nei/recipe/TemplateRecipeHandler.drawBackground:(I)V
+       5: bipush        11
+       7: bipush        23
+       9: bipush        113
+      11: bipush        105
+      13: bipush        18
+      15: bipush        18
+      17: invokestatic  #242                // Method codechicken/lib/gui/GuiDraw.drawTexturedModalRect:(IIIIII)V
+      20: bipush        47
+      22: iconst_5
+      23: iconst_5
+      24: bipush        87
+      26: bipush        108
+      28: bipush        54
+      30: invokestatic  #242                // Method codechicken/lib/gui/GuiDraw.drawTexturedModalRect:(IIIIII)V
+      33: bipush        29
+      35: bipush        14
+      37: sipush        131
+      40: bipush        96
+      42: bipush        18
+      44: bipush        36
+      46: invokestatic  #242                // Method codechicken/lib/gui/GuiDraw.drawTexturedModalRect:(IIIIII)V
+      49: return
+
+  private static int lambda$addRecipeToList$0(net.minecraft.util.WeightedRandomChestContent);
+    Code:
+       0: aload_0
+       1: getfield      #176                // Field net/minecraft/util/WeightedRandomChestContent.field_76292_a:I
+       4: ireturn
+}

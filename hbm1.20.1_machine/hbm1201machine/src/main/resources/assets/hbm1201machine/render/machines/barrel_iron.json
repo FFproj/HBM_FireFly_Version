@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:barrel_iron",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/barrel_iron.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/barrel_iron",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Connector",
+    "Barrel"
+  ],
+  "animated_groups": [
+    {
+      "group": "Labels",
+      "mode": "CUSTOM",
+      "controller": "hbm1201machine:fluid_hazard_labels"
+    }
+  ]
+}

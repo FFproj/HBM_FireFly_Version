@@ -1,0 +1,20 @@
+{
+  "name": "Fusion Reactor",
+  "category": "hbm1201machine:power",
+  "icon": "hbm1201machine:fusion_torus",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A powerful and versatile reactor that fuses light elements into heavier ones. Depending on the setup, reactors may be specialized to make as much power as possible, or to make a lot of byproducts efficiently."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Components:$(br)* $(l:power/torus)Fusion Reactor Vessel$(): Core component, this is where the plasma is created$(br)* $(l:power/klystron)Klystron$(): Primary energy source$(br)* $(l:power/collector)Fusion Reactor Collector Chamber$(): Increases byproduct yield$(br)* $(l:power/breeder)Fusion Reactor Breeding Chamber$(): Uses neutron flux from the vessel to process materials$(br)* $(l:power/boiler)Fusion Reactor Boiler$(): Uses plasma energy to boil water$(br)* $(l:power/mhdt)MHD Turbine$(): Uses plasma energy to generate electricity directly$(br)* $(l:power/coupler)Fusion Reactor Coupler$(): Uses plasma energy to generate usable klystron energy, allowing plasma vessels to be chained"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The most basic setup for a fusion reactor is a single plasma vessel (\"torus\"), supplied with power and perfluoromethyl cooling, and an air-cooled klystron to ignite its plasma. Depending on its purpose, power-generating parts such as boilers and MHDTs, or byproduct-yielding parts like collectors and breeders may be added.$(br2)More advanced setups may employ couplers to create the energy needed to ignite higher-tier plasmas, creating a setup with two ore more toruses. Byproducts from lower stages can be used for certain higher tier plasma types, so one torus may provide both ignition energy and fuel for another."
+    }
+  ]
+}

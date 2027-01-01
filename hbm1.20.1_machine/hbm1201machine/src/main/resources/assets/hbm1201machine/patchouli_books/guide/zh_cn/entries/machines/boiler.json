@@ -1,0 +1,12 @@
+{
+  "name": "锅炉",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_boiler",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "使用$(l:machines/heatsource)外部热源$()来加热流体。使用时需要使用流体识别码来设定输入的流体种类，而输出流体 种类会被自动设定为相应的热流体。$(br2)前期用于将水加热为$(l:fluids/steam)蒸汽$()然后用于$(l:machines/steamengine)蒸汽机$()。$(br2)由于$(l:machines/refinery)炼油厂$()需要热原油，锅炉也用于原油精炼。$(br2)输出被填满时，普通的铜锅炉会爆炸，而工业锅炉只会简单地停机。损坏的锅炉 不能被修复。"
+    }
+  ]
+}

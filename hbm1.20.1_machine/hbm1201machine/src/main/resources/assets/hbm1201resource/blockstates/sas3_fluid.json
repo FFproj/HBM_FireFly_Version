@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "hbm1201resource:block/sas3_fluid"
+    }
+  }
+}

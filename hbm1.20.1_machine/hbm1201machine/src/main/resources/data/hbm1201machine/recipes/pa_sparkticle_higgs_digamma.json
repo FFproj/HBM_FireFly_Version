@@ -1,0 +1,6 @@
+{
+  "type": "hbm1201machine:particle_accelerator",
+  "inputs": [ { "item": "hbm1201machine:particle_sparkticle" }, { "item": "hbm1201machine:particle_higgs" } ],
+  "momentum": 70000,
+  "outputs": [ { "item": "hbm1201machine:particle_digamma" } ]
+}

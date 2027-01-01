@@ -1,0 +1,99 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/machine_strand_caster.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_strand_caster.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": {
+    "particle": "hbm1201machine:block/machine_strand_caster"
+  },
+  "render_type": "cutout",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -4.8083,
+        0.0347,
+        -3.9458
+      ],
+      "scale": [
+        0.1214,
+        0.1214,
+        0.1214
+      ]
+    },
+    "ground": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -4.8083,
+        0.0347,
+        -3.9458
+      ],
+      "scale": [
+        0.1214,
+        0.1214,
+        0.1214
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -4.8083,
+        0.0347,
+        -3.9458
+      ],
+      "scale": [
+        0.1214,
+        0.1214,
+        0.1214
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -4.8083,
+        0.0347,
+        -3.9458
+      ],
+      "scale": [
+        0.1214,
+        0.1214,
+        0.1214
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -4.8083,
+        0.0347,
+        -3.9458
+      ],
+      "scale": [
+        0.1214,
+        0.1214,
+        0.1214
+      ]
+    }
+  }
+}

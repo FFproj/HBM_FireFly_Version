@@ -1,0 +1,39 @@
+id	file	pattern	result
+RECIPE	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/recipe/CokerRecipe.java	class CokerRecipe	PASS
+RECIPE-REG	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/ModRecipeTypes.java	register\("coker"	PASS
+BEHAVIOR	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/CokerBehavior.java	class CokerBehavior	PASS
+BEH-REG	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/CommonSetupEvents.java	CokerBehavior.MACHINE	PASS
+HEAT	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/CokerBehavior.java	MAX_HEAT = 100_000	PASS
+TIME	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/CokerBehavior.java	PROCESS_TIME = 20_000	PASS
+MENU	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/menu/CokerMenu.java	class CokerMenu	PASS
+MENU-REG	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/ModMenus.java	register\("coker"	PASS
+SCREEN	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/screen/CokerScreen.java	class CokerScreen	PASS
+SCREEN-REG	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/ClientSetupEvents.java	ModMenus.COKER	PASS
+PORTS	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachinePorts.java	machine_coker"	PASS
+DIRS	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachinePortDirections.java	machine_coker"	PASS
+ROLE	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachineRegistry.java	machine_coker", MachineRole.PASSIVE	PASS
+COKE-ITEM	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/item/LegacyM5ItemData.java	coke_petroleum	PASS
+OUT-SLOT	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/util/ItemSlotUtil.java	class ItemSlotUtil	PASS
+BUCKET-RULE	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/MachineBlock.java	if \(fluidContainer\) \{	PASS
+BUCKET-PART	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/SlicedMachinePartBlock.java	if \(fluidContainer\) \{	PASS
+BASE-Y0	SliceManifests.java	y=0 cells=13 (expect 13)	PASS
+BASE--2, 0, -2	SliceManifests.java	base cell present	PASS
+BASE-2, 0, -2	SliceManifests.java	base cell present	PASS
+BASE-2, 0, 2	SliceManifests.java	base cell present	PASS
+BASE--2, 0, 2	SliceManifests.java	base cell present	PASS
+BASE-0, 0, 0	SliceManifests.java	base cell present	PASS
+BASE--1, 0, -1	SliceManifests.java	base cell present	PASS
+BASE-1, 0, 1	SliceManifests.java	base cell present	PASS
+BASE-ABSENT--2, 0, -1	SliceManifests.java	non-corner ring removed	PASS
+BASE-ABSENT-2, 0, 1	SliceManifests.java	non-corner ring removed	PASS
+BASE-ABSENT-1, 0, -2	SliceManifests.java	non-corner ring removed	PASS
+BASE-ABSENT--1, 0, 2	SliceManifests.java	non-corner ring removed	PASS
+RECIPE-COUNT	data/hbm1201machine/recipes/coker_*.json	count=18	PASS
+LOG-coker-compile.log	hbm_work/logs/n0/coker-compile.log	BUILD SUCCESSFUL	PASS
+LOG-coker-compile2.log	hbm_work/logs/n0/coker-compile2.log	BUILD SUCCESSFUL	PASS
+LOG-coker-machine-publish.log	hbm_work/logs/n0/coker-machine-publish.log	BUILD SUCCESSFUL	PASS
+LOG-coker-nuclear-compile.log	hbm_work/logs/n0/coker-nuclear-compile.log	BUILD SUCCESSFUL	PASS
+LOG-coker-base-compile.log	hbm_work/logs/n0/coker-base-compile.log	BUILD SUCCESSFUL	PASS
+LOG-server-smoke	hbm_work/logs/n0/coker-server-smoke3.log	Done (; parse_errors=0	PASS
+LOG-base-smoke	hbm_work/logs/n0/coker-base-server-smoke.log	Done (; no errors	PASS
+LOG-processing	hbm_work/logs/n0/coker-server-smoke3-rcon.log	heavyoil 16000 -> petcoke + oil_coker 1600	PASS

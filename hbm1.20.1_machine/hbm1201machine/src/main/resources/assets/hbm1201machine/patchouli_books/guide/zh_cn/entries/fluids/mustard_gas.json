@@ -1,0 +1,12 @@
+{
+  "name": "芥子气",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "将$(l:fluids/chlorine_gas)氯气$()与$(l:fluids/reformate_gas)重整气$()同硫磺混合可制得芥子气。用于制造某些炮弹。"
+    }
+  ]
+}

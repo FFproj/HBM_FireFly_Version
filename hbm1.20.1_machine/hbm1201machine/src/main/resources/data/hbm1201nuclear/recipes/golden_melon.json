@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "hbm1201nuclear:melon_golden"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:golden_melon",
+    "count": 1
+  }
+}

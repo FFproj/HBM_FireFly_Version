@@ -1,0 +1,14 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "model": "hbm1201machine:models/machines/machine_soldering_station.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_soldering_station.mtl",
+  "automatic_culling": false,
+  "ambientocclusion": false,
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201machine:block/machine_soldering_station"
+  },
+  "render_type": "cutout",
+  "mode": "whole"
+}

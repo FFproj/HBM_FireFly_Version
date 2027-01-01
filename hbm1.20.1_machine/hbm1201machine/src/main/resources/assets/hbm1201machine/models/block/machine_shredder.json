@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "hbm1201machine:block/machine_shredder_bottom",
+    "up": "hbm1201machine:block/machine_shredder_top",
+    "north": "hbm1201machine:block/machine_shredder_front",
+    "south": "hbm1201machine:block/machine_shredder_front",
+    "west": "hbm1201machine:block/machine_shredder_side",
+    "east": "hbm1201machine:block/machine_shredder_side",
+    "particle": "hbm1201machine:block/machine_shredder_side"
+  }
+}

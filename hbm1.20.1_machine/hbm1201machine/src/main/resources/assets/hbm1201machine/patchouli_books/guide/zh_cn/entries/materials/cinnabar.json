@@ -1,0 +1,12 @@
+{
+  "name": "朱砂",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:gem_cinnabar",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "稀有矿物，可$(l:machines/acidizer)酸化$()为相当于375mB流体的$(l:fluids/mercury)水银$()液滴，也可$(l:machines/comboven)炼焦$()为100mB水银和一个硫粉。其主要作为获取生产$(l:materials/desh)Desh$()需要的水银的早期手段。"
+    }
+  ]
+}

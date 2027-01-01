@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201machine:rail_wood",
+    "hbm1201machine:rail_narrow",
+    "hbm1201machine:rail_highspeed",
+    "hbm1201machine:rail_booster"
+  ]
+}

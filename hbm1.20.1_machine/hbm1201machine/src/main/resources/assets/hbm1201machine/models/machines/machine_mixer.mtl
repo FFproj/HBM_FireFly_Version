@@ -1,0 +1,6 @@
+newmtl hbm
+map_Kd hbm1201machine:block/machine_mixer
+newmtl fluid
+map_Kd minecraft:block/water_still
+newmtl glass
+map_Kd minecraft:block/glass

@@ -1,0 +1,67 @@
+Compiled from "SatelliteResonator.java"
+public class com.hbm.saveddata.satellites.SatelliteResonator extends com.hbm.saveddata.satellites.Satellite {
+  public com.hbm.saveddata.satellites.SatelliteResonator();
+    Code:
+       0: aload_0
+       1: invokespecial #15                 // Method com/hbm/saveddata/satellites/Satellite."<init>":()V
+       4: aload_0
+       5: getfield      #19                 // Field coordAcs:Ljava/util/List;
+       8: getstatic     #23                 // Field com/hbm/saveddata/satellites/Satellite$CoordActions.HAS_Y:Lcom/hbm/saveddata/satellites/Satellite$CoordActions;
+      11: invokeinterface #29,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      16: pop
+      17: aload_0
+      18: getstatic     #33                 // Field com/hbm/saveddata/satellites/Satellite$Interfaces.SAT_COORD:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+      21: putfield      #36                 // Field satIface:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+      24: return
+
+  public void onCoordAction(net.minecraft.world.World, net.minecraft.entity.player.EntityPlayer, int, int, int);
+    Code:
+       0: aload_2
+       1: instanceof    #42                 // class net/minecraft/entity/player/EntityPlayerMP
+       4: ifne          8
+       7: return
+       8: aload_1
+       9: aload_2
+      10: getfield      #48                 // Field net/minecraft/entity/player/EntityPlayer.field_70165_t:D
+      13: aload_2
+      14: getfield      #51                 // Field net/minecraft/entity/player/EntityPlayer.field_70163_u:D
+      17: aload_2
+      18: getfield      #54                 // Field net/minecraft/entity/player/EntityPlayer.field_70161_v:D
+      21: ldc           #56                 // String mob.endermen.portal
+      23: fconst_1
+      24: fconst_1
+      25: invokevirtual #62                 // Method net/minecraft/world/World.func_72908_a:(DDDLjava/lang/String;FF)V
+      28: aload_2
+      29: aconst_null
+      30: invokevirtual #66                 // Method net/minecraft/entity/player/EntityPlayer.func_70078_a:(Lnet/minecraft/entity/Entity;)V
+      33: aload_2
+      34: checkcast     #42                 // class net/minecraft/entity/player/EntityPlayerMP
+      37: getfield      #70                 // Field net/minecraft/entity/player/EntityPlayerMP.field_71135_a:Lnet/minecraft/network/NetHandlerPlayServer;
+      40: iload_3
+      41: i2d
+      42: ldc2_w        #71                 // double 0.5d
+      45: dadd
+      46: iload         4
+      48: i2d
+      49: iload         5
+      51: i2d
+      52: ldc2_w        #71                 // double 0.5d
+      55: dadd
+      56: aload_2
+      57: getfield      #76                 // Field net/minecraft/entity/player/EntityPlayer.field_70177_z:F
+      60: aload_2
+      61: getfield      #79                 // Field net/minecraft/entity/player/EntityPlayer.field_70125_A:F
+      64: invokevirtual #85                 // Method net/minecraft/network/NetHandlerPlayServer.func_147364_a:(DDDFF)V
+      67: aload_1
+      68: aload_2
+      69: getfield      #48                 // Field net/minecraft/entity/player/EntityPlayer.field_70165_t:D
+      72: aload_2
+      73: getfield      #51                 // Field net/minecraft/entity/player/EntityPlayer.field_70163_u:D
+      76: aload_2
+      77: getfield      #54                 // Field net/minecraft/entity/player/EntityPlayer.field_70161_v:D
+      80: ldc           #56                 // String mob.endermen.portal
+      82: fconst_1
+      83: fconst_1
+      84: invokevirtual #62                 // Method net/minecraft/world/World.func_72908_a:(DDDLjava/lang/String;FF)V
+      87: return
+}

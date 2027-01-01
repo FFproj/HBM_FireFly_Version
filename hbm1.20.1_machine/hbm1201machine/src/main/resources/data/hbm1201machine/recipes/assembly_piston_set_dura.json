@@ -1,0 +1,35 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/dura_steel"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/titanium"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/tungsten"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:bolt_dura"
+      },
+      "count": 16
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:piston_set_dura",
+    "count": 1
+  },
+  "duration": 200,
+  "power": 100
+}

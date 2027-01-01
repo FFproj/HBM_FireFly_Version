@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EEE",
+    "EIE",
+    " P "
+  ],
+  "key": {
+    "E": {
+      "item": "hbm1201resource:hazmat_cloth"
+    },
+    "I": {
+      "item": "minecraft:glass_pane"
+    },
+    "P": {
+      "item": "hbm1201resource:plate_iron"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:hazmat_helmet",
+    "count": 1
+  }
+}

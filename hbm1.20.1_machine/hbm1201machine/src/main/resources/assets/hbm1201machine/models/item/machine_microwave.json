@@ -1,0 +1,99 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/machine_microwave.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_microwave.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": {
+    "particle": "hbm1201machine:block/machine_microwave"
+  },
+  "render_type": "translucent",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -2.3281,
+        6.0285,
+        0.4201
+      ],
+      "scale": [
+        1.1324,
+        1.1324,
+        1.1324
+      ]
+    },
+    "ground": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -2.3281,
+        6.0285,
+        0.4201
+      ],
+      "scale": [
+        1.1324,
+        1.1324,
+        1.1324
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -2.3281,
+        6.0285,
+        0.4201
+      ],
+      "scale": [
+        1.1324,
+        1.1324,
+        1.1324
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -2.3281,
+        6.0285,
+        0.4201
+      ],
+      "scale": [
+        1.1324,
+        1.1324,
+        1.1324
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -2.3281,
+        6.0285,
+        0.4201
+      ],
+      "scale": [
+        1.1324,
+        1.1324,
+        1.1324
+      ]
+    }
+  }
+}

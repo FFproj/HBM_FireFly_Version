@@ -1,0 +1,27 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [6, 2] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+Changed the block at 24, -60, 4
+
+Modified block data of 24, -60, 4
+
+Changed the block at 44, -60, 4
+
+Modified block data of 44, -60, 4
+
+4, -60, 4 has the following block data: {dur0: 30, o1_p: 0s, o0_p: 0s, w_type: "minecraft:water", s_p: 0s, o3_p: 0s, prog3: 0, o2_p: 0s, prog2: 0, i0_p: 0s, prog1: 0, prog0: 0, i1_p: 0s, w_p: 0s, i2_p: 0s, i3_p: 0s, inventory: {Size: 60, Items: [{Slot: 17, id: "hbm1201resource:plate_iron", Count: 1b}]}, w: {FluidName: "minecraft:water", Amount: 1000}, dur3: 1, dur2: 1, dur1: 1}
+
+24, -60, 4 has the following block data: {dur0: 1, o1_p: 0s, o0_p: 0s, w_type: "minecraft:water", s_p: 0s, o3_p: 0s, prog3: 0, o2_p: 0s, prog2: 0, i0_p: 0s, prog1: 0, prog0: 0, i1_p: 0s, w_p: 0s, i2_p: 0s, i3_p: 0s, inventory: {Size: 60, Items: [{Slot: 31, id: "hbm1201resource:plate_iron", Count: 1b}]}, w: {FluidName: "minecraft:water", Amount: 1000}, dur3: 1, dur2: 1, dur1: 30}
+
+44, -60, 4 has the following block data: {dur0: 1, o1_p: 0s, o0_p: 0s, s_p: 0s, o3_p: 0s, prog3: 0, o2_p: 0s, prog2: 0, i0_p: 0s, prog1: 0, prog0: 0, i1_p: 0s, w_p: 0s, i2_p: 0s, i3_p: 0s, inventory: {Size: 60, Items: [{Slot: 33, id: "minecraft:iron_ingot", Count: 1b}]}, dur3: 1, dur2: 1, dur1: 1}
+
+[gui] custom menu AssemblyFactoryMenu data=28:10960,15,0,30,0,1,0,1,0,1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1,1000,3000
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

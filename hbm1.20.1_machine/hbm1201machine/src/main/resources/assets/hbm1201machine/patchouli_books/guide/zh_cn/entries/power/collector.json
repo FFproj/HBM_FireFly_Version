@@ -1,0 +1,12 @@
+{
+  "name": "聚变反应堆收集室",
+  "category": "hbm1201machine:power",
+  "icon": "hbm1201machine:fusion_collector",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "可与聚变反应堆的$(l:power/torus)环形容器$()相连，连接后可以将反应堆副产物的 生产速率提高50%。副产物仍然需要从反应堆本体中提取，收集室本身没有 GUI和端口。收集室也不使用反应堆的中子通量或者能量，因此不会影响 其他遵循能量分配规则的部件。"
+    }
+  ]
+}

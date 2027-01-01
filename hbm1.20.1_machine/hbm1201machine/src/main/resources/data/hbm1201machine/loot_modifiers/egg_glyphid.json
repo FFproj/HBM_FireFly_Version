@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:add_item",
+  "conditions": [],
+  "tables": [
+    "minecraft:chests/abandoned_mineshaft",
+    "minecraft:chests/simple_dungeon"
+  ],
+  "item": "hbm1201resource:egg_glyphid",
+  "min": 1,
+  "max": 2,
+  "chance": 0.08
+}

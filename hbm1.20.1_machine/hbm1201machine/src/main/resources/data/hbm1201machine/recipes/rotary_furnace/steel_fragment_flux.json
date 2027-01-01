@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:rotary_furnace",
+  "inputs": [
+    { "item": "hbm1201resource:fragment_iron", "count": 9 },
+    { "tag": "hbm1201machine:chemplant/coke" },
+    { "item": "hbm1201resource:powder_flux" }
+  ],
+  "output": { "material": "steel", "shape": "ingot", "count": 4 },
+  "duration": 400,
+  "steam": 25
+}

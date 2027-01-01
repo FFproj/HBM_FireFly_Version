@@ -1,0 +1,11 @@
+  PASS no server exceptions
+  PASS recipes parsed
+  PASS coal+water -> hydrogen
+  PASS air -> oxygen
+  PASS xylene+phosgene -> hard plastic
+  PASS coltan cleaning item outputs
+  PASS coltan cleaning fluid output
+  PASS chemical-plant menu uses MenuDataBuilder (energy=977600, recipes=29)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/a4-chemplant-20261104-173522.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/a4-chemplant-20261104-173522.rcon.txt
+[a4-chemplant] PASS

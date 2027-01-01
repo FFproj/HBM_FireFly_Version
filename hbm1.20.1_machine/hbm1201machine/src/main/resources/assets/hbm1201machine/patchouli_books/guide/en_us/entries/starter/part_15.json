@@ -1,0 +1,16 @@
+{
+  "name": "ZIRNOX Gas-Cooled Reactor",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201machine:machine_zirnox",
+  "sortnum": 15,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The $(l)ZIRNOX$() is the port's gas-cooled reactor. It needs a steady supply of $(l)Water$() and $(l)Carbon Dioxide$() (buckets or fluid pipes), plus fuel rods such as Natural Uranium, Uranium or Thorium fuel rods. Carbon Dioxide transfers heat and pressurises the loop; excess pressure can be vented from the GUI, and heat above the limit melts the reactor down."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "With water inside, ZIRNOX outputs $(l)Super Dense Steam$() (`superhotsteam`), not ordinary steam. In this port, the old $(l)Infinite Water Tank$() items are inert placeholders: supply water and CO2 with pipes, pumps or buckets instead.$(br2)Important: the Steam Turbine that accepts Super Dense Steam currently has no survival crafting recipe, and the Industrial Steam Turbine only accepts normal steam. Use a $(l)Steam Condenser$() or $(l)Cooling Tower$() for ordinary steam setups, and treat ZIRNOX power output as test/creative content until the turbine chain is finished."
+    }
+  ]
+}

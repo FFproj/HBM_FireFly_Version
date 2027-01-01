@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "PUP",
+    " C "
+  ],
+  "key": {
+    "C": {
+      "item": "hbm1201resource:circuit_vacuum_tube"
+    },
+    "P": {
+      "item": "hbm1201resource:part_generic_piston_pneumatic"
+    },
+    "U": {
+      "item": "hbm1201resource:upgrade_template"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:upgrade_stack_1"
+  }
+}

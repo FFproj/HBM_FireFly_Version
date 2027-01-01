@@ -1,0 +1,27 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 200,
+  "power": 100,
+  "item_inputs": [],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:chlorocalcite_cleaned",
+      "amount": 500
+    },
+    {
+      "fluid": "hbm1201resource:sulfuric_acid",
+      "amount": 8000
+    }
+  ],
+  "item_outputs": [],
+  "fluid_outputs": [
+    {
+      "fluid": "hbm1201resource:potassium_chloride",
+      "amount": 250
+    },
+    {
+      "fluid": "hbm1201resource:calcium_chloride",
+      "amount": 250
+    }
+  ]
+}

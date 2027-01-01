@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FSF",
+    "   ",
+    "FSF"
+  ],
+  "key": {
+    "F": {
+      "item": "hbm1201resource:rag"
+    },
+    "S": {
+      "item": "hbm1201resource:ring_starmetal"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:bismuth_legs"
+  }
+}

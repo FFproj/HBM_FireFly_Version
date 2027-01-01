@@ -1,0 +1,40 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 0] to be force loaded
+
+Changed the block at 0, -61, 0
+
+Modified block data of 0, -61, 0
+
+Changed the block at 0, -60, 0
+
+Modified block data of 0, -60, 0
+
+Changed the block at 5, -61, 0
+
+Modified block data of 5, -61, 0
+
+Changed the block at 5, -60, 0
+
+Modified block data of 5, -60, 0
+
+Changed the block at 10, -61, 0
+
+Modified block data of 10, -61, 0
+
+Changed the block at 10, -60, 0
+
+Modified block data of 10, -60, 0
+
+0, -60, 0 has the following block data: {Size: 3, Items: [{Slot: 1, id: "minecraft:oak_planks", Count: 6b}]}
+
+5, -60, 0 has the following block data: {Size: 3, Items: [{Slot: 1, id: "minecraft:stick", Count: 6b}]}
+
+10, -60, 0 has the following block data: {Size: 3, Items: [{Slot: 0, id: "minecraft:oak_log", Count: 1b}]}
+
+10, -60, 0 has the following block data: 0b
+
+0, -60, 0 has the following block data: 0
+
+0, -60, 0 has the following block data: 0
+
+Stopping the server
+

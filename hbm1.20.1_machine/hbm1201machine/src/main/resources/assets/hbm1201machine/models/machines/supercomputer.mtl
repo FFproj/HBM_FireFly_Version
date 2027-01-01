@@ -1,0 +1,4 @@
+newmtl hbm
+map_Kd hbm1201machine:block/supercomputer
+newmtl scan
+map_Kd hbm1201machine:block/supercomputer_scan

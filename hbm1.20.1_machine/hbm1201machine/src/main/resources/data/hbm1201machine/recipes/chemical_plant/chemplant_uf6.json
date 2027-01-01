@@ -1,0 +1,33 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 100,
+  "power": 500,
+  "item_inputs": [
+    {
+      "item": "hbm1201resource:powder_yellowcake",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:powder_fluorite",
+      "count": 4
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 1000
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201resource:sulfur",
+      "count": 2
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "fluid": "hbm1201resource:uf6",
+      "amount": 1200
+    }
+  ]
+}

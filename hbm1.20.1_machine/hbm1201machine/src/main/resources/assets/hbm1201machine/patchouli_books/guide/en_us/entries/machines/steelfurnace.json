@@ -1,0 +1,12 @@
+{
+  "name": "Steel Furnace",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:furnace_steel",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A furnace powered by an $(l:machines/heatsource)external heat source$(). Can run three recipes at the same time. Certain recipes, like smelting ores or logs, have a bonus output, indicated by the small meter below the progress bar. Not particularly fast due to the heat transfer limitation, but very versa"
+    }
+  ]
+}

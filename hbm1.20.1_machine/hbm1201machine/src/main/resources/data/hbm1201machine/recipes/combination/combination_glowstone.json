@@ -1,0 +1,6 @@
+{
+  "type": "hbm1201machine:combination",
+  "input": { "item": "minecraft:glowstone_dust" },
+  "output": { "item": "hbm1201resource:sulfur", "count": 1 },
+  "fluid": { "fluid": "hbm1201resource:chlorine", "amount": 100 }
+}

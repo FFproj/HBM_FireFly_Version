@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:billet_americium_fuel"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:nugget_americium_fuel",
+    "count": 6
+  }
+}

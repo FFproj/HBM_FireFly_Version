@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:mixer",
+  "output": {
+    "fluid": "hbm1201resource:petroil",
+    "amount": 1000,
+    "duration": 30
+  },
+  "input1": {
+    "fluid": "hbm1201resource:reclaimed",
+    "amount": 800
+  },
+  "input2": {
+    "fluid": "hbm1201resource:lubricant",
+    "amount": 200
+  }
+}

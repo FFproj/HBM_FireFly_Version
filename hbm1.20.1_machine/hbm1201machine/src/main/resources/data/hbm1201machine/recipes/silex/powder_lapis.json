@@ -1,0 +1,26 @@
+{
+  "type": "hbm1201machine:silex",
+  "input": {
+    "item": "hbm1201resource:powder_lapis"
+  },
+  "fluid_produced": 100,
+  "fluid_consumed": 100,
+  "laser": "IR",
+  "outputs": [
+    {
+      "item": "hbm1201resource:sulfur",
+      "count": 1,
+      "weight": 4
+    },
+    {
+      "item": "hbm1201resource:powder_aluminium",
+      "count": 1,
+      "weight": 3
+    },
+    {
+      "item": "hbm1201resource:powder_cobalt",
+      "count": 1,
+      "weight": 3
+    }
+  ]
+}

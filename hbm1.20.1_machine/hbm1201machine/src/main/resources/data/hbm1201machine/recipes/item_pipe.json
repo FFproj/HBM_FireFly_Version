@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    " R ",
+    "PPP"
+  ],
+  "key": {
+    "P": { "item": "hbm1201resource:pipe_steel" },
+    "R": { "tag": "forge:ingots/rubber" }
+  },
+  "result": { "item": "hbm1201machine:item_pipe", "count": 8 }
+}

@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "item": "hbm1201machine:machine_assembly_machine"
+    },
+    "title": {
+      "translate": "advancements.hbm1201machine.main.root.title"
+    },
+    "description": {
+      "translate": "advancements.hbm1201machine.main.root.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "hbm1201resource:ingot_steel"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_item"
+    ]
+  ]
+}

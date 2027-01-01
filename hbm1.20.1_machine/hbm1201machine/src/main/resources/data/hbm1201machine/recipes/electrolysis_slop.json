@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:electrolysis",
+  "input": "hbm1201resource:slop",
+  "inputAmount": 1000,
+  "duration": 20,
+  "output1": {
+    "fluid": "hbm1201resource:mercury",
+    "amount": 250
+  },
+  "byproducts": [
+    {
+      "item": "hbm1201resource:niter",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:powder_limestone",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:sulfur",
+      "count": 1
+    }
+  ]
+}

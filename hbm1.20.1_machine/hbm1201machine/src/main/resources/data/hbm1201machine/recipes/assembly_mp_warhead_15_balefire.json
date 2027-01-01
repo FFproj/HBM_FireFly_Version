@@ -1,0 +1,53 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:seg_15"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/weaponsteel"
+      },
+      "count": 32
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:neutron_reflector"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:powder_magic"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201nuclear:egg_balefire_shard"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/c4"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_controller"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:mp_warhead_15_balefire",
+    "count": 1
+  },
+  "duration": 400,
+  "power": 100
+}

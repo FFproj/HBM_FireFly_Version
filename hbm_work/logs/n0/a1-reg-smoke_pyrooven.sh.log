@@ -1,0 +1,10 @@
+  PASS GUI texture present: processing/gui_pyrooven.png
+  PASS no server/recipe exceptions
+  PASS heavyoil + coal produced 1000 mB coalgas
+  PASS input item consumed
+  PASS missing input fluid left the item untouched
+  PASS gas cracked into 8,000 mB hydrogen + graphite
+  PASS pyro oven menu uses MenuDataBuilder (data=9:41248,7,0,1,10000,0,-1,1000,93)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/pyrooven-20261107-172210.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/pyrooven-20261107-172210.rcon.txt
+[pyrooven] PASS

@@ -1,0 +1,10 @@
+== dev_gate
+[dev-gate] PASS
+== core
+===== foundry core smoke: 0 failure(s) =====
+== recipes
+===== foundry recipe smoke: 0 failure(s) =====
+== foundry
+===== foundry smoke: 0 failure(s) =====
+== golden
+===== foundry golden smoke: 0 failure(s) =====

@@ -1,0 +1,35 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:struct_scaffold"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_aluminium"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:magnetron"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_controller"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:machine_satlink",
+    "count": 1
+  },
+  "duration": 100,
+  "power": 1000
+}

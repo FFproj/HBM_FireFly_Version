@@ -1,0 +1,10 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/soyuz_lander_chute.obj",
+  "mtl_override": "hbm1201machine:models/machines/soyuz_lander_chute.mtl",
+  "flip_v": true,
+  "automatic_culling": false,
+  "render_type": "cutout",
+  "textures": { "particle": "hbm1201machine:block/soyuz_chute" },
+  "display": { "none": {} }
+}

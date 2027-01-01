@@ -1,0 +1,36 @@
+[hazard] PASS checks=12
+
+[radiation] PASS checks=28
+
+[pollution] PASS checks=4
+
+[explosion] PASS checks=29 fallout=100.0
+
+[explosion] pending=0
+
+Test passed
+
+Test passed
+
+[radiation] field (0,-60,0) = 50.412 RAD/s
+
+[explosion] pending=1
+
+[radiation] field (96,200,96) = 0.418 RAD/s
+
+Sheep has the following entity data: {Brain: {memories: {}}, HurtByTimestamp: 0, ForgeData: {hbm1201nuclear_dose: 383.3793f, hbm1201nuclear_rad_buf: 69.0868f}, Attributes: [{Base: 0.23000000417232513d, Name: "minecraft:generic.movement_speed"}], Invulnerable: 0b, FallFlying: 0b, ForcedAge: 0, PortalCooldown: 0, AbsorptionAmount: 0.0f, FallDistance: 0.0f, InLove: 0, CanUpdate: 1b, DeathTime: 0s, HandDropChances: [0.085f, 0.085f], PersistenceRequired: 1b, UUID: [I; 1986800608, -1778367415, -1669429118, -2053654567], Tags: ["radbuf"], Age: 0, Motion: [0.0d, 0.0d, 0.0d], Health: 8.0f, Color: 0b, LeftHanded: 0b, Air: 300s, OnGround: 0b, NoAI: 1b, Rotation: [0.0f, 0.0f], HandItems: [{}, {}], ArmorDropChances: [0.085f, 0.085f, 0.085f, 0.085f], Pos: [100.5d, 200.0d, 100.5d], Fire: 0s, ArmorItems: [{}, {}, {}, {}], CanPickUpLoot: 0b, Sheared: 0b, HurtTime: 0s}
+
+Sheep has the following entity data: {Brain: {memories: {}}, HurtByTimestamp: 0, ForgeData: {hbm1201nuclear_dose: 71.16503f, hbm1201nuclear_rad_buf: 26.169441f}, Attributes: [], Invulnerable: 0b, FallFlying: 0b, ForcedAge: 0, PortalCooldown: 0, AbsorptionAmount: 0.0f, FallDistance: 0.0f, InLove: 0, CanUpdate: 1b, DeathTime: 0s, HandDropChances: [0.085f, 0.085f], PersistenceRequired: 1b, UUID: [I; 1542824619, 926893921, -1371468908, -816431924], Tags: ["radstack64"], Age: 0, Motion: [0.0d, 0.0d, 0.0d], Health: 8.0f, Color: 0b, LeftHanded: 0b, Air: 300s, OnGround: 0b, NoAI: 1b, Rotation: [0.0f, 0.0f], HandItems: [{id: "hbm1201resource:ingot_uranium", Count: 64b}, {}], ArmorDropChances: [0.085f, 0.085f, 0.085f, 0.085f], Pos: [100.5d, 200.0d, 100.5d], Fire: 0s, ArmorItems: [{}, {}, {}, {}], CanPickUpLoot: 0b, Sheared: 0b, HurtTime: 0s}
+
+Sheep has the following entity data: {Brain: {memories: {}}, HurtByTimestamp: 0, ForgeData: {hbm1201nuclear_dose: 5.0150337f, hbm1201nuclear_rad_buf: 4.1194406f}, Attributes: [], Invulnerable: 0b, FallFlying: 0b, ForcedAge: 0, PortalCooldown: 0, AbsorptionAmount: 0.0f, FallDistance: 0.0f, InLove: 0, CanUpdate: 1b, DeathTime: 0s, HandDropChances: [0.085f, 0.085f], PersistenceRequired: 1b, UUID: [I; 734271516, -1157413275, -1958780583, 1864305367], Tags: ["radstack1"], Age: 0, Motion: [0.0d, 0.0d, 0.0d], Health: 8.0f, Color: 0b, LeftHanded: 0b, Air: 300s, OnGround: 0b, NoAI: 1b, Rotation: [0.0f, 0.0f], HandItems: [{id: "hbm1201resource:ingot_uranium", Count: 1b}, {}], ArmorDropChances: [0.085f, 0.085f, 0.085f, 0.085f], Pos: [103.5d, 200.0d, 103.5d], Fire: 0s, ArmorItems: [{}, {}, {}, {}], CanPickUpLoot: 0b, Sheared: 0b, HurtTime: 0s}
+
+Sheep has the following entity data: {Brain: {memories: {}}, HurtByTimestamp: 0, ForgeData: {hbm1201nuclear_rad_env: 2.0000002f, hbm1201nuclear_dose: 13.985938f, hbm1201nuclear_rad_buf: 5.293124f}, Attributes: [{Base: 0.23000000417232513d, Name: "minecraft:generic.movement_speed"}], Invulnerable: 0b, FallFlying: 0b, ForcedAge: 0, PortalCooldown: 0, AbsorptionAmount: 0.0f, FallDistance: 0.0f, InLove: 0, CanUpdate: 1b, DeathTime: 0s, HandDropChances: [0.085f, 0.085f], PersistenceRequired: 1b, UUID: [I; 590720908, -1594015031, -1253583667, -1122538776], Tags: ["radeffect"], Age: 0, Motion: [0.0d, 0.0d, 0.0d], Health: 8.0f, Color: 0b, LeftHanded: 0b, Air: 300s, OnGround: 0b, NoAI: 1b, Rotation: [0.0f, 0.0f], HandItems: [{}, {}], ArmorDropChances: [0.085f, 0.085f, 0.085f, 0.085f], Pos: [108.5d, 200.0d, 108.5d], Fire: 0s, ArmorItems: [{}, {}, {}, {}], CanPickUpLoot: 0b, Sheared: 0b, HurtTime: 0s, ActiveEffects: [{"forge:id": "hbm1201nuclear:radiation", Ambient: 0b, CurativeItems: [{id: "minecraft:milk_bucket", Count: 1b}], ShowIcon: 1b, ShowParticles: 1b, Duration: 537, Id: 0, Amplifier: 3b}]}
+
+Sheep has the following entity data: {Brain: {memories: {}}, HurtByTimestamp: 0, ForgeData: {hbm1201nuclear_rad_env: 4.75f, hbm1201nuclear_dose: 14.00147f, hbm1201nuclear_rad_buf: 6.779259f}, Attributes: [{Base: 0.23000000417232513d, Name: "minecraft:generic.movement_speed"}], Invulnerable: 0b, FallFlying: 0b, ForcedAge: 0, PortalCooldown: 0, AbsorptionAmount: 0.0f, FallDistance: 0.0f, InLove: 0, CanUpdate: 1b, DeathTime: 0s, HandDropChances: [0.085f, 0.085f], PersistenceRequired: 1b, UUID: [I; 1847453418, 1983660430, -1831100590, -358893394], Tags: ["auravictim"], Age: 0, Motion: [0.0d, 0.0d, 0.0d], Health: 8.0f, Color: 0b, LeftHanded: 0b, Air: 300s, OnGround: 0b, NoAI: 1b, Rotation: [0.0f, 0.0f], HandItems: [{}, {}], ArmorDropChances: [0.085f, 0.085f, 0.085f, 0.085f], Pos: [108.5d, 200.0d, 108.5d], Fire: 0s, ArmorItems: [{}, {}, {}, {}], CanPickUpLoot: 0b, Sheared: 0b, HurtTime: 0s}
+
+32, 200, 32 has the following block data: {x: 32, FilterSlot: {Size: 1, Items: []}, y: 200, z: 32, id: "hbm1201machine:machine", behavior: {heat: 0, co2_p: 0s, redstonePowered: 0b, water_p: 0s, isOn: 0b, steam_p: 0s, pressure: 0, inventory: {Size: 28, Items: []}}, formed: 1b}
+
+32, 200, 32 has the following block data: {x: 32, FilterSlot: {Size: 1, Items: []}, y: 200, z: 32, id: "hbm1201machine:machine", behavior: {heat: 2480, co2_p: 0s, redstonePowered: 0b, water_p: 0s, isOn: 1b, steam_p: 0s, pressure: 0, inventory: {Size: 28, Items: [{Slot: 0, id: "hbm1201nuclear:rod_zirnox_uranium_fuel", Count: 1b, tag: {life: 62}}]}}, formed: 1b}
+
+[zirnox] PASS checks=6 debris=72
+

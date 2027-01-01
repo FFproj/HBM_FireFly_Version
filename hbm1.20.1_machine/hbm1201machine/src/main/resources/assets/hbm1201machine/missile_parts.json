@@ -1,0 +1,282 @@
+{
+  "mp_thruster_10_kerosene": {
+    "model": "mp_t_10_kerosene",
+    "texture": "thrusters/mp_t_10_kerosene",
+    "height": 1
+  },
+  "mp_thruster_10_solid": {
+    "model": "mp_t_10_solid",
+    "texture": "thrusters/mp_t_10_solid",
+    "height": 0.5
+  },
+  "mp_thruster_10_xenon": {
+    "model": "mp_t_10_xenon",
+    "texture": "thrusters/mp_t_10_xenon",
+    "height": 0.5
+  },
+  "mp_thruster_15_kerosene": {
+    "model": "mp_t_15_kerosene",
+    "texture": "thrusters/mp_t_15_kerosene",
+    "height": 1.5
+  },
+  "mp_thruster_15_kerosene_dual": {
+    "model": "mp_t_15_kerosene_dual",
+    "texture": "thrusters/mp_t_15_kerosene_dual",
+    "height": 1
+  },
+  "mp_thruster_15_kerosene_triple": {
+    "model": "mp_t_15_kerosene_triple",
+    "texture": "thrusters/mp_t_15_kerosene_dual",
+    "height": 1
+  },
+  "mp_thruster_15_solid": {
+    "model": "mp_t_15_solid",
+    "texture": "thrusters/mp_t_15_solid",
+    "height": 0.5
+  },
+  "mp_thruster_15_solid_hexdecuple": {
+    "model": "mp_t_15_solid_hexdecuple",
+    "texture": "thrusters/mp_t_15_solid_hexdecuple",
+    "height": 0.5
+  },
+  "mp_thruster_15_hydrogen": {
+    "model": "mp_t_15_kerosene",
+    "texture": "thrusters/mp_t_15_hydrogen",
+    "height": 1.5
+  },
+  "mp_thruster_15_hydrogen_dual": {
+    "model": "mp_t_15_kerosene_dual",
+    "texture": "thrusters/mp_t_15_hydrogen_dual",
+    "height": 1
+  },
+  "mp_thruster_15_balefire_short": {
+    "model": "mp_t_15_balefire_short",
+    "texture": "thrusters/mp_t_15_balefire_short",
+    "height": 2
+  },
+  "mp_thruster_15_balefire": {
+    "model": "mp_t_15_balefire",
+    "texture": "thrusters/mp_t_15_balefire",
+    "height": 3
+  },
+  "mp_thruster_15_balefire_large": {
+    "model": "mp_t_15_balefire_large",
+    "texture": "thrusters/mp_t_15_balefire_large",
+    "height": 3
+  },
+  "mp_thruster_15_balefire_large_rad": {
+    "model": "mp_t_15_balefire_large",
+    "texture": "thrusters/mp_t_15_balefire_large_rad",
+    "height": 3
+  },
+  "mp_thruster_20_kerosene": {
+    "model": "mp_t_20_kerosene",
+    "texture": "thrusters/mp_t_20_kerosene",
+    "height": 3
+  },
+  "mp_thruster_20_kerosene_dual": {
+    "model": "mp_t_20_kerosene_dual",
+    "texture": "thrusters/mp_t_20_kerosene_dual",
+    "height": 2
+  },
+  "mp_thruster_20_kerosene_triple": {
+    "model": "mp_t_20_kerosene_triple",
+    "texture": "thrusters/mp_t_20_kerosene_dual",
+    "height": 2
+  },
+  "mp_thruster_20_solid": {
+    "model": "mp_t_20_solid",
+    "texture": "thrusters/mp_t_20_solid",
+    "height": 1
+  },
+  "mp_thruster_20_solid_multi": {
+    "model": "mp_t_20_solid_multi",
+    "texture": "thrusters/mp_t_20_solid_multi",
+    "height": 0.5
+  },
+  "mp_thruster_20_solid_multier": {
+    "model": "mp_t_20_solid_multi",
+    "texture": "thrusters/mp_t_20_solid_multier",
+    "height": 0.5
+  },
+  "mp_stability_10_flat": {
+    "model": "mp_s_10_flat",
+    "texture": "stability/mp_s_10_flat",
+    "height": 0
+  },
+  "mp_stability_10_cruise": {
+    "model": "mp_s_10_cruise",
+    "texture": "stability/mp_s_10_cruise",
+    "height": 0
+  },
+  "mp_stability_10_space": {
+    "model": "mp_s_10_space",
+    "texture": "stability/mp_s_10_space",
+    "height": 0
+  },
+  "mp_stability_15_flat": {
+    "model": "mp_s_15_flat",
+    "texture": "stability/mp_s_15_flat",
+    "height": 0
+  },
+  "mp_stability_15_thin": {
+    "model": "mp_s_15_thin",
+    "texture": "stability/mp_s_15_thin",
+    "height": 0
+  },
+  "mp_stability_15_soyuz": {
+    "model": "mp_s_15_soyuz",
+    "texture": "stability/mp_s_15_soyuz",
+    "height": 0
+  },
+  "mp_stability_20_flat": {
+    "model": "mp_s_20",
+    "texture": "misc/thegadget3_",
+    "height": 0
+  },
+  "mp_fuselage_10_kerosene": {
+    "model": "mp_f_10_kerosene",
+    "texture": "fuselages/mp_f_10_kerosene",
+    "height": 4
+  },
+  "mp_fuselage_10_solid": {
+    "model": "mp_f_10_kerosene",
+    "texture": "fuselages/mp_f_10_solid",
+    "height": 4
+  },
+  "mp_fuselage_10_xenon": {
+    "model": "mp_f_10_kerosene",
+    "texture": "fuselages/mp_f_10_xenon",
+    "height": 4
+  },
+  "mp_fuselage_10_long_kerosene": {
+    "model": "mp_f_10_long_kerosene",
+    "texture": "fuselages/mp_f_10_long_kerosene",
+    "height": 7
+  },
+  "mp_fuselage_10_long_solid": {
+    "model": "mp_f_10_long_kerosene",
+    "texture": "fuselages/mp_f_10_long_solid",
+    "height": 7
+  },
+  "mp_fuselage_10_15_kerosene": {
+    "model": "mp_f_10_15_kerosene",
+    "texture": "fuselages/mp_f_10_15_kerosene",
+    "height": 9
+  },
+  "mp_fuselage_10_15_solid": {
+    "model": "mp_f_10_15_kerosene",
+    "texture": "fuselages/mp_f_10_15_solid",
+    "height": 9
+  },
+  "mp_fuselage_10_15_hydrogen": {
+    "model": "mp_f_10_15_kerosene",
+    "texture": "fuselages/mp_f_10_15_hydrogen",
+    "height": 9
+  },
+  "mp_fuselage_10_15_balefire": {
+    "model": "mp_f_10_15_kerosene",
+    "texture": "fuselages/mp_f_10_15_balefire",
+    "height": 9
+  },
+  "mp_fuselage_15_kerosene": {
+    "model": "mp_f_15_kerosene",
+    "texture": "fuselages/mp_f_15_kerosene",
+    "height": 10
+  },
+  "mp_fuselage_15_solid": {
+    "model": "mp_f_15_kerosene",
+    "texture": "fuselages/mp_f_15_solid",
+    "height": 10
+  },
+  "mp_fuselage_15_hydrogen": {
+    "model": "mp_f_15_hydrogen",
+    "texture": "fuselages/mp_f_15_hydrogen",
+    "height": 10
+  },
+  "mp_fuselage_15_balefire": {
+    "model": "mp_f_15_hydrogen",
+    "texture": "fuselages/mp_f_15_balefire",
+    "height": 10
+  },
+  "mp_fuselage_15_20_kerosene": {
+    "model": "mp_f_15_20_kerosene",
+    "texture": "fuselages/mp_f_15_20_kerosene",
+    "height": 16
+  },
+  "mp_fuselage_15_20_solid": {
+    "model": "mp_f_15_20_kerosene",
+    "texture": "fuselages/mp_f_15_20_solid",
+    "height": 16
+  },
+  "mp_warhead_10_he": {
+    "model": "mp_w_10_he",
+    "texture": "warheads/mp_w_10_he",
+    "height": 2
+  },
+  "mp_warhead_10_incendiary": {
+    "model": "mp_w_10_incendiary",
+    "texture": "warheads/mp_w_10_incendiary",
+    "height": 2.5
+  },
+  "mp_warhead_10_buster": {
+    "model": "mp_w_10_buster",
+    "texture": "warheads/mp_w_10_buster",
+    "height": 0.5
+  },
+  "mp_warhead_10_nuclear": {
+    "model": "mp_w_10_nuclear",
+    "texture": "warheads/mp_w_10_nuclear",
+    "height": 2
+  },
+  "mp_warhead_10_nuclear_large": {
+    "model": "mp_w_10_nuclear_large",
+    "texture": "warheads/mp_w_10_nuclear_large",
+    "height": 2.5
+  },
+  "mp_warhead_10_taint": {
+    "model": "mp_w_10_taint",
+    "texture": "warheads/mp_w_10_taint",
+    "height": 2.25
+  },
+  "mp_warhead_10_cloud": {
+    "model": "mp_w_10_taint",
+    "texture": "warheads/mp_w_10_cloud",
+    "height": 2.25
+  },
+  "mp_warhead_15_he": {
+    "model": "mp_w_15_he",
+    "texture": "warheads/mp_w_15_he",
+    "height": 2
+  },
+  "mp_warhead_15_incendiary": {
+    "model": "mp_w_15_incendiary",
+    "texture": "warheads/mp_w_15_incendiary",
+    "height": 2
+  },
+  "mp_warhead_15_nuclear": {
+    "model": "mp_w_15_nuclear",
+    "texture": "warheads/mp_w_15_nuclear",
+    "height": 3.5
+  },
+  "mp_warhead_15_boxcar": {
+    "model": "mp_w_15_boxcar",
+    "texture": "misc/boxcar",
+    "height": 2.25
+  },
+  "mp_warhead_15_n2": {
+    "model": "mp_w_15_n2",
+    "texture": "warheads/mp_w_15_n2",
+    "height": 3
+  },
+  "mp_warhead_15_balefire": {
+    "model": "mp_w_15_balefire",
+    "texture": "warheads/mp_w_15_balefire",
+    "height": 2.75
+  },
+  "mp_warhead_15_turbine": {
+    "model": "mp_w_15_turbine",
+    "texture": "warheads/mp_w_15_turbine",
+    "height": 2.25
+  }
+}

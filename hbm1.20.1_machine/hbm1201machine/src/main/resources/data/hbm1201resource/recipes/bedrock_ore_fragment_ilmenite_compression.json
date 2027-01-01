@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "hbm1201resource:fragment_ilmenite"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:chunk_ore_ilmenite",
+    "count": 1
+  }
+}

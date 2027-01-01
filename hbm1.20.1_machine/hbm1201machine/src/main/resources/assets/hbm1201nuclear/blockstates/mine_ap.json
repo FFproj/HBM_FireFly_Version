@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "variant=grass": {
+      "model": "hbm1201nuclear:block/mine_ap_grass"
+    },
+    "variant=snow": {
+      "model": "hbm1201nuclear:block/mine_ap_snow"
+    },
+    "variant=desert": {
+      "model": "hbm1201nuclear:block/mine_ap_desert"
+    },
+    "variant=stone": {
+      "model": "hbm1201nuclear:block/mine_ap_stone"
+    }
+  }
+}

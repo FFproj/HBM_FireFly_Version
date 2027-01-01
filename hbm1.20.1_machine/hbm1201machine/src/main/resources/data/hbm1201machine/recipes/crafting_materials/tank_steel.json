@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "STS",
+    "S S",
+    "STS"
+  ],
+  "key": {
+    "S": {
+      "item": "hbm1201resource:plate_steel"
+    },
+    "T": {
+      "item": "hbm1201resource:plate_titanium"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:tank_steel",
+    "count": 2
+  }
+}

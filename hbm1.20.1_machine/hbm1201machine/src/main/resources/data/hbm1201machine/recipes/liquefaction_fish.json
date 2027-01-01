@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:liquefaction",
+  "input": {
+    "tag": "minecraft:fishes"
+  },
+  "output": {
+    "fluid": "hbm1201resource:fishoil",
+    "amount": 100
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:rotary_furnace",
+  "inputs": [
+    { "item": "hbm1201resource:fragment_iron", "count": 9 },
+    { "item": "minecraft:coal" }
+  ],
+  "output": { "material": "steel", "shape": "ingot", "count": 2 },
+  "duration": 200,
+  "steam": 25
+}

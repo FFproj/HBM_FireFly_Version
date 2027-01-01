@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "hbm1201nuclear:block/plant_flower_3"
+  }
+}

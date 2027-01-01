@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:powder_coal"
+    },
+    {
+      "item": "hbm1201resource:powder_polonium"
+    },
+    {
+      "item": "hbm1201resource:powder_strontium"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:fmn",
+    "count": 1
+  }
+}

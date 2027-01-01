@@ -1,0 +1,17 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/steel"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:plate_steel",
+    "count": 1
+  },
+  "duration": 60,
+  "power": 100
+}

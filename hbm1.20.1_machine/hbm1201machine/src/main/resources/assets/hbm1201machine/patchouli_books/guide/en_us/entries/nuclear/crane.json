@@ -1,0 +1,12 @@
+{
+  "name": "RBMK Crane Console",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_crane_console",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The RBMK crane console allows fuel rods to be extracted, transported and inserted safely from a distance. Linking to an RBMK works similarly as it does with a $(l:nuclear/console)RBMK console$() using the RBMK linker tool. Once linked, the console spawns the crane over the RBMK. The crane can be controlled when standing in front of the console, using arrow keys by default to move it, and the enter key to load or unload a fuel rod. The crane's loading capabilities are compatible with all variants of the $(l:nuclear/rod)fuel channel$() and the $(l:nuclear/storage)storage column$()."
+    }
+  ]
+}

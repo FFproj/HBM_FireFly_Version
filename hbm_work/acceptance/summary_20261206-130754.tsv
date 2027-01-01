@@ -1,0 +1,26 @@
+compile	PASS	13:08:06
+dev_gate	PASS	13:08:26
+smoke_power	PASS	13:09:27	exit=0
+smoke_p0g	PASS	13:10:52	exit=0
+smoke_processing_batch	PASS	13:13:13	exit=0
+smoke_machine_recipes	PASS	13:14:33	exit=0
+smoke_port_types	PASS	13:15:27	exit=0
+smoke_pipe_filter	PASS	13:16:23	exit=0
+smoke_boxduct	FAIL	13:16:52	exit=1
+smoke_exhaust	FAIL	13:17:16	exit=1
+smoke_anchor	FAIL	13:17:40	exit=1
+smoke_gauge_paint	FAIL	13:18:00	exit=1
+smoke_cable_variants	FAIL	13:18:20	exit=1
+smoke_tag_compat	FAIL	13:18:43	exit=1
+smoke_mass_storage	FAIL	13:19:08	exit=1
+smoke_foundry	FAIL	13:19:30	exit=1
+smoke_foundry_recipes	FAIL	13:19:52	exit=1
+smoke_radar_api	PASS	13:21:19	exit=0
+smoke_satellite_data	FAIL	13:25:13	exit=1
+smoke_soyuz_core	PASS	13:27:57	exit=0
+smoke_soyuz_launch	PASS	13:30:12	exit=0
+smoke_rtg_furnaces	FAIL	13:31:41	exit=1
+smoke_rockmill	FAIL	13:32:34	exit=1
+smoke_thresher	FAIL	13:33:40	exit=1
+smoke_annihilator	PASS	13:34:52	exit=0
+smoke_purex	FAIL	13:36:29	exit=1

@@ -1,0 +1,12 @@
+{
+  "name": "装配机",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_assembly_machine",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "用于装配物品的通用机器，最多能够输入十二种物品。前期的重要机器，并且在 整个游戏流程中广泛使用。在$(l:machines/anvil)砧$()中使用金属板等合成，需要的金属板可在$(l:machines/press)锻压机$()中制造。"
+    }
+  ]
+}

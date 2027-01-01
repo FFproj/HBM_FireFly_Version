@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EEE",
+    "E E",
+    "E E"
+  ],
+  "key": {
+    "E": {
+      "item": "hbm1201resource:ingot_zirconium"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:zirconium_legs"
+  }
+}

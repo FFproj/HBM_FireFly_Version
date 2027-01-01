@@ -1,0 +1,5 @@
+{
+  "type": "hbm1201machine:combination",
+  "input": { "item": "hbm1201resource:oil_tar" },
+  "output": { "item": "hbm1201resource:coke_petroleum", "count": 1 }
+}

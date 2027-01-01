@@ -1,0 +1,15 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_primary_roasted_nonmetal"
+  },
+  "fluid": {
+    "id": "solvent",
+    "amount": 250
+  },
+  "result": {
+    "item": "hbm1201resource:bedrock_ore_primary_solvent_nonmetal",
+    "count": 1
+  },
+  "duration": 200
+}

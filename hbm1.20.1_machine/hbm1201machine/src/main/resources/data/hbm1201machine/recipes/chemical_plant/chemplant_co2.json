@@ -1,0 +1,19 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 60,
+  "power": 100,
+  "item_inputs": [],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:gas",
+      "amount": 1000
+    }
+  ],
+  "item_outputs": [],
+  "fluid_outputs": [
+    {
+      "fluid": "hbm1201resource:carbondioxide",
+      "amount": 1000
+    }
+  ]
+}

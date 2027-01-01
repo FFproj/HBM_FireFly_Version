@@ -1,0 +1,12 @@
+{
+  "name": "Introduction",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201machine:guide_book",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "If you're reading this, it's highly likely that society, in one way or another, has collapsed entirely. Governments, countries, and authority are a concept of the past - along with all of the amenities of civilized life. As such, this guide will inform you how to change that by recreating the industry and technology of the past for the improvement of your own life."
+    }
+  ]
+}

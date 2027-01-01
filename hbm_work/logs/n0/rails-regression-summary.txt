@@ -1,0 +1,57 @@
+smoke_pest_control.sh rc=0
+smoke_broadcaster.sh rc=0
+smoke_radiorec.sh rc=0
+smoke_rails.sh rc=0
+RAILS-BATCH1-DONE
+smoke_radar_api.sh rc=0
+smoke_radar.sh rc=0
+smoke_small_machines.sh rc=0
+smoke_power.sh rc=0
+RAILS-BATCH2-DONE
+smoke_foundry.sh rc=0
+smoke_autosaw.sh rc=0
+smoke_furnace_brick.sh rc=0
+smoke_furnace_combination.sh rc=0
+RAILS-BATCH3-DONE
+smoke_soldering_station.sh rc=0
+smoke_pyrooven.sh rc=0
+smoke_precass.sh rc=1
+smoke_assembly_factory.sh rc=0
+RAILS-BATCH4-DONE
+smoke_precass.sh rc=0 (rerun; first run hit a Gradle resource-copy race, not a code failure)
+smoke_difurnace.sh rc=0
+smoke_bedrock_ore.sh rc=0
+smoke_ore_slopper.sh rc=0
+smoke_excavator.sh rc=0
+RAILS-BATCH5-DONE
+smoke_mining_laser.sh rc=0
+smoke_placement_offset.sh rc=0
+smoke_pumpjack.sh rc=0
+smoke_oil_well.sh rc=0
+RAILS-BATCH6-DONE
+smoke_fracking_tower.sh rc=0
+smoke_machine_kit_server.sh rc=0
+smoke_face_access.sh rc=0
+smoke_processing_behavior.sh rc=0
+RAILS-BATCH7-DONE
+smoke_foundry.sh rc=0
+smoke_rails.sh rc=0
+smoke_pest_control.sh rc=0
+smoke_broadcaster.sh rc=0
+smoke_radiorec.sh rc=0
+FIX-VERIFY-DONE
+smoke_kit_gui.sh rc=0
+smoke_kit_gui_client.sh rc=0
+smoke_kit_recipes.sh rc=0
+smoke_face_config.sh rc=0
+RAILS-BATCH8-DONE
+smoke_port_face_override.sh rc=0
+smoke_barrel_faces.sh rc=0
+smoke_a5_barrel.sh rc=0
+smoke_a5_barrel_output.sh rc=0
+RAILS-BATCH9-DONE
+smoke_port_role_override.sh rc=0
+smoke_machine_turbine_ports.sh rc=0
+smoke_machine_intake_ports.sh rc=0
+smoke_fluid_ie_network.sh rc=0
+RAILS-BATCH10-DONE

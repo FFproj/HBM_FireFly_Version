@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "tag": "forge:raw_materials/aluminium"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:chunk_ore_cryolite",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:powder_titanium",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:powder_iron",
+      "count": 1
+    },
+    {
+      "item": "minecraft:gravel",
+      "count": 1
+    }
+  ]
+}

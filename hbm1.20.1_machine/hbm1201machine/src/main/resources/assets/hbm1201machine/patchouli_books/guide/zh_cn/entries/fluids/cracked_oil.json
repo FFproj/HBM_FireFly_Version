@@ -1,0 +1,12 @@
+{
+  "name": "裂化油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对$(l:machines/boiler)加热$()后的$(l:fluids/crude_oil)原油$()进行$(l:machines/crackingtower)裂化$()可首次获得裂化油。经$(l:machines/refinery)精炼$()后可产生以下副产物：$(br)$(l:fluids/cracked_naphtha)裂化石脑油$()$(br)$(l:fluids/cracked_light_oil)裂化轻油$()$(br)$(l:fluids/aromatic_hydrocarbons)芳香烃$()$(br)$(l:fluids/unsaturated_hydrocarbons)不饱和烃$()$(br2)之后还可加氢处理得到$(l:fluids/desulfurized_cracked_oil)脱硫裂化油$()以进一步加工。"
+    }
+  ]
+}

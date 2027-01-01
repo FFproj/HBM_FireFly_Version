@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GRC",
+    "  S"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_basic"
+    },
+    "S": {
+      "item": "hbm1201resource:plate_steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:rangefinder"
+  }
+}

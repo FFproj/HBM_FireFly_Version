@@ -1,0 +1,386 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava UP-TO-DATE
+> Task :processResources
+> Task :classes
+> Task :downloadMcpConfig
+> Task :extractSrg UP-TO-DATE
+> Task :createSrgToMcp
+> Task :downloadMCMeta
+Downloading: https://resources.download.minecraft.net/4b/4bcd4777f62d484f1d563dc65f9cfd980edb4e4e Asset: minecraft/lang/af_za.json
+Downloading: https://resources.download.minecraft.net/fa/fa277412cd2214180bc4c37e7b2f981647667ad6 Asset: minecraft/lang/ar_sa.json
+Downloading: https://resources.download.minecraft.net/c3/c3a1a52573b3640928a46515cae10653dfa5a07e Asset: minecraft/lang/ast_es.json
+Downloading: https://resources.download.minecraft.net/4f/4f066829192302ecc4ecfd95aabaf50a1ca09f27 Asset: minecraft/lang/az_az.json
+Downloading: https://resources.download.minecraft.net/e3/e3a886d3af51742aee47b6dccb55ffa062f5bad0 Asset: minecraft/lang/bar.json
+Downloading: https://resources.download.minecraft.net/fc/fc512d9864c745fa9fa6f29a9c51a0f7e6d7a80c Asset: minecraft/lang/ba_ru.json
+Downloading: https://resources.download.minecraft.net/4b/4bdd081fc850c021e07f5a3e3273ad399e212e3e Asset: minecraft/lang/be_latn.json
+Downloading: https://resources.download.minecraft.net/bd/bdc4cbd008d1c05890019f4f1070d492d7ca6ea5 Asset: minecraft/lang/be_by.json
+
+> Task :downloadAssets
+Downloading: https://piston-meta.mojang.com/v1/packages/62b36534d83c028050e6fafe8c742879d1f3f1ca/5.json
+
+Downloading: https://resources.download.minecraft.net/45/45aa08df9ac125615eae62b0d75f63a0e7f3b0cf Asset: minecraft/lang/bg_bg.json
+Downloading: https://resources.download.minecraft.net/fb/fbbe4ba5d0b72526096fe9fddeb892dbf88e8ef4 Asset: minecraft/lang/br_fr.json
+Downloading: https://resources.download.minecraft.net/a9/a94a82aa61920ef7983915f26a32c5546719abb7 Asset: minecraft/lang/brb.json
+Downloading: https://resources.download.minecraft.net/c3/c3e646344fc1d22be23f8cf7dfd208ff8e833dc5 Asset: minecraft/lang/bs_ba.json
+Downloading: https://resources.download.minecraft.net/1c/1ce377ec181f48f48289448d215c05a7029c45d5 Asset: minecraft/lang/ca_es.json
+Downloading: https://resources.download.minecraft.net/46/468fe8eb80aa998d6f8997497da6cc1c2d51044d Asset: minecraft/lang/cs_cz.json
+Downloading: https://resources.download.minecraft.net/9e/9e594b1a3fd6ebe17e3477c3572c80c4fe8c18e2 Asset: minecraft/lang/cv_cu.json
+Downloading: https://resources.download.minecraft.net/40/4021281d55ef8fd28b4b4e550d36bbca4c97a84d Asset: minecraft/lang/cy_gb.json
+Downloading: https://resources.download.minecraft.net/5f/5fb844edf51a0e1d5d063b15eb68f5240fce19c6 Asset: minecraft/lang/da_dk.json
+Downloading: https://resources.download.minecraft.net/94/944838cf8ee7e7b048ebf34abb15a7352c89ae48 Asset: minecraft/lang/de_at.json
+Downloading: https://resources.download.minecraft.net/f8/f8143224ded99ba904ddfdd7b09bc89553f96233 Asset: minecraft/lang/de_ch.json
+Downloading: https://resources.download.minecraft.net/a9/a9b76c1f25d74ef647ff6025849faf7e86e97973 Asset: minecraft/lang/de_de.json
+Downloading: https://resources.download.minecraft.net/90/903aa96f0042e2b08717337dbffad0445204aec9 Asset: minecraft/lang/el_gr.json
+Downloading: https://resources.download.minecraft.net/25/255486ed29641d874dccf9aceb66503ff8a4d3cb Asset: minecraft/lang/en_au.json
+Downloading: https://resources.download.minecraft.net/ea/ea985cd9ded23868d290c9a47f245b632a2b9b87 Asset: minecraft/lang/en_ca.json
+Downloading: https://resources.download.minecraft.net/89/899a3237dddf011efd00248285d951a9d9ffdfee Asset: minecraft/lang/en_gb.json
+Downloading: https://resources.download.minecraft.net/48/483afb2a55b7e58a50ec7b189003f1d8d77cdb15 Asset: minecraft/lang/en_nz.json
+Downloading: https://resources.download.minecraft.net/bb/bbc4a15c99c8212b3be375ce72fbe10999eed9d1 Asset: minecraft/lang/en_pt.json
+Downloading: https://resources.download.minecraft.net/fe/fe28d17f106d2c024a12524f8d1f22ac9995e62c Asset: minecraft/lang/en_ud.json
+Downloading: https://resources.download.minecraft.net/9d/9dd6e437d1af240362e4765b9d29089801eab24b Asset: minecraft/lang/enp.json
+Downloading: https://resources.download.minecraft.net/a5/a54e4a763aeacae2b4e8cc42aa098d6e8ba74c03 Asset: minecraft/lang/enws.json
+Downloading: https://resources.download.minecraft.net/d1/d1c62bb0619af1b501e91c9ea0fddb07fcf7bdfc Asset: minecraft/lang/eo_uy.json
+Downloading: https://resources.download.minecraft.net/ae/aead724c302baca6aeddcd6f3ef9358f87265238 Asset: minecraft/lang/es_ar.json
+Downloading: https://resources.download.minecraft.net/63/63ddde477952481fc077c08c74c59749481255ac Asset: minecraft/lang/es_cl.json
+Downloading: https://resources.download.minecraft.net/36/36200941d018d4666eb55d947332eb70204fd2c7 Asset: minecraft/lang/es_ec.json
+Downloading: https://resources.download.minecraft.net/90/9031f1831a7ddbbab96bc1a6d7d9dbba92d879f5 Asset: minecraft/lang/es_es.json
+Downloading: https://resources.download.minecraft.net/5b/5b2b3d511ddf40048779706fbf2415f38c5db6fb Asset: minecraft/lang/es_mx.json
+Downloading: https://resources.download.minecraft.net/47/478e0bdf681d215a3b0221d9e53f49ff46527974 Asset: minecraft/lang/es_uy.json
+Downloading: https://resources.download.minecraft.net/9f/9fd5b0fc9f63cc0af23a962d518c2f0de8241fc5 Asset: minecraft/lang/es_ve.json
+Downloading: https://resources.download.minecraft.net/8d/8d43120eb407ee7f12a6cbd3548403cd59964946 Asset: minecraft/lang/esan.json
+Downloading: https://resources.download.minecraft.net/60/60fc0e7980e66b894efc244bd5c177e0f7b4fae3 Asset: minecraft/lang/et_ee.json
+Downloading: https://resources.download.minecraft.net/5b/5bd51a8e59e32da3ef6c0b1209f785d98f6cab72 Asset: minecraft/lang/eu_es.json
+Downloading: https://resources.download.minecraft.net/96/9662ed6ec1caec782fc3ec7df35c22bce40133e4 Asset: minecraft/lang/fa_ir.json
+Downloading: https://resources.download.minecraft.net/bd/bda8edddcf6a9649f8e2a3d612b63db06733d5af Asset: minecraft/lang/fi_fi.json
+Downloading: https://resources.download.minecraft.net/5c/5cc6773fa9e041da2ec42629117f48de5626f2db Asset: minecraft/lang/fil_ph.json
+Downloading: https://resources.download.minecraft.net/9d/9d336d254b13a7c350b37de93ce12369691c255f Asset: minecraft/lang/fo_fo.json
+Downloading: https://resources.download.minecraft.net/d7/d708965581a0a9fa8b9bc7efeda331c6334b3e4f Asset: minecraft/lang/fr_ca.json
+Downloading: https://resources.download.minecraft.net/dd/dd3e362c1e403dbd9253da10994dd76e20344d5f Asset: minecraft/lang/fr_ch.json
+Downloading: https://resources.download.minecraft.net/dc/dc42ae28d18802ab83825c42578d270f89bcf0bb Asset: minecraft/lang/fr_fr.json
+Downloading: https://resources.download.minecraft.net/8a/8a69d472f174e204033906b2f14c71afb3b198cc Asset: minecraft/lang/fra_de.json
+Downloading: https://resources.download.minecraft.net/b3/b30e2a3a28d24bfae57c15fe951119d61dd0931c Asset: minecraft/lang/fur_it.json
+Downloading: https://resources.download.minecraft.net/ee/eed985d9c9db7ffd79fe33dd3dec1e6a56f04cb1 Asset: minecraft/lang/fy_nl.json
+Downloading: https://resources.download.minecraft.net/9e/9e986c8075c3c460ec26b9025e0abfb305869519 Asset: minecraft/lang/ga_ie.json
+Downloading: https://resources.download.minecraft.net/48/4820e305a811813e610acc4633f432ca116d441c Asset: minecraft/lang/gd_gb.json
+Downloading: https://resources.download.minecraft.net/6b/6bd2e45c993ea707b6b2a5454b2f7bf3675a09c6 Asset: minecraft/lang/gl_es.json
+Downloading: https://resources.download.minecraft.net/a2/a240fe0b61084bf597adfa7d9997a8113e3b6fa9 Asset: minecraft/lang/go_fr.json
+Downloading: https://resources.download.minecraft.net/e7/e7bb59645040463b56dcbf6e9844563d055d6fa2 Asset: minecraft/lang/got_de.json
+Downloading: https://resources.download.minecraft.net/c4/c495ba38cc86daa76dcc0d4e6d34d36f455fee9a Asset: minecraft/lang/hal_ua.json
+Downloading: https://resources.download.minecraft.net/46/468bafdb9878f6956728e12b3e72aa85b533ae4a Asset: minecraft/lang/haw_us.json
+Downloading: https://resources.download.minecraft.net/d3/d3842733b0cb3c53cf06ced44a793eeaa7a1471d Asset: minecraft/lang/he_il.json
+Downloading: https://resources.download.minecraft.net/10/104b1c744f3a236ade37ef4dffa85c1f711d7243 Asset: minecraft/lang/hi_in.json
+Downloading: https://resources.download.minecraft.net/2c/2cb21d4a4a4f359c8c8c08592af1dad63e375ec2 Asset: minecraft/lang/hn_no.json
+Downloading: https://resources.download.minecraft.net/5f/5f1ad15f6eb502294ce0f8a17927265f8330735f Asset: minecraft/lang/hr_hr.json
+Downloading: https://resources.download.minecraft.net/03/034c4f4978d3021761e0d05d9b003e6a25738175 Asset: minecraft/lang/hu_hu.json
+Downloading: https://resources.download.minecraft.net/b1/b193b567c14b3c8fc028df5a3878d0c7fecc8da9 Asset: minecraft/lang/hy_am.json
+Downloading: https://resources.download.minecraft.net/54/5465ebc0079c2eece70fd697c1b645b5b05dd6e3 Asset: minecraft/lang/id_id.json
+Downloading: https://resources.download.minecraft.net/68/68fd697ede6d3f3ed1b5b8eaf2ed92c0d620d6d9 Asset: minecraft/lang/ig_ng.json
+Downloading: https://resources.download.minecraft.net/1a/1af2d7eb7db176b463f9463231f60d3a850c06bd Asset: minecraft/lang/io_en.json
+Downloading: https://resources.download.minecraft.net/0c/0cbf4b986fe24d710548b719d2e1fc9b6e4803db Asset: minecraft/lang/is_is.json
+Downloading: https://resources.download.minecraft.net/b8/b8c63ee3b58fda6fe97c724044ed95667ddd4b02 Asset: minecraft/lang/isv.json
+Downloading: https://resources.download.minecraft.net/fb/fb646b4d85eb6e0fe3b0aef844dbd70d2126e2fe Asset: minecraft/lang/it_it.json
+Downloading: https://resources.download.minecraft.net/a2/a296ac336bb8168fb37226355b683b61926ab748 Asset: minecraft/lang/ja_jp.json
+Downloading: https://resources.download.minecraft.net/71/7121d2134d096d79607bcfccdbcfa51538038977 Asset: minecraft/lang/jbo_en.json
+Downloading: https://resources.download.minecraft.net/97/977a514c3dfcf94f4772116ddfb37c8a0f953e56 Asset: minecraft/lang/ka_ge.json
+Downloading: https://resources.download.minecraft.net/c1/c1b10c15558668e80b5927db4cccfaf40f0ded91 Asset: minecraft/lang/kk_kz.json
+Downloading: https://resources.download.minecraft.net/b1/b164b61a92d2b398950a9306e7a8630b6f8c5946 Asset: minecraft/lang/kn_in.json
+Downloading: https://resources.download.minecraft.net/10/1024e120d7c35438d9d1f5bfee3906b29a867c1c Asset: minecraft/lang/ko_kr.json
+Downloading: https://resources.download.minecraft.net/b3/b3153fe26f705c233d2dec7eb0309a0479f058cb Asset: minecraft/lang/ksh.json
+Downloading: https://resources.download.minecraft.net/45/455ae2db4097aaabbbf2bf81a3b6afde49c5ff11 Asset: minecraft/lang/kw_gb.json
+Downloading: https://resources.download.minecraft.net/12/12c97acc3c3f1e92d7566980415bd7333b7e1b6f Asset: minecraft/lang/ky_kg.json
+Downloading: https://resources.download.minecraft.net/ae/ae0133dbcb003c1e3cc0c1969cde7e4282a86c6a Asset: minecraft/lang/la_la.json
+Downloading: https://resources.download.minecraft.net/8d/8d5b830ffc2fcc8bfbe00a3597a018dcdaaf41a6 Asset: minecraft/lang/lb_lu.json
+Downloading: https://resources.download.minecraft.net/9d/9dcc0466e81cfdc139ea1051761dabfcee143607 Asset: minecraft/lang/li_li.json
+Downloading: https://resources.download.minecraft.net/38/38e5cfb4f663babf0d74c269a89bacdfb4965fc0 Asset: minecraft/lang/lmo.json
+Downloading: https://resources.download.minecraft.net/88/888453f11909bdadf82dd9f7f2df602f1137e811 Asset: minecraft/lang/lo_la.json
+Downloading: https://resources.download.minecraft.net/e9/e90205b856876d6c6d3d5b8dd47d6169e73ce0e2 Asset: minecraft/lang/lol_us.json
+Downloading: https://resources.download.minecraft.net/33/33e12a5402570111ed2b4a8ae43ed5584b9015c8 Asset: minecraft/lang/lt_lt.json
+Downloading: https://resources.download.minecraft.net/da/daf2fdbd0dd43667bcd47a2317fb56c9aa17e612 Asset: minecraft/lang/lv_lv.json
+Downloading: https://resources.download.minecraft.net/ec/ecd1cf319d31f55fd72a47cb9292e7f7dc2e5b7d Asset: minecraft/lang/lzh.json
+Downloading: https://resources.download.minecraft.net/5f/5f19c9f60fceba08664a8ebcfad57822e0df0676 Asset: minecraft/lang/mk_mk.json
+Downloading: https://resources.download.minecraft.net/a4/a47ffe44adf1deef4568fe25227dd5636138a867 Asset: minecraft/lang/mn_mn.json
+Downloading: https://resources.download.minecraft.net/f4/f47bf082d6aabd8bdde8d5a9bc56c7050db87672 Asset: minecraft/lang/ms_my.json
+Downloading: https://resources.download.minecraft.net/8a/8acee0c4327c36708fc3415fc048ed72f06f3f90 Asset: minecraft/lang/mt_mt.json
+Downloading: https://resources.download.minecraft.net/70/70898f954e6bff108609d5606017b537ac8e3411 Asset: minecraft/lang/nah.json
+Downloading: https://resources.download.minecraft.net/d5/d52b2d9b0e4d1e10b85ef8ef84bac36bb0b97d06 Asset: minecraft/lang/nds_de.json
+Downloading: https://resources.download.minecraft.net/32/3231560416793f1ee6ec9de597cc2c3e625d06fa Asset: minecraft/lang/nl_be.json
+Downloading: https://resources.download.minecraft.net/0c/0c5c89bd749ea06f9c724cd7a26d0b69d0d88de4 Asset: minecraft/lang/nl_nl.json
+Downloading: https://resources.download.minecraft.net/55/555acf64a07f8417889d8b3e154bcd931771d4b3 Asset: minecraft/lang/nn_no.json
+Downloading: https://resources.download.minecraft.net/9b/9be24309f670e8e01e15e8695ba4d71b59b438f4 Asset: minecraft/lang/no_no.json
+Downloading: https://resources.download.minecraft.net/f9/f9fda9505f1983ce30a7826bae99c5a168cb16f2 Asset: minecraft/lang/oc_fr.json
+Downloading: https://resources.download.minecraft.net/19/19e84f0fb6a9ebc67e46537d63d13d948ec4f90f Asset: minecraft/lang/ovd.json
+Downloading: https://resources.download.minecraft.net/19/19294ed78d3e26e9e5732cf28561179b14a86c07 Asset: minecraft/lang/pl_pl.json
+Downloading: https://resources.download.minecraft.net/17/17c6a831920977e0dbca7357830f4bf90c235e27 Asset: minecraft/lang/pls.json
+Downloading: https://resources.download.minecraft.net/5c/5c4e81285dbda60479129a13832e8634a868fd39 Asset: minecraft/lang/pt_br.json
+Downloading: https://resources.download.minecraft.net/47/47dd3be147976f8f73aee5f14e66714c4fb9f588 Asset: minecraft/lang/pt_pt.json
+Downloading: https://resources.download.minecraft.net/d1/d1f36b2582c86885aa6e1f96d549e2f7361ee935 Asset: minecraft/lang/qcb_es.json
+Downloading: https://resources.download.minecraft.net/9d/9d7003daa2513fa304653dcd5745464c6b55b4cb Asset: minecraft/lang/qid.json
+Downloading: https://resources.download.minecraft.net/a6/a6bbbf62751b46bdef1cd12c15a7ad962f91454a Asset: minecraft/lang/qya_aa.json
+Downloading: https://resources.download.minecraft.net/e3/e30d628905b3246ef72ec5d30fb7c949e21255b5 Asset: minecraft/lang/ro_ro.json
+Downloading: https://resources.download.minecraft.net/f5/f592b17e10ee482b79dd4098fd596600e1588140 Asset: minecraft/lang/rpr.json
+Downloading: https://resources.download.minecraft.net/9d/9d91452322bb46c366215d6ac17c0ca1a06a168b Asset: minecraft/lang/ru_ru.json
+Downloading: https://resources.download.minecraft.net/71/714e6d34e91c0a9d249761e61405af4e5e4afaee Asset: minecraft/lang/ry_ua.json
+Downloading: https://resources.download.minecraft.net/9e/9ea4e1b64ec87420cbfc8dfd911bd0d0d96cc36a Asset: minecraft/lang/sah_sah.json
+Downloading: https://resources.download.minecraft.net/dd/ddc4140a112926c77defc824a4f2c9bca44d0d5a Asset: minecraft/lang/se_no.json
+Downloading: https://resources.download.minecraft.net/9c/9c1eecf34d3e5e6d66f9c00118131de8f3a8960c Asset: minecraft/lang/sk_sk.json
+Downloading: https://resources.download.minecraft.net/3a/3a54d9c7e2f1af8ff005577b1f3d878663345953 Asset: minecraft/lang/sl_si.json
+Downloading: https://resources.download.minecraft.net/0c/0c76ca75ef48d254dcdbe6cf93ad1de3ef15eba1 Asset: minecraft/lang/so_so.json
+Downloading: https://resources.download.minecraft.net/77/77992fbe37f83f234424bbdf41c6b5c8054d6e1e Asset: minecraft/lang/sq_al.json
+Downloading: https://resources.download.minecraft.net/4d/4de1bc66df6ad7ef0a69fbda4dc4c929a0fa0430 Asset: minecraft/lang/sr_cs.json
+Downloading: https://resources.download.minecraft.net/34/341d266f2a31ba2678564e3d31b8ad8d2fb12db0 Asset: minecraft/lang/sr_sp.json
+Downloading: https://resources.download.minecraft.net/db/dbbec9349c65dd3594c53ac0ef321f5a0f3bb35f Asset: minecraft/lang/sv_se.json
+Downloading: https://resources.download.minecraft.net/14/1467c38dfdcb3a037eaf3c5693954e21a9cbdfff Asset: minecraft/lang/sxu.json
+Downloading: https://resources.download.minecraft.net/e2/e26fefd9708daeb6bc6cd3c058b95a210ae92070 Asset: minecraft/lang/szl.json
+Downloading: https://resources.download.minecraft.net/72/72461e6d18f0c785d8cff177210148d827a21502 Asset: minecraft/lang/ta_in.json
+Downloading: https://resources.download.minecraft.net/15/151c8c7783872bd7d8d47b707c6adacb3a78e4fe Asset: minecraft/lang/th_th.json
+Downloading: https://resources.download.minecraft.net/ba/ba78799692ac1921c8c84fabebe2d18bcde34cb4 Asset: minecraft/lang/tl_ph.json
+Downloading: https://resources.download.minecraft.net/fa/fac51e9820f472ece0852e42dc34dd234df60d38 Asset: minecraft/lang/tlh_aa.json
+Downloading: https://resources.download.minecraft.net/bc/bcddf5482a4aa63460f0f32e8ca40cfa962babca Asset: minecraft/lang/tok.json
+Downloading: https://resources.download.minecraft.net/c4/c477cf46bab25c94cb73c5268636f067a39f1a96 Asset: minecraft/lang/tr_tr.json
+Downloading: https://resources.download.minecraft.net/eb/ebd4ded6c15662d31deb030510bf793efcefcb68 Asset: minecraft/lang/tt_ru.json
+Downloading: https://resources.download.minecraft.net/e2/e2f00c60cff344dfde6ba3d2831ecea9a8985e19 Asset: minecraft/lang/tzo_mx.json
+Downloading: https://resources.download.minecraft.net/ee/ee87c707908270ee40538c0f7b9cb8b7f3d2546f Asset: minecraft/lang/uk_ua.json
+Downloading: https://resources.download.minecraft.net/66/669b0c53549d86680cd3be052e8e275c1f9d9d77 Asset: minecraft/lang/uz_uz.json
+Downloading: https://resources.download.minecraft.net/a8/a859cb11375c2f46b814396f8f789d8cdb3cc5cb Asset: minecraft/lang/val_es.json
+Downloading: https://resources.download.minecraft.net/26/26ec68a3d786e7e6374f42bb6ba69028a8e484aa Asset: minecraft/lang/vec_it.json
+Downloading: https://resources.download.minecraft.net/5f/5fd806be6a53aa6a03a37adc03e853e4a07e461b Asset: minecraft/lang/vi_vn.json
+Downloading: https://resources.download.minecraft.net/ba/ba9b34ad6ce090a7691e837152e70f8121215340 Asset: minecraft/lang/vp_vl.json
+Downloading: https://resources.download.minecraft.net/5a/5af901b9db102aee24595d9ed2f51ef80bec7e1c Asset: minecraft/lang/vro.json
+Downloading: https://resources.download.minecraft.net/15/15e21ab5779da1e4c69d301e1ecbd33463beb8ed Asset: minecraft/lang/yi_de.json
+Downloading: https://resources.download.minecraft.net/05/05b37e097a1efc94ed5da1a8a38365fdca77dd32 Asset: minecraft/lang/yo_ng.json
+Downloading: https://resources.download.minecraft.net/0f/0f670c974705eb4868baf9d6760ad2f5ea52fc2b Asset: minecraft/lang/zh_cn.json
+Downloading: https://resources.download.minecraft.net/cc/cc2aa19ce2fc167cff61947ab4dc57c69e50a0b2 Asset: minecraft/lang/zh_hk.json
+Downloading: https://resources.download.minecraft.net/4e/4ef0b17ab30fdd102c142fcd7d40ce21e4524628 Asset: minecraft/lang/zh_tw.json
+Downloading: https://resources.download.minecraft.net/c7/c7a31ae5d39d49f34f463652fae4ff88bd1376b6 Asset: minecraft/lang/zlm_arab.json
+Downloading: https://resources.download.minecraft.net/bf/bfc3c2e9e66b293475a7f23160d7494f303b6c80 Asset: pack.mcmeta
+
+> Task :extractNatives
+> Task :makeSrcDirs
+> Task :prepareRuns
+> Task :prepareRunServer
+> Task :prepareRunServerCompile
+
+> Task :runServer
+2026-11-03 12:12:26,297 main WARN Advanced terminal features are not available in this environment
+[12:12:26] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--universe, machine-kit-universe, --world, smoke, --launchTarget, forgeserveruserdev, --gameDir, ., --fml.forgeVersion, 47.3.10, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --nogui]
+[12:12:26] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.20.1 by Microsoft; OS Windows 11 arch amd64 version 10.0
+[12:12:26] [main/DEBUG] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Found launch services [fmlclientdev,forgeclient,minecraft,forgegametestserverdev,fmlserveruserdev,fmlclient,fmldatauserdev,forgeserverdev,forgeserveruserdev,forgeclientdev,forgeclientuserdev,forgeserver,forgedatadev,fmlserver,fmlclientuserdev,fmlserverdev,forgedatauserdev,testharness,forgegametestserveruserdev]
+[12:12:26] [main/DEBUG] [cp.mo.mo.NameMappingServiceHandler/MODLAUNCHER]: Found naming services : [srgtomcp]
+[12:12:26] [main/DEBUG] [cp.mo.mo.LaunchPluginHandler/MODLAUNCHER]: Found launch plugins: [mixin,eventbus,slf4jfixer,object_holder_definalize,runtime_enum_extender,capability_token_subclass,accesstransformer,runtimedistcleaner]
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Discovering transformation services
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path GAMEDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate\run
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path MODSDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate\run\mods
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path CONFIGDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate\run\config
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path FMLCONFIG is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate\run\config\fml.toml
+[12:12:26] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Configuration file C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate\run\config\fml.toml is not correct. Correcting
+[12:12:26] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []
+[12:12:26] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowLogHelpMessage] was corrected from null to true
+[12:12:26] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false
+[12:12:26] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowShowCPU] was corrected from null to false
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Found additional transformation services from discovery services: 
+[12:12:26] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserveruserdev
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Found transformer services : [mixin,fml]
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Transformation services loading
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Loading service mixin
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Loaded service mixin
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Loading service fml
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.LauncherVersion/CORE]: Found FMLLauncher version 1.0
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML 1.0 loading
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML found ModLauncher version : 10.0.9+10.0.9+main.dcd20f30
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML found AccessTransformer version : 8.0.4+66+master.c09db6d7
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML found EventBus version : 6.0.5+6.0.5+master.eb8e549b
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Found Runtime Dist Cleaner
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML found CoreMod version : 5.1.6
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Found ForgeSPI package implementation version 7.0.1+7.0.1+master.d2b38bf6
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Found ForgeSPI package specification 5
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Loaded service fml
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Configuring option handling for services
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Transformation services initializing
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformation service mixin
+[12:12:26] [main/DEBUG] [mixin/]: MixinService [ModLauncher] was successfully booted in cpw.mods.cl.ModuleClassLoader@63021689
+[12:12:26] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/Administrator/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=SERVER
+[12:12:26] [main/DEBUG] [mixin/]: Initialising Mixin Platform Manager
+[12:12:26] [main/DEBUG] [mixin/]: Adding mixin platform agents for container ModLauncher Root Container(ModLauncher:4f56a0a2)
+[12:12:26] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for ModLauncher Root Container(ModLauncher:4f56a0a2)
+[12:12:26] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container ModLauncher Root Container(ModLauncher:4f56a0a2)
+[12:12:26] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for ModLauncher Root Container(ModLauncher:4f56a0a2)
+[12:12:26] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container ModLauncher Root Container(ModLauncher:4f56a0a2)
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformation service mixin
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformation service fml
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Setting up basic FML game directories
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path GAMEDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate\run
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path MODSDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate\run\mods
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path CONFIGDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate\run\config
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path FMLCONFIG is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate\run\config\fml.toml
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Loading configuration
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Preparing ModFile
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Preparing launch handler
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Using forgeserveruserdev as launch service
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Received command line version data  : VersionInfo[forgeVersion=47.3.10, mcVersion=1.20.1, mcpVersion=20230612.114412, forgeGroup=net.minecraftforge]
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformation service fml
+[12:12:26] [main/DEBUG] [cp.mo.mo.NameMappingServiceHandler/MODLAUNCHER]: Current naming domain is 'mcp'
+[12:12:26] [main/DEBUG] [cp.mo.mo.NameMappingServiceHandler/MODLAUNCHER]: Identified name mapping providers {srg=srgtomcp:1234}
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Transformation services begin scanning
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Beginning scan trigger - transformation service mixin
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: End scan trigger - transformation service mixin
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Beginning scan trigger - transformation service fml
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Initiating mod scan
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModListHandler/CORE]: Found mod coordinates from lists: []
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModDiscoverer/CORE]: Found Mod Locators : (mods folder:null),(maven libs:null),(exploded directory:null),(minecraft:null),(userdev classpath:null)
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModDiscoverer/CORE]: Found Dependency Locators : (JarInJar:null)
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.ta.CommonLaunchHandler/CORE]: Got mod coordinates hbmaddontemplate%%C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate\build\resources\main;hbmaddontemplate%%C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate\build\classes\java\main from env
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.ta.CommonLaunchHandler/CORE]: Found supplied mod coordinates [{hbmaddontemplate=[C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate\build\resources\main, C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate\build\classes\java\main]}]
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar with {minecraft} mods - versions {1.20.1}
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.3.10\7a15037366722893d76a3d0b2e9d1fd13a63a22d\javafmllanguage-1.20.1-47.3.10.jar
+[12:12:26] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.3.10\7a15037366722893d76a3d0b2e9d1fd13a63a22d\javafmllanguage-1.20.1-47.3.10.jar is missing mods.toml file
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.3.10\e67d9b3451d64ccc812cbbd33c066bd3ebbf2167\lowcodelanguage-1.20.1-47.3.10.jar
+[12:12:26] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.3.10\e67d9b3451d64ccc812cbbd33c066bd3ebbf2167\lowcodelanguage-1.20.1-47.3.10.jar is missing mods.toml file
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.3.10\2023f9726a509c5ba5a925cac934944066093de8\mclanguage-1.20.1-47.3.10.jar
+[12:12:26] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.3.10\2023f9726a509c5ba5a925cac934944066093de8\mclanguage-1.20.1-47.3.10.jar is missing mods.toml file
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.3.10\523aa0cd9a773b2b56268d8689b2fb5c1f072941\fmlcore-1.20.1-47.3.10.jar
+[12:12:26] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.3.10\523aa0cd9a773b2b56268d8689b2fb5c1f072941\fmlcore-1.20.1-47.3.10.jar is missing mods.toml file
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate\build\resources\main
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file main with {hbmaddontemplate} mods - versions {0.1.0}
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file  with {forge} mods - versions {47.3.10}
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file hbm1201core-0.1.0_mapped_official_1.20.1.jar with {hbm1201core} mods - versions {0.1.0}
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file hbm1201core-0.1.0_mapped_official_1.20.1.jar with {hbm1201core} mods - versions {0.1.0}
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.UniqueModListBuilder/]: Found 2 mods for first modid hbm1201core, selecting most recent based on version data
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.UniqueModListBuilder/]: Selected file hbm1201core-0.1.0_mapped_official_1.20.1.jar for modid hbm1201core with version 0.1.0
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from hbm1201core-0.1.0_mapped_official_1.20.1.jar, it does not contain dependency information.
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar, it does not contain dependency information.
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from , it does not contain dependency information.
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from main, it does not contain dependency information.
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from mclanguage-1.20.1-47.3.10.jar, it does not contain dependency information.
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from javafmllanguage-1.20.1-47.3.10.jar, it does not contain dependency information.
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from fmlcore-1.20.1-47.3.10.jar, it does not contain dependency information.
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from lowcodelanguage-1.20.1-47.3.10.jar, it does not contain dependency information.
+[12:12:26] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar with {minecraft} mods - versions {1.20.1}
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Loading mod file C:\Users\Administrator\.gradle\caches\forge_gradle\minecraft_user_repo\net\minecraftforge\forge\1.20.1-47.3.10_mapped_official_1.20.1\forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar with languages [LanguageSpec[languageName=minecraft, acceptedVersions=1]]
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file hbm1201core-0.1.0_mapped_official_1.20.1.jar with {hbm1201core} mods - versions {0.1.0}
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Loading mod file C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=[47,)]]
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file  with {forge} mods - versions {47.3.10}
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Loading mod file / with languages [LanguageSpec[languageName=javafml, acceptedVersions=[24,]]]
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Found coremod field_to_method with Javascript path coremods/field_to_method.js
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Found coremod field_to_instanceof with Javascript path coremods/field_to_instanceof.js
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Found coremod add_bouncer_method with Javascript path coremods/add_bouncer_method.js
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Found coremod method_redirector with Javascript path coremods/method_redirector.js
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Found coremod coremods/field_to_method.js
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Found coremod coremods/field_to_instanceof.js
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Found coremod coremods/add_bouncer_method.js
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Found coremod coremods/method_redirector.js
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate\build\resources\main
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file main with {hbmaddontemplate} mods - versions {0.1.0}
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Loading mod file C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate\build\resources\main with languages [LanguageSpec[languageName=javafml, acceptedVersions=[47,)]]
+[12:12:26] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: End scan trigger - transformation service fml
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.LanguageLoadingProvider/CORE]: Found 3 language providers
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.LanguageLoadingProvider/CORE]: Found language provider minecraft, version 1.0
+[12:12:26] [main/DEBUG] [ne.mi.fm.lo.LanguageLoadingProvider/CORE]: Found language provider lowcodefml, version 47
+[12:12:27] [main/DEBUG] [ne.mi.fm.lo.LanguageLoadingProvider/CORE]: Found language provider javafml, version 47
+[12:12:27] [main/DEBUG] [ne.mi.fm.lo.ModSorter/]: Configured system mods: [minecraft, forge]
+[12:12:27] [main/DEBUG] [ne.mi.fm.lo.ModSorter/]: Found system mod: minecraft
+[12:12:27] [main/DEBUG] [ne.mi.fm.lo.ModSorter/]: Found system mod: forge
+[12:12:27] [main/DEBUG] [ne.mi.fm.lo.ModSorter/LOADING]: Found 5 mod requirements (5 mandatory, 0 optional)
+[12:12:27] [main/DEBUG] [ne.mi.fm.lo.ModSorter/LOADING]: Found 0 mod requirements missing (0 mandatory, 0 optional)
+[12:12:27] [main/DEBUG] [ne.mi.fm.lo.MCPNamingService/CORE]: Loaded 33222 method mappings from methods.csv
+[12:12:27] [main/DEBUG] [ne.mi.fm.lo.MCPNamingService/CORE]: Loaded 31003 field mappings from fields.csv
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Transformation services loading transformers
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformers for transformation service mixin
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformers for transformation service mixin
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformers for transformation service fml
+[12:12:27] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Loading coremod transformers
+[12:12:27] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: Loading CoreMod from coremods/field_to_method.js
+[12:12:27] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[12:12:27] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: Loading CoreMod from coremods/field_to_instanceof.js
+[12:12:27] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[12:12:27] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: Loading CoreMod from coremods/add_bouncer_method.js
+[12:12:27] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[12:12:27] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: Loading CoreMod from coremods/method_redirector.js
+[12:12:27] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@32fa809f to Target : CLASS {Lnet/minecraft/world/level/biome/Biome;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@696b4a95 to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/Structure;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6c1cfa53 to Target : CLASS {Lnet/minecraft/world/effect/MobEffectInstance;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@4d68b571 to Target : CLASS {Lnet/minecraft/world/level/block/LiquidBlock;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@52b06bef to Target : CLASS {Lnet/minecraft/world/item/BucketItem;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@61bcbcce to Target : CLASS {Lnet/minecraft/world/level/block/StairBlock;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6af91cc8 to Target : CLASS {Lnet/minecraft/world/level/block/FlowerPotBlock;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6232ffdb to Target : CLASS {Lnet/minecraft/world/item/ItemStack;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@330c1f61 to Target : CLASS {Lnet/minecraft/network/play/client/CClientSettingsPacket;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/OceanRuinPieces$OceanRuinPiece;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/entity/animal/horse/SkeletonTrapGoal;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/entity/monster/Spider;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/OceanMonumentPieces$OceanMonumentPiece;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/entity/monster/ZombieVillager;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/level/NaturalSpawner;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/entity/monster/Strider;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/entity/monster/Zombie;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/server/commands/RaidCommand;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/entity/npc/Villager;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/server/commands/SummonCommand;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/entity/animal/frog/Tadpole;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/entity/EntityType;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/entity/raid/Raid;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/level/levelgen/PatrolSpawner;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/WoodlandMansionPieces$WoodlandMansionPiece;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/entity/ai/village/VillageSiege;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/entity/npc/CatSpawner;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/SwampHutPiece;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/entity/monster/Evoker$EvokerSummonSpellGoal;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/level/levelgen/PhantomSpawner;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@37d28f02 to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate;} {} {V}
+[12:12:27] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformers for transformation service fml
+[12:12:28] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:ModLauncher Root Container(ModLauncher:4f56a0a2)]
+[12:12:28] [main/DEBUG] [mixin/]: Processing launch tasks for PlatformAgent[MixinPlatformAgentDefault:ModLauncher Root Container(ModLauncher:4f56a0a2)]
+[12:12:28] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(hbm1201core)
+[12:12:28] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(hbm1201core)
+[12:12:28] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(hbm1201core)
+[12:12:28] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(hbm1201core)
+[12:12:28] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(hbm1201core)
+[12:12:28] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbm1201core)]
+[12:12:28] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(minecraft)
+[12:12:28] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(minecraft)
+[12:12:28] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(minecraft)
+[12:12:28] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(minecraft)
+[12:12:28] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(minecraft)
+[12:12:28] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(minecraft)]
+[12:12:28] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(forge)
+[12:12:28] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(forge)
+[12:12:28] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(forge)
+[12:12:28] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(forge)
+[12:12:28] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(forge)
+[12:12:28] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(forge)]
+[12:12:28] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(hbmaddontemplate)
+[12:12:28] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(hbmaddontemplate)
+[12:12:28] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(hbmaddontemplate)
+[12:12:28] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(hbmaddontemplate)
+[12:12:28] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(hbmaddontemplate)
+[12:12:28] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbmaddontemplate)]
+[12:12:28] [main/DEBUG] [mixin/]: inject() running with 5 agents
+[12:12:28] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:ModLauncher Root Container(ModLauncher:4f56a0a2)]
+[12:12:28] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbm1201core)]
+[12:12:28] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(minecraft)]
+[12:12:28] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(forge)]
+[12:12:28] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbmaddontemplate)]
+[12:12:28] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserveruserdev' with arguments [--gameDir, ., --universe, machine-kit-universe, --world, smoke, --nogui]
+[12:12:28] [main/DEBUG] [mixin/]: Error cleaning class output directory: .mixin.out
+[12:12:28] [main/DEBUG] [mixin/]: Preparing mixins for MixinEnvironment[DEFAULT]
+[12:12:28] [main/DEBUG] [io.ne.ut.in.lo.InternalLoggerFactory/]: Using SLF4J as the default logging framework
+[12:12:28] [main/DEBUG] [io.ne.ut.ResourceLeakDetector/]: -Dio.netty.leakDetection.level: simple
+[12:12:28] [main/DEBUG] [io.ne.ut.ResourceLeakDetector/]: -Dio.netty.leakDetection.targetRecords: 4
+[12:12:28] [main/WARN] [minecraft/Eula]: Failed to load eula.txt
+[12:12:28] [main/INFO] [minecraft/Main]: You need to agree to the EULA in order to run the server. Go to eula.txt for more info.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 32s
+10 actionable tasks: 8 executed, 2 up-to-date

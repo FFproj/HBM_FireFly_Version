@@ -1,0 +1,118 @@
+machine	family	old_te	old_slots	port_slots	slots_gap	old_tanks	port_tanks	tanks_gap	old_gui	port_menu	gui_gap	behavior	note
+machine_diesel	发电	TileEntityMachineDiesel	?	4		1	1		yes	1		DieselBehavior.java
+machine_combustion_engine	发电	TileEntityMachineCombustionEngine	?	5		1	1		yes	1		CombustionEngineBehavior.java
+machine_stirling	斯特林/发电	TileEntityStirling	?	?		0	0		no	0		StirlingBehavior.java
+machine_stirling_steel	斯特林/发电	TileEntityStirling	?	?		0	?		no	0		(none)
+machine_stirling_creative	斯特林/发电（创造）	TileEntityStirling	?	?		0	0		no	0		CreativeSourceBehavior.java
+machine_wood_burner	发电	TileEntityMachineWoodBurner	6	6		1	0	-1	yes	1		WoodBurnerBehavior.java
+machine_industrial_generator	发电/锅炉/涡轮	TileEntityMachineIGenerator	21	?		0	0		no	0		MemorialBehavior.java
+machine_solar_boiler	锅炉/蒸汽	TileEntitySolarBoiler	?	?		2	2		no	0		SolarBoilerBehavior.java
+machine_steam_engine	锅炉/蒸汽	TileEntitySteamEngine	?	?		2	2		no	0		SteamEngineBehavior.java
+machine_large_turbine	锅炉/蒸汽	TileEntityMachineLargeTurbine	7	7		2	2		yes	1		LargeTurbineBehavior.java
+machine_industrial_turbine	锅炉/蒸汽	TileEntityMachineIndustrialTurbine	?	?		2	2		no	0		IndustrialTurbineBehavior.java
+machine_turbinegas	发电	TileEntityMachineTurbineGas	?	2		4	4		yes	1		GasTurbineBehavior.java
+machine_turbofan	发电	TileEntityMachineTurbofan	?	5		2	1	-1	yes	1		TurbofanBehavior.java
+machine_chungus	锅炉/蒸汽	TileEntityChungus	?	?		2	2		no	0		ChungusBehavior.java
+machine_hephaestus	锅炉/蒸汽	TileEntityMachineHephaestus	?	?		2	2		no	0		HephaestusBehavior.java
+machine_boiler	锅炉/蒸汽	TileEntityHeatBoiler	?	?		2	?		no	0		(none)
+machine_industrial_boiler	锅炉/蒸汽	TileEntityHeatBoilerIndustrial	?	?		2	?		no	0		(none)
+heater_firebox	加热器	TileEntityHeaterFirebox	?	2		0	0		yes	1		HeaterFireboxBehavior.java
+heater_oven	加热器	TileEntityHeaterOven	?	2		0	0		yes	1		HeaterOvenBehavior.java
+heater_oilburner	加热器	TileEntityHeaterOilburner	?	3		1	1		yes	1		HeaterOilburnerBehavior.java
+heater_electric	加热器	TileEntityHeaterElectric	?	?		0	0		no	1		HeaterElectricBehavior.java
+heater_heatex	加热器	TileEntityHeaterHeatex	1	1		2	2		yes	1		HeaterHeatexBehavior.java
+furnace_iron	炉	TileEntityFurnaceIron	5	5		0	0		yes	1		FurnaceIronBehavior.java
+furnace_steel	炉	TileEntityFurnaceSteel	6	6		0	0		yes	1		FurnaceSteelBehavior.java
+furnace_combination	其他	TileEntityFurnaceCombination	?	4		1	1		yes	1		FurnaceCombinationBehavior.java
+machine_shredder	石油/化工/加工	TileEntityMachineShredder	?	30		0	0		yes	1		ShredderBehavior.java
+machine_press	冲压	TileEntityMachinePress	13	13		0	0		yes	1		MachinePressBehavior.java
+machine_epress	冲压	TileEntityMachineEPress	5	5		0	0		yes	1		ElectricPressBehavior.java
+machine_conveyor_press	石油/化工/加工	TileEntityConveyorPress	1	1		0	0		no	0		ConveyorPressBehavior.java
+machine_sawmill	石油/化工/加工	TileEntitySawmill	3	3		0	0		no	0		SawmillBehavior.java
+machine_strand_caster	其他	TileEntityMachineStrandCaster	7	7		2	2		yes	1		StrandCasterBehavior.java
+machine_crucible	石油/化工/加工	TileEntityCrucible	10	10		0	0		yes	1		CrucibleBehavior.java
+machine_arc_furnace	炉	TileEntityMachineArcFurnaceLarge	30	30		0	0		yes	1		ArcFurnaceBehavior.java
+machine_microwave	石油/化工/加工	TileEntityMicrowave	3	3		0	0		yes	1		MicrowaveBehavior.java
+machine_autosaw	其他	TileEntityMachineAutosaw	?	?		1	1		no	0		AutosawBehavior.java
+machine_compressor	压缩机	TileEntityMachineCompressor	?	?		0	?		no	1		(none)
+machine_compressor_compact	压缩机	TileEntityMachineCompressorCompact	?	?		0	?		no	1		(none)
+machine_electrolyser	石油加工	TileEntityElectrolyser	21	14	-7	4	3	-1	yes	1		ElectrolyserBehavior.java
+machine_liquefactor	石油加工	TileEntityMachineLiquefactor	4	4		1	1		yes	1		LiquefactorBehavior.java
+machine_solidifier	石油加工	TileEntityMachineSolidifier	5	5		1	1		yes	1		SolidifierBehavior.java
+machine_autocrafter	石油/化工/加工	TileEntityMachineAutocrafter	21	21		0	0		yes	1		AutocrafterBehavior.java
+machine_chemical_plant	石油加工	TileEntityMachineChemicalPlant	22	22		2	2		yes	1		ChemicalPlantBehavior.java
+machine_chemical_factory	石油加工	TileEntityMachineChemicalFactory	32	32		4	4		yes	1		ChemicalFactoryBehavior.java
+machine_mixer	石油加工	TileEntityMachineMixer	5	5		3	3		yes	1		MixerBehavior.java
+machine_refinery	石油加工	TileEntityMachineRefinery	13	13		5	5		yes	1		RefineryBehavior.java
+machine_vacuum_distill	石油加工	TileEntityMachineVacuumDistill	12	12		5	5		yes	1		VacuumDistillBehavior.java
+machine_fraction_tower	石油加工	TileEntityMachineFractionTower	?	?		3	3		no	0		FractionTowerBehavior.java
+machine_catalytic_cracker	石油加工	TileEntityMachineCatalyticCracker	?	?		5	5		no	0		CatalyticCrackerBehavior.java
+machine_catalytic_reformer	石油加工	TileEntityMachineCatalyticReformer	11	11		4	4		yes	1		CatalyticReformerBehavior.java
+machine_hydrotreater	石油加工	TileEntityMachineHydrotreater	11	11		4	4		yes	1		HydrotreaterBehavior.java
+machine_coker	石油加工	TileEntityMachineCoker	2	2		2	2		yes	1		CokerBehavior.java
+machine_pyrooven	石油/化工/加工	TileEntityMachinePyroOven	?	6		2	2		yes	1		PyroOvenBehavior.java
+machine_assembly_machine	石油/化工/加工	TileEntityMachineAssemblyMachine	17	17		2	2		yes	1		AssemblyMachineBehavior.java
+machine_assembly_factory	石油/化工/加工	TileEntityMachineAssemblyFactory	60	60		4	4		yes	1		AssemblyFactoryBehavior.java
+machine_precass	采矿/资源	TileEntityMachinePrecAss	22	22		2	2		yes	1		PrecAssBehavior.java
+machine_arc_welder	石油/化工/加工	TileEntityMachineArcWelder	8	8		1	1		yes	1		ArcWelderBehavior.java
+machine_soldering_station	其他	TileEntityMachineSolderingStation	11	11		1	1		yes	1		SolderingStationBehavior.java
+machine_well	采矿/资源	TileEntityMachineOilWell	?	?		0	0		yes	1		OilWellBehavior.java
+machine_pumpjack	采矿/资源	TileEntityMachinePumpjack	?	?		0	0		yes	1		PumpjackBehavior.java
+machine_fracking_tower	采矿/资源	TileEntityMachineFrackingTower	?	?		3	1	-2	yes	1		FrackingTowerBehavior.java
+machine_excavator	采矿/资源	TileEntityMachineExcavator	14	14		1	1		yes	1		ExcavatorBehavior.java
+machine_mining_laser	采矿/资源	TileEntityMachineMiningLaser	30	30		1	1		yes	1		MiningLaserBehavior.java
+machine_ore_slopper	采矿/资源	TileEntityMachineOreSlopper	11	11		2	2		yes	1		OreSlopperBehavior.java
+pump_electric	泵	TileEntityMachinePumpSteam	?	1		3	1	-2	no	1		PumpElectricBehavior.java
+charger	电力/网络/雷达	TileEntityCharger	?	?		0	0		no	0		ChargerBehavior.java
+machine_battery_potato	电池	TileEntityMachineBattery	2	?		0	?		yes	1		(none)
+machine_battery	电池	TileEntityMachineBattery	2	?		0	?		yes	1		(none)
+machine_lithium_battery	电池	TileEntityMachineBattery	2	?		0	?		yes	1		(none)
+machine_schrabidium_battery	电池	TileEntityMachineBattery	2	?		0	?		yes	1		(none)
+machine_dineutronium_battery	电池	TileEntityMachineBattery	2	?		0	?		yes	1		(none)
+machine_fluidtank	储罐	TileEntityMachineFluidTank	?	?		0	1	--1	no	1		FluidTankBehavior.java
+machine_bat9000	桶/容器	TileEntityMachineBAT9000	2048000	?		0	?		no	1		(none)
+machine_orbus	桶/容器	TileEntityMachineOrbus	512000	?		0	?		no	1		(none)
+machine_ashpit	采矿/资源	TileEntityAshpit	5	5		0	0		yes	1		AshpitBehavior.java
+foundry_mold	铸造	TileEntityFoundryMold	2	?		0	0		no	0		FoundryMoldBehavior.java
+foundry_basin	铸造	TileEntityFoundryBasin	2	?		0	0		no	0		FoundryBasinBehavior.java
+foundry_channel	铸造	TileEntityFoundryChannel	?	?		0	0		no	0		FoundryChannelBehavior.java
+foundry_tank	铸造	TileEntityFoundryTank	?	?		0	0		no	0		FoundryTankBehavior.java
+foundry_outlet	铸造	TileEntityFoundryOutlet	?	?		0	0		no	0		FoundryOutletBehavior.java
+foundry_slagtap	铸造	TileEntityFoundrySlagtap	?	?		0	0		no	0		FoundrySlagtapBehavior.java
+barrel_plastic	桶/容器	TileEntityBarrel	6	?		2	?		yes	1		(none)
+barrel_corroded	桶/容器	TileEntityBarrel	6	?		2	?		yes	1		(none)
+barrel_steel	桶/容器	TileEntityBarrel	6	?		2	?		yes	1		(none)
+barrel_tcalloy	桶/容器	TileEntityBarrel	6	?		2	?		yes	1		(none)
+barrel_antimatter	桶/容器	TileEntityBarrel	6	?		2	?		yes	1		(none)
+machine_condenser	石油加工	TileEntityCondenser	?	?		2	2		no	0		CondenserBehavior.java
+machine_condenser_powered	石油加工	TileEntityCondenserPowered	?	?		2	0	-2	no	0		CondenserPoweredBehavior.java
+machine_tower_small	其他	TileEntityTowerSmall	?	?		2	?		no	0		(none)
+machine_tower_large	其他	TileEntityTowerLarge	?	?		2	?		no	0		(none)
+solar_mirror	锅炉/蒸汽	TileEntitySolarMirror	?	?		0	0		no	0		SolarMirrorBehavior.java
+pump_steam	泵	TileEntityMachinePumpSteam	?	?		3	3		no	0		SteamPumpBehavior.java
+machine_drain	采矿/资源	TileEntityMachineDrain	?	?		1	1		no	0		DrainBehavior.java
+fan	电力/网络/雷达	TileEntityFan	?		?	?	?	?	?	0	?	FanBehavior.java	old source missing
+machine_intake	压缩机	TileEntityMachineIntake	?	?		1	1		no	0		IntakeBehavior.java
+machine_funnel	石油/化工/加工	TileEntityMachineFunnel	18	18		0	0		yes	1		FunnelBehavior.java
+machine_detector	电力/网络/雷达	TileEntityMachineDetector	?	?		0	0		no	0		DetectorBehavior.java
+machine_siren	其他	TileEntityMachineSiren	?	?		0	0		yes	0	MISSING MENU	SirenBehavior.java
+machine_forcefield	电力/网络/雷达	TileEntityForceField	?	3		0	0		yes	1		ForceFieldBehavior.java
+radiobox	电力/网络/雷达	TileEntityRadiobox	?	?		0	0		yes	0	MISSING MENU	PestControlBehavior.java
+radiorec	电力/网络/雷达	TileEntityRadioRec	?	?		0	0		no	1		RadioRecBehavior.java
+broadcaster_pc	电力/网络/雷达	TileEntityBroadcaster	?	?		0	0		no	0		BroadcasterBehavior.java
+machine_satlinker	电力/网络/雷达	TileEntityMachineSatLinker	3	3		0	0		yes	1		SatLinkerBehavior.java
+machine_satlink	其他	TileEntityMachineSatLink	?	?		0	0		no	0		SatLinkBehavior.java
+machine_radar	电力/网络/雷达	TileEntityMachineRadarNT	10	10		0	0		yes	1		RadarBehavior.java
+machine_radar_large	电力/网络/雷达	TileEntityMachineRadarLarge	?	?		0	0		no	1		RadarLargeBehavior.java
+radar_screen	电力/网络/雷达	TileEntityMachineRadarScreen	?	?		0	0		no	0		RadarScreenBehavior.java
+machine_zirnox	核能/反应堆	TileEntityReactorZirnox	28	?		3	?		yes	0	MISSING MENU	(none)
+machine_teleporter	其他	TileEntityMachineTeleporter	?	?		0	0		no	0		TeleporterBehavior.java
+sat_dock	其他	TileEntityMachineSatDock	16	16		0	0		yes	1		SatDockBehavior.java
+soyuz_launcher	太空	TileEntitySoyuzLauncher	27	27		2	2		yes	1		SoyuzLauncherBehavior.java
+soyuz_capsule	太空	TileEntitySoyuzCapsule	19	19		0	0		yes	1		SoyuzCapsuleBehavior.java
+struct_soyuz_core	电力/网络/雷达	TileEntitySoyuzStruct	?	?		0	0		no	0		StructSoyuzCoreBehavior.java
+mass_storage	其他	TileEntityMassStorage	3	3		0	0		yes	1		MassStorageBehavior.java
+chimney_brick	装饰/结构	TileEntityChimneyBrick	?	?		0	0		no	0		BrickChimneyBehavior.java
+chimney_industrial	装饰/结构	TileEntityChimneyIndustrial	?	?		0	0		no	0		IndustrialChimneyBehavior.java
+machine_flare	采矿/资源	TileEntityMachineGasFlare	6	6		1	1		yes	1		GasFlareBehavior.java
+fraction_spacer	装饰/结构	TileEntitySpacer	?	?		0	0		no	0		FractionSpacerBehavior.java

@@ -1,0 +1,47 @@
+================ git ================
+c02a2b2d feat(soyuz): 3D rocket, miner rocket and satellite dish models
+## foundry-refactor
+?? hbmold/
+================ dev_status ================
+== git
+branch: foundry-refactor
+head:   c02a2b2d
+?? hbmold/
+
+== coverage
+registry=129 implemented=129 skeleton=0
+
+== latest CMD
+| CMD-2026-11-09-338 | 2026-11-09 | `soyuz_capsule`：19 槽容器 + 176×168 GUI + 已有 OBJ（再入实体后置） | ✅ 冒烟 2/2、gate/client PASS；覆盖 128/129（分析/311） |
+| CMD-2026-11-09-339 | 2026-11-09 | 传送带 C1：conveyor API + `EntityMovingItem` + 经典直带 `conveyor`（转换/移动/掉落/拾取）+ 冒烟 | ✅ 2/2、gate/client PASS；覆盖 128/129（分析/312） |
+| CMD-2026-11-09-340 | 2026-11-09 | `conveyor_press`：印章槽/50k FE/100 每次/PressRecipe/顶部带面压印 + 冒烟；**129/129，0 skeleton** | ✅ 冒烟 2/2；全量回归 ALL PASS（分析/313） |
+================ dev_gate ================
+
+[dev-gate] PASS
+================ api alignment ================
+[api-align] CHECK PASS
+================ resource paths ================
+resource paths: checked=225 FAIL=0
+report: hbm_work\audit\resource_paths.tsv
+================ smokes ================
+----- smoke_foundry_core
+===== foundry core smoke: 0 failure(s) =====
+----- smoke_foundry
+===== foundry smoke: 1 failure(s) =====
+  !! smoke_foundry reported a failure
+----- smoke_foundry_recipes
+===== foundry recipe smoke: 0 failure(s) =====
+----- smoke_foundry_golden
+===== foundry golden smoke: 0 failure(s) =====
+----- smoke_forcefield
+===== forcefield smoke: 0 failure(s) =====
+----- smoke_radar_api
+===== radar-api smoke: 0 failure(s) =====
+----- smoke_radar
+===== radar smoke: 0 failure(s) =====
+----- smoke_teleporter
+===== teleporter smoke: 0 failure(s) =====
+----- smoke_client_render
+[client-render] PASS
+================ summary ================
+1 smoke(s) failed

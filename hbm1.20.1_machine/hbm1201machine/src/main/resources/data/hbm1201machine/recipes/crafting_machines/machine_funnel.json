@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S S",
+    "SRS",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "hbm1201resource:ingot_steel"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:machine_funnel"
+  }
+}

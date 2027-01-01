@@ -1,0 +1,5 @@
+newmtl hbm
+# Old RenderStorageDrum bound textures/models/machines/drum_gray.png (160x132 UV atlas).
+# The previous block/machine_storage_drum.png was a 16x16 GUI thumbnail, so most UV islands
+# sampled transparent pixels and only a fragment of the drum was visible.
+map_Kd hbm1201machine:block/drum_gray

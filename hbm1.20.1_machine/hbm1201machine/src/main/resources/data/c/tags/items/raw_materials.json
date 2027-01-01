@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:raw_aluminium",
+    "hbm1201resource:raw_beryllium",
+    "hbm1201resource:raw_cobalt",
+    "hbm1201resource:raw_lead",
+    "hbm1201resource:raw_lithium",
+    "hbm1201resource:raw_plutonium",
+    "hbm1201resource:raw_schrabidium",
+    "hbm1201resource:raw_thorium",
+    "hbm1201resource:raw_titanium",
+    "hbm1201resource:raw_tungsten",
+    "hbm1201resource:raw_uranium"
+  ]
+}

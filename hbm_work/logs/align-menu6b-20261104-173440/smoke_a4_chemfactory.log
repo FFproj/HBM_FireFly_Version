@@ -1,0 +1,12 @@
+  PASS no server exceptions
+  PASS recipes parsed
+  PASS module 1 hydrogen
+  PASS module 2 oxygen
+  WARN module 3 output not observed
+  PASS module 4 coltan cleaning
+  PASS coolant produced spent steam
+  PASS factory working state
+  PASS chemical-factory menu uses MenuDataBuilder (energy=3866750, lps=4000)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/a4-chemfactory-20261104-173440.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/a4-chemfactory-20261104-173440.rcon.txt
+[a4-chemfactory] PASS

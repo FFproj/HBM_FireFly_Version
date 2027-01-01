@@ -1,0 +1,20 @@
+{
+  "name": "Space Laboratory",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Scientific satellite that produces data. Data can be collected by placing a drive enclosure onto a port of a $(l:advanced/sat_satlink)ground station$() and filling it with empty disk drives. The type and speed of the data produced depends on the satellite's configuration. An unmodified satellite will produce raw flight data every 15 minutes.$(br2)The space lab can be modified by attaching modules to it, which can be done by simply launching these modules under the same satellite frequency as the space lab. The installed modules are listed in the info text on every connected ground station."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sensor relays can be attached to the space lab to perform an orbital scan, producing orbital data. With a single relay, a full scan takes 100 hours to perform. Luckily, the space lab is modular enough to accept many sensor relays, with no hard limit on how many can be installed. Two relays will make the scan twice as fast, three thrice as fast and so on. With one hundred installed sensor relays, a full scan only takes one hour."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The 0G assembler allows the satellite to produce items in orbit. Like the sensor relay, the assembler can be installed by being launched on the same frequency as an existing space laboratory. More assemblers will scale the production speed linearly. Items can be delivered via rocket, and finished product is delivered using the cargo landing pad. If multiple input items are loaded, they are added to a queue which is processed first to last. The assembler will halt if the output slot is full, and only resume once the finished product is delivered."
+    }
+  ]
+}

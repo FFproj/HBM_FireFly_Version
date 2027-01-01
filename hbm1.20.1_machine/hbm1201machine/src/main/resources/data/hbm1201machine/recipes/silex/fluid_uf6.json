@@ -1,0 +1,19 @@
+{
+  "type": "hbm1201machine:silex",
+  "fluid_input": "uf6",
+  "fluid_produced": 900,
+  "fluid_consumed": 100,
+  "laser": "VISIBLE",
+  "outputs": [
+    {
+      "item": "hbm1201resource:nugget_u235",
+      "count": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm1201resource:nugget_u238",
+      "count": 1,
+      "weight": 11
+    }
+  ]
+}

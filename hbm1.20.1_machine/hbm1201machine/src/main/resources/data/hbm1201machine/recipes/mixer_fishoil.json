@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:mixer",
+  "output": {
+    "fluid": "hbm1201resource:fishoil",
+    "amount": 100,
+    "duration": 50
+  },
+  "solid": {
+    "tag": "minecraft:fishes"
+  },
+  "solidCount": 1
+}

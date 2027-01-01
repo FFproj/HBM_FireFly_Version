@@ -1,0 +1,12 @@
+{
+  "name": "RBMK Tungsten Carbide Neutron Reflector",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_reflector",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The reflector can be used to utilize neutrons that would otherwise leave the RBMK. Path simulation for neutrons that hit the reflector is skipped, rather, neutrons will simply \"teleport\" directly back to their source fuel channel."
+    }
+  ]
+}

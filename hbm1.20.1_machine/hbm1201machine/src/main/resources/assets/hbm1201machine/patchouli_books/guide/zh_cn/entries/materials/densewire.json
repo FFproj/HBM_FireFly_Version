@@ -1,0 +1,12 @@
+{
+  "name": "致密线材",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:wire_dense",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "主要通过铸造来自坩埚的材料制造。致密线材铸模需要致密线材制作，因此在此之前必须使用$(l:machines/arc_welder)电弧焊机$()制造至少一个致密铜线或金线。"
+    }
+  ]
+}

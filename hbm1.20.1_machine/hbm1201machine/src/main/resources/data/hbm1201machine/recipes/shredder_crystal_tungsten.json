@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:shredder",
+  "ingredient": {
+    "item": "hbm1201resource:crystal_tungsten"
+  },
+  "result": {
+    "item": "hbm1201resource:powder_tungsten",
+    "count": 3
+  }
+}

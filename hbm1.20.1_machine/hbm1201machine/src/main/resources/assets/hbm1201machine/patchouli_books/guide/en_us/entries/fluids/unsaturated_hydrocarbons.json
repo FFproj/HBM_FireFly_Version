@@ -1,0 +1,12 @@
+{
+  "name": "Unsaturated Hydrocarbons",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Obtained after $(l:machines/refinery)refining$() $(l:machines/boiler)heated$() cracked crude oil. Unsaturated hydrocarbons are used in both $(l:materials/rubber)rubber$() and perfluoromethyl. It is also used in both PVC directly, and hard plastic through the production of phosgene."
+    }
+  ]
+}

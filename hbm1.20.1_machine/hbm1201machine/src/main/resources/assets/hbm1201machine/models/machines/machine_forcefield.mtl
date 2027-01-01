@@ -1,0 +1,4 @@
+newmtl base
+map_Kd hbm1201machine:block/forcefield_base
+newmtl top
+map_Kd hbm1201machine:block/forcefield_top

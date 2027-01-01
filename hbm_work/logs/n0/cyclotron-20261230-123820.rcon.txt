@@ -1,0 +1,13 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [6, 2] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+4, -60, 4 has the following block data: {amat: 1025, progress: 0, steam: 500, inventory: {Size: 12, Items: [{Slot: 6, id: "hbm1201resource:powder_uranium", Count: 1b}, {Slot: 7, id: "hbm1201resource:powder_gold", Count: 1b}, {Slot: 8, id: "hbm1201resource:nugget_schrabidium", Count: 1b}]}, water: 31500}
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

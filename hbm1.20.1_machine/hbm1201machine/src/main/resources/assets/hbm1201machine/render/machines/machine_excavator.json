@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_excavator",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_excavator.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_excavator",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Main"
+  ],
+  "animated_groups": [
+    {
+      "group": "Crusher1",
+      "pivot": [0.5, 2.0, 3.3125],
+      "axis": "X",
+      "mode": "CUSTOM",
+      "state": "working",
+      "speed": 1,
+      "controller": "hbm1201machine:excavator_crusher_1"
+    },
+    {
+      "group": "Crusher2",
+      "pivot": [0.5, 2.0, 2.6875],
+      "axis": "X",
+      "mode": "CUSTOM",
+      "state": "working",
+      "speed": 1,
+      "controller": "hbm1201machine:excavator_crusher_2"
+    },
+    {
+      "group": "Drillbit",
+      "pivot": [0.5, 0.0, 0.5],
+      "axis": "Y",
+      "mode": "CUSTOM",
+      "state": "working",
+      "speed": 1,
+      "controller": "hbm1201machine:excavator_drill"
+    },
+    {
+      "group": "Shaft",
+      "pivot": [0.5, 0.0, 0.5],
+      "axis": "Y",
+      "mode": "CUSTOM",
+      "state": "working",
+      "speed": 1,
+      "controller": "hbm1201machine:excavator_shaft"
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_excavator.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

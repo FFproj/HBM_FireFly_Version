@@ -1,0 +1,11 @@
+[break-drops] starting server (log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/break-drops-smoke-20261025-193529.log)
+MASTER before: 20, 150, 20 has the following block data: {x: 20, y: 150, z: 20, id: "hbm1201machine:machine", behavior: {side_down: "BOTH", side_west: "BOTH", side_north: "BOTH", side_up: "BOTH", inventory: {Size: 14, Items: [{Slot: 0, id: "minecraft:diamond", Count: 1b}]}, t2_type: "hbm1201resource:oxygen", side_east: "BOTH", t0_type: "minecraft:water", t0_p: 0s, progress: 0, t2_p: 0s, side_south: "BOTH", t1_p: 0s, t1_type: "hbm1201resource:hydrogen"}, formed: 1b, energy: 0L, energyPriority: 2b}
+PART19: 20, 150, 19 has the following block data: {masterZ: 20, offsetX: 0, offsetZ: 1, offsetY: 0, x: 20, y: 150, z: 19, id: "hbm1201machine:sliced_machine_part", masterX: 20, masterY: 150}
+PART21: 20, 150, 21 has the following block data: {masterZ: 20, offsetX: 0, offsetZ: -1, offsetY: 0, x: 20, y: 150, z: 21, id: "hbm1201machine:sliced_machine_part", masterX: 20, masterY: 150}
+DIAMOND: Diamond has the following entity data: {id: "minecraft:diamond", Count: 1b}
+MASTER: Electrolysis Machine has the following entity data: {id: "hbm1201machine:machine_electrolyser", Count: 1b}
+  PASS  master item dropped
+  PASS  inventory contents dropped
+  PASS  no tick exceptions
+[break-drops] log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/break-drops-smoke-20261025-193529.log
+[break-drops] PASS

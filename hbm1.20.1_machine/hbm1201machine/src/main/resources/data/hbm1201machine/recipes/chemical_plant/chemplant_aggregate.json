@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 320,
+  "power": 500,
+  "item_inputs": [
+    {
+      "item": "minecraft:cobblestone",
+      "count": 16
+    }
+  ],
+  "fluid_inputs": [],
+  "item_outputs": [
+    {
+      "item": "minecraft:gravel",
+      "count": 8
+    },
+    {
+      "item": "minecraft:sand",
+      "count": 8
+    }
+  ],
+  "fluid_outputs": []
+}

@@ -1,0 +1,31 @@
+{
+  "type": "hbm1201machine:precass",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "minecraft:paper"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:blue_dye"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:pufferfish"
+      },
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201resource:blueprint_folder_blue",
+      "count": 1
+    }
+  ],
+  "duration": 6000,
+  "power": 20000
+}

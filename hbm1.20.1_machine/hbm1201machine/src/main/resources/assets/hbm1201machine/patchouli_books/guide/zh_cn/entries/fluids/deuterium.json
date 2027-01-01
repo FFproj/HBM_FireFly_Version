@@ -1,0 +1,12 @@
+{
+  "name": "氘",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "电解重水可制得氘。主要用于在$(l:power/fusionreactor)聚变反应堆$()中生产各种等离子体。"
+    }
+  ]
+}

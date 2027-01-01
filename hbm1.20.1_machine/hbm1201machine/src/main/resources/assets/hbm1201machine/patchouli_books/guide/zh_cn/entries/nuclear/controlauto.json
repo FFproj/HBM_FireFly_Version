@@ -1,0 +1,12 @@
+{
+  "name": "RBMK反应堆自动控制棒",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_control_auto",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "自动升降的控制棒，与$(l:nuclear/controlrod)RBMK反应堆控制棒$()不同，其不能手动控制， 而是需要进行设定，设定后即可根据自身温度调整控制棒插入程度。可以设定 的项目有最低温度和最高温度、对应的控制棒最低和最高插入程度，以及定义 其在两个极值之间行为的曲线。$(br2)尽管有可能搭建出一个只使用自动控制棒的反应堆，但不建议这么做。自动控 制棒偶尔会用于抹平中子通量尖峰和在亚临界反应堆中控制中子源。"
+    }
+  ]
+}

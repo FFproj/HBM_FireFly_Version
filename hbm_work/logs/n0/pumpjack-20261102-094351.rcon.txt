@@ -1,0 +1,22 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 0] to be force loaded
+
+Changed the block at 0, -61, 0
+
+Changed the block at 0, -60, 0
+
+Modified block data of 0, -60, 0
+
+Changed the block at 10, -61, 0
+
+Changed the block at 10, -60, 0
+
+Modified block data of 10, -60, 0
+
+Found no elements matching behavior.oil
+
+Found no elements matching behavior.gas
+
+0, -60, 0 has the following block data: 1
+
+Stopping the server
+

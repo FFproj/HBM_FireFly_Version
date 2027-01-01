@@ -1,0 +1,6 @@
+{
+  "type": "hbm1201machine:press",
+  "stamp": "WIRE",
+  "ingredient": { "tag": "forge:ingots/magnetized_tungsten" },
+  "result": { "item": "hbm1201resource:wire_magtung", "count": 8 }
+}

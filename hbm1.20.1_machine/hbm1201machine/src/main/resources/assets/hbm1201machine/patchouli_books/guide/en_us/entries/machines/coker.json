@@ -1,0 +1,12 @@
+{
+  "name": "Coker Unit",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_coker",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Can turn many types of oil into $(l:materials/coke)petroleum coke$() at varying efficiencies. Usually produces an oil byproduct, which can be processed into $(l:oil/oil2)cracked oil derivatives$(). Requires an $(l:machines/heatsource)external heat source$()."
+    }
+  ]
+}

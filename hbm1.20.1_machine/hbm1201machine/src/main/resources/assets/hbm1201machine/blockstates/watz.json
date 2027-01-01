@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "shell=false,variant=element": {
+      "model": "hbm1201machine:block/watz/watz"
+    },
+    "shell=true,variant=element": {
+      "model": "hbm1201machine:block/watz/watz_element"
+    },
+    "shell=false,variant=cooler": {
+      "model": "hbm1201machine:block/watz/watz"
+    },
+    "shell=true,variant=cooler": {
+      "model": "hbm1201machine:block/watz/watz_cooler"
+    },
+    "shell=false,variant=end": {
+      "model": "hbm1201machine:block/watz/watz"
+    },
+    "shell=true,variant=end": {
+      "model": "hbm1201machine:block/watz/watz_end"
+    }
+  }
+}

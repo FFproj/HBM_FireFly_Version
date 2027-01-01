@@ -1,0 +1,16 @@
+{
+  "name": "RBMK Control Rods",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_control",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The RBMK control rods can be used to throttle or even turn off an RBMK. Neutrons that pass through the control rod will be reduced proportionally to the rod's insertion, meaning a 100% inserted control rod will block off all incoming neutrons, a 50% inserted control rod will only block half, and so on. Control rods can also be controlled remotely via the $(l:nuclear/console)RBMK console$().$(br2)Moderated control rods function in much the same manner, except that they convert fast neutrons into slow neutrons, much like how a $(l:nuclear/moderator)moderator$() would."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:nuclear/controlauto)Automatic control rods$() have a similar purpose, except that they will automatically adjust their level based on the reactor's temperature.$(br2)Due to minor complications in their design, control rods may cause reaction spikes when being inserted a far distance at once, practice caution when using the AZ-5."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "hbm1201machine:arc_welder",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_aluminium"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:plate_welded_aluminium",
+    "count": 1
+  },
+  "duration": 300,
+  "consumption": 10000
+}

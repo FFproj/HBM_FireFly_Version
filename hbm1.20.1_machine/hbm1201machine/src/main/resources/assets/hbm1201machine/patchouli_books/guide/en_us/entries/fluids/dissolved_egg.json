@@ -1,0 +1,12 @@
+{
+  "name": "Dissolved Egg",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Dissolved egg can be obtained by mixing $(l:fluids/high_performance_solvent)high-performance solvent$() and an egg. It is used to produce $(l:fluids/cholesterol_solution)cholesterol solution$() through $(l:machines/fractioning)fractioning$(). It also returns some of the input $(l:fluids/high_performance_solvent)high-performance solvent$()."
+    }
+  ]
+}

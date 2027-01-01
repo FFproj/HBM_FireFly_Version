@@ -1,0 +1,16 @@
+{
+  "name": "Redstone-over-Radio Terminal",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:rbmk_terminal",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Manual $(l:advanced/redstoneoverradio)redstone over radio$() transmitting device, allows signals to be sent via a command line."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Uses the following commands:$(br)* '$(e)chan $(e)<channel>$()' sets the terminal's RoR channel over which it should broadcast.$(br)* '$(e)send $(e)<signal>$()' sends a single one-tick signal over the configured channel.$(br)* '$(e)start $(e)<signal>$()' sends a repeat polling-type signal overy tick over the configured channel. The terminal's color will change if a repeat signal is active. Only one repeat signal can be active at once per terminal.$(br)* '$(e)stop$()' will stop a running repeat signal.$(br)* '$(e)clear$()' deletes the command history shown on screen."
+    }
+  ]
+}

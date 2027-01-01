@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SWS",
+    " G ",
+    "PCP"
+  ],
+  "key": {
+    "S": {
+      "item": "hbm1201resource:plate_steel"
+    },
+    "W": {
+      "item": "hbm1201resource:wire_gold"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "P": {
+      "item": "hbm1201resource:ingot_polymer"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_advanced"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:survey_scanner"
+  }
+}

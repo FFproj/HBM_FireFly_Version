@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "hbm1201resource:nugget_technetium"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:billet_technetium",
+    "count": 1
+  }
+}

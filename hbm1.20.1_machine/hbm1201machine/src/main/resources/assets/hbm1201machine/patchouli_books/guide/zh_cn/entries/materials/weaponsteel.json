@@ -1,0 +1,12 @@
+{
+  "name": "武器级钢",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_weaponsteel",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在$(l:machines/rotaryfurnace)回转炉$()中制作的高纯度$(l:materials/steel)钢$()。需要$(l:fluids/coker_gas)焦化气$()，焦化气则需要$(l:machines/coker)焦化装置$()来制作。用于游戏中期的武器制作和改装以及导弹弹头的制作。"
+    }
+  ]
+}

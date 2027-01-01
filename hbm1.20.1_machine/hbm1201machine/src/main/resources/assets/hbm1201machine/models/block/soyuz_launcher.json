@@ -1,0 +1,16 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "model": "hbm1201machine:models/machines/soyuz_launcher.obj",
+  "mtl_override": "hbm1201machine:models/machines/soyuz_launcher.mtl",
+  "flip_v": true,
+  "automatic_culling": false,
+  "ambientocclusion": false,
+  "render_type": "cutout",
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201machine:block/launcher_table"
+  },
+  "mode": "whole",
+  "machine": "soyuz_launcher",
+  "namespace": "hbm1201machine"
+}

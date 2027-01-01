@@ -1,0 +1,17 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:dusts/beryllium"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:part_beryllium",
+    "count": 8
+  },
+  "duration": 40,
+  "power": 100
+}

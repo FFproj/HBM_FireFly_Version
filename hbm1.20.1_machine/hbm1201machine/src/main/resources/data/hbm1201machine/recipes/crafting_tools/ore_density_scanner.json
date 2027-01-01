@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "VVV",
+    "CSC",
+    "GGG"
+  ],
+  "key": {
+    "V": {
+      "item": "hbm1201resource:circuit_vacuum_tube"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_capacitor"
+    },
+    "S": {
+      "item": "hbm1201resource:circuit_controller_chassis"
+    },
+    "G": {
+      "item": "hbm1201resource:plate_gold"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:ore_density_scanner"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "F",
+    "I",
+    "F"
+  ],
+  "key": {
+    "F": {
+      "item": "hbm1201resource:billet_neptunium_fuel"
+    },
+    "I": {
+      "item": "hbm1201resource:plate_polymer"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:pwr_fuel_men",
+    "count": 1
+  }
+}

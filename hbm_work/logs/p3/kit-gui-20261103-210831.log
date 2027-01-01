@@ -1,0 +1,52 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :downloadMcpConfig
+> Task :extractSrg UP-TO-DATE
+> Task :createSrgToMcp UP-TO-DATE
+> Task :downloadMCMeta UP-TO-DATE
+
+> Task :downloadAssets
+Downloading: https://piston-meta.mojang.com/v1/packages/62b36534d83c028050e6fafe8c742879d1f3f1ca/5.json
+
+The message received from the daemon indicates that the daemon has disappeared.
+Build request sent: Build{id=71781161-404e-4cbb-99c3-5e830c92525e, currentDir=C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate}
+Attempting to read last messages from the daemon log...
+Daemon pid: 11180
+  log file: C:\Users\Administrator\.gradle\daemon\8.8\daemon-11180.out.log
+----- Last  20 lines from daemon log file - daemon-11180.out.log -----
+2026-11-03T21:08:33.744+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2026-11-03T21:08:33.748+0800 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2026-11-03T21:08:33.749+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2026-11-03T21:08:33.749+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2026-11-03T21:08:33.749+0800 [INFO] [org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy] Daemon is about to start building Build{id=71781161-404e-4cbb-99c3-5e830c92525e, currentDir=C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate}. Dispatching build started information...
+2026-11-03T21:08:33.749+0800 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 32: dispatching org.gradle.launcher.daemon.protocol.BuildStarted@59df1e08
+2026-11-03T21:08:33.751+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment] Configuring env variables: [PATH, USERDOMAIN_ROAMINGPROFILE, PROCESSOR_LEVEL, SYSTEMDRIVE, ANTHROPIC_DEFAULT_OPUS_MODEL, ANTHROPIC_DEFAULT_SONNET_MODEL, SESSIONNAME, ALLUSERSPROFILE, PROCESSOR_ARCHITECTURE, PSModulePath, COREPACK_ENABLE_AUTO_PIN, PROGRAMFILES, CLAUDE_CODE_ENTRYPOINT, CLAUDECODE, CLAUDE_CODE_SUBAGENT_MODEL, USERNAME, PWD, ProgramFiles(x86), PATHEXT, SHELL, DriverData, OneDriveConsumer, CLAUDE_EFFORT, AI_AGENT, NoDefaultCurrentDirectoryInExePath, OLDPWD, WINDIR, ProgramData, ProgramW6432, HOMEPATH, ANTHROPIC_DEFAULT_FABLE_MODEL_NAME, EFC_1508_4126798990, PROCESSOR_IDENTIFIER, PUBLIC, ANTHROPIC_BASE_URL, ANTHROPIC_DEFAULT_SONNET_MODEL_NAME, ANTHROPIC_DEFAULT_HAIKU_MODEL, EXEPATH, SHLVL, LOCALAPPDATA, IntelliJ IDEA, USERDOMAIN, LOGONSERVER, JAVA_HOME, PLINK_PROTOCOL, GIT_EDITOR, TERM, CLAUDE_CODE_MESSAGING_TOKEN, MSYSTEM, OneDrive, APPDATA, ANTHROPIC_AUTH_TOKEN, CLAUDE_CODE_SESSION_ID, ANTHROPIC_MODEL, SYSTEMROOT, CLAUDE_CODE_AUTO_MODE_SERVER, CLAUDE_CODE_SESSION_ATTENDED, ANTHROPIC_DEFAULT_FABLE_MODEL, CLAUDE_CODE_CHILD_SESSION, CLAUDE_CODE_EXECPATH, CLAUDE_PID, OS, COMPUTERNAME, COMMONPROGRAMFILES, COMSPEC, CLAUDE_CODE_MESSAGING_SOCKET, PROCESSOR_REVISION, CommonProgramW6432, TEMP, EFC_1508_1592913036, HOMEDRIVE, USERPROFILE, TMP, CommonProgramFiles(x86), NUMBER_OF_PROCESSORS, ANTHROPIC_DEFAULT_OPUS_MODEL_NAME, HOME]
+2026-11-03T21:08:33.752+0800 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 30: received class org.gradle.launcher.daemon.protocol.CloseInput
+2026-11-03T21:08:33.752+0800 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 30: Received IO message from client: org.gradle.launcher.daemon.protocol.CloseInput@680127f9
+2026-11-03T21:08:33.755+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.LogToClient] About to start relaying all logs to the client via the connection.
+2026-11-03T21:08:33.755+0800 [INFO] [org.gradle.launcher.daemon.server.exec.LogToClient] The client will now receive all logging from the daemon (pid: 11180). The daemon log file: C:\Users\Administrator\.gradle\daemon\8.8\daemon-11180.out.log
+2026-11-03T21:08:33.757+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.RequestStopIfSingleUsedDaemon] Requesting daemon stop after processing Build{id=71781161-404e-4cbb-99c3-5e830c92525e, currentDir=C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_addon_template\hbmaddontemplate}
+2026-11-03T21:08:33.757+0800 [DEBUG] [org.gradle.launcher.daemon.server.clientinput.ClientInputForwarder] Closing this process' stdin at end of input.
+2026-11-03T21:08:33.757+0800 [LIFECYCLE] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Daemon will be stopped at the end of the build 
+2026-11-03T21:08:33.757+0800 [DEBUG] [org.gradle.launcher.daemon.server.clientinput.ClientInputForwarder] This process will no longer process any forwarded input.
+2026-11-03T21:08:33.757+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Stop as soon as idle requested. The daemon is busy: true
+2026-11-03T21:08:33.758+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon stop has been requested. Sleeping until state changes.
+2026-11-03T21:08:33.758+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2026-11-03T21:08:33.758+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=1ae249fa-570c-4c32-b337-20c33cb4e83a,javaHome=C:\Users\Administrator\.jdks\ms-17.0.20.1,javaVersion=17,daemonRegistryDir=C:\Users\Administrator\.gradle\daemon,pid=11180,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=--add-opens=java.base/java.util=ALL-UNNAMED,--add-opens=java.base/java.lang=ALL-UNNAMED,--add-opens=java.base/java.lang.invoke=ALL-UNNAMED,--add-opens=java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens=java.base/java.nio.charset=ALL-UNNAMED,--add-opens=java.base/java.net=ALL-UNNAMED,--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx3G,-Dfile.encoding=GBK,-Duser.country=CN,-Duser.language=zh,-Duser.variant]
+Downloading: https://piston-meta.mojang.com/v1/packages/62b36534d83c028050e6fafe8c742879d1f3f1ca/5.json
+----- End of the daemon log -----
+
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Gradle build daemon disappeared unexpectedly (it may have been killed or may have crashed)
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.

@@ -1,0 +1,49 @@
+================ git ================
+190e68f0 chore(audit): refresh render audit after launcher model
+## foundry-refactor
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/SlicedMachinePartBlock.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/ManualSliceManifests.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/ModCreativeTabs.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/StructSoyuzCoreBehavior.java
+================ dev_status ================
+== git
+branch: foundry-refactor
+head:   190e68f0
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/SlicedMachinePartBlock.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/ManualSliceManifests.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/ModCreativeTabs.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/StructSoyuzCoreBehavior.java
+ M hbm_work/gen/smoke_soyuz_core.sh
+?? hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/blockstates/machine_part_soyuz_launcher.json
+?? hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/models/block/machine_part_soyuz_launcher.json
+?? hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/models/item/machine_part_soyuz_launcher.json
+?? hbmold/
+================ dev_gate ================
+
+[dev-gate] PASS
+================ api alignment ================
+[api-align] CHECK PASS
+================ resource paths ================
+resource paths: checked=225 FAIL=0
+report: hbm_work\audit\resource_paths.tsv
+================ smokes ================
+----- smoke_foundry_core
+===== foundry core smoke: 0 failure(s) =====
+----- smoke_foundry
+===== foundry smoke: 0 failure(s) =====
+----- smoke_foundry_recipes
+===== foundry recipe smoke: 0 failure(s) =====
+----- smoke_foundry_golden
+===== foundry golden smoke: 0 failure(s) =====
+----- smoke_forcefield
+===== forcefield smoke: 0 failure(s) =====
+----- smoke_radar_api
+===== radar-api smoke: 0 failure(s) =====
+----- smoke_radar
+===== radar smoke: 0 failure(s) =====
+----- smoke_teleporter
+===== teleporter smoke: 0 failure(s) =====
+----- smoke_client_render
+[client-render] PASS
+================ summary ================
+ALL PASS

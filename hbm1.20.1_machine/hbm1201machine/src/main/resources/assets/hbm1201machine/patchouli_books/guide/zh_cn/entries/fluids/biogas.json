@@ -1,0 +1,12 @@
+{
+  "name": "沼气",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "沼气可通过在$(l:machines/chemplant)化工厂$()中将生物质与压缩空气混合获得。与乙醇$(l:machines/chemplant)混合$()后可生成$(l:fluids/biofuel)生物燃料$()。此外还可用于生产额外的$(l:fluids/petroleum_gas)石油气$()和$(l:fluids/aromatic_hydrocarbons)芳香烃$()。也可通过液化生物质制得。"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_turbofan",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_turbofan.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_turbofan",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Body",
+    "Afterburner"
+  ],
+  "animated_groups": [
+    {
+      "group": "Blades",
+      "pivot": [0.0, 1.5, 0.5],
+      "axis": "Z",
+      "mode": "continuous",
+      "state": "working",
+      "speed": 3.0
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_turbofan.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

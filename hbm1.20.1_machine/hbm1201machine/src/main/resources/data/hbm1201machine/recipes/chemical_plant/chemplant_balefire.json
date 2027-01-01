@@ -1,0 +1,29 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 100,
+  "power": 10000,
+  "item_inputs": [
+    {
+      "item": "hbm1201nuclear:egg_balefire_shard",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:kerosene",
+      "amount": 6000
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201resource:powder_balefire",
+      "count": 1
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "fluid": "hbm1201resource:balefire",
+      "amount": 8000
+    }
+  ]
+}

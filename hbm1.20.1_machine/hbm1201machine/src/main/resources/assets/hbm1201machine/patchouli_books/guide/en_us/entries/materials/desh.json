@@ -1,0 +1,12 @@
+{
+  "name": "Desh",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_desh",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "High-strength working alloy made in a $(l:machines/chemplant)chemical plant$(). Requires $(l:fluids/light_oil)light oil$() from basic $(l:fluids/crude_oil)oil$() refining, $(l:fluids/mercury)mercury$(), a byproduct of $(l:machines/centrifuge)centrifuging$() redstone ore and desh blend, which is just $(l:machines/shredder)shredded$() $(l:materials/rareearth)rare earth ore chunks$().$(br2)Used in a variety of things, especially tools and weapons. Desh tools are slow and only iron tier, but are the first available ones to be unbreakable and offer many tool abilities."
+    }
+  ]
+}

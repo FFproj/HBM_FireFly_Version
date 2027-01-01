@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:rune_blank"
+    },
+    {
+      "item": "hbm1201resource:powder_spark_mix"
+    },
+    {
+      "item": "hbm1201resource:singularity"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:rune_dagaz",
+    "count": 1
+  }
+}

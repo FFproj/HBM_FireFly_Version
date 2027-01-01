@@ -1,0 +1,99 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/annihilator.obj",
+  "mtl_override": "hbm1201machine:models/machines/annihilator.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": {
+    "particle": "hbm1201machine:block/annihilator"
+  },
+  "render_type": "cutout",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -2.3556,
+        -1.36
+      ],
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ]
+    },
+    "ground": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -2.3556,
+        -1.36
+      ],
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -2.3556,
+        -1.36
+      ],
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -2.3556,
+        -1.36
+      ],
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -2.3556,
+        -1.36
+      ],
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ]
+    }
+  }
+}

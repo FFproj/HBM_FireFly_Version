@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SUS",
+    "SCS",
+    "SUS"
+  ],
+  "key": {
+    "S": {
+      "item": "hbm1201resource:plate_steel"
+    },
+    "U": {
+      "item": "hbm1201resource:upgrade_template"
+    },
+    "C": {
+      "item": "hbm1201resource:crystal_xen"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:upgrade_screm"
+  }
+}

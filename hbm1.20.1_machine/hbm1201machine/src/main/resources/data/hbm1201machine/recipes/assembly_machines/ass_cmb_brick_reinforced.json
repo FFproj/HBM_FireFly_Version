@@ -1,0 +1,29 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/magnetized_tungsten"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:ducrete"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:cmb_brick"
+      },
+      "count": 8
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:cmb_brick_reinforced",
+    "count": 8
+  },
+  "duration": 100,
+  "power": 100
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CTC",
+    "TST",
+    "CTC"
+  ],
+  "key": {
+    "C": {
+      "tag": "forge:plates/combine_steel"
+    },
+    "T": {
+      "tag": "forge:ingots/magnetized_tungsten"
+    },
+    "S": {
+      "item": "hbm1201resource:singularity"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:singularity_counter_resonant",
+    "count": 1
+  }
+}

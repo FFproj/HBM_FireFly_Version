@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  P",
+    "RRM",
+    "  B"
+  ],
+  "key": {
+    "R": {
+      "tag": "forge:bolts/steel"
+    },
+    "M": {
+      "item": "hbm1201resource:motor"
+    },
+    "P": {
+      "tag": "forge:ingots/polymer"
+    },
+    "B": {
+      "item": "hbm1201machine:battery"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:elec_shovel",
+    "count": 1
+  }
+}

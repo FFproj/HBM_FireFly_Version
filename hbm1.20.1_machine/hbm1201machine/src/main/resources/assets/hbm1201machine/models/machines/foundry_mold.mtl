@@ -1,0 +1,11 @@
+newmtl foundry_mold_top
+map_Kd hbm1201machine:block/foundry_mold_top
+
+newmtl foundry_mold_bottom
+map_Kd hbm1201machine:block/foundry_mold_bottom
+
+newmtl foundry_mold_side
+map_Kd hbm1201machine:block/foundry_mold_side
+
+newmtl foundry_mold_inner
+map_Kd hbm1201machine:block/foundry_mold_inner

@@ -1,0 +1,33 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_bbronze"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_welded_cmb"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_cft"
+      },
+      "count": 1
+    }
+  ],
+  "fluid_input": {
+    "fluid": "hbm1201resource:stellar_flux",
+    "amount": 4000
+  },
+  "result": {
+    "item": "hbm1201resource:part_generic_heavy_duty_element",
+    "count": 1
+  },
+  "duration": 600,
+  "power": 25000000
+}

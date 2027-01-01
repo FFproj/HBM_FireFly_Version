@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCH",
+    "BBP",
+    "CCE"
+  ],
+  "key": {
+    "C": {
+      "tag": "forge:bolts/steel"
+    },
+    "H": {
+      "item": "hbm1201resource:shell_steel"
+    },
+    "B": {
+      "item": "hbm1201resource:blades_steel"
+    },
+    "P": {
+      "item": "hbm1201resource:piston_selenium"
+    },
+    "E": {
+      "item": "hbm1201resource:canister_empty"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:chainsaw",
+    "count": 1
+  }
+}

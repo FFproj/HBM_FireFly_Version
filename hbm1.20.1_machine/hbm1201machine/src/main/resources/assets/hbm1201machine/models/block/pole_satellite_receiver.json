@@ -1,0 +1,11 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "model": "hbm1201machine:models/machines/satellite_receiver.obj",
+  "mtl_override": "hbm1201machine:models/machines/satellite_receiver.mtl",
+  "flip_v": true,
+  "automatic_culling": false,
+  "ambientocclusion": false,
+  "render_type": "cutout",
+  "textures": { "particle": "hbm1201machine:block/pole_satellite_receiver" },
+  "mode": "whole"
+}

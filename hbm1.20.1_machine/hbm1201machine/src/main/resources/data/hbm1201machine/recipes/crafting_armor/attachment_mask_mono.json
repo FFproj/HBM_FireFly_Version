@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "DID",
+    " F "
+  ],
+  "key": {
+    "D": {
+      "item": "hbm1201resource:ducttape"
+    },
+    "I": {
+      "item": "hbm1201resource:ingot_rubber"
+    },
+    "F": {
+      "item": "hbm1201resource:plate_iron"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:attachment_mask_mono"
+  }
+}

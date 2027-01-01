@@ -1,0 +1,18 @@
+id	file	pattern	result
+ENERGY-add	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/energy/EnergyStorage64.java	addEnergyInternal	PASS
+HOST-add	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/machine/MachineHost.java	addEnergyLong	PASS
+BASE-add	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/machine/AbstractMachineBlockEntity.java	addEnergyLong	PASS
+STIRLING-class	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/StirlingBehavior.java	class StirlingBehavior	PASS
+STIRLING-diffusion	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/StirlingBehavior.java	DIFFUSION = 0.1	PASS
+STIRLING-efficiency	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/StirlingBehavior.java	EFFICIENCY = 0.5	PASS
+STIRLING-heat	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/StirlingBehavior.java	IHeatSource	PASS
+STIRLING-register	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/CommonSetupEvents.java	StirlingBehavior.MACHINE	PASS
+STIRLING-steel	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/CommonSetupEvents.java	StirlingBehavior.MACHINE_STEEL	PASS
+DOC-guide	docs/ADDON_DEVELOPER_GUIDE.md	AbstractMachineBlockEntity	PASS
+SIZE-StirlingBehavior	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/StirlingBehavior.java	lines=61	PASS
+SIZE-EnergyStorage64	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/energy/EnergyStorage64.java	lines=122	PASS
+LOG-p4a-core-publish.log	hbm_work/logs/n0/p4a-core-publish.log	BUILD SUCCESSFUL	PASS
+LOG-p4a-machine-publish.log	hbm_work/logs/n0/p4a-machine-publish.log	BUILD SUCCESSFUL	PASS
+LOG-p4a-nuclear-compile.log	hbm_work/logs/n0/p4a-nuclear-compile.log	BUILD SUCCESSFUL	PASS
+LOG-p4a-client-smoke.log	hbm_work/logs/n0/p4a-client-smoke.log	BUILD SUCCESSFUL	PASS
+LOG-server-smoke	hbm_work/logs/n0/p4a-server-smoke.log	Done (startup)	PASS

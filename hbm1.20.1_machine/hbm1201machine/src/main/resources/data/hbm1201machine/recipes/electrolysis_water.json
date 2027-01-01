@@ -1,0 +1,14 @@
+{
+  "type": "hbm1201machine:electrolysis",
+  "input": "minecraft:water",
+  "inputAmount": 2000,
+  "duration": 10,
+  "output1": {
+    "fluid": "hbm1201resource:hydrogen",
+    "amount": 200
+  },
+  "output2": {
+    "fluid": "hbm1201resource:oxygen",
+    "amount": 200
+  }
+}

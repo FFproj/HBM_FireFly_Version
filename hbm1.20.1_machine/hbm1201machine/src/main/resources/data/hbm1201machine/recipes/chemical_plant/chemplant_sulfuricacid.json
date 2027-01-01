@@ -1,0 +1,28 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 50,
+  "power": 100,
+  "item_inputs": [
+    {
+      "item": "hbm1201resource:powder_sulfur",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:peroxide",
+      "amount": 1000
+    },
+    {
+      "fluid": "minecraft:water",
+      "amount": 1000
+    }
+  ],
+  "item_outputs": [],
+  "fluid_outputs": [
+    {
+      "fluid": "hbm1201resource:sulfuric_acid",
+      "amount": 2000
+    }
+  ]
+}

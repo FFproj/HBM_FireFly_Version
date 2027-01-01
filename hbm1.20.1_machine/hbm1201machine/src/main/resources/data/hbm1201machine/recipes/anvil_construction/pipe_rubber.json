@@ -1,0 +1,19 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 1,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_rubber"
+      },
+      "count": 3
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201resource:pipe_rubber",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

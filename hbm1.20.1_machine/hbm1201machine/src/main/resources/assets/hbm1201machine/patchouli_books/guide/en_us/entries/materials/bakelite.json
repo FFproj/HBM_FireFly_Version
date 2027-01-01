@@ -1,0 +1,12 @@
+{
+  "name": "Bakelite",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_bakelite",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Alternative to $(l:materials/polymer)polymer$() made from $(l:fluids/aromatic_hydrocarbons)aromatic hydrocarbons$() derived from $(l:machines/crackingtower)cracked oil products$(). Completely interchangeable in all recipes."
+    }
+  ]
+}

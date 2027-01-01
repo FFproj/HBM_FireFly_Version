@@ -1,0 +1,27 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [6, 2] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+Changed the block at 24, -60, 4
+
+Modified block data of 24, -60, 4
+
+Changed the block at 44, -60, 4
+
+Modified block data of 44, -60, 4
+
+4, -60, 4 has the following block data: {heat: 64618, tank_type: "hbm1201resource:coalcreosote", tank_p: 0s, inventory: {Size: 4, Items: [{Slot: 1, id: "hbm1201resource:coke_coal", Count: 1b}]}, tank: {FluidName: "hbm1201resource:coalcreosote", Amount: 100}, prog: 0}
+
+[gui] custom menu FurnaceCombinationMenu data=4:0,64490,100,159
+
+24, -60, 4 has the following block data: {heat: 0, tank_p: 0s, inventory: {Size: 4, Items: [{Slot: 0, id: "minecraft:coal", Count: 1b}]}, prog: 0}
+
+44, -60, 4 has the following block data: {heat: 67303, tank_type: "hbm1201resource:coalcreosote", tank_p: 0s, inventory: {Size: 4, Items: [{Slot: 1, id: "hbm1201resource:coke_coal", Count: 1b}]}, tank: {FluidName: "hbm1201resource:coalcreosote", Amount: 150}, prog: 0}
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

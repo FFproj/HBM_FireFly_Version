@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ODO",
+    "EAE",
+    "ODO"
+  ],
+  "key": {
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "E": {
+      "item": "hbm1201resource:powder_magic"
+    },
+    "A": {
+      "item": "hbm1201resource:gem_alexandrite"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:teleanchor"
+  }
+}

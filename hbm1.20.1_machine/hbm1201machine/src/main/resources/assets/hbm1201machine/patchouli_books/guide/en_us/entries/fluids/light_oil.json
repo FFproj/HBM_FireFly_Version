@@ -1,0 +1,12 @@
+{
+  "name": "Light Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Obtained after $(l:machines/refinery)refining$() $(l:machines/boiler)heated$() $(l:fluids/crude_oil)crude oil$(). Light oil is primarily used to make $(l:materials/desh)desh$(). It can also be $(l:machines/fractioning)fractioned$() to obtain fuels such as $(l:fluids/diesel)diesel$() or $(l:fluids/kerosene)kerosene$()."
+    }
+  ]
+}

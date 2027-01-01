@@ -1,0 +1,12 @@
+{
+  "name": "沥青",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "沥青主要通过对$(l:fluids/heavy_oil)重油$()进行$(l:machines/fractioning)分馏$()获得。主要用于生产沥青，或通过$(l:machines/crackingtower)裂化$()再生产$(l:fluids/crude_oil)原油$()。"
+    }
+  ]
+}

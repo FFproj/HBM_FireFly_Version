@@ -1,0 +1,12 @@
+{
+  "name": "Radiation Absorber",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201resource:rad_absorber",
+  "sortnum": 105,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Radiation Absorber scrubs the chunk radiation field around it. Every 10 ticks it removes its tier amount from its chunk: base 2.5 RAD/s, red 10, green 100 and pink 10,000, then schedules itself again while it stays placed. Red is crafted from the base absorber with titanium and coal dust, green from red with plastic and desh mix, and pink from green with saturnite and nitan mix."
+    }
+  ]
+}

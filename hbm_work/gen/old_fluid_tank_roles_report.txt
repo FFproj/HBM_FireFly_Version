@@ -1,0 +1,41 @@
+# 老 HBM 流体罐角色提取报告（分析/209 P0）
+生成时间：2026-10-30T04:39:37.401Z
+
+旧 TE 类（含角色接口）：127
+角色行（machine×role）：122
+  静态可解析：107
+  动态/需人工：15
+  其他：0
+
+已实现机器（coverage）：66
+已实现流体机器（behavior 扫描）：41
+  其中有旧角色数据：41
+  其中含静态罐索引：39
+  无旧角色数据（需手工表/新机器）：0
+角色数据覆盖率：41/41 = 100.0%
+
+已实现机器缺某个角色（不代表错误，单方向机器正常）：4
+  machine_liquefactor	INPUT	TE=TileEntityMachineLiquefactor,TileEntityProxyCombo
+  machine_solidifier	OUTPUT	TE=TileEntityMachineSolidifier,TileEntityProxyCombo
+  machine_drain	OUTPUT	TE=TileEntityMachineDrain
+  machine_intake	INPUT	TE=TileEntityMachineIntake,TileEntityProxyCombo
+
+动态项（进入 P2 手工表）：
+  machine_diesel	OUTPUT	TileEntityMachineDiesel.getSendingTanks	BLOCK; dynamic_expr; expr: this.getSmokeTanks()
+  machine_combustion_engine	OUTPUT	TileEntityMachineCombustionEngine.getSendingTanks	BLOCK; dynamic_expr; expr: this.getSmokeTanks()
+  heater_firebox	OUTPUT	TileEntityFireboxBase.getSendingTanks	BLOCK; dynamic_expr; expr: this.getSmokeTanks()
+  heater_oven	OUTPUT	TileEntityFireboxBase.getSendingTanks	BLOCK; dynamic_expr; expr: this.getSmokeTanks()
+  heater_oilburner	OUTPUT	TileEntityHeaterOilburner.getSendingTanks	BLOCK; dynamic_expr; expr: this.getSmokeTanks()
+  machine_chemical_plant	INPUT	TileEntityMachineChemicalPlant.getReceivingTanks	BLOCK; dynamic_field; returns field `inputTanks` (not a literal array)
+  machine_chemical_plant	OUTPUT	TileEntityMachineChemicalPlant.getSendingTanks	BLOCK; dynamic_field; returns field `outputTanks` (not a literal array)
+  machine_chemical_factory	INPUT	TileEntityMachineChemicalFactory.getReceivingTanks	BLOCK; dynamic_field; returns field `inputTanks` (not a literal array)
+  machine_chemical_factory	OUTPUT	TileEntityMachineChemicalFactory.getSendingTanks	BLOCK; dynamic_field; returns field `outputTanks` (not a literal array)
+  machine_assembly_factory	INPUT	TileEntityMachineAssemblyFactory.getReceivingTanks	BLOCK; dynamic_field; returns field `inputTanks` (not a literal array)
+  machine_assembly_factory	OUTPUT	TileEntityMachineAssemblyFactory.getSendingTanks	BLOCK; dynamic_field; returns field `outputTanks` (not a literal array)
+  machine_well	OUTPUT	TileEntityOilDrillBase.getSendingTanks	BLOCK; dynamic_field; returns field `tanks` (not a literal array)
+  machine_pumpjack	OUTPUT	TileEntityOilDrillBase.getSendingTanks	BLOCK; dynamic_field; returns field `tanks` (not a literal array)
+  chimney_brick	INPUT	TileEntityChimneyBase.getReceivingTanks	BLOCK; dynamic_field; returns field `tanks` (not a literal array)
+  chimney_industrial	INPUT	TileEntityChimneyBase.getReceivingTanks	BLOCK; dynamic_field; returns field `tanks` (not a literal array)
+
+数据文件：hbm_work/gen/old_fluid_tank_roles.tsv
+动态项说明：dynamic_field=返回数组字段；dynamic_expr=表达式；dynamic_branch=分支不一致；dynamic_element=数组元素不可解析。

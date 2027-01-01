@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201nuclear:rod_zirnox_empty"
+    },
+    {
+      "item": "hbm1201resource:billet_mox_fuel"
+    },
+    {
+      "item": "hbm1201resource:billet_mox_fuel"
+    }
+  ],
+  "result": {
+    "item": "hbm1201nuclear:rod_zirnox_mox_fuel",
+    "count": 1
+  }
+}

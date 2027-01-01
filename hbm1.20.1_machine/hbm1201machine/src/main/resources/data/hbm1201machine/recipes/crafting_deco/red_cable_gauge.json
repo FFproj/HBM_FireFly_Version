@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201machine:red_cable_classic"
+    },
+    {
+      "tag": "forge:ingots/steel"
+    },
+    {
+      "item": "hbm1201resource:circuit_basic"
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:red_cable_gauge"
+  }
+}

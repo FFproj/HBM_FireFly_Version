@@ -1,0 +1,16 @@
+{
+  "name": "Chicago Pile Vent",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:pile_rod_uranium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The vent is needed to insert compressed air at 1 PU into the $(l:nuclear/pile)Chicago Pile's$() ventilation channels. Due to the pressure requirement, each Pile therefore needs at least one $(l:machines/compressor)compressor$(). Hot air will harmlessly exit the Pile at the output side of the ventilation channel."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The vent's cooling effect only applies to fuel channels that touch the ventilation channel, or rather, fuel channels exactly one block above and below that ventilation channel. Without sufficient cooling, the channel will surpass 800°C, causing the highly-flammable graphite bricks to ignite, forcefully disassembling the Pile.$(br2)See also:$(br)* $(l:nuclear/pileloader)Chicago Pile Fuel Loader$()$(br)* $(l:nuclear/pilecontrol)Chicago Pile Control Rod$()"
+    }
+  ]
+}

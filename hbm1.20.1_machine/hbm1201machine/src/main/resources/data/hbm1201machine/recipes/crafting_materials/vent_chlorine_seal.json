@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ISI",
+    "SCS",
+    "ISI"
+  ],
+  "key": {
+    "C": {
+      "item": "hbm1201resource:chlorine_pinwheel"
+    },
+    "I": {
+      "tag": "forge:ingots/saturnite"
+    },
+    "S": {
+      "tag": "forge:ingots/starmetal"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:vent_chlorine_seal"
+  }
+}

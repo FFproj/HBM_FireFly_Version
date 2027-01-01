@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:billet_australium"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:nugget_australium",
+    "count": 6
+  }
+}

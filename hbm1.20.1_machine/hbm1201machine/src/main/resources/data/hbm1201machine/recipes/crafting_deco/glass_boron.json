@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "hbm1201resource:sand_mix_boron"
+  },
+  "result": "hbm1201machine:glass_boron",
+  "experience": 0.25,
+  "cookingtime": 200
+}

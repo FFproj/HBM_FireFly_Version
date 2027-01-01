@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:arc_welder",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/tungsten_carbide"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/dura_steel"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:neutron_reflector",
+    "count": 2
+  },
+  "duration": 400,
+  "consumption": 50000
+}

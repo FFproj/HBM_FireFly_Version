@@ -1,0 +1,12 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "model": "hbm1201nuclear:models/bomb_multi.obj",
+  "mtl_override": "hbm1201nuclear:models/bomb_multi.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201nuclear:block/bomb_multi_model"
+  },
+  "ambientocclusion": false,
+  "mode": "whole"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "hbm1201resource:nugget_beryllium"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:billet_beryllium",
+    "count": 1
+  }
+}

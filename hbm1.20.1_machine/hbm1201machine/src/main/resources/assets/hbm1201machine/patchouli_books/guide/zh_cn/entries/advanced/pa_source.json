@@ -1,0 +1,28 @@
+{
+  "name": "粒子源",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:pa_source",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "属于$(l:advanced/pa_particleaccelerator)粒子加速器$()的起始组件，用于发射粒子并运行模拟。只要每个输入槽中至少有 1 个物品，就会开始执行配方。$(br2)将鼠标悬停在蓝色信息按钮上时，会显示加速器上一次运行的统计信息与各种结果/错误消息。红色按钮用于取消当前操作；如果加速器环建错导致粒子陷入死循环，这个按钮很有用。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "消息列表：$(br)* 已暂停（Paused）：粒子到达了未加载的区块；粒子模拟需要区块处于加载状态。$(br)* 散焦（Defocus）：粒子散焦超过 1000 点，说明当前环内四极磁铁不足；如果粒子在散焦大于 0 的情况下进入$(l:advanced/pa_detector)探测器$()也会出现。$(br)* 脱轨（Derail）：粒子离开了加速器，可能是某个部件未连接或朝向错误。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "* 拒绝（Denied）：粒子试图进入无法进入的部件，该部件可能朝向错误。$(br)* 无冷却（No cooling）：粒子试图进入没有获得必要冷却的部件。$(br)* 无电力（No power）：加速器某部分供电不足，包括不满足$(l:advanced/pa_coil)线圈要求$()产生的各种惩罚；若同时触发多项线圈惩罚，功耗超过部件缓冲也会出现。$(br)* 超速（Overspeed）：粒子超过了经过的线圈的最大工作速度而崩溃。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "* 无配方（No recipe）：粒子完成了操作，但输入材料无法得到任何结果。$(br)* 低速（Underspeed）：粒子以有效材料完成了操作，但最终速度不足以完成配方。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "该组件需要通过冷四氟甲烷冷却。回收的室温流体可以再次用$(l:machines/compressor)压缩机$()冷却。$(br2)该组件是单向的，请确保粒子沿红色箭头方向前进！"
+    }
+  ]
+}

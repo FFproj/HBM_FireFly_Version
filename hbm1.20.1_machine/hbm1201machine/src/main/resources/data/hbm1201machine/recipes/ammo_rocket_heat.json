@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "hbm1201machine:ammo_rocket_he" },
+    { "tag": "forge:ingots/copper" }
+  ],
+  "result": { "item": "hbm1201machine:ammo_rocket_heat", "count": 4 }
+}

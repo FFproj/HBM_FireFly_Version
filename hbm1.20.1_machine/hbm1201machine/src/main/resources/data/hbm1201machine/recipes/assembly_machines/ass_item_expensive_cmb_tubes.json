@@ -1,0 +1,33 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:item_expensive_bronze_tubes"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_cmb"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:powder_chlorophyte"
+      },
+      "count": 12
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:item_expensive_cmb_tubes",
+    "count": 1
+  },
+  "duration": 6000,
+  "power": 10000000,
+  "fluid_input": {
+    "fluid": "hbm1201resource:reformgas",
+    "amount": 4000
+  }
+}

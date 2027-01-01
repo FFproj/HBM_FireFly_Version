@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:rotary_furnace",
+  "inputs": [
+    { "tag": "c:ingots/steel" },
+    { "item": "hbm1201resource:powder_flux", "count": 2 }
+  ],
+  "fluid": { "id": "gas_coker", "amount": 100 },
+  "output": { "material": "weaponsteel", "shape": "ingot", "count": 1 },
+  "duration": 200,
+  "steam": 400
+}

@@ -1,0 +1,6 @@
+b43ea6e2f5b0f60dadd8c281c910c0c444936009b71544cff0c48a3d99d996e2 *hbm1.20.1_core/hbm1201core/src/main/java/org/ffp/hbm1201core/common/capability/CompositeCapabilityProvider.java
+0167cd97aaeef757ef04357370b43dd8e7410f7c9c1fd0b5eae597cf7edea135 *hbm1.20.1_core/hbm1201core/src/main/java/org/ffp/hbm1201core/common/capability/ItemHandlerProvider.java
+ed7af2c52a086a2e12cf3dc6a714f0e2330888b2981a746f9de6ef99226db1d2 *hbm1.20.1_core/hbm1201core/src/main/java/org/ffp/hbm1201core/common/config/Config.java
+6151e6260074f448afc0d1210841cbe731b00176ca834f1886ccd95ca11ec380 *hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/capability/PartCapabilityProvider.java
+b4dba9fd82f45f835f8b58ba110c4251c4fe4de2c791090dd1bb3cf556634d4d *hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/MachineBlockEntity.java
+8692c496912484e8cac4c74bb90ec63615cdf662b1d9ccb162a2c00ab6072aa4 *hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/SlicedMachinePartBlockEntity.java

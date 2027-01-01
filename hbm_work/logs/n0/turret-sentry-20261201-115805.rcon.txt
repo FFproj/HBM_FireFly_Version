@@ -1,0 +1,36 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [2, 2] to be force loaded
+
+The difficulty has been set to Easy
+
+Set the time to 18000
+
+Set the weather to clear
+
+Changed the block at 0, -59, 0
+
+Modified block data of 0, -59, 0
+
+Summoned new Zombie
+
+[turret] target=entity.minecraft.zombie@0, -59, 20 energy=770 ammo=64 yaw=49.5 pitch=0.6875164 search=10
+
+[turret] target=entity.minecraft.zombie@0, -59, 20 energy=770 ammo=64 yaw=49.5 pitch=0.6875164 search=10
+
+0, -59, 0 has the following block data: 0
+
+0, -59, 0 has the following block data: {Size: 11, Items: [{Slot: 1, id: "hbm1201machine:ammo_9mm_jhp", Count: 61b}]}
+
+Modified block data of 0, -59, 0
+
+Summoned new Dev
+
+Modified block data of 0, -59, 0
+
+Summoned new Zombie
+
+Changed the block at 6, -59, 0
+
+Modified block data of 6, -59, 0
+
+6, -59, 0 has the following block data: 10000
+

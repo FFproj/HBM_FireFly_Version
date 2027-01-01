@@ -1,0 +1,12 @@
+{
+  "name": "RBMK Fuel Channel",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_rod",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The RBMK fuel channel is the most important part of the RBMK since it holds the fuel, allowing the reaction to happen. Neutron flux created by the fuel will be emitted in four cardinal directions, with a maximum range of five blocks.$(br2)Moderated fuel channels are almost identical to the standard version, except that incoming fast flux will be converted into slow flux, similar to how $(l:nuclear/moderator)moderators$() work, although outgoing flux is not affected.$(br2)The ReaSim fuel channel is an alternate version of the RBMK fuel channel with different neutron spread mechanics."
+    }
+  ]
+}

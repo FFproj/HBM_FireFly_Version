@@ -1,0 +1,168 @@
+machine	status	ports	fluid_ports	behavior	tank_modes	multi_fluid	role	port_fluids	port_config	custom_handler	risk
+barrel_antimatter	IMPLEMENTED	1	1	BarrelBehavior		no	yes	yes	no	yes	OK
+barrel_corroded	IMPLEMENTED	1	1	BarrelBehavior		no	yes	yes	no	yes	OK
+barrel_iron	IMPLEMENTED	1	1	BarrelBehavior		no	yes	yes	no	yes	OK
+barrel_plastic	IMPLEMENTED	1	1	BarrelBehavior		no	yes	yes	no	yes	OK
+barrel_steel	IMPLEMENTED	1	1	BarrelBehavior		no	yes	yes	no	yes	OK
+barrel_tcalloy	IMPLEMENTED	1	1	BarrelBehavior		no	yes	yes	no	yes	OK
+broadcaster_pc	IMPLEMENTED	0	0	BroadcasterBehavior		no	no	no	no	no	OK
+charger	IMPLEMENTED	1	0	ChargerBehavior		no	no	no	no	no	OK
+chimney_brick	IMPLEMENTED	4	4	BrickChimneyBehavior		no	yes	yes	no	no	OK
+chimney_industrial	IMPLEMENTED	4	4	IndustrialChimneyBehavior		no	yes	yes	no	no	OK
+crate_desh	IMPLEMENTED	0	0	CrateBehavior		no	no	no	no	no	OK
+crate_iron	IMPLEMENTED	0	0	CrateBehavior		no	no	no	no	no	OK
+crate_steel	IMPLEMENTED	0	0	CrateBehavior		no	no	no	no	no	OK
+crate_tungsten	IMPLEMENTED	0	0	CrateBehavior		no	no	no	no	no	OK
+fan	IMPLEMENTED	0	0	FanBehavior		no	no	no	no	no	OK
+field_disturber	IMPLEMENTED	0	0	FieldDisturberBehavior		no	no	no	no	no	OK
+filing_cabinet	IMPLEMENTED	0	0	FilingCabinetBehavior		no	no	no	no	no	OK
+foundry_basin	IMPLEMENTED	0	0	FoundryBasinBehavior		no	no	no	no	no	OK
+foundry_channel	IMPLEMENTED	0	0	FoundryChannelBehavior		no	no	no	no	no	OK
+foundry_mold	IMPLEMENTED	0	0	FoundryMoldBehavior		no	no	no	no	no	OK
+foundry_outlet	IMPLEMENTED	0	0	FoundryOutletBehavior		no	no	no	no	no	OK
+foundry_slagtap	IMPLEMENTED	0	0	FoundrySlagtapBehavior		no	no	no	no	no	OK
+foundry_tank	IMPLEMENTED	0	0	FoundryTankBehavior		no	no	no	no	no	OK
+fraction_spacer	IMPLEMENTED	0	0	FractionSpacerBehavior		no	no	no	no	no	OK
+furnace_combination	IMPLEMENTED	16	16	FurnaceCombinationBehavior	OUTPUT	yes	yes	yes	no	yes	OK
+furnace_iron	IMPLEMENTED	0	0	FurnaceIronBehavior		no	no	no	no	no	OK
+furnace_steel	IMPLEMENTED	0	0	FurnaceSteelBehavior		no	no	no	no	no	OK
+heater_electric	IMPLEMENTED	1	0	HeaterElectricBehavior		no	no	no	no	no	OK
+heater_firebox	IMPLEMENTED	8	0	HeaterFireboxBehavior		no	no	no	no	no	OK
+heater_heatex	IMPLEMENTED	4	4	HeaterHeatexBehavior	INPUT,OUTPUT	yes	yes	yes	yes	yes	OK
+heater_oilburner	IMPLEMENTED	4	4	HeaterOilburnerBehavior	INPUT	no	yes	yes	yes	no	OK
+heater_oven	IMPLEMENTED	8	0	HeaterOvenBehavior		no	no	no	no	no	OK
+machine_annihilator	IMPLEMENTED	0	0	AnnihilatorBehavior	BOTH	no	yes	no	no	yes	OK
+machine_arc_furnace	IMPLEMENTED	6	0	ArcFurnaceBehavior		no	no	no	no	no	OK
+machine_arc_welder	IMPLEMENTED	6	6	ArcWelderBehavior	INPUT	no	yes	no	no	yes	OK
+machine_ashpit	IMPLEMENTED	0	0	AshpitBehavior		no	no	no	no	no	OK
+machine_assembly_factory	IMPLEMENTED	16	16	AssemblyFactoryBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_assembly_machine	IMPLEMENTED	8	8	AssemblyMachineBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_autocrafter	IMPLEMENTED	1	0	AutocrafterBehavior		no	no	no	no	no	OK
+machine_autosaw	IMPLEMENTED	1	1	AutosawBehavior	INPUT	no	yes	no	no	no	OK
+machine_bat9000	IMPLEMENTED	8	8	BarrelBehavior		no	yes	yes	no	yes	OK
+machine_battery	IMPLEMENTED	1	0	BatteryBehavior		no	no	no	no	no	OK
+machine_battery_potato	IMPLEMENTED	1	0	BatteryBehavior		no	no	no	no	no	OK
+machine_battery_socket	IMPLEMENTED	6	0	BatterySocketBehavior		no	no	no	no	no	OK
+machine_bigasstank	IMPLEMENTED	0	0	BarrelBehavior		no	yes	yes	no	yes	OK
+machine_blast_furnace	IMPLEMENTED	0	0	BlastFurnaceBehavior	INPUT,OUTPUT	yes	yes	yes	yes	yes	OK
+machine_boiler	IMPLEMENTED	3	3	HeatBoilerBehavior	INPUT,OUTPUT	yes	yes	yes	yes	yes	OK
+machine_catalytic_cracker	IMPLEMENTED	8	8	CatalyticCrackerBehavior	INPUT,OUTPUT	yes	yes	yes	yes	yes	OK
+machine_catalytic_reformer	IMPLEMENTED	6	6	CatalyticReformerBehavior	INPUT,OUTPUT	yes	yes	yes	yes	yes	OK
+machine_centrifuge	IMPLEMENTED	4	0	CentrifugeBehavior		no	no	no	no	no	OK
+machine_chemical_factory	IMPLEMENTED	40	14	ChemicalFactoryBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_chemical_plant	IMPLEMENTED	8	8	ChemicalPlantBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_chungus	IMPLEMENTED	4	3	ChungusBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_coker	IMPLEMENTED	4	4	CokerBehavior	INPUT,OUTPUT	yes	yes	yes	yes	yes	OK
+machine_combustion_engine	IMPLEMENTED	4	4	CombustionEngineBehavior	INPUT	no	yes	yes	no	yes	OK
+machine_compressor	IMPLEMENTED	3	3	CompressorBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_compressor_compact	IMPLEMENTED	6	6	CompressorBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_condenser	IMPLEMENTED	1	1	CondenserBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_condenser_powered	IMPLEMENTED	6	6	CondenserPoweredBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_controller	IMPLEMENTED	0	0	ReactorControlBehavior		no	no	no	no	no	OK
+machine_conveyor_press	IMPLEMENTED	1	0	ConveyorPressBehavior		no	no	no	no	no	OK
+machine_crucible	IMPLEMENTED	0	0	CrucibleBehavior		no	no	no	no	no	OK
+machine_crystallizer	IMPLEMENTED	4	4	CrystallizerBehavior	INPUT	no	yes	yes	no	no	OK
+machine_cyclotron	IMPLEMENTED	12	0	CyclotronBehavior		no	no	no	no	no	OK
+machine_detector	IMPLEMENTED	1	0	DetectorBehavior		no	no	no	no	no	OK
+machine_deuterium_extractor	IMPLEMENTED	0	0	DeuteriumBehavior	INPUT,OUTPUT	yes	yes	yes	no	no	OK
+machine_deuterium_tower	IMPLEMENTED	4	4	DeuteriumBehavior	INPUT,OUTPUT	yes	yes	yes	no	no	OK
+machine_diesel	IMPLEMENTED	1	1	DieselBehavior	INPUT	no	yes	yes	no	yes	OK
+machine_difurnace	IMPLEMENTED	0	0	DifurnaceBehavior		no	no	no	no	no	OK
+machine_difurnace_extension	IMPLEMENTED	0	0	DifurnaceBehavior		no	no	no	no	no	OK
+machine_difurnace_rtg	IMPLEMENTED	0	0	RtgDifurnaceBehavior		no	no	no	no	no	OK
+machine_dineutronium_battery	IMPLEMENTED	1	0	BatteryBehavior		no	no	no	no	no	OK
+machine_drain	IMPLEMENTED	1	1	DrainBehavior	INPUT	no	yes	yes	no	no	OK
+machine_electrolyser	IMPLEMENTED	16	16	ElectrolyserBehavior	INPUT,OUTPUT	yes	yes	yes	yes	yes	OK
+machine_epress	IMPLEMENTED	1	0	ElectricPressBehavior		no	no	no	no	no	OK
+machine_excavator	IMPLEMENTED	4	4	ExcavatorBehavior	INPUT	no	yes	yes	no	no	OK
+machine_exposure_chamber	IMPLEMENTED	5	0	ExposureChamberBehavior		no	no	no	no	no	OK
+machine_fel	IMPLEMENTED	1	0	FelBehavior		no	no	no	no	no	OK
+machine_fensu	IMPLEMENTED	0	0			no	no	no	no	no	OK
+machine_flare	IMPLEMENTED	4	4	GasFlareBehavior	INPUT	no	yes	yes	no	no	OK
+machine_fluidtank	IMPLEMENTED	4	4	FluidTankBehavior		no	yes	yes	no	no	OK
+machine_forcefield	IMPLEMENTED	1	0	ForceFieldBehavior		no	no	no	no	no	OK
+machine_fracking_tower	IMPLEMENTED	1	1	FrackingTowerBehavior	INPUT	yes	yes	yes	no	no	OK
+machine_fraction_tower	IMPLEMENTED	4	4	FractionTowerBehavior	INPUT,OUTPUT	yes	yes	yes	yes	yes	OK
+machine_funnel	IMPLEMENTED	0	0	FunnelBehavior		no	no	no	no	no	OK
+machine_furnace_brick	IMPLEMENTED	0	0	FurnaceBrickBehavior		no	no	no	no	no	OK
+machine_gascent	IMPLEMENTED	4	4	GasCentrifugeBehavior	INPUT	no	yes	yes	no	no	OK
+machine_hephaestus	IMPLEMENTED	8	8	HephaestusBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_hydrotreater	IMPLEMENTED	4	4	HydrotreaterBehavior	INPUT,OUTPUT	yes	yes	yes	yes	yes	OK
+machine_industrial_boiler	IMPLEMENTED	5	5	HeatBoilerBehavior	INPUT,OUTPUT	yes	yes	yes	yes	yes	OK
+machine_industrial_generator	IMPLEMENTED	0	0	MemorialBehavior		no	no	no	no	no	OK
+machine_industrial_turbine	IMPLEMENTED	7	6	IndustrialTurbineBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_intake	IMPLEMENTED	1	1	IntakeBehavior	OUTPUT	no	yes	no	no	yes	OK
+machine_keyforge	IMPLEMENTED	0	0	KeyForgeBehavior		no	no	no	no	no	OK
+machine_large_turbine	IMPLEMENTED	3	3	LargeTurbineBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_liquefactor	IMPLEMENTED	6	6	LiquefactorBehavior	OUTPUT	no	yes	yes	no	no	OK
+machine_lithium_battery	IMPLEMENTED	1	0	BatteryBehavior		no	no	no	no	no	OK
+machine_microwave	IMPLEMENTED	1	0	MicrowaveBehavior		no	no	no	no	no	OK
+machine_mining_laser	IMPLEMENTED	5	4	MiningLaserBehavior	OUTPUT	no	yes	yes	no	no	OK
+machine_mixer	IMPLEMENTED	2	2	MixerBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_orbus	IMPLEMENTED	8	8	BarrelBehavior		no	yes	yes	no	yes	OK
+machine_ore_slopper	IMPLEMENTED	8	8	OreSlopperBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_precass	IMPLEMENTED	8	8	PrecAssBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_press	IMPLEMENTED	0	0	MachinePressBehavior		no	no	no	no	no	OK
+machine_pumpjack	IMPLEMENTED	4	4	PumpjackBehavior		no	yes	yes	no	no	OK
+machine_purex	IMPLEMENTED	0	0	PurexBehavior	BOTH	no	yes	no	no	yes	OK
+machine_pyrooven	IMPLEMENTED	5	5	PyroOvenBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_radar	IMPLEMENTED	1	0	RadarBehavior		no	no	no	no	no	OK
+machine_radar_large	IMPLEMENTED	4	0	RadarLargeBehavior		no	no	no	no	no	OK
+machine_radgen	IMPLEMENTED	1	0	RadgenBehavior		no	no	no	no	no	OK
+machine_radiolysis	IMPLEMENTED	4	4	RadiolysisBehavior	INPUT,OUTPUT	yes	yes	yes	no	no	OK
+machine_reactor_breeding	IMPLEMENTED	0	0	BreederBehavior		no	no	no	no	no	OK
+machine_reactor_small	IMPLEMENTED	0	0	ResearchReactorBehavior		no	no	no	no	no	OK
+machine_refinery	IMPLEMENTED	4	4	RefineryBehavior	INPUT,OUTPUT	yes	yes	yes	yes	yes	OK
+machine_rockmill	IMPLEMENTED	0	0	RockMillBehavior	BOTH	no	yes	no	no	yes	OK
+machine_rotary_furnace	IMPLEMENTED	4	4	RotaryFurnaceBehavior	INPUT,OUTPUT	yes	yes	yes	no	no	OK
+machine_rtg_furnace	IMPLEMENTED	0	0	RtgFurnaceBehavior		no	no	no	no	no	OK
+machine_rtg_grey	IMPLEMENTED	6	0	RtgBehavior		no	no	no	no	no	OK
+machine_satlink	IMPLEMENTED	0	0	SatLinkBehavior		no	no	no	no	no	OK
+machine_satlinker	IMPLEMENTED	0	0	SatLinkerBehavior		no	no	no	no	no	OK
+machine_sawmill	IMPLEMENTED	0	0	SawmillBehavior		no	no	no	no	no	OK
+machine_schrabidium_battery	IMPLEMENTED	1	0	BatteryBehavior		no	no	no	no	no	OK
+machine_shredder	IMPLEMENTED	1	0	ShredderBehavior		no	no	no	no	no	OK
+machine_silex	IMPLEMENTED	2	2	SilexBehavior	INPUT	yes	yes	yes	no	no	OK
+machine_siren	IMPLEMENTED	0	0	SirenBehavior		no	no	no	no	no	OK
+machine_solar_boiler	IMPLEMENTED	2	2	SolarBoilerBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_soldering_station	IMPLEMENTED	4	4	SolderingStationBehavior	INPUT	no	yes	yes	no	yes	OK
+machine_solidifier	IMPLEMENTED	6	6	SolidifierBehavior	INPUT	no	yes	yes	no	no	OK
+machine_steam_engine	IMPLEMENTED	3	3	SteamEngineBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_stirling	IMPLEMENTED	4	0	StirlingBehavior		no	no	no	no	no	OK
+machine_stirling_creative	IMPLEMENTED	4	0	CreativeSourceBehavior		no	no	no	no	no	OK
+machine_stirling_steel	IMPLEMENTED	4	0	StirlingBehavior		no	no	no	no	no	OK
+machine_storage_drum	IMPLEMENTED	0	0	StorageDrumBehavior	OUTPUT	yes	yes	no	no	no	OK
+machine_strand_caster	IMPLEMENTED	4	4	StrandCasterBehavior	INPUT,OUTPUT	yes	yes	yes	no	no	OK
+machine_supercomputer	IMPLEMENTED	0	0	SupercomputerBehavior	BOTH	no	yes	no	no	yes	OK
+machine_tape_drive	IMPLEMENTED	0	0	TapeDriveBehavior		no	no	no	no	no	OK
+machine_teleporter	IMPLEMENTED	1	0	TeleporterBehavior		no	no	no	no	no	OK
+machine_thresher	IMPLEMENTED	0	0	ThresherBehavior	INPUT	no	yes	no	no	yes	OK
+machine_tower_large	IMPLEMENTED	12	12	CoolingTowerBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_tower_small	IMPLEMENTED	4	4	CoolingTowerBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_transformer	IMPLEMENTED	0	0	TransformerBehavior		no	no	no	no	no	OK
+machine_turbine	IMPLEMENTED	3	2	LargeTurbineBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_turbinegas	IMPLEMENTED	6	5	GasTurbineBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_turbofan	IMPLEMENTED	4	0	TurbofanBehavior		no	yes	yes	no	yes	OK
+machine_vacuum_distill	IMPLEMENTED	4	4	VacuumDistillBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_waste_drum	IMPLEMENTED	0	0	WasteDrumBehavior		no	no	no	no	no	OK
+machine_well	IMPLEMENTED	5	5	OilWellBehavior		no	yes	yes	no	no	OK
+machine_wood_burner	IMPLEMENTED	2	2	WoodBurnerBehavior	INPUT	no	yes	yes	yes	no	OK
+machine_zirnox	IMPLEMENTED	5	5	ZirnoxBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+machine_zirnox_destroyed	IMPLEMENTED	0	0	ZirnoxDestroyedBehavior		no	no	no	no	no	OK
+mass_storage	IMPLEMENTED	0	0	MassStorageBehavior		no	no	no	no	no	OK
+old_boiler	IMPLEMENTED	0	0	OldBoilerBehavior		no	no	no	no	no	OK
+pump_electric	IMPLEMENTED	4	4	PumpElectricBehavior	OUTPUT	no	yes	yes	yes	no	OK
+pump_steam	IMPLEMENTED	4	4	SteamPumpBehavior	INPUT,OUTPUT	yes	yes	yes	no	yes	OK
+radar_screen	IMPLEMENTED	0	0	RadarScreenBehavior		no	no	no	no	no	OK
+radiobox	IMPLEMENTED	1	0	PestControlBehavior		no	no	no	no	no	OK
+radiorec	IMPLEMENTED	0	0	RadioRecBehavior		no	no	no	no	no	OK
+rail_booster	IMPLEMENTED	0	0			no	no	no	no	no	OK
+rail_highspeed	IMPLEMENTED	0	0			no	no	no	no	no	OK
+rail_narrow	IMPLEMENTED	0	0			no	no	no	no	no	OK
+rail_wood	IMPLEMENTED	0	0			no	no	no	no	no	OK
+sat_dock	IMPLEMENTED	0	0	SatDockBehavior		no	no	no	no	no	OK
+solar_mirror	IMPLEMENTED	0	0	SolarMirrorBehavior		no	no	no	no	no	OK
+soyuz_capsule	IMPLEMENTED	0	0	SoyuzCapsuleBehavior		no	no	no	no	no	OK
+soyuz_launcher	IMPLEMENTED	0	0	SoyuzLauncherBehavior	INPUT	yes	no	no	no	no	OK
+struct_soyuz_core	IMPLEMENTED	0	0	SoyuzLauncherBehavior	INPUT	yes	no	no	no	no	OK
+teleanchor	IMPLEMENTED	0	0	TeleanchorBehavior		no	no	no	no	no	OK

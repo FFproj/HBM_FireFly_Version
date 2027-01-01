@@ -1,0 +1,12 @@
+{
+  "name": "血",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "血最初可以通过使用空输血袋获得，但这种方法会造成伤害。也可以让生物与$(l:machines/turbofan)涡轮风扇$()碰撞来收集。血主要用作 ICF 冷却剂，加热后变成热的血。也可通过$(l:machines/compressor)压缩$()至 '4PU' 转化为$(l:fluids/heavy_oil)重油$()。"
+    }
+  ]
+}

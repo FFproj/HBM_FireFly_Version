@@ -1,0 +1,345 @@
+Compiled from "RenderMassStorage.java"
+public class com.hbm.render.tileentity.RenderMassStorage extends net.minecraft.client.renderer.tileentity.TileEntitySpecialRenderer {
+  private net.minecraft.client.renderer.entity.RenderItem itemRenderer;
+
+  public com.hbm.render.tileentity.RenderMassStorage();
+    Code:
+       0: aload_0
+       1: invokespecial #15                 // Method net/minecraft/client/renderer/tileentity/TileEntitySpecialRenderer."<init>":()V
+       4: aload_0
+       5: new           #17                 // class com/hbm/render/util/RenderDecoItem
+       8: dup
+       9: aload_0
+      10: invokespecial #20                 // Method com/hbm/render/util/RenderDecoItem."<init>":(Lnet/minecraft/client/renderer/tileentity/TileEntitySpecialRenderer;)V
+      13: putfield      #22                 // Field itemRenderer:Lnet/minecraft/client/renderer/entity/RenderItem;
+      16: return
+
+  public void func_147500_a(net.minecraft.tileentity.TileEntity, double, double, double, float);
+    Code:
+       0: aload_1
+       1: instanceof    #28                 // class com/hbm/tileentity/machine/storage/TileEntityMassStorage
+       4: ifne          8
+       7: return
+       8: aload_1
+       9: checkcast     #28                 // class com/hbm/tileentity/machine/storage/TileEntityMassStorage
+      12: astore        9
+      14: aload         9
+      16: getfield      #32                 // Field com/hbm/tileentity/machine/storage/TileEntityMassStorage.type:Lnet/minecraft/item/ItemStack;
+      19: ifnonnull     23
+      22: return
+      23: invokestatic  #38                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      26: astore        10
+      28: aload         9
+      30: invokevirtual #42                 // Method com/hbm/tileentity/machine/storage/TileEntityMassStorage.func_145832_p:()I
+      33: iconst_4
+      34: idiv
+      35: istore        11
+      37: sipush        28736
+      40: invokestatic  #48                 // Method org/lwjgl/opengl/GL11.glPushAttrib:(I)V
+      43: ldc           #49                 // int 32826
+      45: invokestatic  #52                 // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+      48: sipush        2977
+      51: invokestatic  #52                 // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+      54: getstatic     #58                 // Field net/minecraft/client/renderer/OpenGlHelper.field_77476_b:I
+      57: ldc           #59                 // float 240.0f
+      59: ldc           #59                 // float 240.0f
+      61: invokestatic  #63                 // Method net/minecraft/client/renderer/OpenGlHelper.func_77475_a:(IFF)V
+      64: invokestatic  #66                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+      67: dload_2
+      68: dload         4
+      70: dload         6
+      72: invokestatic  #70                 // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+      75: ldc           #71                 // float 0.5f
+      77: ldc           #71                 // float 0.5f
+      79: ldc           #71                 // float 0.5f
+      81: invokestatic  #75                 // Method org/lwjgl/opengl/GL11.glTranslatef:(FFF)V
+      84: ldc           #76                 // float 180.0f
+      86: fconst_0
+      87: fconst_0
+      88: fconst_1
+      89: invokestatic  #80                 // Method org/lwjgl/opengl/GL11.glRotatef:(FFFF)V
+      92: iload         11
+      94: tableswitch   { // 1 to 3
+
+                     1: 120
+
+                     2: 131
+
+                     3: 142
+               default: 150
+          }
+     120: ldc           #76                 // float 180.0f
+     122: fconst_0
+     123: fconst_1
+     124: fconst_0
+     125: invokestatic  #80                 // Method org/lwjgl/opengl/GL11.glRotatef:(FFFF)V
+     128: goto          150
+     131: ldc           #81                 // float -90.0f
+     133: fconst_0
+     134: fconst_1
+     135: fconst_0
+     136: invokestatic  #80                 // Method org/lwjgl/opengl/GL11.glRotatef:(FFFF)V
+     139: goto          150
+     142: ldc           #82                 // float 90.0f
+     144: fconst_0
+     145: fconst_1
+     146: fconst_0
+     147: invokestatic  #80                 // Method org/lwjgl/opengl/GL11.glRotatef:(FFFF)V
+     150: ldc           #83                 // float -0.5f
+     152: ldc           #83                 // float -0.5f
+     154: ldc           #83                 // float -0.5f
+     156: invokestatic  #75                 // Method org/lwjgl/opengl/GL11.glTranslatef:(FFF)V
+     159: fconst_0
+     160: fconst_0
+     161: ldc           #84                 // float -0.005f
+     163: invokestatic  #75                 // Method org/lwjgl/opengl/GL11.glTranslatef:(FFF)V
+     166: ldc           #85                 // float 0.0625f
+     168: ldc           #85                 // float 0.0625f
+     170: ldc           #86                 // float -1.0E-4f
+     172: invokestatic  #89                 // Method org/lwjgl/opengl/GL11.glScalef:(FFF)V
+     175: invokestatic  #66                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+     178: ldc           #90                 // float 4.0f
+     180: ldc           #91                 // float 2.5f
+     182: fconst_0
+     183: invokestatic  #75                 // Method org/lwjgl/opengl/GL11.glTranslatef:(FFF)V
+     186: ldc           #71                 // float 0.5f
+     188: ldc           #71                 // float 0.5f
+     190: fconst_1
+     191: invokestatic  #89                 // Method org/lwjgl/opengl/GL11.glScalef:(FFF)V
+     194: aload         10
+     196: getfield      #95                 // Field net/minecraft/client/Minecraft.field_71474_y:Lnet/minecraft/client/settings/GameSettings;
+     199: getfield      #101                // Field net/minecraft/client/settings/GameSettings.field_74347_j:Z
+     202: ifeq          232
+     205: aload_0
+     206: getfield      #22                 // Field itemRenderer:Lnet/minecraft/client/renderer/entity/RenderItem;
+     209: aload         10
+     211: getfield      #105                // Field net/minecraft/client/Minecraft.field_71466_p:Lnet/minecraft/client/gui/FontRenderer;
+     214: aload         10
+     216: getfield      #109                // Field net/minecraft/client/Minecraft.field_71446_o:Lnet/minecraft/client/renderer/texture/TextureManager;
+     219: aload         9
+     221: getfield      #32                 // Field com/hbm/tileentity/machine/storage/TileEntityMassStorage.type:Lnet/minecraft/item/ItemStack;
+     224: iconst_0
+     225: iconst_0
+     226: invokevirtual #115                // Method net/minecraft/client/renderer/entity/RenderItem.func_82406_b:(Lnet/minecraft/client/gui/FontRenderer;Lnet/minecraft/client/renderer/texture/TextureManager;Lnet/minecraft/item/ItemStack;II)V
+     229: goto          257
+     232: aload_0
+     233: getfield      #22                 // Field itemRenderer:Lnet/minecraft/client/renderer/entity/RenderItem;
+     236: aload         10
+     238: getfield      #105                // Field net/minecraft/client/Minecraft.field_71466_p:Lnet/minecraft/client/gui/FontRenderer;
+     241: aload         10
+     243: getfield      #109                // Field net/minecraft/client/Minecraft.field_71446_o:Lnet/minecraft/client/renderer/texture/TextureManager;
+     246: aload         9
+     248: getfield      #32                 // Field com/hbm/tileentity/machine/storage/TileEntityMassStorage.type:Lnet/minecraft/item/ItemStack;
+     251: iconst_0
+     252: iconst_0
+     253: iconst_1
+     254: invokevirtual #119                // Method net/minecraft/client/renderer/entity/RenderItem.renderItemIntoGUI:(Lnet/minecraft/client/gui/FontRenderer;Lnet/minecraft/client/renderer/texture/TextureManager;Lnet/minecraft/item/ItemStack;IIZ)V
+     257: invokestatic  #122                // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     260: fconst_1
+     261: fconst_1
+     262: fconst_1
+     263: invokestatic  #125                // Method org/lwjgl/opengl/GL11.glColor3f:(FFF)V
+     266: aload_0
+     267: aload         9
+     269: invokevirtual #128                // Method com/hbm/tileentity/machine/storage/TileEntityMassStorage.getStockpile:()I
+     272: aload         10
+     274: getfield      #105                // Field net/minecraft/client/Minecraft.field_71466_p:Lnet/minecraft/client/gui/FontRenderer;
+     277: invokevirtual #134                // Method net/minecraft/client/gui/FontRenderer.func_82883_a:()Z
+     280: invokespecial #138                // Method getTextForCount:(IZ)Ljava/lang/String;
+     283: astore        12
+     285: bipush        32
+     287: aload         10
+     289: getfield      #105                // Field net/minecraft/client/Minecraft.field_71466_p:Lnet/minecraft/client/gui/FontRenderer;
+     292: aload         12
+     294: invokevirtual #142                // Method net/minecraft/client/gui/FontRenderer.func_78256_a:(Ljava/lang/String;)I
+     297: iconst_2
+     298: idiv
+     299: isub
+     300: istore        13
+     302: bipush        44
+     304: istore        14
+     306: sipush        2896
+     309: invokestatic  #52                 // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+     312: invokestatic  #66                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+     315: ldc           #143                // float 0.25f
+     317: ldc           #143                // float 0.25f
+     319: ldc           #143                // float 0.25f
+     321: invokestatic  #89                 // Method org/lwjgl/opengl/GL11.glScalef:(FFF)V
+     324: ldc           #144                // int 65280
+     326: istore        15
+     328: aload         10
+     330: getfield      #105                // Field net/minecraft/client/Minecraft.field_71466_p:Lnet/minecraft/client/gui/FontRenderer;
+     333: aload         12
+     335: iload         13
+     337: iconst_1
+     338: iadd
+     339: iload         14
+     341: iconst_1
+     342: iadd
+     343: iload         15
+     345: ldc           #145                // int 16579836
+     347: iand
+     348: iconst_2
+     349: ishr
+     350: iload         15
+     352: ldc           #146                // int -16777216
+     354: iand
+     355: ior
+     356: invokevirtual #150                // Method net/minecraft/client/gui/FontRenderer.func_78276_b:(Ljava/lang/String;III)I
+     359: pop
+     360: fconst_0
+     361: fconst_0
+     362: fconst_1
+     363: invokestatic  #75                 // Method org/lwjgl/opengl/GL11.glTranslatef:(FFF)V
+     366: aload         10
+     368: getfield      #105                // Field net/minecraft/client/Minecraft.field_71466_p:Lnet/minecraft/client/gui/FontRenderer;
+     371: aload         12
+     373: iload         13
+     375: iload         14
+     377: ldc           #144                // int 65280
+     379: invokevirtual #150                // Method net/minecraft/client/gui/FontRenderer.func_78276_b:(Ljava/lang/String;III)I
+     382: pop
+     383: invokestatic  #122                // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     386: sipush        3553
+     389: invokestatic  #52                 // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+     392: aload         9
+     394: invokevirtual #128                // Method com/hbm/tileentity/machine/storage/TileEntityMassStorage.getStockpile:()I
+     397: i2d
+     398: aload         9
+     400: invokevirtual #153                // Method com/hbm/tileentity/machine/storage/TileEntityMassStorage.getCapacity:()I
+     403: i2d
+     404: ddiv
+     405: dstore        15
+     407: dconst_1
+     408: dload         15
+     410: dsub
+     411: dload         15
+     413: dconst_0
+     414: invokestatic  #156                // Method org/lwjgl/opengl/GL11.glColor3d:(DDD)V
+     417: ldc2_w        #157                // double 2.0d
+     420: dstore        17
+     422: ldc2_w        #157                // double 2.0d
+     425: dload         15
+     427: ldc2_w        #159                // double 12.0d
+     430: dmul
+     431: dadd
+     432: dstore        19
+     434: ldc2_w        #161                // double 13.5d
+     437: dstore        21
+     439: ldc2_w        #163                // double 14.0d
+     442: dstore        23
+     444: getstatic     #170                // Field net/minecraft/client/renderer/Tessellator.field_78398_a:Lnet/minecraft/client/renderer/Tessellator;
+     447: astore        25
+     449: aload         25
+     451: invokevirtual #173                // Method net/minecraft/client/renderer/Tessellator.func_78382_b:()V
+     454: aload         25
+     456: dload         17
+     458: dload         23
+     460: dconst_0
+     461: invokevirtual #176                // Method net/minecraft/client/renderer/Tessellator.func_78377_a:(DDD)V
+     464: aload         25
+     466: dload         19
+     468: dload         23
+     470: dconst_0
+     471: invokevirtual #176                // Method net/minecraft/client/renderer/Tessellator.func_78377_a:(DDD)V
+     474: aload         25
+     476: dload         19
+     478: dload         21
+     480: dconst_0
+     481: invokevirtual #176                // Method net/minecraft/client/renderer/Tessellator.func_78377_a:(DDD)V
+     484: aload         25
+     486: dload         17
+     488: dload         21
+     490: dconst_0
+     491: invokevirtual #176                // Method net/minecraft/client/renderer/Tessellator.func_78377_a:(DDD)V
+     494: aload         25
+     496: invokevirtual #179                // Method net/minecraft/client/renderer/Tessellator.func_78381_a:()I
+     499: pop
+     500: sipush        3553
+     503: invokestatic  #182                // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+     506: sipush        2896
+     509: invokestatic  #182                // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+     512: invokestatic  #122                // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     515: invokestatic  #185                // Method org/lwjgl/opengl/GL11.glPopAttrib:()V
+     518: return
+
+  private java.lang.String getTextForCount(int, boolean);
+    Code:
+       0: iload_1
+       1: ldc           #210                // int 100000000
+       3: if_icmpge     16
+       6: iload_1
+       7: ldc           #211                // int 1000000
+       9: if_icmplt     37
+      12: iload_2
+      13: ifeq          37
+      16: ldc           #213                // String %.0fM
+      18: iconst_1
+      19: anewarray     #215                // class java/lang/Object
+      22: dup
+      23: iconst_0
+      24: iload_1
+      25: i2f
+      26: ldc           #216                // float 1000000.0f
+      28: fdiv
+      29: invokestatic  #222                // Method java/lang/Float.valueOf:(F)Ljava/lang/Float;
+      32: aastore
+      33: invokestatic  #228                // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      36: areturn
+      37: iload_1
+      38: ldc           #211                // int 1000000
+      40: if_icmplt     64
+      43: ldc           #230                // String %.1fM
+      45: iconst_1
+      46: anewarray     #215                // class java/lang/Object
+      49: dup
+      50: iconst_0
+      51: iload_1
+      52: i2f
+      53: ldc           #216                // float 1000000.0f
+      55: fdiv
+      56: invokestatic  #222                // Method java/lang/Float.valueOf:(F)Ljava/lang/Float;
+      59: aastore
+      60: invokestatic  #228                // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      63: areturn
+      64: iload_1
+      65: ldc           #231                // int 100000
+      67: if_icmpge     81
+      70: iload_1
+      71: sipush        10000
+      74: if_icmplt     102
+      77: iload_2
+      78: ifeq          102
+      81: ldc           #233                // String %.0fK
+      83: iconst_1
+      84: anewarray     #215                // class java/lang/Object
+      87: dup
+      88: iconst_0
+      89: iload_1
+      90: i2f
+      91: ldc           #234                // float 1000.0f
+      93: fdiv
+      94: invokestatic  #222                // Method java/lang/Float.valueOf:(F)Ljava/lang/Float;
+      97: aastore
+      98: invokestatic  #228                // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     101: areturn
+     102: iload_1
+     103: sipush        10000
+     106: if_icmplt     130
+     109: ldc           #236                // String %.1fK
+     111: iconst_1
+     112: anewarray     #215                // class java/lang/Object
+     115: dup
+     116: iconst_0
+     117: iload_1
+     118: i2f
+     119: ldc           #234                // float 1000.0f
+     121: fdiv
+     122: invokestatic  #222                // Method java/lang/Float.valueOf:(F)Ljava/lang/Float;
+     125: aastore
+     126: invokestatic  #228                // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     129: areturn
+     130: iload_1
+     131: invokestatic  #239                // Method java/lang/String.valueOf:(I)Ljava/lang/String;
+     134: areturn
+}

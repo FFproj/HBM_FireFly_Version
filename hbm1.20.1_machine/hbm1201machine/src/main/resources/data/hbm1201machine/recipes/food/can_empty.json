@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P",
+    "P"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:plate_aluminium"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:can_empty",
+    "count": 1
+  }
+}

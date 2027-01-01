@@ -1,0 +1,37 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 2,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "minecraft:cobblestone"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "tag": "minecraft:planks"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_copper"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:pipe_lead"
+      },
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201machine:pump_steam",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

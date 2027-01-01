@@ -1,0 +1,12 @@
+{
+  "name": "工业内燃机",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_combustion_engine",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "改良版的内燃机，通过燃烧可燃流体产能。各个等级燃料的燃烧效率取决于安装 的活塞种类，且在未安装活塞时，工业内燃机不会工作。可在GUI中调节 燃料燃烧速率。$(br2)另见：$(br)$(l:machines/dieselgen)柴油发电机$()$(br)$(l:machines/turbofan)涡扇发动机$()$(br)联合循环燃气轮机"
+    }
+  ]
+}

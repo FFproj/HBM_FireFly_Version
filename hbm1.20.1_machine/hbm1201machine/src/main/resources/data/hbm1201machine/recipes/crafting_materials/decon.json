@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BGB",
+    "SAS",
+    "BSB"
+  ],
+  "key": {
+    "B": {
+      "tag": "forge:ingots/beryllium"
+    },
+    "G": {
+      "item": "minecraft:iron_bars"
+    },
+    "S": {
+      "tag": "forge:ingots/steel"
+    },
+    "A": {
+      "item": "hbm1201resource:rad_absorber"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:decon",
+    "count": 1
+  }
+}

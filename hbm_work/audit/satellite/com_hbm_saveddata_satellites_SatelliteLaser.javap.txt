@@ -1,0 +1,86 @@
+Compiled from "SatelliteLaser.java"
+public class com.hbm.saveddata.satellites.SatelliteLaser extends com.hbm.saveddata.satellites.Satellite {
+  public long lastOp;
+
+  public com.hbm.saveddata.satellites.SatelliteLaser();
+    Code:
+       0: aload_0
+       1: invokespecial #17                 // Method com/hbm/saveddata/satellites/Satellite."<init>":()V
+       4: aload_0
+       5: getfield      #21                 // Field ifaceAcs:Ljava/util/List;
+       8: getstatic     #25                 // Field com/hbm/saveddata/satellites/Satellite$InterfaceActions.HAS_MAP:Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;
+      11: invokeinterface #31,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      16: pop
+      17: aload_0
+      18: getfield      #21                 // Field ifaceAcs:Ljava/util/List;
+      21: getstatic     #34                 // Field com/hbm/saveddata/satellites/Satellite$InterfaceActions.SHOW_COORDS:Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;
+      24: invokeinterface #31,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      29: pop
+      30: aload_0
+      31: getfield      #21                 // Field ifaceAcs:Ljava/util/List;
+      34: getstatic     #37                 // Field com/hbm/saveddata/satellites/Satellite$InterfaceActions.CAN_CLICK:Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;
+      37: invokeinterface #31,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      42: pop
+      43: aload_0
+      44: getstatic     #41                 // Field com/hbm/saveddata/satellites/Satellite$Interfaces.SAT_PANEL:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+      47: putfield      #44                 // Field satIface:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+      50: return
+
+  public void writeToNBT(net.minecraft.nbt.NBTTagCompound);
+    Code:
+       0: aload_1
+       1: ldc           #49                 // String lastOp
+       3: aload_0
+       4: getfield      #51                 // Field lastOp:J
+       7: invokevirtual #57                 // Method net/minecraft/nbt/NBTTagCompound.func_74772_a:(Ljava/lang/String;J)V
+      10: return
+
+  public void readFromNBT(net.minecraft.nbt.NBTTagCompound);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: ldc           #49                 // String lastOp
+       4: invokevirtual #64                 // Method net/minecraft/nbt/NBTTagCompound.func_74763_f:(Ljava/lang/String;)J
+       7: putfield      #51                 // Field lastOp:J
+      10: return
+
+  public void onClick(net.minecraft.world.World, int, int);
+    Code:
+       0: aload_0
+       1: getfield      #51                 // Field lastOp:J
+       4: ldc2_w        #67                 // long 10000l
+       7: ladd
+       8: invokestatic  #74                 // Method java/lang/System.currentTimeMillis:()J
+      11: lcmp
+      12: ifge          69
+      15: aload_0
+      16: invokestatic  #74                 // Method java/lang/System.currentTimeMillis:()J
+      19: putfield      #51                 // Field lastOp:J
+      22: aload_1
+      23: iload_2
+      24: iload_3
+      25: invokevirtual #80                 // Method net/minecraft/world/World.func_72976_f:(II)I
+      28: istore        4
+      30: new           #82                 // class com/hbm/entity/logic/EntityDeathBlast
+      33: dup
+      34: aload_1
+      35: invokespecial #85                 // Method com/hbm/entity/logic/EntityDeathBlast."<init>":(Lnet/minecraft/world/World;)V
+      38: astore        5
+      40: aload         5
+      42: iload_2
+      43: i2d
+      44: putfield      #89                 // Field com/hbm/entity/logic/EntityDeathBlast.field_70165_t:D
+      47: aload         5
+      49: iload         4
+      51: i2d
+      52: putfield      #92                 // Field com/hbm/entity/logic/EntityDeathBlast.field_70163_u:D
+      55: aload         5
+      57: iload_3
+      58: i2d
+      59: putfield      #95                 // Field com/hbm/entity/logic/EntityDeathBlast.field_70161_v:D
+      62: aload_1
+      63: aload         5
+      65: invokevirtual #99                 // Method net/minecraft/world/World.func_72838_d:(Lnet/minecraft/entity/Entity;)Z
+      68: pop
+      69: return
+}

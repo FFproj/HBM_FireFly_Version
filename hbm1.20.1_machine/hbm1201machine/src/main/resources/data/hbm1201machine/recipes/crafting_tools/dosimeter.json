@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WGW",
+    "WCW",
+    "WBW"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:oak_planks"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_vacuum_tube"
+    },
+    "B": {
+      "item": "hbm1201resource:ingot_beryllium"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:dosimeter"
+  }
+}

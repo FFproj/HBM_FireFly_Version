@@ -1,0 +1,100 @@
+{
+  "variants": {
+    "east=false,north=false,south=false,west=false,waterlogged=false": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=false,north=false,south=false,west=false,waterlogged=true": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=false,north=false,south=false,west=true,waterlogged=false": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=false,north=false,south=false,west=true,waterlogged=true": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=false,north=false,south=true,west=false,waterlogged=false": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=false,north=false,south=true,west=false,waterlogged=true": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=false,north=false,south=true,west=true,waterlogged=false": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=false,north=false,south=true,west=true,waterlogged=true": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=false,north=true,south=false,west=false,waterlogged=false": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=false,north=true,south=false,west=false,waterlogged=true": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=false,north=true,south=false,west=true,waterlogged=false": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=false,north=true,south=false,west=true,waterlogged=true": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=false,north=true,south=true,west=false,waterlogged=false": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=false,north=true,south=true,west=false,waterlogged=true": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=false,north=true,south=true,west=true,waterlogged=false": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=false,north=true,south=true,west=true,waterlogged=true": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=true,north=false,south=false,west=false,waterlogged=false": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=true,north=false,south=false,west=false,waterlogged=true": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=true,north=false,south=false,west=true,waterlogged=false": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=true,north=false,south=false,west=true,waterlogged=true": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=true,north=false,south=true,west=false,waterlogged=false": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=true,north=false,south=true,west=false,waterlogged=true": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=true,north=false,south=true,west=true,waterlogged=false": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=true,north=false,south=true,west=true,waterlogged=true": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=true,north=true,south=false,west=false,waterlogged=false": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=true,north=true,south=false,west=false,waterlogged=true": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=true,north=true,south=false,west=true,waterlogged=false": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=true,north=true,south=false,west=true,waterlogged=true": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=true,north=true,south=true,west=false,waterlogged=false": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=true,north=true,south=true,west=false,waterlogged=true": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=true,north=true,south=true,west=true,waterlogged=false": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    },
+    "east=true,north=true,south=true,west=true,waterlogged=true": {
+      "model": "hbm1201machine:block/reinforced_glass_pane"
+    }
+  }
+}

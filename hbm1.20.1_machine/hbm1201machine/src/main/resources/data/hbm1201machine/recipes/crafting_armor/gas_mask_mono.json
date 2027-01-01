@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "PPP",
+    " F "
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:ingot_rubber"
+    },
+    "F": {
+      "item": "hbm1201resource:plate_iron"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:gas_mask_mono",
+    "count": 1
+  }
+}

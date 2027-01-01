@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:heater_oven",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/heater_oven.obj",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/heater_oven",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Main"
+  ],
+  "animated_groups": [
+    {
+      "group": "Door",
+      "axis": "X",
+      "mode": "custom",
+      "controller": "hbm1201machine:oven_door",
+      "distance": -0.75
+    },
+    {
+      "group": "InnerBurning",
+      "mode": "conditional",
+      "visible_if": "working"
+    },
+    {
+      "group": "Inner",
+      "mode": "conditional",
+      "visible_if": "!working"
+    }
+  ],
+  "passes": [
+    {
+      "group": "InnerBurning",
+      "blend": "cutout",
+      "lighting": "fullbright",
+      "cull": false,
+      "emissive": true
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/heater_oven.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

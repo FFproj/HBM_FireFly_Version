@@ -1,0 +1,12 @@
+{
+  "name": "汽油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "混合$(l:fluids/engine_lubricant)润滑油$()与$(l:fluids/reclaimed_industrial_oil)再生油$()可获得汽油。主要用作$(l:fluids/type_fuels)燃料$()，或作为$(l:fluids/leaded_petroil)含铅石油$()的原料。$(br2)另见：$(br)$(l:oil/oil1)基础石油处理$()"
+    }
+  ]
+}

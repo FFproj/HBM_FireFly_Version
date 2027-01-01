@@ -1,0 +1,12 @@
+{
+  "name": "Plutonium-238",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_pu238",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Radioisotope, used mainly in RTGs. Derived from $(l:materials/plutonium)plutonium$() hexafluoride, or from various nuclear fuels, mainly ones using $(l:materials/uranium-235)uranium-235$(). Usable with beryllium as Pu238Be neutron sources in RBMKs.$(br2)Moderately radioactive, very hot."
+    }
+  ]
+}

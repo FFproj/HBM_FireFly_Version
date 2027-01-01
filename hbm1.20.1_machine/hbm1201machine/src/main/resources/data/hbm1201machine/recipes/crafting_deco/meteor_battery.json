@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MSM",
+    "MWM",
+    "MSM"
+  ],
+  "key": {
+    "M": {
+      "item": "hbm1201machine:meteor_polished"
+    },
+    "S": {
+      "tag": "forge:storage_blocks/star"
+    },
+    "W": {
+      "tag": "forge:wires/schrabidium"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:meteor_battery"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/broadcaster_pc.obj",
+  "mtl_override": "hbm1201machine:models/machines/radiorec.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": {
+    "particle": "hbm1201machine:block/radio_receiver_model"
+  },
+  "render_type": "cutout",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -1.963,
+        -1.1333
+      ],
+      "scale": [
+        0.5667,
+        0.5667,
+        0.5667
+      ]
+    },
+    "ground": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -1.963,
+        -1.1333
+      ],
+      "scale": [
+        0.5667,
+        0.5667,
+        0.5667
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -1.963,
+        -1.1333
+      ],
+      "scale": [
+        0.5667,
+        0.5667,
+        0.5667
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -1.963,
+        -1.1333
+      ],
+      "scale": [
+        0.5667,
+        0.5667,
+        0.5667
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -1.963,
+        -1.1333
+      ],
+      "scale": [
+        0.5667,
+        0.5667,
+        0.5667
+      ]
+    }
+  }
+}

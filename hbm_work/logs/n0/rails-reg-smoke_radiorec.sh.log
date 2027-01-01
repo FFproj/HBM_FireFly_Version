@@ -1,0 +1,8 @@
+  PASS radiorec behaviour registered
+  PASS test channel is shown as ON
+  PASS channel persisted in NBT
+  PASS isOn persisted in NBT
+  PASS RTTY notes played (counter 7)
+  PASS custom RadioRecMenu builds
+  PASS notes stop while OFF (counter 8)
+===== radiorec smoke: 0 failure(s) =====

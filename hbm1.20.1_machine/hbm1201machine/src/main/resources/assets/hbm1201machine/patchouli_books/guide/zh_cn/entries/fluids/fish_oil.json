@@ -1,0 +1,12 @@
+{
+  "name": "鱼油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "混合或液化任意种类的鱼可制得鱼油。主要经混合用于生产$(l:fluids/nitroglycerin)硝酸甘油$()、$(l:fluids/engine_lubricant)润滑油$()或$(l:fluids/biofuel)生物燃料$()等多种流体。"
+    }
+  ]
+}

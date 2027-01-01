@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:plasma_dt",
+    "hbm1201resource:plasma_hd",
+    "hbm1201resource:plasma_ht",
+    "hbm1201resource:plasma_xm",
+    "hbm1201resource:plasma_bf",
+    "hbm1201resource:plasma_dh3"
+  ]
+}

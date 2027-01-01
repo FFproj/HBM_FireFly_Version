@@ -1,0 +1,22 @@
+acceptance 20261209-165307
+smoke_nml_surface PASS
+smoke_nml_biome PASS
+smoke_ecology_advancements PASS
+smoke_mob_spawns PASS
+smoke_decon PASS
+smoke_blast_furnace PASS
+smoke_vending PASS
+smoke_floodlight PASS
+smoke_piston_inserter PASS
+smoke_refueler PASS
+smoke_cargo_elevator PASS
+smoke_anvil PASS
+smoke_machine_crafting PASS
+smoke_ladders PASS
+smoke_large_doors PASS
+smoke_pole_top PASS
+smoke_drops PASS
+smoke_turret_large PASS
+acceptance done: total=18 pass=18 fail=0
+summary: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/acceptance/summary_20261209-165307.tsv
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/acceptance/acceptance_20261209-165307.log

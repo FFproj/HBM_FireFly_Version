@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PSP",
+    " C ",
+    " M "
+  ],
+  "key": {
+    "P": { "item": "hbm1201machine:item_pipe" },
+    "S": { "tag": "forge:plates/steel" },
+    "C": { "item": "hbm1201resource:circuit_basic" },
+    "M": { "item": "hbm1201resource:motor" }
+  },
+  "result": { "item": "hbm1201machine:item_endpoint" }
+}

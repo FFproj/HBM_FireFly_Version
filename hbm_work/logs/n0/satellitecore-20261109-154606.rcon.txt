@@ -1,0 +1,20 @@
+[satellitecore] PASS registry.duplicate
+[satellitecore] PASS registry.create
+[satellitecore] PASS registry.unknown
+[satellitecore] PASS freq.taken
+[satellitecore] PASS freq.lookup
+[satellitecore] PASS data.isolated
+[satellitecore] PASS freq.remove
+[satellitecore] PASS nbt.roundTrip
+[satellitecore] PASS nbt.unknownSkipped
+[satellitecore] PASS data.levelInstance
+[satellitecore] PASS manager.launch
+[satellitecore] PASS manager.descend
+[satellitecore] PASS manager.randomFree
+[satellitecore] PASS manager.randomFreeNone
+[satellitecore] PASS chip.default
+[satellitecore] PASS chip.set
+[satellitecore] PASS chip.staticNonChip
+[satellitecore] PASS chip.staticSetNonChip
+[satellitecore] PASS tests=18
+

@@ -1,0 +1,20 @@
+newmtl foundry_outlet_top
+map_Kd hbm1201machine:block/foundry_outlet_top
+
+newmtl foundry_outlet_bottom
+map_Kd hbm1201machine:block/foundry_outlet_bottom
+
+newmtl foundry_outlet_side
+map_Kd hbm1201machine:block/foundry_outlet_side
+
+newmtl foundry_outlet_inner
+map_Kd hbm1201machine:block/foundry_outlet_inner
+
+newmtl foundry_outlet_front
+map_Kd hbm1201machine:block/foundry_outlet_front
+
+newmtl foundry_outlet_filter
+map_Kd hbm1201machine:block/foundry_outlet_filter
+
+newmtl foundry_outlet_lock
+map_Kd hbm1201machine:block/foundry_outlet_lock

@@ -1,0 +1,6 @@
+Successfully filled 1792 block(s)
+
+Placed "hbm1201resource:ore_limestone" at 8, -61, 8
+
+Stopping the server
+

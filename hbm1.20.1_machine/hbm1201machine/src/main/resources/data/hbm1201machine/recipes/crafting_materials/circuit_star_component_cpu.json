@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:circuit_star_piece_cpu_cache"
+    },
+    {
+      "item": "hbm1201resource:circuit_star_piece_cpu_clock"
+    },
+    {
+      "item": "hbm1201resource:circuit_star_piece_cpu_ext"
+    },
+    {
+      "item": "hbm1201resource:circuit_star_piece_cpu_logic"
+    },
+    {
+      "item": "hbm1201resource:circuit_star_piece_cpu_register"
+    },
+    {
+      "item": "hbm1201resource:circuit_star_piece_cpu_socket"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:circuit_star_component_cpu",
+    "count": 1
+  }
+}

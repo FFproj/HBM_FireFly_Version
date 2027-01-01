@@ -1,0 +1,12 @@
+{
+  "name": "Bismuth",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_bismuth",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Heavy metal, intially derived from reprocessing spent RBMK fuel in the SILEX, can also be made from later stage bedrock ore processing using $(l:fluids/high_performance_solvent)high-performance solvent$(). Primarily used as $(l:materials/bismuth_bronze)bismuth bronze$()."
+    }
+  ]
+}

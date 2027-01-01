@@ -1,0 +1,12 @@
+{
+  "name": "液化石油气",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "将$(l:fluids/petroleum_gas)石油气$()在$(l:machines/compressor)压缩机$()中压缩至 '1PU' 可制得液化石油气。主要作为可燃$(l:fluids/type_fuels)燃料$()。$(br2)另见：$(br)$(l:oil/oil2)高级石油处理$()"
+    }
+  ]
+}

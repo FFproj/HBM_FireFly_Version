@@ -1,0 +1,14 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "machine": "deco_toaster_steel",
+  "namespace": "hbm1201machine",
+  "model": "hbm1201machine:models/machines/toaster.obj",
+  "mtl_override": "hbm1201machine:models/machines/deco_toaster_steel.mtl",
+  "automatic_culling": false,
+  "ambientocclusion": false,
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": { "particle": "hbm1201machine:block/toaster_steel" },
+  "render_type": "cutout",
+  "mode": "whole"
+}

@@ -1,0 +1,33 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [0, 0] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+4, -60, 4 has the following block data: {FluidName: "hbm1201resource:reformate", Amount: 2500}
+
+4, -60, 4 has the following block data: {FluidName: "hbm1201resource:petroleum", Amount: 750}
+
+4, -60, 4 has the following block data: {FluidName: "hbm1201resource:hydrogen", Amount: 500}
+
+[gui] custom menu CatalyticReformerMenu data=19:40464,1,0,0,-1,0,2500,0,181,0,750,0,47,0,500,0,75,0,0
+
+Changed the block at 10, -60, 4
+
+Modified block data of 10, -60, 4
+
+10, -60, 4 has the following block data: {FluidName: "hbm1201resource:heavyoil", Amount: 2500}
+
+10, -60, 4 has the following block data: {FluidName: "hbm1201resource:naphtha", Amount: 1250}
+
+10, -60, 4 has the following block data: {FluidName: "hbm1201resource:lightoil", Amount: 750}
+
+10, -60, 4 has the following block data: {FluidName: "hbm1201resource:petroleum", Amount: 500}
+
+[gui] custom menu RefineryMenu data=24:1000,0,0,0,-1,0,2500,0,23,0,1250,0,37,0,750,0,41,0,500,0,47,0,0,0
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

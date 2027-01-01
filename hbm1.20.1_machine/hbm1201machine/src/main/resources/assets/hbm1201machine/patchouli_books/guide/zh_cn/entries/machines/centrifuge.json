@@ -1,0 +1,12 @@
+{
+  "name": "离心机",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_centrifuge",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "用于分离物品，可作为一种更高效的矿物处理手段。最初主要用于从红石矿石中 收集制作$(l:materials/desh)Desh$()需要的$(l:fluids/mercury)水银$()。"
+    }
+  ]
+}

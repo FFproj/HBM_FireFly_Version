@@ -1,0 +1,54 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 2,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:deco_toaster_wood"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201resource:powder_sawdust",
+      "count": 4,
+      "chance": 1
+    },
+    {
+      "item": "hbm1201resource:scrap",
+      "count": 1,
+      "chance": 1
+    },
+    {
+      "item": "hbm1201resource:coil_tungsten",
+      "count": 4,
+      "chance": 1
+    },
+    {
+      "item": "minecraft:bread",
+      "count": 1,
+      "chance": 0.5
+    },
+    {
+      "item": "hbm1201machine:fusion_core",
+      "count": 1,
+      "chance": 0.5
+    },
+    {
+      "item": "hbm1201machine:fusion_core",
+      "count": 1,
+      "chance": 0.5
+    },
+    {
+      "item": "hbm1201resource:gem_alexandrite",
+      "count": 1,
+      "chance": 0.25
+    },
+    {
+      "item": "hbm1201resource:flame_pony",
+      "count": 1,
+      "chance": 0.01
+    }
+  ]
+}

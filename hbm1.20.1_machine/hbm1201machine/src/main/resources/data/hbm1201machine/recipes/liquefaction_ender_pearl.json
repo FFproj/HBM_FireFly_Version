@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:liquefaction",
+  "input": {
+    "item": "minecraft:ender_pearl"
+  },
+  "output": {
+    "fluid": "hbm1201resource:enderjuice",
+    "amount": 100
+  }
+}

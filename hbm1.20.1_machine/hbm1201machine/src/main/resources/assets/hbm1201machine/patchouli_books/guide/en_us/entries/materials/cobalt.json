@@ -1,0 +1,12 @@
+{
+  "name": "Cobalt",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_cobalt",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Rare ore, also found in the nether near the ceiling. Drops fragments that need to be $(l:machines/shredder)shredded$(). Also obtainable from shredding lapis dust, or from $(l:materials/rareearth)rare earth ore$()."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "machine": "radar_screen",
+  "namespace": "hbm1201machine",
+  "model": "hbm1201machine:models/machines/radar_screen.obj",
+  "mtl_override": "hbm1201machine:models/machines/radar_screen.mtl",
+  "automatic_culling": false,
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201machine:block/radar_screen"
+  },
+  "ambientocclusion": false,
+  "render_type": "cutout",
+  "mode": "whole"
+}

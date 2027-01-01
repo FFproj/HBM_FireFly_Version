@@ -1,0 +1,22 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 1] to be force loaded
+
+No active satellites found!
+
+[satellite] launched hbm1201machine:miner freq=123
+
+123 - hbm1201machine:miner
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+entity.hbm1201machine.miner_rocket has the following entity data: {NoGravity: 1b, Motion: [0.0d, -0.75d, 0.0d], sat: 123, Invulnerable: 0b, Air: 300s, OnGround: 0b, PortalCooldown: 0, Rotation: [0.0f, 0.0f], mode: 0, FallDistance: 0.0f, timer: 0, CanUpdate: 1b, Pos: [4.5d, 254.25d, 4.5d], Fire: -1s, UUID: [I; 1702556382, 1886405305, -1569756693, 659854225]}
+
+Teleported entity.hbm1201machine.miner_rocket to 4.500000, -55.000000, 4.500000
+
+entity.hbm1201machine.miner_rocket has the following entity data: {NoGravity: 1b, Motion: [0.0d, 0.0d, 0.0d], sat: 123, Invulnerable: 0b, Air: 300s, OnGround: 1b, PortalCooldown: 0, Rotation: [0.0f, 0.0f], mode: 1, FallDistance: 0.0f, timer: 57, CanUpdate: 1b, Pos: [4.5d, -59.25d, 4.5d], Fire: -1s, UUID: [I; 1702556382, 1886405305, -1569756693, 659854225]}
+
+4, -60, 4 has the following block data: {Size: 16, Items: [{Slot: 0, id: "hbm1201resource:fluorite", Count: 4b}, {Slot: 1, id: "hbm1201resource:powder_copper", Count: 15b}, {Slot: 2, id: "hbm1201resource:powder_aluminium", Count: 3b}, {Slot: 3, id: "hbm1201resource:crystal_lithium", Count: 2b}, {Slot: 4, id: "hbm1201resource:crystal_plutonium", Count: 1b}, {Slot: 5, id: "hbm1201resource:powder_titanium", Count: 2b}, {Slot: 6, id: "hbm1201resource:crystal_aluminium", Count: 1b}, {Slot: 7, id: "hbm1201resource:powder_diamond", Count: 2b}, {Slot: 8, id: "minecraft:iron_nugget", Count: 1b}, {Slot: 9, id: "hbm1201resource:crystal_gold", Count: 1b}, {Slot: 15, id: "hbm1201machine:sat_chip", Count: 1b, tag: {freq: 123}}]}
+
+Modified block data of 4, -60, 4
+

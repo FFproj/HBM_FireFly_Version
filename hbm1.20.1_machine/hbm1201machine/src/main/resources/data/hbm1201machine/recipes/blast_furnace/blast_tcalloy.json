@@ -1,0 +1,8 @@
+{
+  "type": "hbm1201machine:blast_furnace",
+  "inputs": [
+    { "tag": "forge:ingots/steel" },
+    { "item": "hbm1201resource:nugget_technetium" }
+  ],
+  "result": { "item": "hbm1201resource:ingot_tcalloy", "count": 1 }
+}

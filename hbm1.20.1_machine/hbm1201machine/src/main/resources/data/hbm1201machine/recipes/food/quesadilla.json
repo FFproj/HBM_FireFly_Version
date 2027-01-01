@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:cheese"
+    },
+    {
+      "item": "hbm1201resource:cheese"
+    },
+    {
+      "item": "minecraft:bread"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:quesadilla",
+    "count": 3
+  }
+}

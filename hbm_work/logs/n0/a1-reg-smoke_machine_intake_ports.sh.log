@@ -1,0 +1,8 @@
+  PASS no server exceptions
+  PASS pipe joins the intake's EAST face
+  PASS pipe joins the barrel on its WEST side
+  PASS AIR reached the barrel through the port
+  PASS intake still serialises its flow tank/energy state
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/intake-ports-20261107-182111.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/intake-ports-20261107-182111.rcon.txt
+[intake-ports] PASS

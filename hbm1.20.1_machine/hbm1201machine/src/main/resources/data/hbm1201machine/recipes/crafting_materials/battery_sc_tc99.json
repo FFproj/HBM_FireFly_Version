@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:battery_sc_empty"
+    },
+    {
+      "item": "hbm1201resource:billet_technetium"
+    },
+    {
+      "item": "hbm1201resource:billet_technetium"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:battery_sc_tc99"
+  }
+}

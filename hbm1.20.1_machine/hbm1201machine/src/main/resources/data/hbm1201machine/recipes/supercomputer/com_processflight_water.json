@@ -1,0 +1,14 @@
+{
+  "type": "hbm1201machine:supercomputer",
+  "duration": 36000,
+  "power": 10000,
+  "item_inputs": [
+    { "item": "hbm1201machine:drive_disk_flightdata", "count": 1 }
+  ],
+  "fluid_input": { "fluid": "minecraft:water", "amount": 16000 },
+  "chance_outputs": [
+    { "item": "hbm1201machine:drive_disk_flightdata_processed", "count": 1, "weight": 99 },
+    { "item": "hbm1201machine:drive_disk_broken", "count": 1, "weight": 1 }
+  ],
+  "fluid_output": { "fluid": "hbm1201resource:spentsteam", "amount": 16000 }
+}

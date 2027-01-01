@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:soldering",
+  "toppings": [
+    { "ingredient": { "item": "hbm1201resource:circuit_vacuum_tube" }, "count": 3 },
+    { "ingredient": { "item": "hbm1201resource:circuit_capacitor" }, "count": 2 }
+  ],
+  "pcb": [
+    { "ingredient": { "item": "hbm1201resource:circuit_pcb" }, "count": 4 }
+  ],
+  "solder": [
+    { "ingredient": { "tag": "forge:wires/lead" }, "count": 4 }
+  ],
+  "result": { "item": "hbm1201resource:circuit_analog" },
+  "duration": 100,
+  "consumption": 100
+}

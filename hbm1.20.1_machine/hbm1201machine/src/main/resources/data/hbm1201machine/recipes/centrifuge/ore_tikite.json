@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:ore_tikite"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:powder_plutonium",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:powder_cobalt",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:powder_niobium",
+      "count": 2
+    },
+    {
+      "item": "minecraft:end_stone",
+      "count": 1
+    }
+  ]
+}

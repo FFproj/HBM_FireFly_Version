@@ -1,0 +1,15 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "item": "minecraft:bone_meal"
+  },
+  "fluid": {
+    "id": "sulfuric_acid",
+    "amount": 250
+  },
+  "result": {
+    "item": "minecraft:slime_ball",
+    "count": 4
+  },
+  "duration": 20
+}

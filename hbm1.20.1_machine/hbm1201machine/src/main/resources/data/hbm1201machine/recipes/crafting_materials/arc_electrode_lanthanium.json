@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C",
+    "T",
+    "C"
+  ],
+  "key": {
+    "C": {
+      "tag": "forge:ingots/lanthanium"
+    },
+    "T": {
+      "item": "minecraft:brick"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:arc_electrode_lanthanium"
+  }
+}

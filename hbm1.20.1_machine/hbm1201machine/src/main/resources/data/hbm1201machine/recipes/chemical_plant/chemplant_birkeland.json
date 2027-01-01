@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 200,
+  "power": 5000,
+  "item_inputs": [],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:air",
+      "amount": 8000
+    },
+    {
+      "fluid": "minecraft:water",
+      "amount": 2000
+    }
+  ],
+  "item_outputs": [],
+  "fluid_outputs": [
+    {
+      "fluid": "hbm1201resource:nitric_acid",
+      "amount": 1000
+    }
+  ]
+}

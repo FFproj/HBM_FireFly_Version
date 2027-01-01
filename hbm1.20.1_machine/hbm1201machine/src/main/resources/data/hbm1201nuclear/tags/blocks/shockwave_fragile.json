@@ -1,0 +1,28 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:leaves",
+    "#minecraft:flowers",
+    "#minecraft:crops",
+    "#minecraft:saplings",
+    "#minecraft:replaceable_by_trees",
+    "#minecraft:ice",
+    "#minecraft:snow",
+    "#minecraft:impermeable",
+    "#forge:glass",
+    "#forge:glass_panes",
+    "minecraft:glass",
+    "minecraft:glass_pane",
+    "minecraft:tinted_glass",
+    "minecraft:torch",
+    "minecraft:wall_torch",
+    "minecraft:lantern",
+    "minecraft:soul_lantern",
+    "#minecraft:candles",
+    "#minecraft:all_signs",
+    "#minecraft:buttons",
+    "#minecraft:rails",
+    "#minecraft:wool_carpets",
+    "minecraft:flower_pot"
+  ]
+}

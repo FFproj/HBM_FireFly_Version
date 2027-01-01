@@ -1,0 +1,138 @@
+Compiled from "ItemSatChip.java"
+public class com.hbm.items.machine.ItemSatChip extends net.minecraft.item.Item implements com.hbm.items.ISatChip {
+  public com.hbm.items.machine.ItemSatChip();
+    Code:
+       0: aload_0
+       1: invokespecial #11                 // Method net/minecraft/item/Item."<init>":()V
+       4: return
+
+  public void func_77624_a(net.minecraft.item.ItemStack, net.minecraft.entity.player.EntityPlayer, java.util.List, boolean);
+    Code:
+       0: aload_3
+       1: new           #17                 // class java/lang/StringBuilder
+       4: dup
+       5: invokespecial #18                 // Method java/lang/StringBuilder."<init>":()V
+       8: ldc           #20                 // String satchip.frequency
+      10: iconst_0
+      11: anewarray     #22                 // class java/lang/Object
+      14: invokestatic  #28                 // Method com/hbm/util/i18n/I18nUtil.resolveKey:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      17: invokevirtual #32                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      20: ldc           #34                 // String :
+      22: invokevirtual #32                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      25: aload_0
+      26: aload_1
+      27: invokevirtual #38                 // Method getFreq:(Lnet/minecraft/item/ItemStack;)I
+      30: invokevirtual #41                 // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      33: invokevirtual #45                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      36: invokeinterface #51,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      41: pop
+      42: aload_0
+      43: getstatic     #57                 // Field com/hbm/items/ModItems.sat_foeq:Lnet/minecraft/item/Item;
+      46: if_acmpne     65
+      49: aload_3
+      50: ldc           #59                 // String satchip.foeq
+      52: iconst_0
+      53: anewarray     #22                 // class java/lang/Object
+      56: invokestatic  #28                 // Method com/hbm/util/i18n/I18nUtil.resolveKey:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      59: invokeinterface #51,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      64: pop
+      65: aload_0
+      66: getstatic     #62                 // Field com/hbm/items/ModItems.sat_gerald:Lnet/minecraft/item/Item;
+      69: if_acmpne     124
+      72: ldc           #64                 // String satchip.gerald.desc
+      74: iconst_0
+      75: anewarray     #22                 // class java/lang/Object
+      78: invokestatic  #68                 // Method com/hbm/util/i18n/I18nUtil.resolveKeyArray:(Ljava/lang/String;[Ljava/lang/Object;)[Ljava/lang/String;
+      81: astore        5
+      83: aload         5
+      85: astore        6
+      87: aload         6
+      89: arraylength
+      90: istore        7
+      92: iconst_0
+      93: istore        8
+      95: iload         8
+      97: iload         7
+      99: if_icmpge     124
+     102: aload         6
+     104: iload         8
+     106: aaload
+     107: astore        9
+     109: aload_3
+     110: aload         9
+     112: invokeinterface #51,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     117: pop
+     118: iinc          8, 1
+     121: goto          95
+     124: aload_0
+     125: getstatic     #77                 // Field com/hbm/items/ModItems.sat_laser:Lnet/minecraft/item/Item;
+     128: if_acmpne     147
+     131: aload_3
+     132: ldc           #79                 // String satchip.laser
+     134: iconst_0
+     135: anewarray     #22                 // class java/lang/Object
+     138: invokestatic  #28                 // Method com/hbm/util/i18n/I18nUtil.resolveKey:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     141: invokeinterface #51,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     146: pop
+     147: aload_0
+     148: getstatic     #82                 // Field com/hbm/items/ModItems.sat_mapper:Lnet/minecraft/item/Item;
+     151: if_acmpne     170
+     154: aload_3
+     155: ldc           #84                 // String satchip.mapper
+     157: iconst_0
+     158: anewarray     #22                 // class java/lang/Object
+     161: invokestatic  #28                 // Method com/hbm/util/i18n/I18nUtil.resolveKey:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     164: invokeinterface #51,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     169: pop
+     170: aload_0
+     171: getstatic     #87                 // Field com/hbm/items/ModItems.sat_miner:Lnet/minecraft/item/Item;
+     174: if_acmpne     193
+     177: aload_3
+     178: ldc           #89                 // String satchip.miner
+     180: iconst_0
+     181: anewarray     #22                 // class java/lang/Object
+     184: invokestatic  #28                 // Method com/hbm/util/i18n/I18nUtil.resolveKey:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     187: invokeinterface #51,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     192: pop
+     193: aload_0
+     194: getstatic     #92                 // Field com/hbm/items/ModItems.sat_lunar_miner:Lnet/minecraft/item/Item;
+     197: if_acmpne     216
+     200: aload_3
+     201: ldc           #94                 // String satchip.lunar_miner
+     203: iconst_0
+     204: anewarray     #22                 // class java/lang/Object
+     207: invokestatic  #28                 // Method com/hbm/util/i18n/I18nUtil.resolveKey:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     210: invokeinterface #51,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     215: pop
+     216: aload_0
+     217: getstatic     #97                 // Field com/hbm/items/ModItems.sat_radar:Lnet/minecraft/item/Item;
+     220: if_acmpne     239
+     223: aload_3
+     224: ldc           #99                 // String satchip.radar
+     226: iconst_0
+     227: anewarray     #22                 // class java/lang/Object
+     230: invokestatic  #28                 // Method com/hbm/util/i18n/I18nUtil.resolveKey:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     233: invokeinterface #51,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     238: pop
+     239: aload_0
+     240: getstatic     #102                // Field com/hbm/items/ModItems.sat_resonator:Lnet/minecraft/item/Item;
+     243: if_acmpne     262
+     246: aload_3
+     247: ldc           #104                // String satchip.resonator
+     249: iconst_0
+     250: anewarray     #22                 // class java/lang/Object
+     253: invokestatic  #28                 // Method com/hbm/util/i18n/I18nUtil.resolveKey:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     256: invokeinterface #51,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     261: pop
+     262: aload_0
+     263: getstatic     #107                // Field com/hbm/items/ModItems.sat_scanner:Lnet/minecraft/item/Item;
+     266: if_acmpne     285
+     269: aload_3
+     270: ldc           #109                // String satchip.scanner
+     272: iconst_0
+     273: anewarray     #22                 // class java/lang/Object
+     276: invokestatic  #28                 // Method com/hbm/util/i18n/I18nUtil.resolveKey:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     279: invokeinterface #51,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     284: pop
+     285: return
+}

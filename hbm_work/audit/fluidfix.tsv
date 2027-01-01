@@ -1,0 +1,19 @@
+id	file	pattern	result
+FLUID-ID	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/fluid/ResourceFluidType.java	getDescriptionId\(\)	PASS
+FLUID-ID-NOT	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/fluid/ResourceFluidType.java	apply\(id, consumer\)	PASS
+RENDER-LAYER	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/client/ClientSetup.java	ItemBlockRenderTypes\.setRenderLayer	PASS
+RENDER-TRANSLUCENT	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/client/ClientSetup.java	RenderType\.translucent	PASS
+BUCKET-COLOR	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/client/ClientSetup.java	FLUID_BUCKETS	PASS
+DEBUG-REMOVED	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/client/FluidSpriteDebug.java	M3DEBUG	PASS
+COUNT-fluids	hbm1.20.1_resource/.../FluidData.java	fluids=155	PASS
+COUNT-fluid-textures	hbm1.20.1_resource/hbm1201resource/src/main/resources/assets/hbm1201resource/textures/block	stack=155 count=155	PASS
+COUNT-buckets	hbm1.20.1_resource/hbm1201resource/src/main/resources/assets/hbm1201resource/models/item	buckets=153	PASS
+BUCKET-MASK	hbm1.20.1_resource/hbm1201resource/src/main/resources/assets/hbm1201resource/models/item	bad=0	PASS
+BUCKET-NO-WATER	hbm1.20.1_resource/hbm1201resource/src/main/resources/assets/hbm1201resource/models/item	water_bucket=0	PASS
+BUCKET-ZH	hbm1.20.1_resource/hbm1201resource/src/main/resources/assets/hbm1201resource/lang/zh_cn.json	zh=153	PASS
+LOG-fluidfix-resource-publish.log	hbm_work/logs/n0/fluidfix-resource-publish.log	BUILD SUCCESSFUL	PASS
+LOG-fluidfix-machine-publish.log	hbm_work/logs/n0/fluidfix-machine-publish.log	BUILD SUCCESSFUL	PASS
+LOG-fluidfix-nuclear-compile.log	hbm_work/logs/n0/fluidfix-nuclear-compile.log	BUILD SUCCESSFUL	PASS
+LOG-fluidfix-client-smoke.log	hbm_work/logs/n0/fluidfix-client-smoke.log	BUILD SUCCESSFUL	PASS
+LOG-fluidfix-server-smoke	hbm_work/logs/n0/fluidfix-server-smoke.log	Done (startup)	PASS
+LOG-client-assets	hbm_work/logs/n0/fluidfix-client-smoke.log	resource_missing=0	PASS

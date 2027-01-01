@@ -1,0 +1,11 @@
+newmtl foundry_channel_top
+map_Kd hbm1201machine:block/foundry_channel_top
+
+newmtl foundry_channel_bottom
+map_Kd hbm1201machine:block/foundry_channel_bottom
+
+newmtl foundry_channel_side
+map_Kd hbm1201machine:block/foundry_channel_side
+
+newmtl foundry_channel_inner
+map_Kd hbm1201machine:block/foundry_channel_inner

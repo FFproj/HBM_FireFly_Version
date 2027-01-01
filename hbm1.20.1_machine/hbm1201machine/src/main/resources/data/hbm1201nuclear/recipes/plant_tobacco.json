@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201nuclear:plant_flower"
+    }
+  ],
+  "result": {
+    "item": "hbm1201nuclear:plant_tobacco",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Stirling Engine",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_stirling",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Early machine for turning $(l:machines/heatsource)TU$() directly into energy. Has low efficiency, and can only accept limited amounts of heat. Too much heat will cause the machine to violently disassemble. Detached parts can be collected and slotted back into the machine.$(br2)A step up from the $(l:machines/woodburner)wood burner$(), but not by much."
+    }
+  ]
+}

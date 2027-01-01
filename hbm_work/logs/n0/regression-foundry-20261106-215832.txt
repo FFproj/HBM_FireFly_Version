@@ -1,0 +1,4 @@
+PASS smoke_foundry.sh
+PASS smoke_autosaw.sh
+PASS smoke_furnace_brick.sh
+PASS smoke_furnace_combination.sh

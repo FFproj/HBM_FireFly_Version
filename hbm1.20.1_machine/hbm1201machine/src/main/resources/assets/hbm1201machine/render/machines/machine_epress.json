@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_epress",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_epress.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "body": {
+      "texture": "hbm1201machine:block/machine_epress",
+      "render_type": "cutout",
+      "cull": true
+    },
+    "head": {
+      "texture": "hbm1201machine:block/machine_epress_head",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Body"
+  ],
+  "animated_groups": [
+    {
+      "group": "Head",
+      "axis": "Y",
+      "mode": "progress",
+      "state": "progress",
+      "distance": -0.875
+    }
+  ],
+  "display_item": {
+    "translation": [0.5, 1.05, 0.5],
+    "rotation": [90, 0, 0],
+    "scale": 0.45
+  },
+  "item_model": "hbm1201machine:models/item/machine_epress.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

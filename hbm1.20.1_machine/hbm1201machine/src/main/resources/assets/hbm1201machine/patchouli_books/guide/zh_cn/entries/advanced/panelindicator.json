@@ -1,0 +1,12 @@
+{
+  "name": "无线红石指示灯",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:rbmk_indicator",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "装饰性$(l:advanced/redstoneoverradio)无线红石$()接收设备，需要先用螺丝刀配置。当数值型无线红石信号位于配置的阈值范围内时（包含边界）指示灯会亮起。若最小阈值大于最大阈值，行为会反转：指示灯会在配置范围之外亮起。"
+    }
+  ]
+}

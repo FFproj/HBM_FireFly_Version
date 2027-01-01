@@ -1,0 +1,56 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [2, 2] to be force loaded
+
+No blocks were filled
+
+Changed the block at 8, 60, 8
+
+Modified block data of 8, 60, 8
+
+[launch-pad] canLaunch=false valid=true hasFuel=true designator=true energy=100000 fuel=8000 oxidizer=8000 state=1 delay=99
+
+[launch-pad] canLaunch=true valid=true hasFuel=true designator=true energy=100000 fuel=8000 oxidizer=8000 state=2 delay=0
+
+Changed the block at 8, 60, 6
+
+Test passed, count: 1
+
+8, 60, 8 has the following block data: 25000L
+
+Found no elements matching fuel
+
+Found no elements matching oxidizer
+
+8, 60, 8 has the following block data: "hbm1201resource:peroxide"
+
+8, 60, 8 has the following block data: {Size: 7, Items: [{Slot: 1, id: "hbm1201machine:designator", Count: 1b, tag: {xCoord: 100, zCoord: 100}}]}
+
+Modified block data of 8, 60, 8
+
+8, 60, 8 has the following block data: {Size: 7, Items: [{Slot: 0, id: "hbm1201machine:missile_strong", Count: 1b}, {Slot: 1, id: "hbm1201machine:designator", Count: 1b, tag: {xCoord: 100, zCoord: 100}}]}
+
+Changed the block at 24, 60, 8
+
+Modified block data of 24, 60, 8
+
+[radar] linker slot 0 -> 7, 60, 7
+
+[radar] spawned blip id=22 at 40,160,32
+
+[radar] fired=true slot=0 entity=22 target=40,687,32
+
+Killed 2 entities
+
+Modified block data of 8, 60, 8
+
+Modified block data of 24, 60, 8
+
+[radar] linker slot 1 -> 8, 60, 7
+
+[radar] spawned blip id=24 at 40,160,32
+
+[radar] fired=true slot=1 entity=24 target=40,687,32
+
+Changed the block at 8, 60, 8
+
+Test passed, count: 1
+

@@ -1,0 +1,12 @@
+{
+  "name": "Klystron",
+  "category": "hbm1201machine:power",
+  "icon": "hbm1201machine:fusion_klystron",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Main power source of a $(l:power/fusionreactor)fusion reactor$(), uses electricity and compressed air to generate input energy (klystron energy or KyU) for the connected $(l:power/torus)torus$(). The output target needs to be defined in the GUI. Will throttle if either the buffered electricity or compressed air falls below 50%. If the klystron's output falls below the connected torus' required input level, it will not throttle, rather the plasma will immediately extinguish."
+    }
+  ]
+}

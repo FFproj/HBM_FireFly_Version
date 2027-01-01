@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "part=0": {
+      "model": "hbm1201nuclear:block/plant_reeds_bottom"
+    },
+    "part=1": {
+      "model": "hbm1201nuclear:block/plant_reeds_mid"
+    },
+    "part=2": {
+      "model": "hbm1201nuclear:block/plant_reeds_top"
+    }
+  }
+}

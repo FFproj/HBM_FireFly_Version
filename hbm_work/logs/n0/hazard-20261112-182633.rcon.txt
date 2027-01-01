@@ -1,0 +1,13 @@
+[hazard] PASS checks=10
+
+[radiation] PASS checks=12
+
+[explosion] PASS checks=3 fallout=100.0
+
+32, 200, 32 has the following block data: {x: 32, FilterSlot: {Size: 1, Items: []}, y: 200, z: 32, id: "hbm1201machine:machine", behavior: {heat: 0, co2_p: 0s, redstonePowered: 0b, water_p: 0s, isOn: 0b, steam_p: 0s, pressure: 0, inventory: {Size: 28, Items: []}}, formed: 1b}
+
+32, 200, 32 has the following block data: {x: 32, FilterSlot: {Size: 1, Items: []}, y: 200, z: 32, id: "hbm1201machine:machine", behavior: {heat: 2480, co2_p: 0s, redstonePowered: 0b, water_p: 0s, isOn: 1b, steam_p: 0s, pressure: 0, inventory: {Size: 28, Items: [{Slot: 0, id: "hbm1201nuclear:rod_zirnox_uranium_fuel", Count: 1b, tag: {life: 62}}]}}, formed: 1b}
+
+[zirnox] FAIL shellLinked=false master=true part=true debris=8 at=Block{minecraft:air} be=null cells=true
+[zirnox] FAIL fails=1
+

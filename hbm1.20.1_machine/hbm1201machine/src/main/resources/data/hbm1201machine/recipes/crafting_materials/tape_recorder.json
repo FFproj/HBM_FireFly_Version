@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TST",
+    "SSS"
+  ],
+  "key": {
+    "T": {
+      "tag": "forge:ingots/tungsten"
+    },
+    "S": {
+      "tag": "forge:ingots/steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:tape_recorder",
+    "count": 4
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/machine_stirling_steel.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_stirling_steel.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": {
+    "particle": "hbm1201machine:block/machine_stirling_steel"
+  },
+  "render_type": "cutout",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -3.0672,
+        -1.7708
+      ],
+      "scale": [
+        0.2833,
+        0.2833,
+        0.2833
+      ]
+    },
+    "ground": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -3.0672,
+        -1.7708
+      ],
+      "scale": [
+        0.2833,
+        0.2833,
+        0.2833
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -3.0672,
+        -1.7708
+      ],
+      "scale": [
+        0.2833,
+        0.2833,
+        0.2833
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -3.0672,
+        -1.7708
+      ],
+      "scale": [
+        0.2833,
+        0.2833,
+        0.2833
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -3.0672,
+        -1.7708
+      ],
+      "scale": [
+        0.2833,
+        0.2833,
+        0.2833
+      ]
+    }
+  }
+}

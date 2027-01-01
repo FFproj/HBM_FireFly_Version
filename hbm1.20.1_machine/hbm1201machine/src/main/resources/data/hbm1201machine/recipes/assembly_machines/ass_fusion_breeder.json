@@ -1,0 +1,35 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_tcalloy"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:pipe_steel"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/boron"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_polymer"
+      },
+      "count": 16
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:fusion_breeder",
+    "count": 1
+  },
+  "duration": 300,
+  "power": 100
+}

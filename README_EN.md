@@ -1,0 +1,17 @@
+[中文](README.md) | English
+
+**A note up front: this mod has been built with extensive AI involvement. It makes no claim to efficiency or code quality—no claim to efficiency, no claim to code quality, no claim at all. It is an attempt to see what AI can achieve on a large-scale engineering project, and an exploration of how AI can reliably reach the human average when it is brought back into complex work. I personally wrote only a small part of the core code and handled the in-game testing. In my view, the problems of AI projects—especially in software work—come mainly from:**
+
+> "a lack of task-specific expertise, asking AI for things as though it were a wish-granting genie, an irresponsible unwillingness to test again and again, and the laziness of hoping that one attempt will settle everything forever."
+
+The truth is, this lesson can be offered to every modder. I will not name names, but some mod authors seem never to have played their own mods—as if every shred of "balance" had been dreamed up inside a brain no bigger than a pea and even smoother than one. Do you have any idea what it feels like to trek thousands of blocks—*thousands!*—just to dig up a little iron? Some mods' code quality and compatibility have been the ruin of my hair: I have lost well over 200 strands (the earlier ones are gone beyond recall), and then, after tormenting Big Fat Fish(I mean deepseek) for an entire night, I had to slink off-stream in disgrace because my wallet had run dry. Had I been using GPT or Miss Claude, I would have gone offline even sooner. I was already crying from sheer frustration.
+
+> "If you cannot devote yourself to mod development full-time—or at least put in eight hours a day—and you don't have a team of at least five to ten people to maintain your mod, then for the players' sake, and for the sake of your own code quality, use AI. A smart one, ideally. I think 1,200 RMB or 200 USD a month is a price most people can accept. If not, you might as well get a regular job. After all, anything produced without thorough testing and with a foolish AI will only end up torturing players."
+
+The truth is, the rapid rise of AI has opened up more possibilities for solo modders like me: we can turn our ideas into reality. But an idea and reality are two very different things. Reality demands far more polish and testing; it is a long road.
+
+Finally, whether a mod is actually fun is something you understand only after playing it—not something you simply assume from on high. I will not name names, but there is a certain mod whose art is genuinely exquisite and whose gameplay sounds wonderfully advanced, and then you play it and it feels like a walking simulator, while opening its GitHub code is an exercise in pure abstraction. So however you develop your mod, you must first play it yourself. Only when you have truly enjoyed it can you call it a good mod. Of course, if you find it fun while everyone else is miserable, I suggest you go play War Thunder or Escape from Tarkov instead—and stop making mods to torment the rest of us.
+
+I am also open-sourcing the logs and plans I kept while working with AI, in the hope that they may be of some small help to others using AI, or AI-assisted development, in their own work. And finally, a word to share with all of you—my comrades and colleagues who love mod development and modpack creation alike:
+
+> "No matter what, a good mod demands time and heartfelt dedication—and, above all, it must be played by the one who made it."

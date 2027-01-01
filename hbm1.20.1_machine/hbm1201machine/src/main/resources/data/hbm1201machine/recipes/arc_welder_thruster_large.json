@@ -1,0 +1,29 @@
+{
+  "type": "hbm1201machine:arc_welder",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/dura_steel"
+      },
+      "count": 10
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:motor"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/tungsten_carbide"
+      },
+      "count": 12
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:thruster_large",
+    "count": 1
+  },
+  "duration": 200,
+  "consumption": 5000
+}

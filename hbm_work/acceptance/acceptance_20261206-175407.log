@@ -1,0 +1,149 @@
+acceptance 20261206-175407
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :buildSrc:compileJava UP-TO-DATE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+
+> Configure project :
+Java: 17.0.20.1, JVM: 17.0.20.1+1-LTS (Microsoft), Arch: amd64
+
+> Task :compileJava UP-TO-DATE
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 27s
+3 actionable tasks: 3 up-to-date
+
+===== machine compileJava processResources
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :buildSrc:compileJava UP-TO-DATE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+
+> Configure project :
+Java: 17.0.20.1, JVM: 17.0.20.1+1-LTS (Microsoft), Arch: amd64
+
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 18s
+4 actionable tasks: 4 up-to-date
+
+===== render audit
+render audit: policy=166 static_models=1627 descriptors=197
+FAIL=0 WARN=45
+
+===== multiblock audit
+machines=65 ports=104 directions=91 FAIL=0
+
+===== resource path audit
+resource paths: checked=2428 FAIL=0
+
+===== coverage
+registry=166 implemented=166 skeleton=0
+
+===== api alignment
+[api-align] registry=166 implemented=166 skeleton=0
+[api-align] kit: first-party=0/166 addon=1/13
+[api-align] behavior: classes=146 MachineBehavior=128/146 Processing=16/146
+[api-align] status: coreText=0/146 structured=84/146 semantic=83/1063
+[api-align] upgrade: core=52/292 scanner=23/146 legacy=1/1063
+[api-align] menu: classes=146 BaseMenu=134/146 quickMove=128/146 MenuDataBuilder=108/146
+[api-align] gui: first-party=0/1063 addon=1/13
+[api-align] render: stateSource=48/146 codeSpec=0/1063
+[api-align] helpers: autoOutput=0/146 itemInteractions=41/146
+[api-align] datagen: machine=1/1076 recipe=1/1076
+[api-align] report: hbm_work/audit/api_alignment.tsv
+
+===== port config audit
+FAIL=0
+
+===== fluid port audit
+risk=0 allowed=10
+
+===== fluid topology audit
+fluid topology audit: checks=17 FAIL=0
+
+===== port type audit
+port types: 66 typed machines, 95 checked (incl. ALL/SAME_BOTH verified as BOTH)
+FAIL=0 WARN=0
+
+===== port position audit
+issues=0
+
+===== port attach audit
+port attach audit: 0 machines with P+d inside their own slice (FAIL=0)
+
+===== tag generator drift check
+[tag-check] OK files=1077
+
+===== duplicate name audit
+duplicate name groups: 0
+
+===== tag coverage audit
+tag coverage: groups=0 tags=0 covered=0 partial=0 missing=0
+family coverage: families=21 tags=21 covered=42 missing=0
+recipe tags: referenced=141 unresolved=0 empty=0 platform=12 external=0
+hardcoded inputs: 0 occurrences in 0 files (whitelisted=0, blocking=0)
+P0 issues: 0
+blocking hardcoded inputs: 0
+
+[dev-gate] PASS
+=== smoke_power 17:55:03 ===
+  PASS FEnSU formed its sliced shell
+  PASS FEnSU stores energy
+  PASS industrial generator memorial has a BE
+  PASS old boiler has a BE
+===== power smoke: 0 failure(s) =====
+=== smoke_p0g 17:57:19 ===
+  PASS gneiss host step
+  PASS depth host step
+  PASS nether depth host step
+  PASS capability views rebuild
+  PASS fuel solid_fuel
+  PASS fuel lignite
+  PASS fuel vanilla_coal
+  PASS ore_oil placed (Successfully filled 14 block(s))
+  PASS ore_oil_sand placed (Successfully filled 4 block(s))
+  PASS ore_bedrock_oil placed (Successfully filled 205 block(s))
+===== p0g smoke: 0 failure(s) =====
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/p0g-20261206-175719.log
+=== smoke_processing_batch 17:58:47 ===
+server exited
+[17:59:20] [main/DEBUG] [mixin/]: Preparing terrablender_forge.mixins.json (0)
+[17:59:20] [main/DEBUG] [mixin/]: Registering new injector for @Inject with org.spongepowered.asm.mixin.injection.struct.CallbackInjectionInfo
+[17:59:20] [main/DEBUG] [mixin/]: Registering new injector for @ModifyArg with org.spongepowered.asm.mixin.injection.struct.ModifyArgInjectionInfo
+[17:59:20] [main/DEBUG] [mixin/]: Registering new injector for @ModifyArgs with org.spongepowered.asm.mixin.injection.struct.ModifyArgsInjectionInfo
+[17:59:20] [main/DEBUG] [mixin/]: Registering new injector for @Redirect with org.spongepowered.asm.mixin.injection.struct.RedirectInjectionInfo
+[17:59:20] [main/DEBUG] [mixin/]: Registering new injector for @ModifyVariable with org.spongepowered.asm.mixin.injection.struct.ModifyVariableInjectionInfo
+[17:59:20] [main/DEBUG] [mixin/]: Registering new injector for @ModifyConstant with org.spongepowered.asm.mixin.injection.struct.ModifyConstantInjectionInfo
+[17:59:20] [main/DEBUG] [mixin/]: Prepared 6 mixins in 0.633 sec (105.5ms avg) (0ms load, 0ms transform, 0ms plugin)
+[17:59:21] [main/DEBUG] [io.ne.ut.in.lo.InternalLoggerFactory/]: Using SLF4J as the default logging framework
+[17:59:21] [main/DEBUG] [io.ne.ut.ResourceLeakDetector/]: -Dio.netty.leakDetection.level: simple
+[17:59:21] [main/DEBUG] [io.ne.ut.ResourceLeakDetector/]: -Dio.netty.leakDetection.targetRecords: 4
+[17:59:21] [main/DEBUG] [os.ut.FileUtil/]: No oshi.properties file found from ClassLoader cpw.mods.modlauncher.TransformingClassLoader@32f32623
+[17:59:22] [main/DEBUG] [os.ut.FileUtil/]: No oshi.architecture.properties file found from ClassLoader cpw.mods.modlauncher.TransformingClassLoader@32f32623
+[17:59:22] [main/DEBUG] [mixin/]: Mixing MixinBuiltInRegistries from terrablender.mixins.json into net.minecraft.core.registries.BuiltInRegistries
+[17:59:22] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$registerSimple$0(Lnet/minecraft/core/registries/BuiltInRegistries$RegistryBootstrap;Lnet/minecraft/core/Registry;)Ljava/lang/Object; to mde7b596$lambda$registerSimple$0$0 in terrablender.mixins.json:MixinBuiltInRegistries
+[17:59:22] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/EntityType
+[17:59:24] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/block/LiquidBlock
+[17:59:24] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/block/StairBlock
+[17:59:24] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/block/FlowerPotBlock
+[17:59:25] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/item/ItemStack
+=== smoke_machine_recipes 17:59:33 ===

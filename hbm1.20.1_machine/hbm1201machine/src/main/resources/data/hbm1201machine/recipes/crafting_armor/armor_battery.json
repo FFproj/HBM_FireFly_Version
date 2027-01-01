@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PWP",
+    "PCP",
+    "PWP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "C": {
+      "item": "hbm1201resource:capacitor_gold"
+    },
+    "W": {
+      "item": "hbm1201resource:wiring_red_copper"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:armor_battery"
+  }
+}

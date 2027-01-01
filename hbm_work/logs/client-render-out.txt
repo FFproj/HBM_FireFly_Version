@@ -1,0 +1,31 @@
+client exited
+    1.1%       1  org.lwjgl.system.JNI.invokeD
+==========================================
+[16:38:54] [devmonitor-profiler-report/DEBUG] [de.DevMonitor/]: ==========================================
+[devmonitor] 模组方法采样 Top-20（近 10s，采样 98 次；heap used=575MB / max=4054MB；GC 次数=36 累计耗时=230ms）
+   96.9%      95  org.lwjgl.system.JNI.invokeV
+    3.1%       3  org.lwjgl.opengl.GL20C.nglGetUniformLocation
+==========================================
+[16:39:04] [devmonitor-profiler-report/DEBUG] [de.DevMonitor/]: ==========================================
+[devmonitor] 模组方法采样 Top-20（近 10s，采样 95 次；heap used=626MB / max=4054MB；GC 次数=36 累计耗时=230ms）
+   97.9%      93  org.lwjgl.system.JNI.invokeV
+    1.1%       1  org.joml.Math.cosFromSin
+    1.1%       1  org.lwjgl.opengl.GL20C.nglGetUniformLocation
+==========================================
+[16:39:14] [devmonitor-profiler-report/DEBUG] [de.DevMonitor/]: ==========================================
+[devmonitor] 模组方法采样 Top-20（近 10s，采样 96 次；heap used=678MB / max=4054MB；GC 次数=36 累计耗时=230ms）
+   96.9%      93  org.lwjgl.system.JNI.invokeV
+    2.1%       2  org.lwjgl.opengl.GL20C.nglGetUniformLocation
+    1.0%       1  org.lwjgl.opengl.GL11C.glDisable
+==========================================
+[16:39:22] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
+[devmonitor] 剖析报告已写入: C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\devmonitor-profile.json
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 1m 14s
+12 actionable tasks: 3 executed, 9 up-to-date

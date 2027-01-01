@@ -1,0 +1,12 @@
+{
+  "name": "BSCCO",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_bscco",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Powerful superconductor, used in high tier circuits and coils for the $(l:advanced/pa_particleaccelerator)particle accelerator$(). Requires $(l:materials/bismuth)bismuth$(), and is therefore only obtainable after building an RBMK."
+    }
+  ]
+}

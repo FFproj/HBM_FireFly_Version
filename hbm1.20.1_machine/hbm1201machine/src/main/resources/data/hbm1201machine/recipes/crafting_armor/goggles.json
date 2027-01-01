@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P P",
+    "GPG"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:plate_steel"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:goggles"
+  }
+}

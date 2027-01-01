@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_stirling_creative",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_stirling_creative.obj",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_stirling_creative",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Base"
+  ],
+  "animated_groups": [
+    {
+      "group": "Cog",
+      "pivot": [
+        0.5,
+        1.375,
+        1.375
+      ],
+      "axis": "Z",
+      "mode": "continuous",
+      "state": "working",
+      "speed": -1
+    },
+    {
+      "group": "CogSmall",
+      "pivot": [
+        1.625,
+        1.375,
+        0.75
+      ],
+      "axis": "X",
+      "mode": "continuous",
+      "state": "working",
+      "speed": 2,
+      "phase": 3
+    },
+    {
+      "group": "Piston",
+      "axis": "X",
+      "mode": "oscillate",
+      "distance": 0.25,
+      "offset": 0.125,
+      "speed": 0.034906585
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_stirling_creative.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

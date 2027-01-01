@@ -1,0 +1,99 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/machine_industrial_turbine.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_industrial_turbine.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": {
+    "particle": "hbm1201machine:block/machine_industrial_turbine"
+  },
+  "render_type": "cutout",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -1.6826,
+        -0.9714
+      ],
+      "scale": [
+        0.1214,
+        0.1214,
+        0.1214
+      ]
+    },
+    "ground": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -1.6826,
+        -0.9714
+      ],
+      "scale": [
+        0.1214,
+        0.1214,
+        0.1214
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -1.6826,
+        -0.9714
+      ],
+      "scale": [
+        0.1214,
+        0.1214,
+        0.1214
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -1.6826,
+        -0.9714
+      ],
+      "scale": [
+        0.1214,
+        0.1214,
+        0.1214
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -1.6826,
+        -0.9714
+      ],
+      "scale": [
+        0.1214,
+        0.1214,
+        0.1214
+      ]
+    }
+  }
+}

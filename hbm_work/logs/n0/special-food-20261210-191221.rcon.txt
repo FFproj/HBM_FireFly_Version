@@ -1,0 +1,22 @@
+[food] hbm1201resource:cotton_candy nutrition=5 saturation=0.25 alwaysEat=true effects=0
+
+[food] hbm1201resource:tem_flakes nutrition=0 saturation=0.0 alwaysEat=true effects=0
+
+[food] hbm1201resource:pancake nutrition=20 saturation=1.0 alwaysEat=true effects=0
+
+[food] hbm1201resource:loop_stew nutrition=10 saturation=0.5 alwaysEat=false effects=0
+
+[food] hbm1201resource:schnitzel_vegan nutrition=0 saturation=0.0 alwaysEat=false effects=0
+
+[food] hbm1201resource:marshmallow is not food
+
+recipe=hbm1201machine:food/cotton_candy result=hbm1201resource:cotton_candy count=2
+
+recipe=hbm1201machine:food/pancake result=hbm1201resource:pancake count=1
+
+recipe=hbm1201machine:food/loop_stew result=hbm1201resource:loop_stew count=1
+
+recipe=hbm1201machine:food/marshmallow result=hbm1201resource:marshmallow count=1
+
+Stopping the server
+

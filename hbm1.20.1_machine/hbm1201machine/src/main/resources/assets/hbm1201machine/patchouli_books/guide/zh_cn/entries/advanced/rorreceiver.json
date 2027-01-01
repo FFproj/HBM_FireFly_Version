@@ -1,0 +1,12 @@
+{
+  "name": "无线红石信号接收器",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:radio_torch_receiver",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "基础的$(l:advanced/redstoneoverradio)无线红石信号$()接收器，可以从设置的频率读取信号 并基于收到的信号输出红石信号。默认情况下其设定为“信号直传”模式，即 简单地将收到的信号解释为数值并输出强度与之对应的红石信号。若设定为 “自定义映射”，则其会将收到的信号根据映射表转换为对应强度的红石信号。 接收到的信号必须与映射表中的完全一致才能被转换，如果需要较模糊的匹配， 则需要使用$(l:advanced/rorlogic)无线红石逻辑接收器$()。"
+    }
+  ]
+}

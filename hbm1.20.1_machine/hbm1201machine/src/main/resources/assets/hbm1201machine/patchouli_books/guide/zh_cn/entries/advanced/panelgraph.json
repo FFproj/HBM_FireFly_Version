@@ -1,0 +1,12 @@
+{
+  "name": "无线红石图表显示器",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:rbmk_graph",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "装饰性$(l:advanced/redstoneoverradio)无线红石$()接收设备，需要先用螺丝刀配置。可用折线图显示数值型无线红石信号随时间的变化。数值每半秒更新一次，图表最多记录 15 秒输入。最多用红色按钮启用两个图表，每个图表通过自己的无线红石频道接收一个值。适合显示温度曲线等随时间变化重要的数值。"
+    }
+  ]
+}

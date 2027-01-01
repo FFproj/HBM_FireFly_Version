@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PHP",
+    "CUC",
+    "DTD"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:motor"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    },
+    "C": {
+      "item": "hbm1201resource:blades_titanium"
+    },
+    "U": {
+      "item": "hbm1201resource:upgrade_smelter"
+    },
+    "D": {
+      "item": "hbm1201resource:plate_titanium"
+    },
+    "T": {
+      "item": "hbm1201machine:machine_transformer"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:upgrade_shredder"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 1,
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/iron"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201machine:platemetal_base",
+      "count": 4,
+      "chance": 1
+    }
+  ]
+}

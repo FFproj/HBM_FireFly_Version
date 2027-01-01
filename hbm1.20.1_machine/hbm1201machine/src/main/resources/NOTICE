@@ -1,0 +1,23 @@
+Third-party assets
+==================
+
+This project is an unofficial 1.20.1 port of Hbm's Nuclear Tech Mod.
+
+This project's original code and original assets are Copyright (c) 2026-2027
+FireFlyProject. All Rights Reserved. See LICENSE.
+
+All visual assets reused here (block/item textures, OBJ models, GUI sheets under
+assets/*/textures/gui/**, sounds, lang material) are taken from the original project:
+
+  HbmMods / Hbm-s-Nuclear-Tech-GIT
+  https://github.com/HbmMods/Hbm-s-Nuclear-Tech-GIT
+  License: LGPL-3.0 (the upstream README declares LGPL-3.0; its repository ships
+           both LICENSE (GPL-3.0) and LICENSE.LESSER (LGPL-3.0))
+
+Those third-party assets remain the property of their respective authors and are
+used under their original license terms; the All Rights Reserved notice on this
+project does not override or replace the upstream license for those assets.
+
+The Java code in this repository is a rewrite for Minecraft 1.20.1 / Forge 47.x;
+it is not a copy of the original source except where explicitly noted (old-value
+ports in comments).

@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:breeder",
+  "input": {
+    "item": "hbm1201machine:rod_quad_rgp"
+  },
+  "flux": 600,
+  "output": {
+    "item": "hbm1201machine:rod_quad_waste",
+    "count": 1
+  }
+}

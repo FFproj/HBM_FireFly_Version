@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:ore_depth_cinnebar",
+    "hbm1201resource:ore_cinnebar",
+    "hbm1201resource:ore_cinnebar_deepslate"
+  ]
+}

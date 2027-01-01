@@ -1,0 +1,12 @@
+{
+  "name": "无限红石逻辑接收器",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:radio_torch_logic",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "高级的$(l:advanced/redstoneoverradio)无线红石信号$()接收装置，可以读取无线红石信号并利用支持的 规则将其转换为红石信号。可以比较数值和文本（“字符串”），也可根据配 置，按照强度升序或降序对判断条件进行检查。第一个满足的条件会决定输出 的红石信号强度，如果所有条件均不满足，那么输出信号强度为0。$(br2)由于$(l:advanced/rorcounter)物品计数器$()可以以普通红石更高的精度检测数量超出普通红石能 处理的上限的的物品，逻辑接收器一般与物品计数器一同使用。"
+    }
+  ]
+}

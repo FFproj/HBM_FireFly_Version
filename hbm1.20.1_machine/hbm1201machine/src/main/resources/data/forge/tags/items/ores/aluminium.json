@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:ore_aluminium",
+    "hbm1201resource:ore_aluminium_deepslate"
+  ]
+}

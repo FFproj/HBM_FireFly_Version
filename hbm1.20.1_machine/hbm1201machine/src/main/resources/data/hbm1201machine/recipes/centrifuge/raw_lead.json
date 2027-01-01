@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "tag": "forge:raw_materials/lead"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:powder_lead",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:powder_lead",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:powder_gold",
+      "count": 1
+    },
+    {
+      "item": "minecraft:gravel",
+      "count": 1
+    }
+  ]
+}

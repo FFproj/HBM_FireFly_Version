@@ -1,0 +1,12 @@
+{
+  "name": "Mustard Gas",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Mustard gas can be obtained by mixing $(l:fluids/chlorine_gas)chlorine gas$() and $(l:fluids/reformate_gas)reformate gas$() with sulfur. It is used to make certain artillery shells."
+    }
+  ]
+}

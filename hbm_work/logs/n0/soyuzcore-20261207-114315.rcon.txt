@@ -1,0 +1,6 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded
+
+[placelauncher] result=CONSUME
+
+4, -56, 4 has the following block data: {mode: 0b, oxygen_p: 0s, kerosene_p: 0s, inventory: {Size: 27, Items: []}, starting: 0b}
+

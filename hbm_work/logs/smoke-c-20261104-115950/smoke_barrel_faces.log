@@ -1,0 +1,9 @@
+phase1 east(west=true)=1 south(north=false)=1
+phase2 east(west=false)=1 south(north=true)=1
+  PASS  global NONE + EAST override INPUT connects EAST
+  PASS  global NONE leaves SOUTH disconnected
+  PASS  face override NONE disconnects EAST
+  PASS  global BOTH connects SOUTH
+  PASS  no tick/class errors
+[barrel-faces] log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/p2b/barrel-faces-20261104-120517.log
+[barrel-faces] PASS

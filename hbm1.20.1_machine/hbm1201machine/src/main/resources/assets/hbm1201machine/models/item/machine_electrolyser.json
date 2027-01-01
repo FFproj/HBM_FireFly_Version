@@ -1,0 +1,99 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/items/machine_electrolyser.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_electrolyser.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": {
+    "particle": "hbm1201machine:block/machine_electrolyser"
+  },
+  "render_type": "cutout",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0.8127,
+        -1.2357,
+        -1.6519
+      ],
+      "scale": [
+        0.0739,
+        0.0739,
+        0.0739
+      ]
+    },
+    "ground": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0.8127,
+        -1.2357,
+        -1.6519
+      ],
+      "scale": [
+        0.0739,
+        0.0739,
+        0.0739
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0.8127,
+        -1.2357,
+        -1.6519
+      ],
+      "scale": [
+        0.0739,
+        0.0739,
+        0.0739
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0.8127,
+        -1.2357,
+        -1.6519
+      ],
+      "scale": [
+        0.0739,
+        0.0739,
+        0.0739
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0.8127,
+        -1.2357,
+        -1.6519
+      ],
+      "scale": [
+        0.0739,
+        0.0739,
+        0.0739
+      ]
+    }
+  }
+}

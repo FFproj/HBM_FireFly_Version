@@ -1,0 +1,12 @@
+{
+  "name": "含铅汽油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "将四乙基铅抗爆剂与$(l:fluids/gasoline)含铅汽油基油$()混合可获得含铅汽油。可用作可燃$(l:fluids/type_fuels)燃料$()。$(br2)另见：$(br)$(l:oil/oil1)基础石油处理$()"
+    }
+  ]
+}

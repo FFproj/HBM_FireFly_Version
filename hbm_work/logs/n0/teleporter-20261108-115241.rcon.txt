@@ -1,0 +1,30 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [4, 4] to be force loaded
+
+Gamerule doMobSpawning is now set to: false
+
+Successfully filled 369 block(s)
+
+Changed the block at 8, 60, 8
+
+Modified block data of 8, 60, 8
+
+Summoned new Zombie
+
+No entity was found
+
+[machine] machine_teleporter behavior=TeleporterBehavior energy=1500000/1500000 signal=0 status=Energy 1500000 / 1500000 FE — destination 24 / 60 / 8 (minecraft:overworld)
+
+Changed the block at 40, 60, 8
+
+Modified block data of 40, 60, 8
+
+Summoned new Zombie
+
+No entity was found
+
+Modified block data of 8, 60, 8
+
+Summoned new Zombie
+
+No entity was found
+

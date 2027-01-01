@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SPS",
+    "NCN",
+    "SPS"
+  ],
+  "key": {
+    "S": {
+      "item": "hbm1201resource:powder_sulfur"
+    },
+    "P": {
+      "item": "hbm1201resource:nugget_pu239"
+    },
+    "N": {
+      "item": "hbm1201resource:nugget_pu238"
+    },
+    "C": {
+      "item": "hbm1201resource:syringe_empty"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:syringe_awesome",
+    "count": 1
+  }
+}

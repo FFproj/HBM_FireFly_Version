@@ -1,0 +1,51 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :buildSrc:compileJava UP-TO-DATE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+
+> Configure project :
+Java: 17.0.20.1, JVM: 17.0.20.1+1-LTS (Microsoft), Arch: amd64
+
+> Task :compileJava
+C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\src\main\java\org\ffp\hbm1201nuclear\common\event\ModSpawnPlacements.java:3: 错误: 找不到符号
+import net.minecraft.world.entity.SpawnPlacementTypes;
+                                 ^
+  符号:   类 SpawnPlacementTypes
+  位置: 程序包 net.minecraft.world.entity
+C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\src\main\java\org\ffp\hbm1201nuclear\common\event\ModSpawnPlacements.java:20: 错误: 找不到符号
+        event.register(ModEntities.NUCLEAR_CREEPER.get(), SpawnPlacementTypes.ON_GROUND,
+                                                          ^
+  符号:   变量 SpawnPlacementTypes
+  位置: 类 ModSpawnPlacements
+C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\src\main\java\org\ffp\hbm1201nuclear\common\event\ModSpawnPlacements.java:23: 错误: 找不到符号
+        event.register(ModEntities.GLOWING_ONE.get(), SpawnPlacementTypes.ON_GROUND,
+                                                      ^
+  符号:   变量 SpawnPlacementTypes
+  位置: 类 ModSpawnPlacements
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+3 个错误
+
+> Task :compileJava FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --info option to get more log output.
+> Run with --scan to get full insights.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 13s
+3 actionable tasks: 1 executed, 2 up-to-date

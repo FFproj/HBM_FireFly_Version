@@ -1,0 +1,12 @@
+{
+  "name": "Industrial Combustion Engine",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_combustion_engine",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "An improved engine using combustible $(l:fluids/type_fuels)fuels$(). The efficiency of the fuel grade used depends on the installed piston set. Will not work if no piston set is installed. Flow rate can be adjusted in the GUI.$(br2)See also:$(br)$(l:machines/dieselgen)Diesel Generator$()$(br)$(l:machines/turbofan)Turbofan$()$(br)Combined Cycle Gas Turbine"
+    }
+  ]
+}

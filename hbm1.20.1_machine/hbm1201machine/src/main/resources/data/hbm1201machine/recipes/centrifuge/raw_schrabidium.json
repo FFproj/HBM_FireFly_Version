@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "tag": "forge:raw_materials/schrabidium"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:powder_schrabidium",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:powder_schrabidium",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:nugget_solinium",
+      "count": 1
+    },
+    {
+      "item": "minecraft:gravel",
+      "count": 1
+    }
+  ]
+}

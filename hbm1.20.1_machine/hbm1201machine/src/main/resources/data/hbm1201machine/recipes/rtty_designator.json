@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["R", "C", "S"],
+  "key": {
+    "R": { "item": "hbm1201machine:radio_torch_reader" },
+    "C": { "item": "hbm1201resource:circuit_advanced" },
+    "S": { "item": "hbm1201resource:plate_steel" }
+  },
+  "result": { "item": "hbm1201machine:rtty_designator", "count": 1 }
+}

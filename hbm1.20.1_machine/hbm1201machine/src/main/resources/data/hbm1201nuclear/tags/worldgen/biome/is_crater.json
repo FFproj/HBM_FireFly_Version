@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201nuclear:crater",
+    "hbm1201nuclear:crater_inner",
+    "hbm1201nuclear:crater_outer",
+    "hbm1201nuclear:crater_winter",
+    "hbm1201nuclear:crater_winter_inner",
+    "hbm1201nuclear:crater_winter_outer"
+  ]
+}

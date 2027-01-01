@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PGP",
+    "SSS",
+    "BBB"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "G": {
+      "tag": "forge:plates/gold"
+    },
+    "S": {
+      "item": "hbm1201resource:struct_scaffold"
+    },
+    "B": {
+      "item": "hbm1201resource:struct_scaffold"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:seg_20"
+  }
+}

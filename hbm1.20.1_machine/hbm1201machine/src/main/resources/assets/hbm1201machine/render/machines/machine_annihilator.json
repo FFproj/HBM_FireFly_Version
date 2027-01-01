@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_annihilator",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/annihilator.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/annihilator",
+      "render_type": "cutout",
+      "cull": true
+    },
+    "belt": {
+      "texture": "hbm1201machine:block/annihilator_belt",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Annihilator",
+    "Belt"
+  ],
+  "animated_groups": [
+    {
+      "group": "Roller",
+      "pivot": [
+        0.5,
+        1.75,
+        0.5
+      ],
+      "axis": "Z",
+      "mode": "continuous",
+      "speed": -1.25
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_annihilator.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

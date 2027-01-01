@@ -1,0 +1,3 @@
+newmtl hbm
+# Old RenderRTG bound textures/models/machines/rtg.png (84x84).
+map_Kd hbm1201machine:block/machine_rtg_grey

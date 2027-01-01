@@ -1,0 +1,196 @@
+{
+  "variants": {
+    "facing=north,dx=0,dz=0": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=north,dx=0,dz=1": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=north,dx=0,dz=2": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=north,dx=0,dz=3": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=north,dx=1,dz=0": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=north,dx=1,dz=1": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=north,dx=1,dz=2": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=north,dx=1,dz=3": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=north,dx=2,dz=0": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=north,dx=2,dz=1": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=north,dx=2,dz=2": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=north,dx=2,dz=3": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=north,dx=3,dz=0": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=north,dx=3,dz=1": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=north,dx=3,dz=2": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=north,dx=3,dz=3": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=east,dx=0,dz=0": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=east,dx=0,dz=1": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=east,dx=0,dz=2": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=east,dx=0,dz=3": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=east,dx=1,dz=0": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=east,dx=1,dz=1": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=east,dx=1,dz=2": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=east,dx=1,dz=3": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=east,dx=2,dz=0": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=east,dx=2,dz=1": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=east,dx=2,dz=2": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=east,dx=2,dz=3": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=east,dx=3,dz=0": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=east,dx=3,dz=1": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=east,dx=3,dz=2": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=east,dx=3,dz=3": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=south,dx=0,dz=0": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=south,dx=0,dz=1": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=south,dx=0,dz=2": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=south,dx=0,dz=3": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=south,dx=1,dz=0": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=south,dx=1,dz=1": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=south,dx=1,dz=2": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=south,dx=1,dz=3": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=south,dx=2,dz=0": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=south,dx=2,dz=1": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=south,dx=2,dz=2": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=south,dx=2,dz=3": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=south,dx=3,dz=0": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=south,dx=3,dz=1": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=south,dx=3,dz=2": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=south,dx=3,dz=3": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=west,dx=0,dz=0": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=west,dx=0,dz=1": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=west,dx=0,dz=2": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=west,dx=0,dz=3": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=west,dx=1,dz=0": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=west,dx=1,dz=1": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=west,dx=1,dz=2": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=west,dx=1,dz=3": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=west,dx=2,dz=0": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=west,dx=2,dz=1": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=west,dx=2,dz=2": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=west,dx=2,dz=3": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=west,dx=3,dz=0": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=west,dx=3,dz=1": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=west,dx=3,dz=2": {
+      "model": "hbm1201machine:block/turret_part_large"
+    },
+    "facing=west,dx=3,dz=3": {
+      "model": "hbm1201machine:block/turret_part_large"
+    }
+  }
+}

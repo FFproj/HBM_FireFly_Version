@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:circuit_star_piece_bridge_bios"
+    },
+    {
+      "item": "hbm1201resource:circuit_star_piece_bridge_bus"
+    },
+    {
+      "item": "hbm1201resource:circuit_star_piece_bridge_chipset"
+    },
+    {
+      "item": "hbm1201resource:circuit_star_piece_bridge_cmos"
+    },
+    {
+      "item": "hbm1201resource:circuit_star_piece_bridge_io"
+    },
+    {
+      "item": "hbm1201resource:circuit_star_piece_bridge_north"
+    },
+    {
+      "item": "hbm1201resource:circuit_star_piece_bridge_south"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:circuit_star_component_chipset",
+    "count": 1
+  }
+}

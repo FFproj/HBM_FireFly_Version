@@ -1,0 +1,28 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 200,
+  "power": 5000,
+  "item_inputs": [
+    {
+      "item": "hbm1201resource:powder_schrabidium",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:powder_sulfur",
+      "count": 2
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:peroxide",
+      "amount": 2000
+    }
+  ],
+  "item_outputs": [],
+  "fluid_outputs": [
+    {
+      "fluid": "hbm1201resource:sas3",
+      "amount": 1000
+    }
+  ]
+}

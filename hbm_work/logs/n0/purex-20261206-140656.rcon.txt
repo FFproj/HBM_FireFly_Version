@@ -1,0 +1,27 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [6, 2] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+Changed the block at 24, -60, 4
+
+Modified block data of 24, -60, 4
+
+Changed the block at 44, -60, 4
+
+Modified block data of 44, -60, 4
+
+4, -60, 4 has the following block data: {in2_p: 0s, in0_p: 0s, in1_p: 0s, progress: 0.0d, inventory: {Size: 13, Items: [{Slot: 7, id: "hbm1201resource:nugget_u238", Count: 1b}, {Slot: 8, id: "hbm1201resource:nugget_pu_mix", Count: 2b}, {Slot: 9, id: "hbm1201resource:nugget_pu239", Count: 1b}, {Slot: 10, id: "hbm1201machine:nuclear_waste_short_tiny", Count: 2b}]}, out_p: 0s}
+
+24, -60, 4 has the following block data: {in2_p: 0s, in0_p: 0s, in1_p: 0s, progress: 0.0d, inventory: {Size: 13, Items: [{Slot: 7, id: "hbm1201resource:billet_uzh", Count: 4b}]}, out_p: 0s}
+
+44, -60, 4 has the following block data: {in2_p: 0s, in0_p: 0s, in1_p: 0s, progress: 0.0d, in0: {FluidName: "hbm1201resource:kerosene", Amount: 500}, inventory: {Size: 13, Items: [{Slot: 4, id: "hbm1201machine:nuclear_waste_long", Count: 1b}]}, in0_type: "hbm1201resource:kerosene", out_p: 0s}
+
+[gui] custom menu PurexMenu data=17:48032,13,0,0,0,0,-1,0,0,-1,0,0,-1,0,0,-1,0
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

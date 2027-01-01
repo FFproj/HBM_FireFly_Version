@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CTC",
+    "TST",
+    "CTC"
+  ],
+  "key": {
+    "C": {
+      "tag": "forge:plates/saturnite"
+    },
+    "T": {
+      "item": "hbm1201resource:powder_power"
+    },
+    "S": {
+      "item": "hbm1201resource:singularity"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:singularity_super_heated",
+    "count": 1
+  }
+}

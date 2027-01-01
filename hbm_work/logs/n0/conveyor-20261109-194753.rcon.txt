@@ -1,0 +1,28 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 1] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Changed the block at 5, -60, 4
+
+Changed the block at 6, -60, 4
+
+Changed the block at 7, -60, 4
+
+Changed the block at 8, -60, 4
+
+Changed the block at 9, -60, 4
+
+Changed the block at 10, -60, 4
+
+Changed the block at 11, -60, 4
+
+Changed the block at 12, -60, 4
+
+Summoned new entity.hbm1201machine.moving_item
+
+entity.hbm1201machine.moving_item has the following entity data: [5.5625d, -59.75d, 4.5d]
+
+Summoned new Iron Ingot
+
+Test passed, count: 2
+

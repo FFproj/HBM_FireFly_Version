@@ -1,0 +1,12 @@
+{
+  "name": "外部热源",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:heater_firebox",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "很多机器需要TU——“热量单位”才能工作。TU通过机器底部的铜触点进行传输， 而不能用线缆或管道等传输。$(br2)可提供热量的机器包括但不限于：$(br)$(l:machines/firebox)燃烧室$()$(br)$(l:machines/heatingoven)加热炉$()$(br)$(l:machines/oilburner)流体燃烧器$()$(br)$(l:machines/electricheater)电加热器$()$(br)$(l:machines/heatexchanger)换热加热器$()$(br2)使用TU的机器包括但不限于：$(br)$(l:machines/stirling)斯特林发电机$()$(br)$(l:machines/comboven)复式炼焦炉$()$(br)$(l:machines/boiler)锅炉$()$(br)$(l:machines/steelfurnace)钢炉$()$(br)坩埚"
+    }
+  ]
+}

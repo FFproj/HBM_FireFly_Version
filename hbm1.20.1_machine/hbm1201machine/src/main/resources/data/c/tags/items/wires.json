@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:wire_alloy",
+    "hbm1201resource:wire_aluminium",
+    "hbm1201resource:wire_carbon",
+    "hbm1201resource:wire_copper",
+    "hbm1201resource:copper_wire",
+    "hbm1201resource:wire_gold",
+    "hbm1201resource:wire_lead",
+    "hbm1201resource:wire_magtung",
+    "hbm1201resource:wire_mingrade",
+    "hbm1201resource:wire_schrabidium",
+    "hbm1201resource:wire_steel",
+    "hbm1201resource:wire_tungsten",
+    "hbm1201resource:wire_zirconium"
+  ]
+}

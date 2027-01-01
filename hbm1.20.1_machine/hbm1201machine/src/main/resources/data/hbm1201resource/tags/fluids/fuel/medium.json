@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:petroil",
+    "hbm1201resource:naphtha",
+    "hbm1201resource:lightoil",
+    "hbm1201resource:coalgas",
+    "hbm1201resource:naphtha_crack",
+    "hbm1201resource:lightoil_crack",
+    "hbm1201resource:petroil_leaded",
+    "hbm1201resource:coalgas_leaded",
+    "hbm1201resource:lightoil_vacuum",
+    "hbm1201resource:naphtha_coker",
+    "hbm1201resource:naphtha_ds",
+    "hbm1201resource:lightoil_ds"
+  ]
+}

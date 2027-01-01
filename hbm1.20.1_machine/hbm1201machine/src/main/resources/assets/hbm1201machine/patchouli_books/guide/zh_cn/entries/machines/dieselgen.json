@@ -1,0 +1,12 @@
+{
+  "name": "柴油发电机",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_diesel",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "一种简单且早期的燃烧$(l:fluids/diesel)柴油$()、$(l:fluids/gasoline)汽油$()等可燃流体的发电手段。只能储存4,000mB燃料，所以并不能在其中放出装有 10,000mB流体的炸药桶中的燃料。收到红石信号时停止工作。$(br2)另见：$(br)$(l:machines/ice)工业内燃机$()$(br)$(l:machines/turbofan)涡扇发动机$()$(br)联合循环燃气轮机"
+    }
+  ]
+}

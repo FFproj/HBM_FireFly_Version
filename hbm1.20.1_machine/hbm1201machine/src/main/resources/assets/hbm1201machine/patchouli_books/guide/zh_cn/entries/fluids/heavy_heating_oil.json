@@ -1,0 +1,12 @@
+{
+  "name": "重质燃油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对$(l:fluids/vacuum_heavy_oil)减压重油$()进行$(l:machines/fractioning)分馏$()可获得重质燃油。经$(l:machines/crackingtower)裂化$()或辐解可产出额外的$(l:fluids/heating_oil)燃油$()和$(l:fluids/reformate_gas)重整气$()。也常作为$(l:fluids/type_fuels)燃料$()用于补充发电。"
+    }
+  ]
+}

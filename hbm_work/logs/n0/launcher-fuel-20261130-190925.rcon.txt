@@ -1,0 +1,28 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [4, 4] to be force loaded
+
+Changed the block at 8, 60, 8
+
+Modified block data of 8, 60, 8
+
+8, 60, 8 has the following block data: {FluidName: "hbm1201resource:kerosene", Amount: 1000}
+
+8, 60, 8 has the following block data: {FluidName: "hbm1201resource:peroxide", Amount: 1000}
+
+Changed the block at 20, 60, 8
+
+Modified block data of 20, 60, 8
+
+20, 60, 8 has the following block data: {FluidName: "hbm1201resource:kerosene", Amount: 1000}
+
+20, 60, 8 has the following block data: {FluidName: "hbm1201resource:peroxide", Amount: 1000}
+
+Changed the block at 40, 60, 8
+
+Modified block data of 40, 60, 8
+
+40, 60, 8 has the following block data: {FluidName: "hbm1201resource:kerosene", Amount: 1000}
+
+40, 60, 8 has the following block data: {FluidName: "hbm1201resource:peroxide", Amount: 1000}
+
+[launch-pad] filled=500 fuel=1500 oxidizer=1000
+

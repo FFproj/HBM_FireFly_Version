@@ -1,0 +1,7 @@
+machine	gui.hbm1201machine.fluid	%s：%s / %s
+nuclear	effect.hbm1201nuclear.radx	Rad-X
+nuclear	container.hbm1201nuclear.nuke_fleija	F.L.E.I.J.A.
+nuclear	block.hbm1201nuclear.nuke_fleija	F.L.E.I.J.A.
+nuclear	key.categories.hbm1201nuclear	HBM
+nuclear	item.hbm1201nuclear.wd40	VT-40
+resource	hbm1201resource.tooltip.amount	%s / %s mB

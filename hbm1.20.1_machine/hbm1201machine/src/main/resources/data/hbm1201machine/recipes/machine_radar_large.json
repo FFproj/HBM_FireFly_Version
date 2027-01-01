@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SPS",
+    "MCM",
+    "SPS"
+  ],
+  "key": {
+    "P": { "item": "hbm1201resource:plate_steel" },
+    "S": { "item": "hbm1201resource:magnetron" },
+    "M": { "item": "hbm1201resource:motor" },
+    "C": { "item": "hbm1201resource:circuit_advanced" }
+  },
+  "result": { "item": "hbm1201machine:machine_radar_large" }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "回转炉",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_rotary_furnace",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "一种合金炉，可接受多种物品输入和一种流体，并输出需要浇铸的液态金属。用于制造$(l:materials/weaponsteel)武器钢$()和土星钢，也提供$(l:materials/gunmetal)炮铜$()与$(l:materials/steel)钢$()的替代配方。需要固体燃料和$(l:fluids/steam)蒸汽$()才能工作，过程中会产生低压蒸汽。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "物品可从背面带颜色标记的输入端口放入。输入流体只能连接到输出侧两个灰色端口之一。蒸汽和低压蒸汽管道需要连接到左侧的蒸汽机。固体燃料可通过正面铁栅填入。废气可从顶部开口抽出；若未连接烟囱，回转炉会排放烟羽。"
+    }
+  ]
+}

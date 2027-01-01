@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "item": "hbm1201resource:moon_turf",
+    "count": 16
+  },
+  "result": {
+    "item": "hbm1201resource:chunk_ore_moonstone",
+    "count": 1
+  },
+  "duration": 1200
+}

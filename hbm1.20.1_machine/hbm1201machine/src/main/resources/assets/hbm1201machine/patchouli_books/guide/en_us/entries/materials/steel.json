@@ -1,0 +1,12 @@
+{
+  "name": "Steel",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_steel",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Upgraded version of iron, basic material. Used in almost everything. Initially obtained by combining coal and iron in a $(l:machines/blastfurnace)blast furnace$(). Upgraded recipes are available later on via crucible and $(l:machines/rotaryfurnace)rotary furnace$()."
+    }
+  ]
+}

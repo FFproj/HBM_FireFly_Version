@@ -1,0 +1,1175 @@
+Compiled from "RenderSoyuzMultiblock.java"
+public class com.hbm.render.tileentity.RenderSoyuzMultiblock extends net.minecraft.client.renderer.tileentity.TileEntitySpecialRenderer {
+  float pixel;
+
+  public com.hbm.render.tileentity.RenderSoyuzMultiblock();
+    Code:
+       0: aload_0
+       1: invokespecial #11                 // Method net/minecraft/client/renderer/tileentity/TileEntitySpecialRenderer."<init>":()V
+       4: aload_0
+       5: ldc           #12                 // float 0.0625f
+       7: putfield      #14                 // Field pixel:F
+      10: return
+
+  public void func_147500_a(net.minecraft.tileentity.TileEntity, double, double, double, float);
+    Code:
+       0: invokestatic  #23                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+       3: dload_2
+       4: d2f
+       5: fconst_1
+       6: fadd
+       7: dload         4
+       9: d2f
+      10: fconst_1
+      11: fadd
+      12: dload         6
+      14: d2f
+      15: invokestatic  #27                 // Method org/lwjgl/opengl/GL11.glTranslatef:(FFF)V
+      18: sipush        3042
+      21: invokestatic  #31                 // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+      24: sipush        2884
+      27: invokestatic  #31                 // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+      30: sipush        770
+      33: sipush        771
+      36: iconst_1
+      37: iconst_0
+      38: invokestatic  #37                 // Method net/minecraft/client/renderer/OpenGlHelper.func_148821_a:(IIII)V
+      41: fconst_1
+      42: fconst_1
+      43: fconst_1
+      44: ldc           #38                 // float 0.75f
+      46: invokestatic  #42                 // Method org/lwjgl/opengl/GL11.glColor4f:(FFFF)V
+      49: sipush        3008
+      52: invokestatic  #45                 // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+      55: invokestatic  #51                 // Method net/minecraft/client/renderer/RenderBlocks.getInstance:()Lnet/minecraft/client/renderer/RenderBlocks;
+      58: astore        9
+      60: aload         9
+      62: getstatic     #57                 // Field com/hbm/blocks/ModBlocks.struct_launcher:Lnet/minecraft/block/Block;
+      65: iconst_1
+      66: invokevirtual #61                 // Method net/minecraft/client/renderer/RenderBlocks.func_147777_a:(Lnet/minecraft/block/Block;I)Lnet/minecraft/util/IIcon;
+      69: astore        10
+      71: new           #63                 // class net/minecraft/util/ResourceLocation
+      74: dup
+      75: new           #65                 // class java/lang/StringBuilder
+      78: dup
+      79: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+      82: ldc           #68                 // String hbm:textures/blocks/
+      84: invokevirtual #72                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      87: aload         10
+      89: invokeinterface #78,  1           // InterfaceMethod net/minecraft/util/IIcon.func_94215_i:()Ljava/lang/String;
+      94: iconst_4
+      95: aload         10
+      97: invokeinterface #78,  1           // InterfaceMethod net/minecraft/util/IIcon.func_94215_i:()Ljava/lang/String;
+     102: invokevirtual #84                 // Method java/lang/String.length:()I
+     105: invokevirtual #88                 // Method java/lang/String.substring:(II)Ljava/lang/String;
+     108: invokevirtual #72                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     111: ldc           #90                 // String .png
+     113: invokevirtual #72                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     116: invokevirtual #93                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     119: invokespecial #96                 // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     122: astore        11
+     124: bipush        -6
+     126: istore        12
+     128: iload         12
+     130: bipush        6
+     132: if_icmpgt     185
+     135: iconst_3
+     136: istore        13
+     138: iload         13
+     140: iconst_4
+     141: if_icmpgt     179
+     144: bipush        -6
+     146: istore        14
+     148: iload         14
+     150: bipush        6
+     152: if_icmpgt     173
+     155: aload_0
+     156: aload         11
+     158: iload         12
+     160: iload         13
+     162: iload         14
+     164: invokevirtual #102                // Method renderSmolBlockAt:(Lnet/minecraft/util/ResourceLocation;III)V
+     167: iinc          14, 1
+     170: goto          148
+     173: iinc          13, 1
+     176: goto          138
+     179: iinc          12, 1
+     182: goto          128
+     185: iconst_m1
+     186: istore        12
+     188: iload         12
+     190: iconst_1
+     191: if_icmpgt     244
+     194: iconst_3
+     195: istore        13
+     197: iload         13
+     199: iconst_4
+     200: if_icmpgt     238
+     203: bipush        -8
+     205: istore        14
+     207: iload         14
+     209: bipush        -7
+     211: if_icmpgt     232
+     214: aload_0
+     215: aload         11
+     217: iload         12
+     219: iload         13
+     221: iload         14
+     223: invokevirtual #102                // Method renderSmolBlockAt:(Lnet/minecraft/util/ResourceLocation;III)V
+     226: iinc          14, 1
+     229: goto          207
+     232: iinc          13, 1
+     235: goto          197
+     238: iinc          12, 1
+     241: goto          188
+     244: bipush        -2
+     246: istore        12
+     248: iload         12
+     250: iconst_2
+     251: if_icmpgt     304
+     254: iconst_3
+     255: istore        13
+     257: iload         13
+     259: iconst_4
+     260: if_icmpgt     298
+     263: bipush        7
+     265: istore        14
+     267: iload         14
+     269: bipush        9
+     271: if_icmpgt     292
+     274: aload_0
+     275: aload         11
+     277: iload         12
+     279: iload         13
+     281: iload         14
+     283: invokevirtual #102                // Method renderSmolBlockAt:(Lnet/minecraft/util/ResourceLocation;III)V
+     286: iinc          14, 1
+     289: goto          267
+     292: iinc          13, 1
+     295: goto          257
+     298: iinc          12, 1
+     301: goto          248
+     304: bipush        -2
+     306: istore        12
+     308: iload         12
+     310: iconst_2
+     311: if_icmpgt     348
+     314: iconst_5
+     315: istore        13
+     317: iload         13
+     319: bipush        9
+     321: if_icmpgt     342
+     324: aload_0
+     325: aload         11
+     327: iload         12
+     329: bipush        51
+     331: iload         13
+     333: invokevirtual #102                // Method renderSmolBlockAt:(Lnet/minecraft/util/ResourceLocation;III)V
+     336: iinc          13, 1
+     339: goto          317
+     342: iinc          12, 1
+     345: goto          308
+     348: iconst_m1
+     349: istore        12
+     351: iload         12
+     353: iconst_1
+     354: if_icmpgt     392
+     357: bipush        -8
+     359: istore        13
+     361: iload         13
+     363: bipush        -6
+     365: if_icmpgt     386
+     368: aload_0
+     369: aload         11
+     371: iload         12
+     373: bipush        38
+     375: iload         13
+     377: invokevirtual #102                // Method renderSmolBlockAt:(Lnet/minecraft/util/ResourceLocation;III)V
+     380: iinc          13, 1
+     383: goto          361
+     386: iinc          12, 1
+     389: goto          351
+     392: aload         9
+     394: getstatic     #105                // Field com/hbm/blocks/ModBlocks.concrete_smooth:Lnet/minecraft/block/Block;
+     397: iconst_1
+     398: invokevirtual #61                 // Method net/minecraft/client/renderer/RenderBlocks.func_147777_a:(Lnet/minecraft/block/Block;I)Lnet/minecraft/util/IIcon;
+     401: astore        10
+     403: new           #63                 // class net/minecraft/util/ResourceLocation
+     406: dup
+     407: new           #65                 // class java/lang/StringBuilder
+     410: dup
+     411: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+     414: ldc           #68                 // String hbm:textures/blocks/
+     416: invokevirtual #72                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     419: aload         10
+     421: invokeinterface #78,  1           // InterfaceMethod net/minecraft/util/IIcon.func_94215_i:()Ljava/lang/String;
+     426: iconst_4
+     427: aload         10
+     429: invokeinterface #78,  1           // InterfaceMethod net/minecraft/util/IIcon.func_94215_i:()Ljava/lang/String;
+     434: invokevirtual #84                 // Method java/lang/String.length:()I
+     437: invokevirtual #88                 // Method java/lang/String.substring:(II)Ljava/lang/String;
+     440: invokevirtual #72                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     443: ldc           #90                 // String .png
+     445: invokevirtual #72                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     448: invokevirtual #93                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     451: invokespecial #96                 // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     454: astore        11
+     456: iconst_3
+     457: istore        12
+     459: iload         12
+     461: bipush        6
+     463: if_icmpgt     515
+     466: iconst_0
+     467: istore        13
+     469: iload         13
+     471: iconst_2
+     472: if_icmpgt     509
+     475: iconst_3
+     476: istore        14
+     478: iload         14
+     480: bipush        6
+     482: if_icmpgt     503
+     485: aload_0
+     486: aload         11
+     488: iload         12
+     490: iload         13
+     492: iload         14
+     494: invokevirtual #102                // Method renderSmolBlockAt:(Lnet/minecraft/util/ResourceLocation;III)V
+     497: iinc          14, 1
+     500: goto          478
+     503: iinc          13, 1
+     506: goto          469
+     509: iinc          12, 1
+     512: goto          459
+     515: bipush        -6
+     517: istore        12
+     519: iload         12
+     521: bipush        -3
+     523: if_icmpgt     575
+     526: iconst_0
+     527: istore        13
+     529: iload         13
+     531: iconst_2
+     532: if_icmpgt     569
+     535: iconst_3
+     536: istore        14
+     538: iload         14
+     540: bipush        6
+     542: if_icmpgt     563
+     545: aload_0
+     546: aload         11
+     548: iload         12
+     550: iload         13
+     552: iload         14
+     554: invokevirtual #102                // Method renderSmolBlockAt:(Lnet/minecraft/util/ResourceLocation;III)V
+     557: iinc          14, 1
+     560: goto          538
+     563: iinc          13, 1
+     566: goto          529
+     569: iinc          12, 1
+     572: goto          519
+     575: bipush        -6
+     577: istore        12
+     579: iload         12
+     581: bipush        -3
+     583: if_icmpgt     636
+     586: iconst_0
+     587: istore        13
+     589: iload         13
+     591: iconst_2
+     592: if_icmpgt     630
+     595: bipush        -6
+     597: istore        14
+     599: iload         14
+     601: bipush        -3
+     603: if_icmpgt     624
+     606: aload_0
+     607: aload         11
+     609: iload         12
+     611: iload         13
+     613: iload         14
+     615: invokevirtual #102                // Method renderSmolBlockAt:(Lnet/minecraft/util/ResourceLocation;III)V
+     618: iinc          14, 1
+     621: goto          599
+     624: iinc          13, 1
+     627: goto          589
+     630: iinc          12, 1
+     633: goto          579
+     636: iconst_3
+     637: istore        12
+     639: iload         12
+     641: bipush        6
+     643: if_icmpgt     696
+     646: iconst_0
+     647: istore        13
+     649: iload         13
+     651: iconst_2
+     652: if_icmpgt     690
+     655: bipush        -6
+     657: istore        14
+     659: iload         14
+     661: bipush        -3
+     663: if_icmpgt     684
+     666: aload_0
+     667: aload         11
+     669: iload         12
+     671: iload         13
+     673: iload         14
+     675: invokevirtual #102                // Method renderSmolBlockAt:(Lnet/minecraft/util/ResourceLocation;III)V
+     678: iinc          14, 1
+     681: goto          659
+     684: iinc          13, 1
+     687: goto          649
+     690: iinc          12, 1
+     693: goto          639
+     696: iconst_m1
+     697: istore        12
+     699: iload         12
+     701: iconst_1
+     702: if_icmpgt     755
+     705: iconst_0
+     706: istore        13
+     708: iload         13
+     710: iconst_2
+     711: if_icmpgt     749
+     714: bipush        -8
+     716: istore        14
+     718: iload         14
+     720: bipush        -6
+     722: if_icmpgt     743
+     725: aload_0
+     726: aload         11
+     728: iload         12
+     730: iload         13
+     732: iload         14
+     734: invokevirtual #102                // Method renderSmolBlockAt:(Lnet/minecraft/util/ResourceLocation;III)V
+     737: iinc          14, 1
+     740: goto          718
+     743: iinc          13, 1
+     746: goto          708
+     749: iinc          12, 1
+     752: goto          699
+     755: bipush        -2
+     757: istore        12
+     759: iload         12
+     761: iconst_2
+     762: if_icmpgt     814
+     765: iconst_0
+     766: istore        13
+     768: iload         13
+     770: iconst_2
+     771: if_icmpgt     808
+     774: iconst_5
+     775: istore        14
+     777: iload         14
+     779: bipush        9
+     781: if_icmpgt     802
+     784: aload_0
+     785: aload         11
+     787: iload         12
+     789: iload         13
+     791: iload         14
+     793: invokevirtual #102                // Method renderSmolBlockAt:(Lnet/minecraft/util/ResourceLocation;III)V
+     796: iinc          14, 1
+     799: goto          777
+     802: iinc          13, 1
+     805: goto          768
+     808: iinc          12, 1
+     811: goto          759
+     814: aload         9
+     816: getstatic     #108                // Field com/hbm/blocks/ModBlocks.struct_scaffold:Lnet/minecraft/block/Block;
+     819: iconst_1
+     820: invokevirtual #61                 // Method net/minecraft/client/renderer/RenderBlocks.func_147777_a:(Lnet/minecraft/block/Block;I)Lnet/minecraft/util/IIcon;
+     823: astore        10
+     825: new           #63                 // class net/minecraft/util/ResourceLocation
+     828: dup
+     829: new           #65                 // class java/lang/StringBuilder
+     832: dup
+     833: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+     836: ldc           #68                 // String hbm:textures/blocks/
+     838: invokevirtual #72                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     841: aload         10
+     843: invokeinterface #78,  1           // InterfaceMethod net/minecraft/util/IIcon.func_94215_i:()Ljava/lang/String;
+     848: iconst_4
+     849: aload         10
+     851: invokeinterface #78,  1           // InterfaceMethod net/minecraft/util/IIcon.func_94215_i:()Ljava/lang/String;
+     856: invokevirtual #84                 // Method java/lang/String.length:()I
+     859: invokevirtual #88                 // Method java/lang/String.substring:(II)Ljava/lang/String;
+     862: invokevirtual #72                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     865: ldc           #90                 // String .png
+     867: invokevirtual #72                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     870: invokevirtual #93                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     873: invokespecial #96                 // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     876: astore        11
+     878: iconst_m1
+     879: istore        12
+     881: iload         12
+     883: iconst_1
+     884: if_icmpgt     938
+     887: iconst_5
+     888: istore        13
+     890: iload         13
+     892: bipush        50
+     894: if_icmpgt     932
+     897: bipush        6
+     899: istore        14
+     901: iload         14
+     903: bipush        8
+     905: if_icmpgt     926
+     908: aload_0
+     909: aload         11
+     911: iload         12
+     913: iload         13
+     915: iload         14
+     917: invokevirtual #102                // Method renderSmolBlockAt:(Lnet/minecraft/util/ResourceLocation;III)V
+     920: iinc          14, 1
+     923: goto          901
+     926: iinc          13, 1
+     929: goto          890
+     932: iinc          12, 1
+     935: goto          881
+     938: iconst_5
+     939: istore        12
+     941: iload         12
+     943: bipush        37
+     945: if_icmpgt     965
+     948: aload_0
+     949: aload         11
+     951: iconst_0
+     952: iload         12
+     954: bipush        -7
+     956: invokevirtual #102                // Method renderSmolBlockAt:(Lnet/minecraft/util/ResourceLocation;III)V
+     959: iinc          12, 1
+     962: goto          941
+     965: sipush        3042
+     968: invokestatic  #45                 // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+     971: sipush        3008
+     974: invokestatic  #31                 // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+     977: invokestatic  #111                // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     980: return
+
+  public void renderSmolBlockAt(net.minecraft.util.ResourceLocation, int, int, int);
+    Code:
+       0: invokestatic  #23                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+       3: iload_2
+       4: i2f
+       5: iload_3
+       6: i2f
+       7: iload         4
+       9: i2f
+      10: invokestatic  #27                 // Method org/lwjgl/opengl/GL11.glTranslatef:(FFF)V
+      13: ldc           #129                // float 180.0f
+      15: fconst_0
+      16: fconst_0
+      17: fconst_1
+      18: invokestatic  #132                // Method org/lwjgl/opengl/GL11.glRotatef:(FFFF)V
+      21: getstatic     #138                // Field net/minecraft/client/renderer/Tessellator.field_78398_a:Lnet/minecraft/client/renderer/Tessellator;
+      24: astore        5
+      26: aload         5
+      28: invokevirtual #141                // Method net/minecraft/client/renderer/Tessellator.func_78382_b:()V
+      31: aload_0
+      32: aload_1
+      33: invokevirtual #145                // Method func_147499_a:(Lnet/minecraft/util/ResourceLocation;)V
+      36: aload         5
+      38: fconst_1
+      39: ldc           #146                // float 11.0f
+      41: aload_0
+      42: getfield      #14                 // Field pixel:F
+      45: fmul
+      46: fconst_2
+      47: fdiv
+      48: fsub
+      49: f2d
+      50: fconst_1
+      51: ldc           #146                // float 11.0f
+      53: aload_0
+      54: getfield      #14                 // Field pixel:F
+      57: fmul
+      58: fconst_2
+      59: fdiv
+      60: fsub
+      61: f2d
+      62: fconst_1
+      63: ldc           #146                // float 11.0f
+      65: aload_0
+      66: getfield      #14                 // Field pixel:F
+      69: fmul
+      70: fconst_2
+      71: fdiv
+      72: fsub
+      73: f2d
+      74: dconst_1
+      75: dconst_0
+      76: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+      79: aload         5
+      81: ldc           #146                // float 11.0f
+      83: aload_0
+      84: getfield      #14                 // Field pixel:F
+      87: fmul
+      88: fconst_2
+      89: fdiv
+      90: f2d
+      91: fconst_1
+      92: ldc           #146                // float 11.0f
+      94: aload_0
+      95: getfield      #14                 // Field pixel:F
+      98: fmul
+      99: fconst_2
+     100: fdiv
+     101: fsub
+     102: f2d
+     103: fconst_1
+     104: ldc           #146                // float 11.0f
+     106: aload_0
+     107: getfield      #14                 // Field pixel:F
+     110: fmul
+     111: fconst_2
+     112: fdiv
+     113: fsub
+     114: f2d
+     115: dconst_0
+     116: dconst_0
+     117: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     120: aload         5
+     122: ldc           #146                // float 11.0f
+     124: aload_0
+     125: getfield      #14                 // Field pixel:F
+     128: fmul
+     129: fconst_2
+     130: fdiv
+     131: f2d
+     132: ldc           #146                // float 11.0f
+     134: aload_0
+     135: getfield      #14                 // Field pixel:F
+     138: fmul
+     139: fconst_2
+     140: fdiv
+     141: f2d
+     142: fconst_1
+     143: ldc           #146                // float 11.0f
+     145: aload_0
+     146: getfield      #14                 // Field pixel:F
+     149: fmul
+     150: fconst_2
+     151: fdiv
+     152: fsub
+     153: f2d
+     154: dconst_0
+     155: dconst_1
+     156: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     159: aload         5
+     161: fconst_1
+     162: ldc           #146                // float 11.0f
+     164: aload_0
+     165: getfield      #14                 // Field pixel:F
+     168: fmul
+     169: fconst_2
+     170: fdiv
+     171: fsub
+     172: f2d
+     173: ldc           #146                // float 11.0f
+     175: aload_0
+     176: getfield      #14                 // Field pixel:F
+     179: fmul
+     180: fconst_2
+     181: fdiv
+     182: f2d
+     183: fconst_1
+     184: ldc           #146                // float 11.0f
+     186: aload_0
+     187: getfield      #14                 // Field pixel:F
+     190: fmul
+     191: fconst_2
+     192: fdiv
+     193: fsub
+     194: f2d
+     195: dconst_1
+     196: dconst_1
+     197: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     200: aload         5
+     202: invokevirtual #153                // Method net/minecraft/client/renderer/Tessellator.func_78381_a:()I
+     205: pop
+     206: aload         5
+     208: invokevirtual #141                // Method net/minecraft/client/renderer/Tessellator.func_78382_b:()V
+     211: aload         5
+     213: fconst_1
+     214: ldc           #146                // float 11.0f
+     216: aload_0
+     217: getfield      #14                 // Field pixel:F
+     220: fmul
+     221: fconst_2
+     222: fdiv
+     223: fsub
+     224: f2d
+     225: fconst_1
+     226: ldc           #146                // float 11.0f
+     228: aload_0
+     229: getfield      #14                 // Field pixel:F
+     232: fmul
+     233: fconst_2
+     234: fdiv
+     235: fsub
+     236: f2d
+     237: ldc           #146                // float 11.0f
+     239: aload_0
+     240: getfield      #14                 // Field pixel:F
+     243: fmul
+     244: fconst_2
+     245: fdiv
+     246: f2d
+     247: dconst_1
+     248: dconst_0
+     249: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     252: aload         5
+     254: fconst_1
+     255: ldc           #146                // float 11.0f
+     257: aload_0
+     258: getfield      #14                 // Field pixel:F
+     261: fmul
+     262: fconst_2
+     263: fdiv
+     264: fsub
+     265: f2d
+     266: fconst_1
+     267: ldc           #146                // float 11.0f
+     269: aload_0
+     270: getfield      #14                 // Field pixel:F
+     273: fmul
+     274: fconst_2
+     275: fdiv
+     276: fsub
+     277: f2d
+     278: fconst_1
+     279: ldc           #146                // float 11.0f
+     281: aload_0
+     282: getfield      #14                 // Field pixel:F
+     285: fmul
+     286: fconst_2
+     287: fdiv
+     288: fsub
+     289: f2d
+     290: dconst_0
+     291: dconst_0
+     292: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     295: aload         5
+     297: fconst_1
+     298: ldc           #146                // float 11.0f
+     300: aload_0
+     301: getfield      #14                 // Field pixel:F
+     304: fmul
+     305: fconst_2
+     306: fdiv
+     307: fsub
+     308: f2d
+     309: ldc           #146                // float 11.0f
+     311: aload_0
+     312: getfield      #14                 // Field pixel:F
+     315: fmul
+     316: fconst_2
+     317: fdiv
+     318: f2d
+     319: fconst_1
+     320: ldc           #146                // float 11.0f
+     322: aload_0
+     323: getfield      #14                 // Field pixel:F
+     326: fmul
+     327: fconst_2
+     328: fdiv
+     329: fsub
+     330: f2d
+     331: dconst_0
+     332: dconst_1
+     333: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     336: aload         5
+     338: fconst_1
+     339: ldc           #146                // float 11.0f
+     341: aload_0
+     342: getfield      #14                 // Field pixel:F
+     345: fmul
+     346: fconst_2
+     347: fdiv
+     348: fsub
+     349: f2d
+     350: ldc           #146                // float 11.0f
+     352: aload_0
+     353: getfield      #14                 // Field pixel:F
+     356: fmul
+     357: fconst_2
+     358: fdiv
+     359: f2d
+     360: ldc           #146                // float 11.0f
+     362: aload_0
+     363: getfield      #14                 // Field pixel:F
+     366: fmul
+     367: fconst_2
+     368: fdiv
+     369: f2d
+     370: dconst_1
+     371: dconst_1
+     372: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     375: aload         5
+     377: invokevirtual #153                // Method net/minecraft/client/renderer/Tessellator.func_78381_a:()I
+     380: pop
+     381: aload         5
+     383: invokevirtual #141                // Method net/minecraft/client/renderer/Tessellator.func_78382_b:()V
+     386: aload         5
+     388: ldc           #146                // float 11.0f
+     390: aload_0
+     391: getfield      #14                 // Field pixel:F
+     394: fmul
+     395: fconst_2
+     396: fdiv
+     397: f2d
+     398: fconst_1
+     399: ldc           #146                // float 11.0f
+     401: aload_0
+     402: getfield      #14                 // Field pixel:F
+     405: fmul
+     406: fconst_2
+     407: fdiv
+     408: fsub
+     409: f2d
+     410: ldc           #146                // float 11.0f
+     412: aload_0
+     413: getfield      #14                 // Field pixel:F
+     416: fmul
+     417: fconst_2
+     418: fdiv
+     419: f2d
+     420: dconst_1
+     421: dconst_0
+     422: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     425: aload         5
+     427: fconst_1
+     428: ldc           #146                // float 11.0f
+     430: aload_0
+     431: getfield      #14                 // Field pixel:F
+     434: fmul
+     435: fconst_2
+     436: fdiv
+     437: fsub
+     438: f2d
+     439: fconst_1
+     440: ldc           #146                // float 11.0f
+     442: aload_0
+     443: getfield      #14                 // Field pixel:F
+     446: fmul
+     447: fconst_2
+     448: fdiv
+     449: fsub
+     450: f2d
+     451: ldc           #146                // float 11.0f
+     453: aload_0
+     454: getfield      #14                 // Field pixel:F
+     457: fmul
+     458: fconst_2
+     459: fdiv
+     460: f2d
+     461: dconst_0
+     462: dconst_0
+     463: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     466: aload         5
+     468: fconst_1
+     469: ldc           #146                // float 11.0f
+     471: aload_0
+     472: getfield      #14                 // Field pixel:F
+     475: fmul
+     476: fconst_2
+     477: fdiv
+     478: fsub
+     479: f2d
+     480: ldc           #146                // float 11.0f
+     482: aload_0
+     483: getfield      #14                 // Field pixel:F
+     486: fmul
+     487: fconst_2
+     488: fdiv
+     489: f2d
+     490: ldc           #146                // float 11.0f
+     492: aload_0
+     493: getfield      #14                 // Field pixel:F
+     496: fmul
+     497: fconst_2
+     498: fdiv
+     499: f2d
+     500: dconst_0
+     501: dconst_1
+     502: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     505: aload         5
+     507: ldc           #146                // float 11.0f
+     509: aload_0
+     510: getfield      #14                 // Field pixel:F
+     513: fmul
+     514: fconst_2
+     515: fdiv
+     516: f2d
+     517: ldc           #146                // float 11.0f
+     519: aload_0
+     520: getfield      #14                 // Field pixel:F
+     523: fmul
+     524: fconst_2
+     525: fdiv
+     526: f2d
+     527: ldc           #146                // float 11.0f
+     529: aload_0
+     530: getfield      #14                 // Field pixel:F
+     533: fmul
+     534: fconst_2
+     535: fdiv
+     536: f2d
+     537: dconst_1
+     538: dconst_1
+     539: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     542: aload         5
+     544: invokevirtual #153                // Method net/minecraft/client/renderer/Tessellator.func_78381_a:()I
+     547: pop
+     548: aload         5
+     550: invokevirtual #141                // Method net/minecraft/client/renderer/Tessellator.func_78382_b:()V
+     553: aload         5
+     555: ldc           #146                // float 11.0f
+     557: aload_0
+     558: getfield      #14                 // Field pixel:F
+     561: fmul
+     562: fconst_2
+     563: fdiv
+     564: f2d
+     565: fconst_1
+     566: ldc           #146                // float 11.0f
+     568: aload_0
+     569: getfield      #14                 // Field pixel:F
+     572: fmul
+     573: fconst_2
+     574: fdiv
+     575: fsub
+     576: f2d
+     577: fconst_1
+     578: ldc           #146                // float 11.0f
+     580: aload_0
+     581: getfield      #14                 // Field pixel:F
+     584: fmul
+     585: fconst_2
+     586: fdiv
+     587: fsub
+     588: f2d
+     589: dconst_1
+     590: dconst_0
+     591: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     594: aload         5
+     596: ldc           #146                // float 11.0f
+     598: aload_0
+     599: getfield      #14                 // Field pixel:F
+     602: fmul
+     603: fconst_2
+     604: fdiv
+     605: f2d
+     606: fconst_1
+     607: ldc           #146                // float 11.0f
+     609: aload_0
+     610: getfield      #14                 // Field pixel:F
+     613: fmul
+     614: fconst_2
+     615: fdiv
+     616: fsub
+     617: f2d
+     618: ldc           #146                // float 11.0f
+     620: aload_0
+     621: getfield      #14                 // Field pixel:F
+     624: fmul
+     625: fconst_2
+     626: fdiv
+     627: f2d
+     628: dconst_0
+     629: dconst_0
+     630: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     633: aload         5
+     635: ldc           #146                // float 11.0f
+     637: aload_0
+     638: getfield      #14                 // Field pixel:F
+     641: fmul
+     642: fconst_2
+     643: fdiv
+     644: f2d
+     645: ldc           #146                // float 11.0f
+     647: aload_0
+     648: getfield      #14                 // Field pixel:F
+     651: fmul
+     652: fconst_2
+     653: fdiv
+     654: f2d
+     655: ldc           #146                // float 11.0f
+     657: aload_0
+     658: getfield      #14                 // Field pixel:F
+     661: fmul
+     662: fconst_2
+     663: fdiv
+     664: f2d
+     665: dconst_0
+     666: dconst_1
+     667: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     670: aload         5
+     672: ldc           #146                // float 11.0f
+     674: aload_0
+     675: getfield      #14                 // Field pixel:F
+     678: fmul
+     679: fconst_2
+     680: fdiv
+     681: f2d
+     682: ldc           #146                // float 11.0f
+     684: aload_0
+     685: getfield      #14                 // Field pixel:F
+     688: fmul
+     689: fconst_2
+     690: fdiv
+     691: f2d
+     692: fconst_1
+     693: ldc           #146                // float 11.0f
+     695: aload_0
+     696: getfield      #14                 // Field pixel:F
+     699: fmul
+     700: fconst_2
+     701: fdiv
+     702: fsub
+     703: f2d
+     704: dconst_1
+     705: dconst_1
+     706: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     709: aload         5
+     711: invokevirtual #153                // Method net/minecraft/client/renderer/Tessellator.func_78381_a:()I
+     714: pop
+     715: aload         5
+     717: invokevirtual #141                // Method net/minecraft/client/renderer/Tessellator.func_78382_b:()V
+     720: aload         5
+     722: fconst_1
+     723: ldc           #146                // float 11.0f
+     725: aload_0
+     726: getfield      #14                 // Field pixel:F
+     729: fmul
+     730: fconst_2
+     731: fdiv
+     732: fsub
+     733: f2d
+     734: fconst_1
+     735: ldc           #146                // float 11.0f
+     737: aload_0
+     738: getfield      #14                 // Field pixel:F
+     741: fmul
+     742: fconst_2
+     743: fdiv
+     744: fsub
+     745: f2d
+     746: ldc           #146                // float 11.0f
+     748: aload_0
+     749: getfield      #14                 // Field pixel:F
+     752: fmul
+     753: fconst_2
+     754: fdiv
+     755: f2d
+     756: dconst_1
+     757: dconst_0
+     758: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     761: aload         5
+     763: ldc           #146                // float 11.0f
+     765: aload_0
+     766: getfield      #14                 // Field pixel:F
+     769: fmul
+     770: fconst_2
+     771: fdiv
+     772: f2d
+     773: fconst_1
+     774: ldc           #146                // float 11.0f
+     776: aload_0
+     777: getfield      #14                 // Field pixel:F
+     780: fmul
+     781: fconst_2
+     782: fdiv
+     783: fsub
+     784: f2d
+     785: ldc           #146                // float 11.0f
+     787: aload_0
+     788: getfield      #14                 // Field pixel:F
+     791: fmul
+     792: fconst_2
+     793: fdiv
+     794: f2d
+     795: dconst_0
+     796: dconst_0
+     797: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     800: aload         5
+     802: ldc           #146                // float 11.0f
+     804: aload_0
+     805: getfield      #14                 // Field pixel:F
+     808: fmul
+     809: fconst_2
+     810: fdiv
+     811: f2d
+     812: fconst_1
+     813: ldc           #146                // float 11.0f
+     815: aload_0
+     816: getfield      #14                 // Field pixel:F
+     819: fmul
+     820: fconst_2
+     821: fdiv
+     822: fsub
+     823: f2d
+     824: fconst_1
+     825: ldc           #146                // float 11.0f
+     827: aload_0
+     828: getfield      #14                 // Field pixel:F
+     831: fmul
+     832: fconst_2
+     833: fdiv
+     834: fsub
+     835: f2d
+     836: dconst_0
+     837: dconst_1
+     838: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     841: aload         5
+     843: fconst_1
+     844: ldc           #146                // float 11.0f
+     846: aload_0
+     847: getfield      #14                 // Field pixel:F
+     850: fmul
+     851: fconst_2
+     852: fdiv
+     853: fsub
+     854: f2d
+     855: fconst_1
+     856: ldc           #146                // float 11.0f
+     858: aload_0
+     859: getfield      #14                 // Field pixel:F
+     862: fmul
+     863: fconst_2
+     864: fdiv
+     865: fsub
+     866: f2d
+     867: fconst_1
+     868: ldc           #146                // float 11.0f
+     870: aload_0
+     871: getfield      #14                 // Field pixel:F
+     874: fmul
+     875: fconst_2
+     876: fdiv
+     877: fsub
+     878: f2d
+     879: dconst_1
+     880: dconst_1
+     881: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     884: aload         5
+     886: invokevirtual #153                // Method net/minecraft/client/renderer/Tessellator.func_78381_a:()I
+     889: pop
+     890: aload         5
+     892: invokevirtual #141                // Method net/minecraft/client/renderer/Tessellator.func_78382_b:()V
+     895: aload         5
+     897: ldc           #146                // float 11.0f
+     899: aload_0
+     900: getfield      #14                 // Field pixel:F
+     903: fmul
+     904: fconst_2
+     905: fdiv
+     906: f2d
+     907: ldc           #146                // float 11.0f
+     909: aload_0
+     910: getfield      #14                 // Field pixel:F
+     913: fmul
+     914: fconst_2
+     915: fdiv
+     916: f2d
+     917: ldc           #146                // float 11.0f
+     919: aload_0
+     920: getfield      #14                 // Field pixel:F
+     923: fmul
+     924: fconst_2
+     925: fdiv
+     926: f2d
+     927: dconst_1
+     928: dconst_0
+     929: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     932: aload         5
+     934: fconst_1
+     935: ldc           #146                // float 11.0f
+     937: aload_0
+     938: getfield      #14                 // Field pixel:F
+     941: fmul
+     942: fconst_2
+     943: fdiv
+     944: fsub
+     945: f2d
+     946: ldc           #146                // float 11.0f
+     948: aload_0
+     949: getfield      #14                 // Field pixel:F
+     952: fmul
+     953: fconst_2
+     954: fdiv
+     955: f2d
+     956: ldc           #146                // float 11.0f
+     958: aload_0
+     959: getfield      #14                 // Field pixel:F
+     962: fmul
+     963: fconst_2
+     964: fdiv
+     965: f2d
+     966: dconst_0
+     967: dconst_0
+     968: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     971: aload         5
+     973: fconst_1
+     974: ldc           #146                // float 11.0f
+     976: aload_0
+     977: getfield      #14                 // Field pixel:F
+     980: fmul
+     981: fconst_2
+     982: fdiv
+     983: fsub
+     984: f2d
+     985: ldc           #146                // float 11.0f
+     987: aload_0
+     988: getfield      #14                 // Field pixel:F
+     991: fmul
+     992: fconst_2
+     993: fdiv
+     994: f2d
+     995: fconst_1
+     996: ldc           #146                // float 11.0f
+     998: aload_0
+     999: getfield      #14                 // Field pixel:F
+    1002: fmul
+    1003: fconst_2
+    1004: fdiv
+    1005: fsub
+    1006: f2d
+    1007: dconst_0
+    1008: dconst_1
+    1009: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+    1012: aload         5
+    1014: ldc           #146                // float 11.0f
+    1016: aload_0
+    1017: getfield      #14                 // Field pixel:F
+    1020: fmul
+    1021: fconst_2
+    1022: fdiv
+    1023: f2d
+    1024: ldc           #146                // float 11.0f
+    1026: aload_0
+    1027: getfield      #14                 // Field pixel:F
+    1030: fmul
+    1031: fconst_2
+    1032: fdiv
+    1033: f2d
+    1034: fconst_1
+    1035: ldc           #146                // float 11.0f
+    1037: aload_0
+    1038: getfield      #14                 // Field pixel:F
+    1041: fmul
+    1042: fconst_2
+    1043: fdiv
+    1044: fsub
+    1045: f2d
+    1046: dconst_1
+    1047: dconst_1
+    1048: invokevirtual #150                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+    1051: aload         5
+    1053: invokevirtual #153                // Method net/minecraft/client/renderer/Tessellator.func_78381_a:()I
+    1056: pop
+    1057: invokestatic  #111                // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+    1060: return
+}

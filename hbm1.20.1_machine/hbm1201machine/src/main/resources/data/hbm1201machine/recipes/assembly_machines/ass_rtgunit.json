@@ -1,0 +1,28 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_cast_lead"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_copper"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:thermo_element"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:rtg_unit"
+  },
+  "duration": 100,
+  "power": 100
+}

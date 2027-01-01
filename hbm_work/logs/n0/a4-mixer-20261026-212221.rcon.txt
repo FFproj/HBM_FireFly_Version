@@ -1,0 +1,19 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [0, 0] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+[renderstate] hbm1201machine:machine_mixer @ 4, -60, 4 working=false progress=0/1 lid=0.00 speed=0 aux=[] display=-
+
+Found no elements matching behavior.out
+
+4, -60, 4 has the following block data: {FluidName: "hbm1201resource:naphtha", Amount: 500}
+
+4, -60, 4 has the following block data: {FluidName: "hbm1201resource:aromatics", Amount: 500}
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

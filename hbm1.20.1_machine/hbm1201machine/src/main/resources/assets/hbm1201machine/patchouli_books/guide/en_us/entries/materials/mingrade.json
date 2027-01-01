@@ -1,0 +1,12 @@
+{
+  "name": "Minecraft Grade Copper (Red Copper)",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_red_copper",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Alloy made from copper and redstone in equal parts using the $(l:machines/blastfurnace)blast furnace$(). Used in almost all things electric, commonly in wire form."
+    }
+  ]
+}

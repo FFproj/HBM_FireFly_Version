@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:billet_pu238"
+    },
+    {
+      "item": "hbm1201resource:billet_pu238"
+    },
+    {
+      "item": "hbm1201resource:billet_pu238"
+    },
+    {
+      "tag": "forge:plates/iron"
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:pellet_rtg"
+  }
+}

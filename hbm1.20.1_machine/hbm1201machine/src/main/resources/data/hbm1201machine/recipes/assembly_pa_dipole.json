@@ -1,0 +1,35 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:pa_beamline"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_steel"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/pc"
+      },
+      "count": 32
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_bismoid"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:pa_dipole",
+    "count": 1
+  },
+  "duration": 400,
+  "power": 100
+}

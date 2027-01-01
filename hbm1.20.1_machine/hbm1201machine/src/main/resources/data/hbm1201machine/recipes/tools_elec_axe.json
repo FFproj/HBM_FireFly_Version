@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " DP",
+    "RRM",
+    " PB"
+  ],
+  "key": {
+    "R": {
+      "tag": "forge:bolts/steel"
+    },
+    "D": {
+      "tag": "forge:ingots/dura_steel"
+    },
+    "M": {
+      "item": "hbm1201resource:motor"
+    },
+    "P": {
+      "tag": "forge:ingots/polymer"
+    },
+    "B": {
+      "item": "hbm1201machine:battery"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:elec_axe",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Boron",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_boron",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Can be extracted from $(l:materials/rareearth)rare earth ore$(), or in small quantities from coal ash. Using an $(l:machines/acidizer)ore acidizer$(), it can also be made from $(l:materials/borax)borax$(). Blocks neutrons, and is therefore mainly used in casings or control rods for nuclear reactors."
+    }
+  ]
+}

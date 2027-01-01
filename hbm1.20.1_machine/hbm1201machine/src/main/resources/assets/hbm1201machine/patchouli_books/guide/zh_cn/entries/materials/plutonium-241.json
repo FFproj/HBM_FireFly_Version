@@ -1,0 +1,12 @@
+{
+  "name": "钚-241",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_pu241",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:materials/plutonium)钚$()的次级可裂变同位素。可从富含$(l:materials/plutonium-240)钚-240$()的乏 RBMK 燃料中回收，也可从某些锆快中子增殖燃料中回收。仅用于特殊增殖燃料和高浓缩燃料；作为燃料时比对应的$(l:materials/plutonium-239)钚-239$()更强。RBMK 中的钚-241 在后处理时会产生镅-241 和镅-242。$(br2)高放射性。"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "hbm1201machine:ammo_bmg50" },
+    { "tag": "forge:ingots/tungsten" }
+  ],
+  "result": { "item": "hbm1201machine:ammo_bmg50_ap", "count": 8 }
+}

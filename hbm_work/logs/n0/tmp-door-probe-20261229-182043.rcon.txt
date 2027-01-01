@@ -1,0 +1,14 @@
+Marked [-3, -2] chunks in minecraft:overworld from [-3, -2] to [22, 2] to be force loaded
+
+Changed the block at 5, -60, 8
+
+5, -59, 8 has the following block data: {Master: 1374389571524L, x: 5, y: -59, z: 8, id: "hbm1201machine:legacy_door_part", Offset: 1L}
+
+5, -59, 8 has the following block data: {Master: 1374389571524L, x: 5, y: -59, z: 8, id: "hbm1201machine:legacy_door_part", Offset: 1L}
+
+5, -60, 8 has the following block data: {x: 5, y: -60, z: 8, id: "hbm1201machine:legacy_door", Powered: 0b}
+
+5, -60, 8 has the following block data: {x: 5, y: -60, z: 8, id: "hbm1201machine:legacy_door", Powered: 0b}
+
+Stopping the server
+

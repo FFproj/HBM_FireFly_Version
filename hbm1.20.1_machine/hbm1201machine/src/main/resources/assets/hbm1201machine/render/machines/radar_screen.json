@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:radar_screen",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/radar_screen.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/radar_screen",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Plane"
+  ],
+  "animated_groups": [
+    {
+      "group": "Screen",
+      "mode": "CUSTOM",
+      "controller": "hbm1201machine:radar_screen"
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/radar_screen.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

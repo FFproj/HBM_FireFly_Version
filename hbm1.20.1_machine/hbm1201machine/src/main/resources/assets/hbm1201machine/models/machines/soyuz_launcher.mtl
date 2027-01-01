@@ -1,0 +1,13 @@
+# Merged soyuz launcher materials
+newmtl launcher_leg
+map_Kd hbm1201machine:block/launcher_leg
+newmtl launcher_table
+map_Kd hbm1201machine:block/launcher_table
+newmtl launcher_tower_base
+map_Kd hbm1201machine:block/launcher_tower_base
+newmtl launcher_tower
+map_Kd hbm1201machine:block/launcher_tower
+newmtl launcher_support_base
+map_Kd hbm1201machine:block/launcher_support_base
+newmtl launcher_support
+map_Kd hbm1201machine:block/launcher_support

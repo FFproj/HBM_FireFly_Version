@@ -1,0 +1,12 @@
+{
+  "name": "Deuterium",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Deuterium can be made by electrolyzing heavy water. It is primarily used to produce various plasmas inside the $(l:power/fusionreactor)fusion reactor$()."
+    }
+  ]
+}

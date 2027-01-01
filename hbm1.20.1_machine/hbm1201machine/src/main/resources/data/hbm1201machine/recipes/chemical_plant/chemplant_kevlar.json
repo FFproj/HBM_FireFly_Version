@@ -1,0 +1,27 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 60,
+  "power": 300,
+  "item_inputs": [],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:aromatics",
+      "amount": 200
+    },
+    {
+      "fluid": "hbm1201resource:nitric_acid",
+      "amount": 100
+    },
+    {
+      "fluid": "hbm1201resource:chlorine",
+      "amount": 100
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201resource:plate_kevlar",
+      "count": 4
+    }
+  ],
+  "fluid_outputs": []
+}

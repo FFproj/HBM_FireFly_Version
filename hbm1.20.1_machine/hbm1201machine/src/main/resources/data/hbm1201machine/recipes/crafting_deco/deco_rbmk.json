@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R"
+  ],
+  "key": {
+    "R": {
+      "item": "hbm1201machine:rbmk_blank"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:deco_rbmk",
+    "count": 8
+  }
+}

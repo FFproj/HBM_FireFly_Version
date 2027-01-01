@@ -1,0 +1,35 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:seg_15"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:seg_20"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/titanium"
+      },
+      "count": 48
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/steel"
+      },
+      "count": 16
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:mp_fuselage_15_20_solid",
+    "count": 1
+  },
+  "duration": 400,
+  "power": 100
+}

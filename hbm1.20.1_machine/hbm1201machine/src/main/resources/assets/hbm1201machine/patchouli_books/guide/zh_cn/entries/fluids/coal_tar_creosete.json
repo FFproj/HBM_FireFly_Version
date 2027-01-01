@@ -1,0 +1,12 @@
+{
+  "name": "煤焦杂酚油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在$(l:machines/comboven)组合炉$()中焦化任何形式的煤或褐煤即可制得煤焦杂酚油。主要经$(l:machines/fractioning)分馏$()得到$(l:fluids/coal_oil)煤液化油$()和$(l:fluids/bitumen)沥青$()。"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "YIY",
+    "IYI",
+    "YIY"
+  ],
+  "key": {
+    "Y": {
+      "item": "hbm1201resource:billet_yharonite"
+    },
+    "I": {
+      "item": "hbm1201nuclear:insert_du"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:insert_yharonite"
+  }
+}

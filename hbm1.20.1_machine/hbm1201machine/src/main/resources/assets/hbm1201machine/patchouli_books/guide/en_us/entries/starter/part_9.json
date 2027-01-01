@@ -1,0 +1,12 @@
+{
+  "name": "Petrochemicals",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201machine:machine_refinery",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Using $(l)Chemical Plants$(), $(l)Fractioning$() $(l)Towers$(), and $(l)Catalytic Cracking$() $(l)Towers$(), you can transform the separated oil into a variety of useful products. For example: $(l)Polymer$() or $(l)Bakelite$(), durable and flexible plastics; $(l)Desh$(), an extremely durable and heat-resistant rare earth metal alloy; $(l)Solid Fuel$(), which can be burnt for energy; or even $(l)Liquid Fuels$(), such as $(l)Gasoline$(), $(l)Diesel$(), $(l)Kerosene$(), and more."
+    }
+  ]
+}

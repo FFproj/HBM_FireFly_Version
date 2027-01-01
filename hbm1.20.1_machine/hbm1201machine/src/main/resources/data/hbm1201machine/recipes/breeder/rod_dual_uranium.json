@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:breeder",
+  "input": {
+    "item": "hbm1201machine:rod_dual_uranium"
+  },
+  "flux": 400,
+  "output": {
+    "item": "hbm1201machine:rod_dual_rgp",
+    "count": 1
+  }
+}

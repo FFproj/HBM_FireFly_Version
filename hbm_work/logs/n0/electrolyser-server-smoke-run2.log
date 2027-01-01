@@ -1,0 +1,22 @@
+[electrolysis] starting dedicated server (log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/electrolyser-server-smoke-20261025-202104.log)
+[electrolysis] forceload + place machines
+[electrolysis] water test (20,150,20)
+20, 150, 20 has the following block data: {x: 20, y: 150, z: 20, id: "hbm1201machine:machine", behavior: {side_down: "BOTH", side_west: "BOTH", side_north: "BOTH", side_up: "BOTH", inventory: {Size: 14, Items: []}, t2_type: "hbm1201resource:oxygen", side_east: "BOTH", t0_type: "minecraft:water", t0_p: 0s, progress: 0, t2_p: 0s, side_south: "BOTH", t1_p: 0s, t1_type: "hbm1201resource:hydrogen", t1: {FluidName: "hbm1201resource:hydrogen", Amount: 1600}, t2: {FluidName: "hbm1201resource:oxygen", Amount: 1600}}, formed: 1b, energy: 200000L, energyPriority: 2b}
+[electrolysis] potassium chloride test (44,150,44)
+44, 150, 44 has the following block data: {x: 44, y: 150, z: 44, id: "hbm1201machine:machine", behavior: {side_down: "BOTH", side_west: "BOTH", side_north: "BOTH", side_up: "BOTH", inventory: {Size: 14, Items: [{Slot: 11, id: "hbm1201resource:dust", Count: 5b}]}, t2_type: "hbm1201resource:oxygen", side_east: "BOTH", t0_type: "hbm1201resource:potassium_chloride", t0_p: 0s, progress: 0, t2_p: 0s, side_south: "BOTH", t1_p: 0s, t0: {FluidName: "hbm1201resource:potassium_chloride", Amount: 14750}, t1_type: "hbm1201resource:chlorine", t1: {FluidName: "hbm1201resource:chlorine", Amount: 625}}, formed: 1b, energy: 0L, energyPriority: 2b}
+[electrolysis] water-bucket container fill + EMPTY-save migration (56,150,20)
+56, 150, 20 has the following block data: {x: 56, y: 150, z: 20, id: "hbm1201machine:machine", behavior: {side_down: "BOTH", side_west: "BOTH", side_north: "BOTH", side_up: "BOTH", inventory: {Size: 14, Items: [{Slot: 6, id: "minecraft:bucket", Count: 1b}]}, t2_type: "hbm1201resource:oxygen", side_east: "BOTH", t0_type: "minecraft:water", t0_p: 0s, progress: 0, t2_p: 0s, side_south: "BOTH", t1_p: 0s, t0: {FluidName: "minecraft:water", Amount: 1000}, t1_type: "hbm1201resource:hydrogen"}, formed: 1b, energy: 1000000L, energyPriority: 2b}
+[electrolysis] checking server log
+  PASS  server reached Done (
+  PASS  no recipe parse errors
+  PASS  water -> hydrogen
+  PASS  water -> oxygen
+  PASS  water consumed energy
+  PASS  potassium chloride -> chlorine
+  PASS  potassium chloride -> dust byproduct
+  PASS  water bucket fills input tank
+  PASS  water bucket -> empty bucket in slot 6
+  PASS  EMPTY save migrated to water
+  PASS  all machines formed
+[electrolysis] log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/electrolyser-server-smoke-20261025-202104.log
+[electrolysis] PASS

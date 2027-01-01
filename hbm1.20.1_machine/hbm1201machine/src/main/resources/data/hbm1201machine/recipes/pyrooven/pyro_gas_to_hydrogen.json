@@ -1,0 +1,7 @@
+{
+  "type": "hbm1201machine:pyrooven",
+  "input_fluid": { "fluid": "hbm1201resource:gas", "amount": 12000 },
+  "output_fluid": { "fluid": "hbm1201resource:hydrogen", "amount": 8000 },
+  "output_item": { "item": "hbm1201resource:ingot_graphite", "count": 1 },
+  "duration": 60
+}

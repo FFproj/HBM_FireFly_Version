@@ -1,0 +1,28 @@
+Compiled from "FoundryChannel.java"
+public class com.hbm.blocks.machine.FoundryChannel$FoundryNode extends com.hbm.uninos.GenNode<com.hbm.uninos.networkproviders.FoundryNetwork> {
+  public com.hbm.inventory.material.NTMMaterial type;
+
+  public com.hbm.blocks.machine.FoundryChannel$FoundryNode(com.hbm.uninos.INetworkProvider<com.hbm.uninos.networkproviders.FoundryNetwork>, com.hbm.util.fauxpointtwelve.BlockPos...);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokespecial #16                 // Method com/hbm/uninos/GenNode."<init>":(Lcom/hbm/uninos/INetworkProvider;[Lcom/hbm/util/fauxpointtwelve/BlockPos;)V
+       6: return
+
+  public com.hbm.blocks.machine.FoundryChannel$FoundryNode setConnections(com.hbm.util.fauxpointtwelve.DirPos...);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #28                 // Method com/hbm/uninos/GenNode.setConnections:([Lcom/hbm/util/fauxpointtwelve/DirPos;)Lcom/hbm/uninos/GenNode;
+       5: pop
+       6: aload_0
+       7: areturn
+
+  public com.hbm.uninos.GenNode setConnections(com.hbm.util.fauxpointtwelve.DirPos[]);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #32                 // Method setConnections:([Lcom/hbm/util/fauxpointtwelve/DirPos;)Lcom/hbm/blocks/machine/FoundryChannel$FoundryNode;
+       5: areturn
+}

@@ -1,0 +1,12 @@
+{
+  "name": "润滑油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "润滑油主要通过对$(l:fluids/industrial_oil)工业油$()进行$(l:machines/fractioning)分馏$()获得。可用于生产石蜡，从而在前期生产$(l:fluids/high_performance_solvent)高性能溶剂$()，或用于生产$(l:fluids/petroil)汽油$()。联合循环燃气轮机也需要润滑油来润滑。"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "Z Z",
+    "ZBZ",
+    "Z Z"
+  ],
+  "key": {
+    "Z": {
+      "tag": "forge:nuggets/zirconium"
+    },
+    "B": {
+      "tag": "forge:ingots/beryllium"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:rod_zirnox_empty",
+    "count": 4
+  }
+}

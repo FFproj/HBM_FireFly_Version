@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201machine:gneiss_tile"
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:gneiss_chiseled"
+  }
+}

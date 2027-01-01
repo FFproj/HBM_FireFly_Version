@@ -1,0 +1,16 @@
+{
+  "name": "Dipole Magnets",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:pa_dipole",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Active component of the $(l:advanced/pa_particleaccelerator)particle accelerator$(). Used to direct particles around corners, which enables loops and branches.$(br2)Dipoles need to be configured to be usable. The first output setting determines the direction of the particle when it does not meet the speed threshold, the second determines the direction if it does, and the third determines the direction if the threshold is met AND a redstone signal is applied to one of the dipole's ports. Below the direction settings is a text field for configuring the threshold speed."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ideally, the threshold should be set below the upper limit of the coils used in the same accelerator ring. This causes the particle to leave the ring before it can exceed the coil's maximum speed and crash.$(br2)This component uses $(l:advanced/pa_coil)large coils$(), keep coil restrictions in mind when building the accelerator!$(br2)This component requires cooling through cold perfluoromethyl. The returned room temperature fluid can be cooled again using $(l:machines/compressor)compressors$()."
+    }
+  ]
+}

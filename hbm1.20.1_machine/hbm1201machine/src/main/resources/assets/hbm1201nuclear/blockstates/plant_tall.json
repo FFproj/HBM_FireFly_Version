@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "half=lower,variant=0": {
+      "model": "hbm1201nuclear:block/plant_tall_0_lower"
+    },
+    "half=upper,variant=0": {
+      "model": "hbm1201nuclear:block/plant_tall_0_upper"
+    },
+    "half=lower,variant=1": {
+      "model": "hbm1201nuclear:block/plant_tall_1_lower"
+    },
+    "half=upper,variant=1": {
+      "model": "hbm1201nuclear:block/plant_tall_1_upper"
+    },
+    "half=lower,variant=2": {
+      "model": "hbm1201nuclear:block/plant_tall_2_lower"
+    },
+    "half=upper,variant=2": {
+      "model": "hbm1201nuclear:block/plant_tall_2_upper"
+    },
+    "half=lower,variant=3": {
+      "model": "hbm1201nuclear:block/plant_tall_3_lower"
+    },
+    "half=upper,variant=3": {
+      "model": "hbm1201nuclear:block/plant_tall_3_upper"
+    }
+  }
+}

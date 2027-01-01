@@ -1,0 +1,12 @@
+{
+  "name": "小行星采矿船",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "小行星采矿船在与插入货运着陆场的卫星 ID 芯片连接后，会定期着陆，运送在太空采集的物品。注意一艘采矿船只能供应一个货运着陆场。同时请保持着陆场畅通，因为补给船撞击其他方块时可能爆炸。"
+    }
+  ]
+}

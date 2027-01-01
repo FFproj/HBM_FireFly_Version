@@ -1,0 +1,16 @@
+{
+  "name": "运输无人机航路点",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201resource:drone_waypoint",
+  "sortnum": 106,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "运输无人机航路点是一个可以安装在任意固体表面的火炬形标记，没有碰撞箱。右键可把悬停高度提高一格，潜行右键则降低一格；范围 1 到 15 格（默认 5 格），动作栏会显示当前距离。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "悬停高度会随方块保存。运输无人机网络与航路点链接尚未移植，因此这个方块目前只是一个配置标记。"
+    }
+  ]
+}

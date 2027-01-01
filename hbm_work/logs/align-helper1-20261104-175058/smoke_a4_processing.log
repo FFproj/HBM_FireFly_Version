@@ -1,0 +1,8 @@
+  PASS no server exceptions
+  PASS recipes parsed
+  PASS liquefactor produced coaloil
+  PASS solidifier produced ice
+  PASS renderstate liquefactor
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/a4-processing-20261104-175230.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/a4-processing-20261104-175230.rcon.txt
+[a4-processing] PASS

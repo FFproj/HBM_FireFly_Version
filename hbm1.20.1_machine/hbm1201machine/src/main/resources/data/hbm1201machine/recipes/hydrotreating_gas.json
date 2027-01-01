@@ -1,0 +1,15 @@
+{
+  "type": "hbm1201machine:hydrotreating",
+  "input": "hbm1201resource:gas",
+  "inputAmount": 100,
+  "hydrogen": 5,
+  "hydrogenPressure": 1,
+  "output1": {
+    "fluid": "hbm1201resource:petroleum",
+    "amount": 80
+  },
+  "output2": {
+    "fluid": "hbm1201resource:sourgas",
+    "amount": 15
+  }
+}

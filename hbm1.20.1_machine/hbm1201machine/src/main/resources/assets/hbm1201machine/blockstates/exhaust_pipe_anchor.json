@@ -1,0 +1,52 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "down"
+      },
+      "apply": {
+        "model": "hbm1201machine:block/exhaust_pipe_anchor_down"
+      }
+    },
+    {
+      "when": {
+        "facing": "up"
+      },
+      "apply": {
+        "model": "hbm1201machine:block/exhaust_pipe_anchor_up"
+      }
+    },
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "hbm1201machine:block/exhaust_pipe_anchor_north"
+      }
+    },
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "hbm1201machine:block/exhaust_pipe_anchor_south"
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "hbm1201machine:block/exhaust_pipe_anchor_west"
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "hbm1201machine:block/exhaust_pipe_anchor_east"
+      }
+    }
+  ]
+}

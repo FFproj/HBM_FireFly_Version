@@ -1,0 +1,19 @@
+{
+  "type": "hbm1201machine:electrolyser_metal",
+  "input": "hbm1201resource:bedrock_ore_primary_first_rare",
+  "byproducts": [
+    {
+      "item": "hbm1201resource:fragment_rareearth",
+      "count": 20
+    },
+    {
+      "item": "hbm1201resource:bedrock_ore_crumbs_rare",
+      "count": 1
+    }
+  ],
+  "duration": 20,
+  "output1": [
+    "cobalt",
+    320
+  ]
+}

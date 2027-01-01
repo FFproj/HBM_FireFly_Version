@@ -1,0 +1,12 @@
+{
+  "name": "Desulfurized Crude Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Desulfurized crude oil can be produced by hydrotreating $(l:fluids/crude_oil)crude oil$() with $(l:machines/compressor)pressurized$() liquid hydrogen. It can be vacuum refined to produce products such as: $(br)$(l:fluids/vacuum_heavy_oil)Vacuum Heavy Oil$() $(br)$(l:fluids/vacuum_light_oil)Vacuum Light Oil$() $(br)$(l:fluids/reformate)Reformate$() $(br)$(l:fluids/reformate_gas)Reformate Gas$()$(br2)It may also be $(l:machines/boiler)heated$() to obtain $(l:fluids/desulfurized_hot_crude_oil)desulfurized hot crude oil$()."
+    }
+  ]
+}

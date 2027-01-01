@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CC",
+    "CC"
+  ],
+  "key": {
+    "C": {
+      "item": "hbm1201resource:stone_depth"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:depth_brick",
+    "count": 4
+  }
+}

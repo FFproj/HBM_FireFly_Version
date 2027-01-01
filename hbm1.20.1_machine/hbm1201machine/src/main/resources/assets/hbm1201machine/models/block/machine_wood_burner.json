@@ -1,0 +1,14 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "model": "hbm1201machine:models/machines/machine_wood_burner.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_wood_burner.mtl",
+  "automatic_culling": false,
+  "ambientocclusion": false,
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201machine:block/machine_wood_burner"
+  },
+  "render_type": "translucent",
+  "mode": "whole"
+}

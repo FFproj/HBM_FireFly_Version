@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "E E",
+    "EEE",
+    "EEE"
+  ],
+  "key": {
+    "E": {
+      "item": "hbm1201resource:hazmat_cloth_red"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:hazmat_plate_red",
+    "count": 1
+  }
+}

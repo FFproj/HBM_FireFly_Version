@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WSW",
+    "PAP",
+    "SPS"
+  ],
+  "key": {
+    "W": {
+      "tag": "forge:wires/dense_gold"
+    },
+    "S": {
+      "tag": "forge:plates/welded_steel"
+    },
+    "P": {
+      "item": "hbm1201resource:ingot_pc"
+    },
+    "A": {
+      "tag": "forge:ingots/australium"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:australium_iii",
+    "count": 1
+  }
+}

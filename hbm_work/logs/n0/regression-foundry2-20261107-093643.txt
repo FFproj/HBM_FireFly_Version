@@ -1,0 +1,22 @@
+PASS smoke_soldering_station.sh
+PASS smoke_pyrooven.sh
+PASS smoke_precass.sh
+PASS smoke_assembly_factory.sh
+PASS smoke_difurnace.sh
+PASS smoke_machine_kit_server.sh
+PASS smoke_face_access.sh
+PASS smoke_processing_behavior.sh
+PASS smoke_kit_gui.sh
+PASS smoke_kit_gui_client.sh
+PASS smoke_kit_recipes.sh
+PASS smoke_face_config.sh
+PASS smoke_port_face_override.sh
+PASS smoke_barrel_faces.sh
+PASS smoke_a5_barrel.sh
+PASS smoke_a5_barrel_output.sh
+PASS smoke_port_role_override.sh
+PASS smoke_machine_turbine_ports.sh
+PASS smoke_machine_intake_ports.sh
+PASS smoke_fluid_ie_network.sh
+PASS smoke_client_render.sh
+DONE

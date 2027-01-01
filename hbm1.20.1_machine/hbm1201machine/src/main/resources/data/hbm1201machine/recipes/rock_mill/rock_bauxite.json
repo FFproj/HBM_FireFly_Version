@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:rock_mill",
+  "duration": 200,
+  "power": 25,
+  "item_inputs": [
+    { "item": "hbm1201resource:ore_aluminium", "count": 1 }
+  ],
+  "fluid_input": { "fluid": "minecraft:water", "amount": 250 },
+  "chance_outputs": [
+    { "item": "minecraft:gravel", "count": 1, "weight": 25 },
+    { "item": "minecraft:clay_ball", "count": 1, "weight": 25 },
+    { "item": "minecraft:iron_ore", "count": 1, "weight": 25 },
+    { "item": "hbm1201resource:ore_titanium", "count": 1, "weight": 25 }
+  ],
+  "fluid_output": { "fluid": "hbm1201resource:colloid", "amount": 250 }
+}

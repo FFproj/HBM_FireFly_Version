@@ -1,0 +1,12 @@
+{
+  "name": "Firebox",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:heater_firebox",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cheapest type of $(l:machines/heatsource)external heat source$(). Burning things like coal, $(l:materials/coke)coke$() or $(l:materials/solidfuel)solid fuel$() increases the TU output as well as the efficiency.$(br2)Placing an $(l:machines/ashpit)ashpit$() under it will capture ashes, which can be burned again or recycled."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ICI",
+    "TBT",
+    "ICI"
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:ingots/rubber"
+    },
+    "C": {
+      "item": "hbm1201nuclear:cladding_lead"
+    },
+    "B": {
+      "item": "hbm1201nuclear:hazmat_plate_grey"
+    },
+    "T": {
+      "item": "hbm1201resource:gas_empty"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:liquidator_plate",
+    "count": 1
+  }
+}

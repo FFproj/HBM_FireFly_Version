@@ -1,0 +1,12 @@
+{
+  "name": "石脑油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在$(l:machines/refinery)炼油厂$()$(l:machines/boiler)加热$()原油后获得。石脑油可用于制造早期燃料，例如$(l:fluids/gasoline)汽油$()、$(l:fluids/diesel)柴油$()或$(l:materials/solidfuel)固体燃料$()。后期也可用于为基岩矿石生产$(l:fluids/solvent)溶剂$()。$(br2)另见：$(br)$(l:oil/oil1)基础石油处理$()$(br)$(l:oil/oil2)高级石油处理$()$(br)$(l:oil/oil3)真空石油处理$()"
+    }
+  ]
+}

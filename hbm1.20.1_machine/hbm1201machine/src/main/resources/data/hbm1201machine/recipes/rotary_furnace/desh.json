@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:rotary_furnace",
+  "inputs": [
+    { "item": "hbm1201resource:powder_desh_ready" }
+  ],
+  "fluid": { "id": "lightoil", "amount": 100 },
+  "output": { "material": "desh", "shape": "ingot", "count": 1 },
+  "duration": 100,
+  "steam": 200
+}

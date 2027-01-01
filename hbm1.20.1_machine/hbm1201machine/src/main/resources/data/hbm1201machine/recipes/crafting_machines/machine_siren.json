@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SIS",
+    "ICI",
+    "SRS"
+  ],
+  "key": {
+    "S": {
+      "item": "hbm1201resource:plate_steel"
+    },
+    "I": {
+      "item": "hbm1201resource:ingot_rubber"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_vacuum_tube"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:machine_siren"
+  }
+}

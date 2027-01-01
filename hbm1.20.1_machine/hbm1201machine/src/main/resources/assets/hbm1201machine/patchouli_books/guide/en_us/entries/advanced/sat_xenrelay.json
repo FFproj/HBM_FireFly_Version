@@ -1,0 +1,12 @@
+{
+  "name": "Xenium Resonator Satellite",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The xenium resonator allows teleportation within the same dimension. It can be controlled either with a satellite designator or the satellite laser designator. When using the satellite designator, the Y value can be omitted, which will default it to surface level."
+    }
+  ]
+}

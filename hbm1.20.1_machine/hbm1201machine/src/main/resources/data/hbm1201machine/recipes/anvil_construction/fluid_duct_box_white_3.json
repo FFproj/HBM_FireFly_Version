@@ -1,0 +1,19 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 2,
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/aluminium"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201machine:fluid_duct_box_white_3",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

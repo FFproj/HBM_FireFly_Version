@@ -1,0 +1,12 @@
+{
+  "name": "Metal Chain",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201resource:dungeon_chain",
+  "sortnum": 107,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Metal chain can hang from a solid block above or sit flat against a wall, like the old dungeon chain. It has no collision box, breaks when its support is removed, and switches to an end texture when nothing holds it from below. It can be waterlogged."
+    }
+  ]
+}

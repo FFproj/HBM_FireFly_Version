@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WPW",
+    "CMC",
+    "PPP"
+  ],
+  "key": {
+    "W": {
+      "tag": "forge:wires/tungsten"
+    },
+    "P": {
+      "tag": "forge:plates/lead"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_basic"
+    },
+    "M": {
+      "item": "hbm1201resource:magnetron"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:reactor_sensor"
+  }
+}

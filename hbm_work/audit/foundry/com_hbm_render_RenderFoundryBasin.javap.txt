@@ -1,0 +1,447 @@
+Compiled from "RenderFoundryBasin.java"
+public class com.hbm.render.block.RenderFoundryBasin implements cpw.mods.fml.client.registry.ISimpleBlockRenderingHandler {
+  public com.hbm.render.block.RenderFoundryBasin();
+    Code:
+       0: aload_0
+       1: invokespecial #11                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public void renderInventoryBlock(net.minecraft.block.Block, int, int, net.minecraft.client.renderer.RenderBlocks);
+    Code:
+       0: getstatic     #21                 // Field net/minecraft/client/renderer/Tessellator.field_78398_a:Lnet/minecraft/client/renderer/Tessellator;
+       3: astore        5
+       5: aload_1
+       6: checkcast     #23                 // class com/hbm/blocks/machine/FoundryBasin
+       9: astore        6
+      11: dconst_0
+      12: dstore        7
+      14: dconst_0
+      15: dstore        9
+      17: dconst_0
+      18: dstore        11
+      20: ldc           #24                 // float -0.5f
+      22: ldc           #24                 // float -0.5f
+      24: ldc           #24                 // float -0.5f
+      26: invokestatic  #30                 // Method org/lwjgl/opengl/GL11.glTranslatef:(FFF)V
+      29: aload         5
+      31: invokevirtual #33                 // Method net/minecraft/client/renderer/Tessellator.func_78382_b:()V
+      34: aload         5
+      36: fconst_0
+      37: fconst_1
+      38: fconst_0
+      39: invokevirtual #36                 // Method net/minecraft/client/renderer/Tessellator.func_78375_b:(FFF)V
+      42: aload         4
+      44: aload_1
+      45: dload         7
+      47: dload         9
+      49: dload         11
+      51: aload         6
+      53: getfield      #40                 // Field com/hbm/blocks/machine/FoundryBasin.iconTop:Lnet/minecraft/util/IIcon;
+      56: invokevirtual #46                 // Method net/minecraft/client/renderer/RenderBlocks.func_147806_b:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+      59: aload         4
+      61: aload_1
+      62: dload         7
+      64: dload         9
+      66: ldc2_w        #47                 // double 0.875d
+      69: dsub
+      70: dload         11
+      72: aload         6
+      74: getfield      #51                 // Field com/hbm/blocks/machine/FoundryBasin.iconBottom:Lnet/minecraft/util/IIcon;
+      77: invokevirtual #46                 // Method net/minecraft/client/renderer/RenderBlocks.func_147806_b:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+      80: aload         5
+      82: fconst_0
+      83: ldc           #52                 // float -1.0f
+      85: fconst_0
+      86: invokevirtual #36                 // Method net/minecraft/client/renderer/Tessellator.func_78375_b:(FFF)V
+      89: aload         4
+      91: aload_1
+      92: dload         7
+      94: dload         9
+      96: dload         11
+      98: aload         6
+     100: getfield      #51                 // Field com/hbm/blocks/machine/FoundryBasin.iconBottom:Lnet/minecraft/util/IIcon;
+     103: invokevirtual #55                 // Method net/minecraft/client/renderer/RenderBlocks.func_147768_a:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     106: aload         5
+     108: fconst_1
+     109: fconst_0
+     110: fconst_0
+     111: invokevirtual #36                 // Method net/minecraft/client/renderer/Tessellator.func_78375_b:(FFF)V
+     114: aload         4
+     116: aload_1
+     117: dload         7
+     119: dload         9
+     121: dload         11
+     123: aload         6
+     125: getfield      #58                 // Field com/hbm/blocks/machine/FoundryBasin.iconSide:Lnet/minecraft/util/IIcon;
+     128: invokevirtual #61                 // Method net/minecraft/client/renderer/RenderBlocks.func_147764_f:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     131: aload         4
+     133: aload_1
+     134: dload         7
+     136: ldc2_w        #47                 // double 0.875d
+     139: dsub
+     140: dload         9
+     142: dload         11
+     144: aload         6
+     146: getfield      #64                 // Field com/hbm/blocks/machine/FoundryBasin.iconInner:Lnet/minecraft/util/IIcon;
+     149: invokevirtual #61                 // Method net/minecraft/client/renderer/RenderBlocks.func_147764_f:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     152: aload         5
+     154: ldc           #52                 // float -1.0f
+     156: fconst_0
+     157: fconst_0
+     158: invokevirtual #36                 // Method net/minecraft/client/renderer/Tessellator.func_78375_b:(FFF)V
+     161: aload         4
+     163: aload_1
+     164: dload         7
+     166: dload         9
+     168: dload         11
+     170: aload         6
+     172: getfield      #58                 // Field com/hbm/blocks/machine/FoundryBasin.iconSide:Lnet/minecraft/util/IIcon;
+     175: invokevirtual #67                 // Method net/minecraft/client/renderer/RenderBlocks.func_147798_e:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     178: aload         4
+     180: aload_1
+     181: dload         7
+     183: ldc2_w        #47                 // double 0.875d
+     186: dadd
+     187: dload         9
+     189: dload         11
+     191: aload         6
+     193: getfield      #64                 // Field com/hbm/blocks/machine/FoundryBasin.iconInner:Lnet/minecraft/util/IIcon;
+     196: invokevirtual #67                 // Method net/minecraft/client/renderer/RenderBlocks.func_147798_e:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     199: aload         5
+     201: fconst_0
+     202: fconst_0
+     203: fconst_1
+     204: invokevirtual #36                 // Method net/minecraft/client/renderer/Tessellator.func_78375_b:(FFF)V
+     207: aload         4
+     209: aload_1
+     210: dload         7
+     212: dload         9
+     214: dload         11
+     216: aload         6
+     218: getfield      #58                 // Field com/hbm/blocks/machine/FoundryBasin.iconSide:Lnet/minecraft/util/IIcon;
+     221: invokevirtual #70                 // Method net/minecraft/client/renderer/RenderBlocks.func_147734_d:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     224: aload         4
+     226: aload_1
+     227: dload         7
+     229: dload         9
+     231: dload         11
+     233: ldc2_w        #47                 // double 0.875d
+     236: dsub
+     237: aload         6
+     239: getfield      #64                 // Field com/hbm/blocks/machine/FoundryBasin.iconInner:Lnet/minecraft/util/IIcon;
+     242: invokevirtual #70                 // Method net/minecraft/client/renderer/RenderBlocks.func_147734_d:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     245: aload         5
+     247: fconst_0
+     248: fconst_0
+     249: ldc           #52                 // float -1.0f
+     251: invokevirtual #36                 // Method net/minecraft/client/renderer/Tessellator.func_78375_b:(FFF)V
+     254: aload         4
+     256: aload_1
+     257: dload         7
+     259: dload         9
+     261: dload         11
+     263: aload         6
+     265: getfield      #58                 // Field com/hbm/blocks/machine/FoundryBasin.iconSide:Lnet/minecraft/util/IIcon;
+     268: invokevirtual #73                 // Method net/minecraft/client/renderer/RenderBlocks.func_147761_c:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     271: aload         4
+     273: aload_1
+     274: dload         7
+     276: dload         9
+     278: dload         11
+     280: ldc2_w        #47                 // double 0.875d
+     283: dadd
+     284: aload         6
+     286: getfield      #64                 // Field com/hbm/blocks/machine/FoundryBasin.iconInner:Lnet/minecraft/util/IIcon;
+     289: invokevirtual #73                 // Method net/minecraft/client/renderer/RenderBlocks.func_147761_c:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     292: aload         5
+     294: invokevirtual #77                 // Method net/minecraft/client/renderer/Tessellator.func_78381_a:()I
+     297: pop
+     298: return
+
+  public boolean renderWorldBlock(net.minecraft.world.IBlockAccess, int, int, int, net.minecraft.block.Block, int, net.minecraft.client.renderer.RenderBlocks);
+    Code:
+       0: getstatic     #21                 // Field net/minecraft/client/renderer/Tessellator.field_78398_a:Lnet/minecraft/client/renderer/Tessellator;
+       3: astore        8
+       5: aload         5
+       7: aload_1
+       8: iload_2
+       9: iload_3
+      10: iload         4
+      12: invokevirtual #99                 // Method net/minecraft/block/Block.func_149720_d:(Lnet/minecraft/world/IBlockAccess;III)I
+      15: istore        9
+      17: iload         9
+      19: bipush        16
+      21: ishr
+      22: sipush        255
+      25: iand
+      26: i2f
+      27: ldc           #100                // float 255.0f
+      29: fdiv
+      30: fstore        10
+      32: iload         9
+      34: bipush        8
+      36: ishr
+      37: sipush        255
+      40: iand
+      41: i2f
+      42: ldc           #100                // float 255.0f
+      44: fdiv
+      45: fstore        11
+      47: iload         9
+      49: sipush        255
+      52: iand
+      53: i2f
+      54: ldc           #100                // float 255.0f
+      56: fdiv
+      57: fstore        12
+      59: ldc           #101                // float 0.5f
+      61: fstore        13
+      63: fconst_1
+      64: fstore        14
+      66: ldc           #102                // float 0.8f
+      68: fstore        15
+      70: ldc           #103                // float 0.6f
+      72: fstore        16
+      74: aload         5
+      76: aload_1
+      77: iload_2
+      78: iload_3
+      79: iload         4
+      81: invokevirtual #106                // Method net/minecraft/block/Block.func_149677_c:(Lnet/minecraft/world/IBlockAccess;III)I
+      84: istore        17
+      86: aload         8
+      88: iload         17
+      90: invokevirtual #110                // Method net/minecraft/client/renderer/Tessellator.func_78380_c:(I)V
+      93: getstatic     #116                // Field net/minecraft/client/renderer/EntityRenderer.field_78517_a:Z
+      96: ifeq          165
+      99: fload         10
+     101: ldc           #117                // float 30.0f
+     103: fmul
+     104: fload         11
+     106: ldc           #118                // float 59.0f
+     108: fmul
+     109: fadd
+     110: fload         12
+     112: ldc           #119                // float 11.0f
+     114: fmul
+     115: fadd
+     116: ldc           #120                // float 100.0f
+     118: fdiv
+     119: fstore        18
+     121: fload         10
+     123: ldc           #117                // float 30.0f
+     125: fmul
+     126: fload         11
+     128: ldc           #121                // float 70.0f
+     130: fmul
+     131: fadd
+     132: ldc           #120                // float 100.0f
+     134: fdiv
+     135: fstore        19
+     137: fload         10
+     139: ldc           #117                // float 30.0f
+     141: fmul
+     142: fload         12
+     144: ldc           #121                // float 70.0f
+     146: fmul
+     147: fadd
+     148: ldc           #120                // float 100.0f
+     150: fdiv
+     151: fstore        20
+     153: fload         18
+     155: fstore        10
+     157: fload         19
+     159: fstore        11
+     161: fload         20
+     163: fstore        12
+     165: aload         5
+     167: checkcast     #23                 // class com/hbm/blocks/machine/FoundryBasin
+     170: astore        18
+     172: aload         8
+     174: fload         10
+     176: fload         14
+     178: fmul
+     179: fload         11
+     181: fload         14
+     183: fmul
+     184: fload         12
+     186: fload         14
+     188: fmul
+     189: invokevirtual #126                // Method net/minecraft/client/renderer/Tessellator.func_78386_a:(FFF)V
+     192: aload         7
+     194: aload         5
+     196: iload_2
+     197: i2d
+     198: iload_3
+     199: i2d
+     200: iload         4
+     202: i2d
+     203: aload         18
+     205: getfield      #40                 // Field com/hbm/blocks/machine/FoundryBasin.iconTop:Lnet/minecraft/util/IIcon;
+     208: invokevirtual #46                 // Method net/minecraft/client/renderer/RenderBlocks.func_147806_b:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     211: aload         7
+     213: aload         5
+     215: iload_2
+     216: i2d
+     217: iload_3
+     218: i2d
+     219: ldc2_w        #47                 // double 0.875d
+     222: dsub
+     223: iload         4
+     225: i2d
+     226: aload         18
+     228: getfield      #51                 // Field com/hbm/blocks/machine/FoundryBasin.iconBottom:Lnet/minecraft/util/IIcon;
+     231: invokevirtual #46                 // Method net/minecraft/client/renderer/RenderBlocks.func_147806_b:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     234: aload         8
+     236: fload         10
+     238: fload         13
+     240: fmul
+     241: fload         11
+     243: fload         13
+     245: fmul
+     246: fload         12
+     248: fload         13
+     250: fmul
+     251: invokevirtual #126                // Method net/minecraft/client/renderer/Tessellator.func_78386_a:(FFF)V
+     254: aload         7
+     256: aload         5
+     258: iload_2
+     259: i2d
+     260: iload_3
+     261: i2d
+     262: iload         4
+     264: i2d
+     265: aload         18
+     267: getfield      #51                 // Field com/hbm/blocks/machine/FoundryBasin.iconBottom:Lnet/minecraft/util/IIcon;
+     270: invokevirtual #55                 // Method net/minecraft/client/renderer/RenderBlocks.func_147768_a:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     273: aload         8
+     275: fload         10
+     277: fload         16
+     279: fmul
+     280: fload         11
+     282: fload         16
+     284: fmul
+     285: fload         12
+     287: fload         16
+     289: fmul
+     290: invokevirtual #126                // Method net/minecraft/client/renderer/Tessellator.func_78386_a:(FFF)V
+     293: aload         7
+     295: aload         5
+     297: iload_2
+     298: i2d
+     299: iload_3
+     300: i2d
+     301: iload         4
+     303: i2d
+     304: aload         18
+     306: getfield      #58                 // Field com/hbm/blocks/machine/FoundryBasin.iconSide:Lnet/minecraft/util/IIcon;
+     309: invokevirtual #61                 // Method net/minecraft/client/renderer/RenderBlocks.func_147764_f:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     312: aload         7
+     314: aload         5
+     316: iload_2
+     317: i2d
+     318: iload_3
+     319: i2d
+     320: iload         4
+     322: i2d
+     323: aload         18
+     325: getfield      #58                 // Field com/hbm/blocks/machine/FoundryBasin.iconSide:Lnet/minecraft/util/IIcon;
+     328: invokevirtual #67                 // Method net/minecraft/client/renderer/RenderBlocks.func_147798_e:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     331: aload         7
+     333: aload         5
+     335: iload_2
+     336: i2d
+     337: ldc2_w        #47                 // double 0.875d
+     340: dsub
+     341: iload_3
+     342: i2d
+     343: iload         4
+     345: i2d
+     346: aload         18
+     348: getfield      #64                 // Field com/hbm/blocks/machine/FoundryBasin.iconInner:Lnet/minecraft/util/IIcon;
+     351: invokevirtual #61                 // Method net/minecraft/client/renderer/RenderBlocks.func_147764_f:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     354: aload         7
+     356: aload         5
+     358: iload_2
+     359: i2d
+     360: ldc2_w        #47                 // double 0.875d
+     363: dadd
+     364: iload_3
+     365: i2d
+     366: iload         4
+     368: i2d
+     369: aload         18
+     371: getfield      #64                 // Field com/hbm/blocks/machine/FoundryBasin.iconInner:Lnet/minecraft/util/IIcon;
+     374: invokevirtual #67                 // Method net/minecraft/client/renderer/RenderBlocks.func_147798_e:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     377: aload         8
+     379: fload         10
+     381: fload         15
+     383: fmul
+     384: fload         11
+     386: fload         15
+     388: fmul
+     389: fload         12
+     391: fload         15
+     393: fmul
+     394: invokevirtual #126                // Method net/minecraft/client/renderer/Tessellator.func_78386_a:(FFF)V
+     397: aload         7
+     399: aload         5
+     401: iload_2
+     402: i2d
+     403: iload_3
+     404: i2d
+     405: iload         4
+     407: i2d
+     408: aload         18
+     410: getfield      #58                 // Field com/hbm/blocks/machine/FoundryBasin.iconSide:Lnet/minecraft/util/IIcon;
+     413: invokevirtual #70                 // Method net/minecraft/client/renderer/RenderBlocks.func_147734_d:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     416: aload         7
+     418: aload         5
+     420: iload_2
+     421: i2d
+     422: iload_3
+     423: i2d
+     424: iload         4
+     426: i2d
+     427: aload         18
+     429: getfield      #58                 // Field com/hbm/blocks/machine/FoundryBasin.iconSide:Lnet/minecraft/util/IIcon;
+     432: invokevirtual #73                 // Method net/minecraft/client/renderer/RenderBlocks.func_147761_c:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     435: aload         7
+     437: aload         5
+     439: iload_2
+     440: i2d
+     441: iload_3
+     442: i2d
+     443: iload         4
+     445: i2d
+     446: ldc2_w        #47                 // double 0.875d
+     449: dsub
+     450: aload         18
+     452: getfield      #64                 // Field com/hbm/blocks/machine/FoundryBasin.iconInner:Lnet/minecraft/util/IIcon;
+     455: invokevirtual #70                 // Method net/minecraft/client/renderer/RenderBlocks.func_147734_d:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     458: aload         7
+     460: aload         5
+     462: iload_2
+     463: i2d
+     464: iload_3
+     465: i2d
+     466: iload         4
+     468: i2d
+     469: ldc2_w        #47                 // double 0.875d
+     472: dadd
+     473: aload         18
+     475: getfield      #64                 // Field com/hbm/blocks/machine/FoundryBasin.iconInner:Lnet/minecraft/util/IIcon;
+     478: invokevirtual #73                 // Method net/minecraft/client/renderer/RenderBlocks.func_147761_c:(Lnet/minecraft/block/Block;DDDLnet/minecraft/util/IIcon;)V
+     481: iconst_1
+     482: ireturn
+
+  public boolean shouldRender3DInInventory(int);
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public int getRenderId();
+    Code:
+       0: getstatic     #147                // Field com/hbm/blocks/machine/FoundryBasin.renderID:I
+       3: ireturn
+}

@@ -1,0 +1,43 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 1] to be force loaded
+
+Changed the block at 0, -60, 0
+
+Modified block data of 0, -60, 0
+
+Changed the block at 5, -60, 0
+
+Modified block data of 5, -60, 0
+
+Changed the block at 0, -60, 5
+
+Modified block data of 0, -60, 5
+
+Changed the block at 1, -60, 5
+
+Modified block data of 1, -60, 5
+
+Changed the block at 2, -60, 5
+
+Modified block data of 2, -60, 5
+
+Changed the block at 3, -60, 5
+
+Modified block data of 3, -60, 5
+
+0, -60, 0 has the following block data: {Size: 17, Items: [{Slot: 16, id: "hbm1201resource:circuit_basic", Count: 1b}]}
+
+5, -60, 0 has the following block data: {Size: 17, Items: [{Slot: 16, id: "hbm1201resource:circuit_basic", Count: 1b}]}
+
+0, -60, 5 has the following block data: [{Slot: 2b, id: "hbm1201resource:ingot_uranium", Count: 1b}]
+
+1, -60, 5 has the following block data: [{Slot: 2b, id: "hbm1201resource:ingot_uranium", Count: 1b}]
+
+2, -60, 5 has the following block data: [{Slot: 2b, id: "hbm1201resource:ingot_thorium", Count: 1b}]
+
+3, -60, 5 has the following block data: [{Slot: 2b, id: "hbm1201resource:ingot_thorium", Count: 1b}]
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

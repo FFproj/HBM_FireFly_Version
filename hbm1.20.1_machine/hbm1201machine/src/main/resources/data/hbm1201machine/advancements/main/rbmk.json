@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "hbm1201machine:rbmk_fuel_ueu"
+    },
+    "title": {
+      "translate": "advancements.hbm1201machine.main.rbmk.title"
+    },
+    "description": {
+      "translate": "advancements.hbm1201machine.main.rbmk.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "hbm1201machine:rbmk_fuel_ueu"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_item"
+    ]
+  ],
+  "parent": "hbm1201machine:main/root"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "hbm1201machine:vinyl_tile_small"
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:vinyl_tile_large"
+  }
+}

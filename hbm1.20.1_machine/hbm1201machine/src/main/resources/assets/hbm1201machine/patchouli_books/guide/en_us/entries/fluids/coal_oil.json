@@ -1,0 +1,12 @@
+{
+  "name": "Coal Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Coal oil can first be obtained by liquifying coal or lignite. It is primarily used in the production of $(l:fluids/coal_gasoline)coal gasoline$() through $(l:machines/fractioning)fractioning$() or hydrotreating. Additionally, it is used in the production of syngas. It can also be obtained by $(l:machines/fractioning)fractioning$() $(l:fluids/coal_tar_creosete)coal tar creosote$()."
+    }
+  ]
+}

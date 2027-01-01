@@ -1,0 +1,29 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/polymer"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_basic"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "forge:wires/dense_neodymium"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:drive_disk_empty",
+    "count": 1
+  },
+  "duration": 200,
+  "power": 250
+}

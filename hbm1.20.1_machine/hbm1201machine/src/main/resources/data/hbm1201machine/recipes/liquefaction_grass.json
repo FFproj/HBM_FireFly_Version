@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:liquefaction",
+  "input": {
+    "item": "minecraft:grass"
+  },
+  "output": {
+    "fluid": "hbm1201resource:seedslurry",
+    "amount": 100
+  }
+}

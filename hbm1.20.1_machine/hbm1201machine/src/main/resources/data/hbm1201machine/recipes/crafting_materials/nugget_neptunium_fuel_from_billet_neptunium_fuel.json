@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:billet_neptunium_fuel"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:nugget_neptunium_fuel",
+    "count": 6
+  }
+}

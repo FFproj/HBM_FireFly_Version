@@ -1,0 +1,24 @@
+{
+  "name": "Fuels",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "There are a variety of different fuels, available each with different characteristics. Each fuel has a $(e)[Flammable] and $(6)[Combustible] value.$(br2)The $(e)[Flammable] value corresponds to how much heat is gained from burning each fuel in either a $(l:machines/oilburner)fluid burner$() or flare stack.$(br2)The $(6)[Combustible] value is how much power can be gained from igniting each fluid. This can be done with the $(l:machines/dieselgen)diesel generator$(), the $(l:machines/ice)industrial combustion engine$(), or the combined cycle gas turbine."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Each fuel is also associated with a combustion fuel grade. The fuel grade corresponds to which piston set is the most efficient. There are five fuel grades available along with four piston sets that have varying efficiencies. The piston set most optimal for each fuel can be used in an $(l:machines/ice)industrial combustion engine$() to generate power from the fuel."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(2)[ $(2)Fuels $(2)]$(br)Natural Gas$(br)$(l:fluids/diesel)Diesel$()$(br)$(l:fluids/cracked_diesel)Cracked Diesel$()$(br)$(l:fluids/high_cetane_diesel)High-Cetane Diesel$()$(br)$(l:fluids/high_cetane_cracked_diesel)High-Cetane Cracked Diesel$()$(br)$(l:fluids/kerosene)Kerosene$()$(br)$(l:fluids/jet_fuel)Jet Fuel$()$(br)$(l:fluids/heating_oil)Heating Oil$()$(br)$(l:fluids/heavy_heating_oil)Heavy Heating Oil$()$(br)$(l:fluids/gasoline)Gasoline$()$(br)$(l:fluids/leaded_gasoline)Leaded Gasoline$()$(br)$(l:fluids/reclaimed_industrial_oil)Reclaimed Industrial Oil$()$(br)$(l:fluids/petroil)Petroil$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:fluids/leaded_petroil)Leaded Petroil$()$(br)$(l:fluids/lpg)LPG$()$(br)Syngas$(br)$(l:fluids/oxyhydrogen)Oxyhydrogen$()$(br)$(l:fluids/coal_gasoline)Coal Gasoline$()$(br)$(l:fluids/leaded_coal_gasoline)Leaded Coal Gasoline$()$(br)$(l:fluids/biofuel)Biofuel$()$(br)$(l:fluids/nitan100_octane_super_fuel)NITAN© 100 Octane Super Fuel$()$(br)BF Rocket Fuel"
+    }
+  ]
+}

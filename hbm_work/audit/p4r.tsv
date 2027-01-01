@@ -1,0 +1,26 @@
+id	file	pattern	result
+MAT-data	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/material/MaterialData.java	public static final List<MaterialInfo> ALL	PASS
+MAT-count	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/material/MaterialData.java	new MaterialInfo	PASS
+MAT-register	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/init/ModMaterials.java	MaterialData.ALL	PASS
+ITEM-material	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/item/MaterialItem.java	class MaterialItem	PASS
+ITEM-register	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/init/ModItems.java	MATERIAL_ITEMS	PASS
+BLOCK-material	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/block/MaterialBlock.java	class MaterialBlock	PASS
+BLOCK-register	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/init/ModBlocks.java	MATERIAL_BLOCKS	PASS
+FLUID-data	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/fluid/FluidData.java	public static final List<FluidInfo> ALL	PASS
+FLUID-register	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/init/ModFluids.java	ForgeFlowingFluid.Source	PASS
+FLUID-type	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/fluid/ResourceFluidType.java	class ResourceFluidType	PASS
+FLUID-client	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/client/fluid/ResourceFluidClientTextures.java	class ResourceFluidClientTextures	PASS
+FLUID-main	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/Hbm1201resource.java	ModFluids.register	PASS
+ASSET-item-models	hbm1.20.1_resource/hbm1201resource/src/main/resources/assets/hbm1201resource/models/item	count=309	PASS
+ASSET-item-textures	hbm1.20.1_resource/hbm1201resource/src/main/resources/assets/hbm1201resource/textures/item	count=245	PASS
+ASSET-block-models	hbm1.20.1_resource/hbm1201resource/src/main/resources/assets/hbm1201resource/models/block	count=60	PASS
+ASSET-blockstates	hbm1.20.1_resource/hbm1201resource/src/main/resources/assets/hbm1201resource/blockstates	count=60	PASS
+ASSET-fluid-textures	hbm1.20.1_resource/hbm1201resource/src/main/resources/assets/hbm1201resource/textures/fluid	count=155	PASS
+ASSET-lang-en	hbm1.20.1_resource/hbm1201resource/src/main/resources/assets/hbm1201resource/lang	count=1	PASS
+ASSET-lang-zh	hbm1.20.1_resource/hbm1201resource/src/main/resources/assets/hbm1201resource/lang	count=1	PASS
+LOG-p4r-resource-compile.log	hbm_work/logs/n0/p4r-resource-compile.log	BUILD SUCCESSFUL	PASS
+LOG-p4r-resource-publish.log	hbm_work/logs/n0/p4r-resource-publish.log	BUILD SUCCESSFUL	PASS
+LOG-p4r-machine-publish.log	hbm_work/logs/n0/p4r-machine-publish.log	BUILD SUCCESSFUL	PASS
+LOG-p4r-nuclear-compile.log	hbm_work/logs/n0/p4r-nuclear-compile.log	BUILD SUCCESSFUL	PASS
+LOG-p4r-client-smoke.log	hbm_work/logs/n0/p4r-client-smoke.log	BUILD SUCCESSFUL	PASS
+LOG-server-smoke	hbm_work/logs/n0/p4r-server-smoke.log	Done (startup)	PASS

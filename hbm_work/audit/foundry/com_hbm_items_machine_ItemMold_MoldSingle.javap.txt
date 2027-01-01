@@ -1,0 +1,69 @@
+Compiled from "ItemMold.java"
+public class com.hbm.items.machine.ItemMold$MoldSingle extends com.hbm.items.machine.ItemMold$Mold {
+  public net.minecraft.item.ItemStack out;
+
+  public com.hbm.inventory.material.NTMMaterial mat;
+
+  public int amount;
+
+  final com.hbm.items.machine.ItemMold this$0;
+
+  public com.hbm.items.machine.ItemMold$MoldSingle(com.hbm.items.machine.ItemMold, int, int, java.lang.String, net.minecraft.item.ItemStack, com.hbm.inventory.material.NTMMaterial, int);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #21                 // Field this$0:Lcom/hbm/items/machine/ItemMold;
+       5: aload_0
+       6: aload_1
+       7: iload_2
+       8: iload_3
+       9: aload         4
+      11: invokespecial #24                 // Method com/hbm/items/machine/ItemMold$Mold."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;)V
+      14: aload_0
+      15: aload         5
+      17: putfield      #26                 // Field out:Lnet/minecraft/item/ItemStack;
+      20: aload_0
+      21: aload         6
+      23: putfield      #28                 // Field mat:Lcom/hbm/inventory/material/NTMMaterial;
+      26: aload_0
+      27: iload         7
+      29: putfield      #30                 // Field amount:I
+      32: return
+
+  public net.minecraft.item.ItemStack getOutput(com.hbm.inventory.material.NTMMaterial);
+    Code:
+       0: aload_0
+       1: getfield      #28                 // Field mat:Lcom/hbm/inventory/material/NTMMaterial;
+       4: aload_1
+       5: if_acmpne     18
+       8: aload_0
+       9: getfield      #26                 // Field out:Lnet/minecraft/item/ItemStack;
+      12: invokevirtual #44                 // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+      15: goto          19
+      18: aconst_null
+      19: areturn
+
+  public int getCost();
+    Code:
+       0: aload_0
+       1: getfield      #30                 // Field amount:I
+       4: ireturn
+
+  public java.lang.String getTitle();
+    Code:
+       0: new           #50                 // class java/lang/StringBuilder
+       3: dup
+       4: invokespecial #53                 // Method java/lang/StringBuilder."<init>":()V
+       7: aload_0
+       8: getfield      #26                 // Field out:Lnet/minecraft/item/ItemStack;
+      11: invokevirtual #56                 // Method net/minecraft/item/ItemStack.func_82833_r:()Ljava/lang/String;
+      14: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      17: ldc           #62                 // String  x
+      19: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      22: aload_0
+      23: getfield      #26                 // Field out:Lnet/minecraft/item/ItemStack;
+      26: getfield      #65                 // Field net/minecraft/item/ItemStack.field_77994_a:I
+      29: invokevirtual #68                 // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      32: invokevirtual #71                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      35: areturn
+}

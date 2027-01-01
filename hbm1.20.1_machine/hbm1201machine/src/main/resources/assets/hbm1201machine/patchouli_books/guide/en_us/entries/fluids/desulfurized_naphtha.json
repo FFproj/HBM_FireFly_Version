@@ -1,0 +1,12 @@
+{
+  "name": "Desulfurized Naphtha",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Desulfurized naphtha can be obtained by $(l:machines/refinery)refining$() hot desulfurized $(l:fluids/desulfurized_cracked_oil)cracked$() or $(l:fluids/desulfurized_hot_crude_oil)crude$() oil. It is primarily $(l:machines/fractioning)fractioned$() to produce $(l:fluids/btx)BTX$() and $(l:fluids/high_cetane_diesel)high-cetane diesel$(). It may also be mixed with $(l:fluids/aromatic_hydrocarbons)aromatic hydrocarbons$() to obtain additional $(l:fluids/solvent)solvent$()."
+    }
+  ]
+}

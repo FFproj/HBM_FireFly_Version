@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SBS",
+    " C ",
+    " I "
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:string"
+    },
+    "B": {
+      "item": "minecraft:black_wool"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_advanced"
+    },
+    "I": {
+      "item": "hbm1201resource:ingot_starmetal"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:bj_helmet"
+  }
+}

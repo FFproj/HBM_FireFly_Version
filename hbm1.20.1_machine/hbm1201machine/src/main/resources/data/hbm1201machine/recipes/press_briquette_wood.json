@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:press",
+  "stamp": "FLAT",
+  "ingredient": {
+    "tag": "forge:dusts/sawdust"
+  },
+  "result": {
+    "item": "hbm1201resource:briquette_wood"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CPC",
+    "CBC",
+    "CCC"
+  ],
+  "key": {
+    "C": {
+      "item": "hbm1201resource:plate_copper"
+    },
+    "P": {
+      "item": "hbm1201machine:machine_epress"
+    },
+    "B": {
+      "item": "hbm1201machine:conveyor"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:machine_conveyor_press"
+  }
+}

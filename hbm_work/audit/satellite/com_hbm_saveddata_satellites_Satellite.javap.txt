@@ -1,0 +1,189 @@
+Compiled from "Satellite.java"
+public abstract class com.hbm.saveddata.satellites.Satellite {
+  public static final java.util.List<java.lang.Class<? extends com.hbm.saveddata.satellites.Satellite>> satellites;
+
+  public static final java.util.HashMap<net.minecraft.item.Item, java.lang.Class<? extends com.hbm.saveddata.satellites.Satellite>> itemToClass;
+
+  public java.util.List<com.hbm.saveddata.satellites.Satellite$InterfaceActions> ifaceAcs;
+
+  public java.util.List<com.hbm.saveddata.satellites.Satellite$CoordActions> coordAcs;
+
+  public com.hbm.saveddata.satellites.Satellite$Interfaces satIface;
+
+  public com.hbm.saveddata.satellites.Satellite();
+    Code:
+       0: aload_0
+       1: invokespecial #30                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: new           #32                 // class java/util/ArrayList
+       8: dup
+       9: invokespecial #33                 // Method java/util/ArrayList."<init>":()V
+      12: putfield      #35                 // Field ifaceAcs:Ljava/util/List;
+      15: aload_0
+      16: new           #32                 // class java/util/ArrayList
+      19: dup
+      20: invokespecial #33                 // Method java/util/ArrayList."<init>":()V
+      23: putfield      #37                 // Field coordAcs:Ljava/util/List;
+      26: aload_0
+      27: getstatic     #40                 // Field com/hbm/saveddata/satellites/Satellite$Interfaces.NONE:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+      30: putfield      #42                 // Field satIface:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+      33: return
+
+  public static void register();
+    Code:
+       0: ldc           #47                 // class com/hbm/saveddata/satellites/SatelliteMapper
+       2: getstatic     #53                 // Field com/hbm/items/ModItems.sat_mapper:Lnet/minecraft/item/Item;
+       5: invokestatic  #57                 // Method registerSatellite:(Ljava/lang/Class;Lnet/minecraft/item/Item;)V
+       8: ldc           #59                 // class com/hbm/saveddata/satellites/SatelliteScanner
+      10: getstatic     #62                 // Field com/hbm/items/ModItems.sat_scanner:Lnet/minecraft/item/Item;
+      13: invokestatic  #57                 // Method registerSatellite:(Ljava/lang/Class;Lnet/minecraft/item/Item;)V
+      16: ldc           #64                 // class com/hbm/saveddata/satellites/SatelliteRadar
+      18: getstatic     #67                 // Field com/hbm/items/ModItems.sat_radar:Lnet/minecraft/item/Item;
+      21: invokestatic  #57                 // Method registerSatellite:(Ljava/lang/Class;Lnet/minecraft/item/Item;)V
+      24: ldc           #69                 // class com/hbm/saveddata/satellites/SatelliteLaser
+      26: getstatic     #72                 // Field com/hbm/items/ModItems.sat_laser:Lnet/minecraft/item/Item;
+      29: invokestatic  #57                 // Method registerSatellite:(Ljava/lang/Class;Lnet/minecraft/item/Item;)V
+      32: ldc           #74                 // class com/hbm/saveddata/satellites/SatelliteResonator
+      34: getstatic     #77                 // Field com/hbm/items/ModItems.sat_resonator:Lnet/minecraft/item/Item;
+      37: invokestatic  #57                 // Method registerSatellite:(Ljava/lang/Class;Lnet/minecraft/item/Item;)V
+      40: ldc           #79                 // class com/hbm/saveddata/satellites/SatelliteRelay
+      42: getstatic     #82                 // Field com/hbm/items/ModItems.sat_foeq:Lnet/minecraft/item/Item;
+      45: invokestatic  #57                 // Method registerSatellite:(Ljava/lang/Class;Lnet/minecraft/item/Item;)V
+      48: ldc           #84                 // class com/hbm/saveddata/satellites/SatelliteMiner
+      50: getstatic     #87                 // Field com/hbm/items/ModItems.sat_miner:Lnet/minecraft/item/Item;
+      53: invokestatic  #57                 // Method registerSatellite:(Ljava/lang/Class;Lnet/minecraft/item/Item;)V
+      56: ldc           #89                 // class com/hbm/saveddata/satellites/SatelliteLunarMiner
+      58: getstatic     #92                 // Field com/hbm/items/ModItems.sat_lunar_miner:Lnet/minecraft/item/Item;
+      61: invokestatic  #57                 // Method registerSatellite:(Ljava/lang/Class;Lnet/minecraft/item/Item;)V
+      64: ldc           #94                 // class com/hbm/saveddata/satellites/SatelliteHorizons
+      66: getstatic     #97                 // Field com/hbm/items/ModItems.sat_gerald:Lnet/minecraft/item/Item;
+      69: invokestatic  #57                 // Method registerSatellite:(Ljava/lang/Class;Lnet/minecraft/item/Item;)V
+      72: return
+
+  public static void registerSatellite(java.lang.Class<? extends com.hbm.saveddata.satellites.Satellite>, net.minecraft.item.Item);
+    Code:
+       0: getstatic     #100                // Field itemToClass:Ljava/util/HashMap;
+       3: aload_1
+       4: invokevirtual #106                // Method java/util/HashMap.containsKey:(Ljava/lang/Object;)Z
+       7: ifne          39
+      10: getstatic     #100                // Field itemToClass:Ljava/util/HashMap;
+      13: aload_0
+      14: invokevirtual #109                // Method java/util/HashMap.containsValue:(Ljava/lang/Object;)Z
+      17: ifne          39
+      20: getstatic     #111                // Field satellites:Ljava/util/List;
+      23: aload_0
+      24: invokeinterface #116,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      29: pop
+      30: getstatic     #100                // Field itemToClass:Ljava/util/HashMap;
+      33: aload_1
+      34: aload_0
+      35: invokevirtual #120                // Method java/util/HashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      38: pop
+      39: return
+
+  public static void orbit(net.minecraft.world.World, int, int, double, double, double);
+    Code:
+       0: aload_0
+       1: getfield      #132                // Field net/minecraft/world/World.field_72995_K:Z
+       4: ifeq          8
+       7: return
+       8: iload_1
+       9: invokestatic  #136                // Method create:(I)Lcom/hbm/saveddata/satellites/Satellite;
+      12: astore        9
+      14: aload         9
+      16: ifnull        56
+      19: aload_0
+      20: invokestatic  #142                // Method com/hbm/saveddata/SatelliteSavedData.getData:(Lnet/minecraft/world/World;)Lcom/hbm/saveddata/SatelliteSavedData;
+      23: astore        10
+      25: aload         10
+      27: getfield      #145                // Field com/hbm/saveddata/SatelliteSavedData.sats:Ljava/util/HashMap;
+      30: iload_2
+      31: invokestatic  #151                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      34: aload         9
+      36: invokevirtual #120                // Method java/util/HashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      39: pop
+      40: aload         9
+      42: aload_0
+      43: dload_3
+      44: dload         5
+      46: dload         7
+      48: invokevirtual #155                // Method onOrbit:(Lnet/minecraft/world/World;DDD)V
+      51: aload         10
+      53: invokevirtual #158                // Method com/hbm/saveddata/SatelliteSavedData.func_76185_a:()V
+      56: return
+
+  public static com.hbm.saveddata.satellites.Satellite create(int);
+    Code:
+       0: aconst_null
+       1: astore_1
+       2: getstatic     #111                // Field satellites:Ljava/util/List;
+       5: iload_0
+       6: invokeinterface #175,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      11: checkcast     #177                // class java/lang/Class
+      14: astore_2
+      15: aload_2
+      16: invokevirtual #181                // Method java/lang/Class.newInstance:()Ljava/lang/Object;
+      19: checkcast     #2                  // class com/hbm/saveddata/satellites/Satellite
+      22: astore_1
+      23: goto          31
+      26: astore_2
+      27: aload_2
+      28: invokevirtual #184                // Method java/lang/Exception.printStackTrace:()V
+      31: aload_1
+      32: areturn
+    Exception table:
+       from    to  target type
+           2    23    26   Class java/lang/Exception
+
+  public static int getIDFromItem(net.minecraft.item.Item);
+    Code:
+       0: getstatic     #100                // Field itemToClass:Ljava/util/HashMap;
+       3: aload_0
+       4: invokevirtual #192                // Method java/util/HashMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+       7: checkcast     #177                // class java/lang/Class
+      10: astore_1
+      11: getstatic     #111                // Field satellites:Ljava/util/List;
+      14: aload_1
+      15: invokeinterface #196,  2          // InterfaceMethod java/util/List.indexOf:(Ljava/lang/Object;)I
+      20: ireturn
+
+  public int getID();
+    Code:
+       0: getstatic     #111                // Field satellites:Ljava/util/List;
+       3: aload_0
+       4: invokevirtual #202                // Method java/lang/Object.getClass:()Ljava/lang/Class;
+       7: invokeinterface #196,  2          // InterfaceMethod java/util/List.indexOf:(Ljava/lang/Object;)I
+      12: ireturn
+
+  public void writeToNBT(net.minecraft.nbt.NBTTagCompound);
+    Code:
+       0: return
+
+  public void readFromNBT(net.minecraft.nbt.NBTTagCompound);
+    Code:
+       0: return
+
+  public void onOrbit(net.minecraft.world.World, double, double, double);
+    Code:
+       0: return
+
+  public void onClick(net.minecraft.world.World, int, int);
+    Code:
+       0: return
+
+  public void onCoordAction(net.minecraft.world.World, net.minecraft.entity.player.EntityPlayer, int, int, int);
+    Code:
+       0: return
+
+  static {};
+    Code:
+       0: new           #32                 // class java/util/ArrayList
+       3: dup
+       4: invokespecial #33                 // Method java/util/ArrayList."<init>":()V
+       7: putstatic     #111                // Field satellites:Ljava/util/List;
+      10: new           #102                // class java/util/HashMap
+      13: dup
+      14: invokespecial #215                // Method java/util/HashMap."<init>":()V
+      17: putstatic     #100                // Field itemToClass:Ljava/util/HashMap;
+      20: return
+}

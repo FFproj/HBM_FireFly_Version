@@ -1,0 +1,12 @@
+{
+  "name": "焦化气",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对各种流体进行$(l:machines/coker)焦化$()可获得焦化气。主要用于在$(l:machines/rotaryfurnace)回转炉$()中生产$(l:materials/weaponsteel)武器钢$()。也可经$(l:machines/fractioning)分馏$()得到$(l:fluids/aromatic_hydrocarbons)芳香烃$()和二氧化碳。"
+    }
+  ]
+}

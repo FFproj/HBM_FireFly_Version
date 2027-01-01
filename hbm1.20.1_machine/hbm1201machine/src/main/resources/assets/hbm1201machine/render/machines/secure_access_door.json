@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:secure_access_door",
+  "backend": "BER",
+  "model": "hbm1201machine:models/machines/secure_access_door.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/legacy_secure_access_door",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [],
+  "animated_groups": [
+    {
+      "group": "Door",
+      "axis": "Y",
+      "mode": "PROGRESS",
+      "state": "progress",
+      "distance": 0
+    },
+    {
+      "group": "Frame",
+      "axis": "Y",
+      "mode": "PROGRESS",
+      "state": "progress",
+      "distance": 0
+    }
+  ],
+  "item_pose": "static"
+}

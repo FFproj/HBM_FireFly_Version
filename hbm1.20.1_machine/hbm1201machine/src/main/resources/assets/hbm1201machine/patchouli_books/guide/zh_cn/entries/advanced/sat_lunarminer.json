@@ -1,0 +1,16 @@
+{
+  "name": "月球采矿船",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "月球采矿船在与插入货运着陆场的卫星 ID 芯片连接后，会定期着陆，运送在月球采集的物品。注意一艘采矿船只能供应一个货运着陆场。同时请保持着陆场畅通，因为补给船撞击其他方块时可能爆炸。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "与$(l:advanced/sat_asteroidminer)小行星采矿船$()不同，它能采集的物品类型少得多；但它能产出大量月壤，这对$(l:power/fusionreactor)聚变反应堆$()使用的重要燃料氦-3非常重要。"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "hbm1201machine:purex",
+  "duration": 600,
+  "power": 1000,
+  "item_inputs": [
+    {
+      "item": "hbm1201resource:billet_au198",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:pellet_charged",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:amat",
+      "amount": 1000
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201resource:billet_balefire_gold",
+      "count": 2
+    }
+  ]
+}

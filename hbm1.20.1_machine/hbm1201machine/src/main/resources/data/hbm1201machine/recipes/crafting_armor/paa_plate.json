@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "E E",
+    "NEN",
+    "ENE"
+  ],
+  "key": {
+    "E": {
+      "item": "hbm1201resource:plate_paa"
+    },
+    "N": {
+      "item": "hbm1201machine:neutron_reflector"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:paa_plate"
+  }
+}

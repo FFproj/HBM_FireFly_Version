@@ -1,0 +1,32 @@
+id	file	pattern	result
+GAS-nodekind	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/network/NodeKind.java	GAS	PASS
+GAS-networkkey	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/network/NetworkKey.java	NetworkKey gas\(	PASS
+GAS-registry	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/NetworkRegistry.java	NodeGraph gas\(	PASS
+GAS-registry-ifpresent	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/NetworkRegistry.java	gasIfPresent	PASS
+GAS-fluid-helper	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/FluidIds.java	isGaseous\(	PASS
+GAS-command	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/event/CommandEvents.java	case "gas"	PASS
+GAS-no-transport	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/GasNet.java	class GasNet	PASS
+STATS-field	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/NodeGraph.java	totalTransfer	PASS
+STATS-record	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/NodeGraph.java	recordTransfer	PASS
+STATS-energy	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/EnergyNetwork.java	recordTransfer\(used\)	PASS
+STATS-fluid	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidNetwork.java	recordTransfer\(moved\)	PASS
+STATS-item	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/ItemNet.java	recordTransfer	PASS
+STATS-command	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/event/CommandEvents.java	lastTransfer=%d totalTransfer=%d	PASS
+STATS-reset	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/event/CommandEvents.java	resetTransferStats	PASS
+ANALYZER-class	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/item/NetworkAnalyzerItem.java	class NetworkAnalyzerItem	PASS
+ANALYZER-common-only	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/item/NetworkAnalyzerItem.java	import .*client	PASS
+ANALYZER-register	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/ModItems.java	NETWORK_ANALYZER	PASS
+ANALYZER-tab	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/ModCreativeTabs.java	NETWORK_ANALYZER	PASS
+ANALYZER-model	hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/models/item/network_analyzer.json	item/network_analyzer	PASS
+ANALYZER-texture	hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/textures/item/network_analyzer.png	.	PASS
+ANALYZER-lang-en	hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/lang/en_us.json	network_analyzer	PASS
+ANALYZER-lang-zh	hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/lang/zh_cn.json	network_analyzer	PASS
+SIZE-NodeGraph	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/NodeGraph.java	lines=294	PASS
+SIZE-CommandEvents	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/event/CommandEvents.java	lines=167	PASS
+SIZE-NetworkAnalyzerItem	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/item/NetworkAnalyzerItem.java	lines=83	PASS
+SIZE-ItemEndpointBlockEntity	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/ItemEndpointBlockEntity.java	lines=375	PASS
+LOG-n3b-core-publish.log	hbm_work/logs/n0/n3b-core-publish.log	BUILD SUCCESSFUL	PASS
+LOG-n3b-machine-publish.log	hbm_work/logs/n0/n3b-machine-publish.log	BUILD SUCCESSFUL	PASS
+LOG-n3b-nuclear-compile.log	hbm_work/logs/n0/n3b-nuclear-compile.log	BUILD SUCCESSFUL	PASS
+LOG-n3b-client-smoke.log	hbm_work/logs/n0/n3b-client-smoke.log	BUILD SUCCESSFUL	PASS
+LOG-server-smoke	hbm_work/logs/n0/n3b-server-smoke.log	Done (startup)	PASS

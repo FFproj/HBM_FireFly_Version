@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "machine": "hbmaddontemplate:demo_machine",
+  "backend": "HYBRID",
+  "model": "hbmaddontemplate:models/machines/demo_machine.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "base": {
+      "texture": "hbmaddontemplate:block/demo_machine",
+      "render_type": "cutout",
+      "cull": true
+    },
+    "rotor": {
+      "texture": "hbmaddontemplate:block/demo_machine_rotor",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Base"
+  ],
+  "animated_groups": [
+    {
+      "group": "Rotor",
+      "pivot": [0.0, 1.0, 0.0],
+      "mode": "custom",
+      "controller": "hbmaddontemplate:demo_rotor"
+    }
+  ],
+  "item_model": "hbmaddontemplate:models/item/demo_machine.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

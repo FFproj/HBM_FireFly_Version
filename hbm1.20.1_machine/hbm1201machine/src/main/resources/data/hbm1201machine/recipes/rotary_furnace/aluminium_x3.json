@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:rotary_furnace",
+  "inputs": [
+    { "item": "hbm1201resource:powder_flux", "count": 2 }
+  ],
+  "fluid": { "id": "sodium_aluminate", "amount": 150 },
+  "output": { "material": "aluminium", "shape": "ingot", "count": 3 },
+  "duration": 40,
+  "steam": 200
+}

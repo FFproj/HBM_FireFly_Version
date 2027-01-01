@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "hbm1201resource:ingot_plutonium"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:billet_plutonium",
+    "count": 3
+  }
+}

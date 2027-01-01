@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201machine:rbmk_fuel_empty"
+    },
+    {
+      "item": "hbm1201resource:billet_pu_mix"
+    },
+    {
+      "item": "hbm1201resource:billet_pu_mix"
+    },
+    {
+      "item": "hbm1201resource:billet_pu_mix"
+    },
+    {
+      "item": "hbm1201resource:billet_pu_mix"
+    },
+    {
+      "item": "hbm1201resource:billet_pu_mix"
+    },
+    {
+      "item": "hbm1201resource:billet_pu_mix"
+    },
+    {
+      "item": "hbm1201resource:billet_pu_mix"
+    },
+    {
+      "item": "hbm1201resource:billet_pu_mix"
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:rbmk_fuel_mep",
+    "count": 1
+  }
+}

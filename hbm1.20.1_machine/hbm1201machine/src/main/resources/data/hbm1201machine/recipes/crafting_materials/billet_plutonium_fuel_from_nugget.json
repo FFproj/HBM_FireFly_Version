@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "hbm1201resource:nugget_plutonium_fuel"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:billet_plutonium_fuel",
+    "count": 1
+  }
+}

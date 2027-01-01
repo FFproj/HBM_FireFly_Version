@@ -1,0 +1,12 @@
+{
+  "name": "蒸汽机",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_steam_engine",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "使用$(l:fluids/steam)蒸汽$()发电的最早方式，而此时蒸汽通常来自$(l:machines/boiler)锅炉$()。会输出$(l:fluids/steam)低压蒸汽$()，这些低压蒸汽必须被排放，或者被$(l:machines/condenser)冷凝$()回水。$(br2)蒸汽机只能处理普通蒸汽，处理高等级蒸汽需要汽轮机。"
+    }
+  ]
+}

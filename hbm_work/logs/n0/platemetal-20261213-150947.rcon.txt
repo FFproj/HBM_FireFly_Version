@@ -1,0 +1,72 @@
+Changed the block at 0, -60, 4
+
+Test passed
+
+Changed the block at 2, -60, 4
+
+Test passed
+
+Changed the block at 4, -60, 4
+
+Test passed
+
+Changed the block at 6, -60, 4
+
+Test passed
+
+Changed the block at 8, -60, 4
+
+Test passed
+
+Changed the block at 10, -60, 4
+
+Test passed
+
+Changed the block at 12, -60, 4
+
+Test passed
+
+Changed the block at 14, -60, 4
+
+Test passed
+
+Changed the block at 16, -60, 4
+
+Test passed
+
+Changed the block at 18, -60, 4
+
+Test passed
+
+Changed the block at 20, -60, 4
+
+Test passed
+
+Changed the block at 22, -60, 4
+
+Test passed
+
+Changed the block at 24, -60, 4
+
+Test passed
+
+Changed the block at 26, -60, 4
+
+Test passed
+
+Changed the block at 28, -60, 4
+
+Test passed
+
+[hbm] recipe hbm1201machine:crafting_deco/platemetal_red present=true
+
+[hbm] recipe hbm1201machine:crafting_deco/platemetal_base_from_red present=true
+
+[hbm] recipe hbm1201machine:anvil_construction/platemetal_base present=true
+
+[hbm] recipe hbm1201machine:anvil_construction/plate_iron_from_platemetal_base present=true
+
+[hbm] hbm1201machine:platemetal_red visible=true
+
+Stopping the server
+

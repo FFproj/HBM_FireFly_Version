@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DGD",
+    "GTG",
+    "DGD"
+  ],
+  "key": {
+    "D": {
+      "item": "hbm1201resource:ducttape"
+    },
+    "G": {
+      "tag": "forge:wires/gold"
+    },
+    "T": {
+      "item": "hbm1201resource:tesla"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:back_tesla",
+    "count": 1
+  }
+}

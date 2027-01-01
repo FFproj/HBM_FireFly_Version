@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PGP",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "P": {
+      "tag": "minecraft:glass_panes"
+    },
+    "G": {
+      "item": "minecraft:glowstone_dust"
+    },
+    "S": {
+      "item": "hbm1201machine:steel_beam"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:lantern"
+  }
+}

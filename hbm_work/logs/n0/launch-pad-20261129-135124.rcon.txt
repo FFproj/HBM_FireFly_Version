@@ -1,0 +1,24 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [2, 2] to be force loaded
+
+No blocks were filled
+
+Changed the block at 8, 60, 8
+
+Modified block data of 8, 60, 8
+
+[launch-pad] canLaunch=true valid=true hasFuel=true designator=true energy=100000 fuel=8000 oxidizer=8000 state=2 delay=0
+
+Changed the block at 8, 60, 6
+
+Test passed, count: 1
+
+8, 60, 8 has the following block data: 25000L
+
+Found no elements matching oxidizer_type
+
+8, 60, 8 has the following block data: {Size: 7, Items: [{Slot: 1, id: "hbm1201machine:designator", Count: 1b, tag: {xCoord: 100, zCoord: 100}}]}
+
+Changed the block at 8, 60, 8
+
+Test passed, count: 1
+

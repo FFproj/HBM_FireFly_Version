@@ -1,0 +1,320 @@
+Compiled from "ItemScraps.java"
+public class com.hbm.items.machine.ItemScraps extends com.hbm.items.special.ItemAutogen {
+  public net.minecraft.util.IIcon liquidIcon;
+
+  public net.minecraft.util.IIcon addiviceIcon;
+
+  public com.hbm.items.machine.ItemScraps();
+    Code:
+       0: aload_0
+       1: aconst_null
+       2: invokespecial #27                 // Method com/hbm/items/special/ItemAutogen."<init>":(Lcom/hbm/inventory/material/MaterialShapes;)V
+       5: return
+
+  public void func_94581_a(net.minecraft.client.renderer.texture.IIconRegister);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #33                 // Method com/hbm/items/special/ItemAutogen.func_94581_a:(Lnet/minecraft/client/renderer/texture/IIconRegister;)V
+       5: aload_0
+       6: aload_1
+       7: ldc           #35                 // String hbm:scraps_liquid
+       9: invokeinterface #41,  2           // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      14: putfield      #43                 // Field liquidIcon:Lnet/minecraft/util/IIcon;
+      17: aload_0
+      18: aload_1
+      19: ldc           #45                 // String hbm:scraps_additive
+      21: invokeinterface #41,  2           // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      26: putfield      #47                 // Field addiviceIcon:Lnet/minecraft/util/IIcon;
+      29: return
+
+  public void func_150895_a(net.minecraft.item.Item, net.minecraft.creativetab.CreativeTabs, java.util.List);
+    Code:
+       0: getstatic     #55                 // Field com/hbm/inventory/material/Mats.orderedList:Ljava/util/List;
+       3: invokeinterface #61,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+       8: astore        4
+      10: aload         4
+      12: invokeinterface #67,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      17: ifeq          78
+      20: aload         4
+      22: invokeinterface #71,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      27: checkcast     #14                 // class com/hbm/inventory/material/NTMMaterial
+      30: astore        5
+      32: aload         5
+      34: getfield      #75                 // Field com/hbm/inventory/material/NTMMaterial.smeltable:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      37: getstatic     #78                 // Field com/hbm/inventory/material/NTMMaterial$SmeltingBehavior.SMELTABLE:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      40: if_acmpeq     54
+      43: aload         5
+      45: getfield      #75                 // Field com/hbm/inventory/material/NTMMaterial.smeltable:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      48: getstatic     #81                 // Field com/hbm/inventory/material/NTMMaterial$SmeltingBehavior.ADDITIVE:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      51: if_acmpne     75
+      54: aload_3
+      55: new           #83                 // class net/minecraft/item/ItemStack
+      58: dup
+      59: aload_1
+      60: iconst_1
+      61: aload         5
+      63: getfield      #87                 // Field com/hbm/inventory/material/NTMMaterial.id:I
+      66: invokespecial #90                 // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;II)V
+      69: invokeinterface #94,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      74: pop
+      75: goto          10
+      78: return
+
+  public int func_82790_a(net.minecraft.item.ItemStack, int);
+    Code:
+       0: aload_1
+       1: invokevirtual #106                // Method net/minecraft/item/ItemStack.func_77942_o:()Z
+       4: ifeq          45
+       7: aload_1
+       8: getfield      #110                // Field net/minecraft/item/ItemStack.field_77990_d:Lnet/minecraft/nbt/NBTTagCompound;
+      11: ldc           #112                // String liquid
+      13: invokevirtual #118                // Method net/minecraft/nbt/NBTTagCompound.func_74767_n:(Ljava/lang/String;)Z
+      16: ifeq          45
+      19: getstatic     #122                // Field com/hbm/inventory/material/Mats.matById:Ljava/util/HashMap;
+      22: aload_1
+      23: invokevirtual #126                // Method net/minecraft/item/ItemStack.func_77960_j:()I
+      26: invokestatic  #132                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      29: invokevirtual #138                // Method java/util/HashMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      32: checkcast     #14                 // class com/hbm/inventory/material/NTMMaterial
+      35: astore_3
+      36: aload_3
+      37: ifnull        45
+      40: aload_3
+      41: getfield      #141                // Field com/hbm/inventory/material/NTMMaterial.moltenColor:I
+      44: ireturn
+      45: aload_0
+      46: aload_1
+      47: iload_2
+      48: invokespecial #143                // Method com/hbm/items/special/ItemAutogen.func_82790_a:(Lnet/minecraft/item/ItemStack;I)I
+      51: ireturn
+
+  public net.minecraft.util.IIcon func_77650_f(net.minecraft.item.ItemStack);
+    Code:
+       0: aload_1
+       1: invokevirtual #106                // Method net/minecraft/item/ItemStack.func_77942_o:()Z
+       4: ifeq          80
+       7: aload_1
+       8: getfield      #110                // Field net/minecraft/item/ItemStack.field_77990_d:Lnet/minecraft/nbt/NBTTagCompound;
+      11: ldc           #112                // String liquid
+      13: invokevirtual #118                // Method net/minecraft/nbt/NBTTagCompound.func_74767_n:(Ljava/lang/String;)Z
+      16: ifeq          80
+      19: getstatic     #122                // Field com/hbm/inventory/material/Mats.matById:Ljava/util/HashMap;
+      22: aload_1
+      23: invokevirtual #126                // Method net/minecraft/item/ItemStack.func_77960_j:()I
+      26: invokestatic  #132                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      29: invokevirtual #138                // Method java/util/HashMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      32: checkcast     #14                 // class com/hbm/inventory/material/NTMMaterial
+      35: astore_2
+      36: aload_2
+      37: ifnull        80
+      40: aload_2
+      41: getfield      #75                 // Field com/hbm/inventory/material/NTMMaterial.smeltable:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      44: aload_2
+      45: getfield      #75                 // Field com/hbm/inventory/material/NTMMaterial.smeltable:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      48: pop
+      49: getstatic     #78                 // Field com/hbm/inventory/material/NTMMaterial$SmeltingBehavior.SMELTABLE:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      52: if_acmpne     60
+      55: aload_0
+      56: getfield      #43                 // Field liquidIcon:Lnet/minecraft/util/IIcon;
+      59: areturn
+      60: aload_2
+      61: getfield      #75                 // Field com/hbm/inventory/material/NTMMaterial.smeltable:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      64: aload_2
+      65: getfield      #75                 // Field com/hbm/inventory/material/NTMMaterial.smeltable:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      68: pop
+      69: getstatic     #81                 // Field com/hbm/inventory/material/NTMMaterial$SmeltingBehavior.ADDITIVE:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      72: if_acmpne     80
+      75: aload_0
+      76: getfield      #47                 // Field addiviceIcon:Lnet/minecraft/util/IIcon;
+      79: areturn
+      80: aload_0
+      81: aload_1
+      82: invokevirtual #126                // Method net/minecraft/item/ItemStack.func_77960_j:()I
+      85: invokevirtual #152                // Method func_77617_a:(I)Lnet/minecraft/util/IIcon;
+      88: areturn
+
+  public java.lang.String func_77653_i(net.minecraft.item.ItemStack);
+    Code:
+       0: aload_1
+       1: invokestatic  #158                // Method getMats:(Lnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/material/Mats$MaterialStack;
+       4: astore_2
+       5: aload_2
+       6: ifnull        104
+       9: aload_2
+      10: getfield      #161                // Field com/hbm/inventory/material/Mats$MaterialStack.material:Lcom/hbm/inventory/material/NTMMaterial;
+      13: invokevirtual #165                // Method com/hbm/inventory/material/NTMMaterial.getUnlocalizedName:()Ljava/lang/String;
+      16: astore_3
+      17: aload_1
+      18: invokevirtual #106                // Method net/minecraft/item/ItemStack.func_77942_o:()Z
+      21: ifeq          45
+      24: aload_1
+      25: getfield      #110                // Field net/minecraft/item/ItemStack.field_77990_d:Lnet/minecraft/nbt/NBTTagCompound;
+      28: ldc           #112                // String liquid
+      30: invokevirtual #118                // Method net/minecraft/nbt/NBTTagCompound.func_74767_n:(Ljava/lang/String;)Z
+      33: ifeq          45
+      36: aload_3
+      37: iconst_0
+      38: anewarray     #167                // class java/lang/Object
+      41: invokestatic  #173                // Method com/hbm/util/i18n/I18nUtil.resolveKey:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      44: areturn
+      45: new           #177                // class java/lang/StringBuilder
+      48: dup
+      49: invokespecial #179                // Method java/lang/StringBuilder."<init>":()V
+      52: ldc           #181                // String
+      54: invokevirtual #185                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      57: new           #177                // class java/lang/StringBuilder
+      60: dup
+      61: invokespecial #179                // Method java/lang/StringBuilder."<init>":()V
+      64: aload_0
+      65: aload_1
+      66: invokevirtual #188                // Method func_77657_g:(Lnet/minecraft/item/ItemStack;)Ljava/lang/String;
+      69: invokevirtual #185                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      72: ldc           #190                // String .name
+      74: invokevirtual #185                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      77: invokevirtual #193                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      80: iconst_1
+      81: anewarray     #167                // class java/lang/Object
+      84: dup
+      85: iconst_0
+      86: aload_3
+      87: invokestatic  #199                // Method net/minecraft/util/StatCollector.func_74838_a:(Ljava/lang/String;)Ljava/lang/String;
+      90: aastore
+      91: invokestatic  #202                // Method net/minecraft/util/StatCollector.func_74837_a:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      94: invokevirtual #185                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      97: invokevirtual #193                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     100: invokevirtual #205                // Method java/lang/String.trim:()Ljava/lang/String;
+     103: areturn
+     104: ldc           #207                // String Foundry Scraps
+     106: areturn
+
+  public void func_77624_a(net.minecraft.item.ItemStack, net.minecraft.entity.player.EntityPlayer, java.util.List, boolean);
+    Code:
+       0: aload_1
+       1: invokestatic  #158                // Method getMats:(Lnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/material/Mats$MaterialStack;
+       4: astore        5
+       6: aload         5
+       8: ifnull        101
+      11: aload_3
+      12: aload         5
+      14: getfield      #216                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+      17: bipush        42
+      19: invokestatic  #222                // Method org/lwjgl/input/Keyboard.isKeyDown:(I)Z
+      22: invokestatic  #226                // Method com/hbm/inventory/material/Mats.formatAmount:(IZ)Ljava/lang/String;
+      25: invokeinterface #94,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      30: pop
+      31: aload_1
+      32: invokevirtual #106                // Method net/minecraft/item/ItemStack.func_77942_o:()Z
+      35: ifeq          101
+      38: aload_1
+      39: getfield      #110                // Field net/minecraft/item/ItemStack.field_77990_d:Lnet/minecraft/nbt/NBTTagCompound;
+      42: ldc           #112                // String liquid
+      44: invokevirtual #118                // Method net/minecraft/nbt/NBTTagCompound.func_74767_n:(Ljava/lang/String;)Z
+      47: ifeq          101
+      50: aload         5
+      52: getfield      #161                // Field com/hbm/inventory/material/Mats$MaterialStack.material:Lcom/hbm/inventory/material/NTMMaterial;
+      55: getfield      #75                 // Field com/hbm/inventory/material/NTMMaterial.smeltable:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      58: aload         5
+      60: getfield      #161                // Field com/hbm/inventory/material/Mats$MaterialStack.material:Lcom/hbm/inventory/material/NTMMaterial;
+      63: getfield      #75                 // Field com/hbm/inventory/material/NTMMaterial.smeltable:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      66: pop
+      67: getstatic     #81                 // Field com/hbm/inventory/material/NTMMaterial$SmeltingBehavior.ADDITIVE:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      70: if_acmpne     101
+      73: aload_3
+      74: new           #177                // class java/lang/StringBuilder
+      77: dup
+      78: invokespecial #179                // Method java/lang/StringBuilder."<init>":()V
+      81: getstatic     #232                // Field net/minecraft/util/EnumChatFormatting.DARK_RED:Lnet/minecraft/util/EnumChatFormatting;
+      84: invokevirtual #235                // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+      87: ldc           #237                // String Additive, not castable!
+      89: invokevirtual #185                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      92: invokevirtual #193                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      95: invokeinterface #94,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     100: pop
+     101: return
+
+  public static com.hbm.inventory.material.Mats$MaterialStack getMats(net.minecraft.item.ItemStack);
+    Code:
+       0: aload_0
+       1: invokevirtual #245                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+       4: getstatic     #250                // Field com/hbm/items/ModItems.scraps:Lnet/minecraft/item/Item;
+       7: if_acmpeq     12
+      10: aconst_null
+      11: areturn
+      12: getstatic     #122                // Field com/hbm/inventory/material/Mats.matById:Ljava/util/HashMap;
+      15: aload_0
+      16: invokevirtual #126                // Method net/minecraft/item/ItemStack.func_77960_j:()I
+      19: invokestatic  #132                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      22: invokevirtual #138                // Method java/util/HashMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      25: checkcast     #14                 // class com/hbm/inventory/material/NTMMaterial
+      28: astore_1
+      29: aload_1
+      30: ifnonnull     35
+      33: aconst_null
+      34: areturn
+      35: getstatic     #256                // Field com/hbm/inventory/material/MaterialShapes.INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+      38: iconst_1
+      39: invokevirtual #260                // Method com/hbm/inventory/material/MaterialShapes.q:(I)I
+      42: istore_2
+      43: aload_0
+      44: invokevirtual #106                // Method net/minecraft/item/ItemStack.func_77942_o:()Z
+      47: ifeq          61
+      50: aload_0
+      51: invokevirtual #264                // Method net/minecraft/item/ItemStack.func_77978_p:()Lnet/minecraft/nbt/NBTTagCompound;
+      54: ldc_w         #265                // String amount
+      57: invokevirtual #269                // Method net/minecraft/nbt/NBTTagCompound.func_74762_e:(Ljava/lang/String;)I
+      60: istore_2
+      61: new           #7                  // class com/hbm/inventory/material/Mats$MaterialStack
+      64: dup
+      65: aload_1
+      66: iload_2
+      67: invokespecial #272                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+      70: areturn
+
+  public static net.minecraft.item.ItemStack create(com.hbm.inventory.material.Mats$MaterialStack);
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: invokestatic  #277                // Method create:(Lcom/hbm/inventory/material/Mats$MaterialStack;Z)Lnet/minecraft/item/ItemStack;
+       5: areturn
+
+  public static net.minecraft.item.ItemStack create(com.hbm.inventory.material.Mats$MaterialStack, boolean);
+    Code:
+       0: aload_0
+       1: getfield      #161                // Field com/hbm/inventory/material/Mats$MaterialStack.material:Lcom/hbm/inventory/material/NTMMaterial;
+       4: ifnonnull     18
+       7: new           #83                 // class net/minecraft/item/ItemStack
+      10: dup
+      11: getstatic     #280                // Field com/hbm/items/ModItems.nothing:Lnet/minecraft/item/Item;
+      14: invokespecial #283                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+      17: areturn
+      18: new           #83                 // class net/minecraft/item/ItemStack
+      21: dup
+      22: getstatic     #250                // Field com/hbm/items/ModItems.scraps:Lnet/minecraft/item/Item;
+      25: iconst_1
+      26: aload_0
+      27: getfield      #161                // Field com/hbm/inventory/material/Mats$MaterialStack.material:Lcom/hbm/inventory/material/NTMMaterial;
+      30: getfield      #87                 // Field com/hbm/inventory/material/NTMMaterial.id:I
+      33: invokespecial #90                 // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;II)V
+      36: astore_2
+      37: aload_2
+      38: new           #114                // class net/minecraft/nbt/NBTTagCompound
+      41: dup
+      42: invokespecial #284                // Method net/minecraft/nbt/NBTTagCompound."<init>":()V
+      45: putfield      #110                // Field net/minecraft/item/ItemStack.field_77990_d:Lnet/minecraft/nbt/NBTTagCompound;
+      48: aload_2
+      49: getfield      #110                // Field net/minecraft/item/ItemStack.field_77990_d:Lnet/minecraft/nbt/NBTTagCompound;
+      52: ldc_w         #265                // String amount
+      55: aload_0
+      56: getfield      #216                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+      59: invokevirtual #288                // Method net/minecraft/nbt/NBTTagCompound.func_74768_a:(Ljava/lang/String;I)V
+      62: iload_1
+      63: ifeq          76
+      66: aload_2
+      67: getfield      #110                // Field net/minecraft/item/ItemStack.field_77990_d:Lnet/minecraft/nbt/NBTTagCompound;
+      70: ldc           #112                // String liquid
+      72: iconst_1
+      73: invokevirtual #292                // Method net/minecraft/nbt/NBTTagCompound.func_74757_a:(Ljava/lang/String;Z)V
+      76: aload_2
+      77: areturn
+}

@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_primary_rad_nonmetal"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:bedrock_ore_primary_norad_nonmetal",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:bedrock_ore_sulfuric_byproduct_nonmetal",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:bedrock_ore_solvent_byproduct_nonmetal",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:bedrock_ore_rad_byproduct_nonmetal",
+      "count": 2
+    }
+  ]
+}

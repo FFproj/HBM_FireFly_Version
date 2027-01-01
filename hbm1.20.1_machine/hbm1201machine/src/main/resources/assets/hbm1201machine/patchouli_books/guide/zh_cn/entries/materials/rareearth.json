@@ -1,0 +1,12 @@
+{
+  "name": "稀土",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:chunk_ore_rare",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "一大类矿物，主要存在于页岩地层中。可粉碎为用于制作$(l:materials/desh)Desh$()的粉末，也可在$(l:machines/anvil)砧$()中砸成碎片后再进一步粉碎和烧炼。$(br2)含有：$(br)$(l:materials/boron)硼$()$(br)镧$(br)$(l:materials/cobalt)钴$()$(br)铈$(br)钕$(br)铌$(br2)使用$(l:machines/centrifuge)离心机$()处理时，还可获取锆."
+    }
+  ]
+}

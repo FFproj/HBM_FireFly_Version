@@ -1,0 +1,43 @@
+Gamerule doMobSpawning is now set to: false
+
+Gamerule doDaylightCycle is now set to: false
+
+Gamerule doWeatherCycle is now set to: false
+
+Gamerule doFireTick is now set to: false
+
+Gamerule doEntityDrops is now set to: true
+
+Set the time to 6000
+
+summoned 120
+Test passed, count: 29
+
+field chunk (0,0) = 200.00 RAD/s, contaminated chunks=1
+
+[5s] rc=0 [radiation] field (8,-60,8) = 22.646 RAD/s
+[10s] rc=0 [radiation] field (8,-60,8) = 5.284 RAD/s
+[15s] rc=0 [radiation] field (8,-60,8) = 0.411 RAD/s
+[20s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[25s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[30s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[35s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[40s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[45s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[50s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[55s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[60s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[65s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[70s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[75s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[80s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[85s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[90s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[95s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[100s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[105s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[110s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[115s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+[120s] rc=0 [radiation] field (8,-60,8) = 0.000 RAD/s
+Test passed, count: 24
+

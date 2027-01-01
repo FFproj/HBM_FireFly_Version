@@ -1,0 +1,19 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "model": "hbm1201machine:models/machines/items/machine_crystallizer.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_crystallizer.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": { "particle": "hbm1201machine:block/machine_crystallizer" },
+  "render_type": "cutout",
+  "display": {
+    "gui": { "rotation": [20, 45, 0], "translation": [0, -8, 0], "scale": [0.1, 0.1, 0.1] },
+    "ground": { "rotation": [20, 45, 0], "translation": [0, -8, 0], "scale": [0.08, 0.08, 0.08] },
+    "fixed": { "rotation": [0, 45, 0], "translation": [0, -8, 0], "scale": [0.1, 0.1, 0.1] },
+    "thirdperson_righthand": { "rotation": [75, 45, 0], "translation": [0, -8, 0], "scale": [0.08, 0.08, 0.08] },
+    "thirdperson_lefthand": { "rotation": [75, 45, 0], "translation": [0, -8, 0], "scale": [0.08, 0.08, 0.08] },
+    "firstperson_righthand": { "rotation": [0, 45, 0], "translation": [0, -8, 0], "scale": [0.1, 0.1, 0.1] },
+    "firstperson_lefthand": { "rotation": [0, 45, 0], "translation": [0, -8, 0], "scale": [0.1, 0.1, 0.1] }
+  }
+}

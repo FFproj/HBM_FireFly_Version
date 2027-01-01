@@ -1,0 +1,6 @@
+{
+  "type": "hbm1201machine:press",
+  "stamp": "WIRE",
+  "ingredient": { "tag": "forge:ingots/zirconium" },
+  "result": { "item": "hbm1201resource:wire_zirconium", "count": 8 }
+}

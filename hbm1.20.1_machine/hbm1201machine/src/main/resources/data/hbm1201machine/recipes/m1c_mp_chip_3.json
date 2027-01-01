@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P",
+    "C",
+    "S"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:ingots/rubber"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_basic"
+    },
+    "S": {
+      "item": "hbm1201resource:struct_scaffold"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:mp_chip_3"
+  }
+}

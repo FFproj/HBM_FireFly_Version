@@ -1,0 +1,12 @@
+{
+  "name": "铁砧和锻压机",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201nuclear:anvil_iron",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "开始工业振兴的精髓是$(l)砧$()和$(l)火力锻压机$(). 铁砧将允许您手动组合早期机械，如组装机， 而火力锻压机将允许您制作 无法用铁砧制作的板材、电线和电路."
+    }
+  ]
+}

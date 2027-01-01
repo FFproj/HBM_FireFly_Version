@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_steam_engine",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_steam_engine.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_steam_engine",
+      "render_type": "cutout",
+      "cull": false
+    }
+  },
+  "static_groups": [
+    "Base"
+  ],
+  "animated_groups": [
+    {
+      "group": "Flywheel",
+      "pivot": [1.0, 1.375, -3.5],
+      "axis": "Z",
+      "mode": "continuous",
+      "state": "working",
+      "speed": 6.6667
+    },
+    {
+      "group": "Shaft",
+      "pivot": [0.0, 1.375, -3.5],
+      "axis": "X",
+      "mode": "continuous",
+      "state": "working",
+      "speed": 13.3333
+    },
+    {
+      "group": "Transmission",
+      "pivot": [1.547, 1.375, -2.813],
+      "axis": "Z",
+      "mode": "continuous",
+      "state": "working",
+      "speed": 3.0
+    },
+    {
+      "group": "Piston",
+      "axis": "X",
+      "mode": "oscillate",
+      "state": "working",
+      "speed": 0.2,
+      "distance": 0.25
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_steam_engine.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

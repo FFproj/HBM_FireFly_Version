@@ -1,0 +1,6 @@
+{
+  "type": "hbm1201machine:combination",
+  "input": { "tag": "forge:gems/cinnabar" },
+  "output": { "item": "hbm1201resource:sulfur", "count": 1 },
+  "fluid": { "fluid": "hbm1201resource:mercury", "amount": 100 }
+}

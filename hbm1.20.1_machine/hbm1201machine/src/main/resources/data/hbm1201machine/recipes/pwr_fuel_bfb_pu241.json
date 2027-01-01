@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NFN",
+    "NIN",
+    "NBN"
+  ],
+  "key": {
+    "F": {
+      "item": "hbm1201resource:billet_pu241"
+    },
+    "I": {
+      "item": "hbm1201resource:plate_polymer"
+    },
+    "B": {
+      "item": "hbm1201resource:billet_bismuth"
+    },
+    "N": {
+      "item": "hbm1201resource:nugget_uranium_fuel"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:pwr_fuel_bfb_pu241",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "PBP",
+    "PDP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/saturnite"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "B": {
+      "item": "hbm1201resource:bolt_dura"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:padlock_unbreakable"
+  }
+}

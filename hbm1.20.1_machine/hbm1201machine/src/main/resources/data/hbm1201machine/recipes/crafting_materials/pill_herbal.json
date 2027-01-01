@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:dusts/coal"
+    },
+    {
+      "item": "minecraft:poisonous_potato"
+    },
+    {
+      "item": "minecraft:nether_wart"
+    },
+    {
+      "item": "hbm1201nuclear:plant_flower"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:pill_herbal",
+    "count": 1
+  }
+}

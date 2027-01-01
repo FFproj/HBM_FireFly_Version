@@ -1,0 +1,34 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 2,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:machine_stirling"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201resource:plate_steel",
+      "count": 6,
+      "chance": 1
+    },
+    {
+      "item": "hbm1201resource:ingot_copper",
+      "count": 8,
+      "chance": 1
+    },
+    {
+      "item": "hbm1201resource:coil_copper",
+      "count": 4,
+      "chance": 1
+    },
+    {
+      "item": "hbm1201resource:gear_large",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_solvent_washed_rare"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:fragment_neodymium",
+      "count": 3
+    },
+    {
+      "item": "hbm1201resource:fragment_strontium",
+      "count": 3
+    },
+    {
+      "item": "hbm1201resource:fragment_zirconium",
+      "count": 3
+    },
+    {
+      "item": "hbm1201resource:bedrock_ore_crumbs_rare",
+      "count": 1
+    }
+  ]
+}

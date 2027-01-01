@@ -1,0 +1,12 @@
+{
+  "name": "Depth Scanning Satellite",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The depth scanning satellite is required for the neutrino lens to work. It does not yet have any special interactions with the ground station."
+    }
+  ]
+}

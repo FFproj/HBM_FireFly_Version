@@ -1,0 +1,173 @@
+Compiled from "ContainerMachineSatLinker.java"
+public class com.hbm.inventory.container.ContainerMachineSatLinker extends net.minecraft.inventory.Container {
+  private com.hbm.tileentity.machine.TileEntityMachineSatLinker diFurnace;
+
+  public com.hbm.inventory.container.ContainerMachineSatLinker(net.minecraft.entity.player.InventoryPlayer, com.hbm.tileentity.machine.TileEntityMachineSatLinker);
+    Code:
+       0: aload_0
+       1: invokespecial #12                 // Method net/minecraft/inventory/Container."<init>":()V
+       4: aload_0
+       5: aload_2
+       6: putfield      #14                 // Field diFurnace:Lcom/hbm/tileentity/machine/TileEntityMachineSatLinker;
+       9: aload_0
+      10: new           #16                 // class net/minecraft/inventory/Slot
+      13: dup
+      14: aload_2
+      15: iconst_0
+      16: bipush        44
+      18: bipush        35
+      20: invokespecial #19                 // Method net/minecraft/inventory/Slot."<init>":(Lnet/minecraft/inventory/IInventory;III)V
+      23: invokevirtual #23                 // Method func_75146_a:(Lnet/minecraft/inventory/Slot;)Lnet/minecraft/inventory/Slot;
+      26: pop
+      27: aload_0
+      28: new           #16                 // class net/minecraft/inventory/Slot
+      31: dup
+      32: aload_2
+      33: iconst_1
+      34: bipush        80
+      36: bipush        35
+      38: invokespecial #19                 // Method net/minecraft/inventory/Slot."<init>":(Lnet/minecraft/inventory/IInventory;III)V
+      41: invokevirtual #23                 // Method func_75146_a:(Lnet/minecraft/inventory/Slot;)Lnet/minecraft/inventory/Slot;
+      44: pop
+      45: aload_0
+      46: new           #16                 // class net/minecraft/inventory/Slot
+      49: dup
+      50: aload_2
+      51: iconst_2
+      52: bipush        116
+      54: bipush        35
+      56: invokespecial #19                 // Method net/minecraft/inventory/Slot."<init>":(Lnet/minecraft/inventory/IInventory;III)V
+      59: invokevirtual #23                 // Method func_75146_a:(Lnet/minecraft/inventory/Slot;)Lnet/minecraft/inventory/Slot;
+      62: pop
+      63: iconst_0
+      64: istore_3
+      65: iload_3
+      66: iconst_3
+      67: if_icmpge     130
+      70: iconst_0
+      71: istore        4
+      73: iload         4
+      75: bipush        9
+      77: if_icmpge     124
+      80: aload_0
+      81: new           #16                 // class net/minecraft/inventory/Slot
+      84: dup
+      85: aload_1
+      86: iload         4
+      88: iload_3
+      89: bipush        9
+      91: imul
+      92: iadd
+      93: bipush        9
+      95: iadd
+      96: bipush        8
+      98: iload         4
+     100: bipush        18
+     102: imul
+     103: iadd
+     104: bipush        84
+     106: iload_3
+     107: bipush        18
+     109: imul
+     110: iadd
+     111: invokespecial #19                 // Method net/minecraft/inventory/Slot."<init>":(Lnet/minecraft/inventory/IInventory;III)V
+     114: invokevirtual #23                 // Method func_75146_a:(Lnet/minecraft/inventory/Slot;)Lnet/minecraft/inventory/Slot;
+     117: pop
+     118: iinc          4, 1
+     121: goto          73
+     124: iinc          3, 1
+     127: goto          65
+     130: iconst_0
+     131: istore_3
+     132: iload_3
+     133: bipush        9
+     135: if_icmpge     168
+     138: aload_0
+     139: new           #16                 // class net/minecraft/inventory/Slot
+     142: dup
+     143: aload_1
+     144: iload_3
+     145: bipush        8
+     147: iload_3
+     148: bipush        18
+     150: imul
+     151: iadd
+     152: sipush        142
+     155: invokespecial #19                 // Method net/minecraft/inventory/Slot."<init>":(Lnet/minecraft/inventory/IInventory;III)V
+     158: invokevirtual #23                 // Method func_75146_a:(Lnet/minecraft/inventory/Slot;)Lnet/minecraft/inventory/Slot;
+     161: pop
+     162: iinc          3, 1
+     165: goto          132
+     168: return
+
+  public void func_75132_a(net.minecraft.inventory.ICrafting);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #39                 // Method net/minecraft/inventory/Container.func_75132_a:(Lnet/minecraft/inventory/ICrafting;)V
+       5: return
+
+  public net.minecraft.item.ItemStack func_82846_b(net.minecraft.entity.player.EntityPlayer, int);
+    Code:
+       0: aconst_null
+       1: astore_3
+       2: aload_0
+       3: getfield      #47                 // Field field_75151_b:Ljava/util/List;
+       6: iload_2
+       7: invokeinterface #53,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      12: checkcast     #16                 // class net/minecraft/inventory/Slot
+      15: astore        4
+      17: aload         4
+      19: ifnull        108
+      22: aload         4
+      24: invokevirtual #57                 // Method net/minecraft/inventory/Slot.func_75216_d:()Z
+      27: ifeq          108
+      30: aload         4
+      32: invokevirtual #61                 // Method net/minecraft/inventory/Slot.func_75211_c:()Lnet/minecraft/item/ItemStack;
+      35: astore        5
+      37: aload         5
+      39: invokevirtual #66                 // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+      42: astore_3
+      43: iload_2
+      44: ifgt          69
+      47: aload_0
+      48: aload         5
+      50: iconst_1
+      51: aload_0
+      52: getfield      #47                 // Field field_75151_b:Ljava/util/List;
+      55: invokeinterface #70,  1           // InterfaceMethod java/util/List.size:()I
+      60: iconst_1
+      61: invokevirtual #74                 // Method func_75135_a:(Lnet/minecraft/item/ItemStack;IIZ)Z
+      64: ifne          83
+      67: aconst_null
+      68: areturn
+      69: aload_0
+      70: aload         5
+      72: iconst_0
+      73: iconst_1
+      74: iconst_0
+      75: invokevirtual #74                 // Method func_75135_a:(Lnet/minecraft/item/ItemStack;IIZ)Z
+      78: ifne          83
+      81: aconst_null
+      82: areturn
+      83: aload         5
+      85: getfield      #77                 // Field net/minecraft/item/ItemStack.field_77994_a:I
+      88: ifne          103
+      91: aload         4
+      93: aconst_null
+      94: checkcast     #63                 // class net/minecraft/item/ItemStack
+      97: invokevirtual #81                 // Method net/minecraft/inventory/Slot.func_75215_d:(Lnet/minecraft/item/ItemStack;)V
+     100: goto          108
+     103: aload         4
+     105: invokevirtual #84                 // Method net/minecraft/inventory/Slot.func_75218_e:()V
+     108: aload_3
+     109: areturn
+
+  public boolean func_75145_c(net.minecraft.entity.player.EntityPlayer);
+    Code:
+       0: aload_0
+       1: getfield      #14                 // Field diFurnace:Lcom/hbm/tileentity/machine/TileEntityMachineSatLinker;
+       4: aload_1
+       5: invokevirtual #97                 // Method com/hbm/tileentity/machine/TileEntityMachineSatLinker.func_70300_a:(Lnet/minecraft/entity/player/EntityPlayer;)Z
+       8: ireturn
+}

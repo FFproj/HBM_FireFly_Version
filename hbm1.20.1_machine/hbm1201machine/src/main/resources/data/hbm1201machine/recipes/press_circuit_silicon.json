@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:press",
+  "stamp": "CIRCUIT",
+  "ingredient": {
+    "item": "hbm1201resource:billet_silicon"
+  },
+  "result": {
+    "item": "hbm1201resource:circuit_silicon"
+  }
+}

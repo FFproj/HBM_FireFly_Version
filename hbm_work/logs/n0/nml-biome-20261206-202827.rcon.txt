@@ -1,0 +1,9 @@
+Successfully filled 81 block(s)
+
+Placed "hbm1201machine:sellafield_spot" at 4, 66, 4
+
+nml at 432 82 576 biome=true surface=hbm1201nuclear:waste_earth
+Marked chunk [27, 36] in minecraft:overworld to be force loaded
+
+Stopping the server
+

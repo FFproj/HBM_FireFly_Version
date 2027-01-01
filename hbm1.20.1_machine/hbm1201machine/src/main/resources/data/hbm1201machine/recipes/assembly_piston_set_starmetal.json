@@ -1,0 +1,41 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/starmetal"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/rubber"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/saturnite"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/niobium"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:pipe_dura"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:piston_set_starmetal",
+    "count": 1
+  },
+  "duration": 200,
+  "power": 100
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:block",
+  "pools": [{
+    "rolls": 1,
+    "entries": [{"type": "minecraft:item", "name": "hbm1201machine:deco_aluminium"}],
+    "conditions": [{"condition": "minecraft:survives_explosion"}]
+  }]
+}

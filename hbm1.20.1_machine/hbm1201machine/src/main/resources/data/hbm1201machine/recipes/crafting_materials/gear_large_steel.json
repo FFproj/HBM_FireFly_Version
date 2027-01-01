@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "ICI",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:plates/steel"
+    },
+    "C": {
+      "tag": "forge:ingots/titanium"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:gear_large_steel"
+  }
+}

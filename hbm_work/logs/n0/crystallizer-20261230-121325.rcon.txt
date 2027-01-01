@@ -1,0 +1,25 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [6, 2] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+Changed the block at 24, -60, 4
+
+Modified block data of 24, -60, 4
+
+Changed the block at 44, -60, 4
+
+Modified block data of 44, -60, 4
+
+4, -60, 4 has the following block data: {tank_p: 0s, progress: 0, inventory: {Size: 5, Items: [{Slot: 1, id: "hbm1201resource:nugget_arsenic", Count: 100b}]}}
+
+24, -60, 4 has the following block data: {tank_p: 0s, progress: 0, inventory: {Size: 5, Items: [{Slot: 1, id: "hbm1201resource:ingot_fiberglass", Count: 1b}]}}
+
+44, -60, 4 has the following block data: {tank_p: 0s, progress: 0, inventory: {Size: 5, Items: [{Slot: 1, id: "minecraft:clay", Count: 1b}]}}
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

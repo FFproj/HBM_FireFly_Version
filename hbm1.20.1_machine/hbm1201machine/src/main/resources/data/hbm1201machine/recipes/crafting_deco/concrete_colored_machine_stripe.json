@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "ABA",
+    "CCC"
+  ],
+  "key": {
+    "C": {
+      "item": "hbm1201resource:concrete_smooth"
+    },
+    "A": {
+      "item": "minecraft:brown_dye"
+    },
+    "B": {
+      "item": "minecraft:black_dye"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:concrete_colored_machine_stripe",
+    "count": 6
+  }
+}

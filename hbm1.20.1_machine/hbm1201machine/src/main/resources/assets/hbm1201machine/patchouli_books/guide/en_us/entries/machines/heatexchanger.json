@@ -1,0 +1,12 @@
+{
+  "name": "Heat Exchanging Heater",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:heater_heatex",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Powerful $(l:machines/heatsource)external heat source$() usually used by nuclear reactory that employ a form of coolant instead of making $(l:fluids/steam)steam$() outright. Produces usable heats by using hot fluids and cooling them down in the process.$(br2)The top field in the GUI is for the amount of fluid used per cycle, the bottom field is for the tick delay between cycles for fine-tuning."
+    }
+  ]
+}

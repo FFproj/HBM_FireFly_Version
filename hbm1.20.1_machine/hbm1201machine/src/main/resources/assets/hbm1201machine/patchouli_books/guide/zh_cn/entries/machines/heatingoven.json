@@ -1,0 +1,12 @@
+{
+  "name": "加热炉",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:heater_oven",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:machines/firebox)燃烧室$()的高级版本，也是一种$(l:machines/heatsource)外部热源$()。具有5倍的热量输出速率，但燃料消耗速率为8倍，这使得其燃料效率不如燃烧 室。加热炉底部有一个铜触点，使得其可以堆叠，但其从底部接受热量的效率只有 一半。$(br2)在其下方放置$(l:machines/ashpit)储灰槽$()可收集灰烬，收集的灰烬可回收或者再次燃烧。"
+    }
+  ]
+}

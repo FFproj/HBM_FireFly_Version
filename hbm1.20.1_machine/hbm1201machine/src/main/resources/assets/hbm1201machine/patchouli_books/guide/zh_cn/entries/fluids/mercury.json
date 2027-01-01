@@ -1,0 +1,12 @@
+{
+  "name": "水银",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对红石矿进行$(l:machines/centrifuge)离心$()可首次获得水银。主要用于生产$(l:materials/desh)Desh$()，也用于$(l:fluids/nitan100_octane_super_fuel)NITAN© 100 号辛烷超级燃料$()。此外，常可通过将朱砂放入$(l:machines/comboven)组合炉$()或通过红泥处理制取。"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "斯特林发电机",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_stirling",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "前期机器，用于将$(l:machines/heatsource)TU$()直接转化为电能。效率较低，而且只能接受有限量的热能。过多的热能会导致机 器剧烈地损毁，而脱落的部件可被捡回并重新安装到机器上。$(br2)与$(l:machines/woodburner)火力发电机$()相比是一种进步，但进步不大。"
+    }
+  ]
+}

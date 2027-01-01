@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "STS",
+    "SPS",
+    " P "
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:storage_blocks/steel"
+    },
+    "T": {
+      "tag": "forge:storage_blocks/tungsten"
+    },
+    "P": {
+      "tag": "forge:ingots/polymer"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:smashing_hammer",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "hbm1201nuclear:block/giant_carved_pumpkin_front",
+    "side": "hbm1201nuclear:block/giant_pumpkin_side",
+    "top": "hbm1201nuclear:block/giant_pumpkin_top"
+  }
+}

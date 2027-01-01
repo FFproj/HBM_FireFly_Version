@@ -1,0 +1,84 @@
+recipe=hbm1201machine:anvil_construction/machine_blast_furnace result=hbm1201machine:machine_blast_furnace count=1
+
+recipe=hbm1201machine:anvil_construction/machine_rotary_furnace result=hbm1201machine:machine_rotary_furnace count=1
+
+recipe=hbm1201machine:anvil_construction/plate_desh_craft result=hbm1201resource:plate_desh count=4
+
+recipe=hbm1201machine:anvil_construction/stamp_iron_to_plate result=hbm1201resource:stamp_iron_plate count=1
+
+recipe=hbm1201machine:anvil_construction/recycle_deco_titanium result=hbm1201resource:ingot_titanium count=1
+
+recipe=hbm1201machine:crafting_machines/machine_press result=hbm1201machine:machine_press count=1
+
+recipe=hbm1201machine:crafting_machines/machine_autocrafter result=hbm1201machine:machine_autocrafter count=1
+
+recipe=hbm1201machine:crafting_machines/machine_mixer result=hbm1201machine:machine_mixer count=1
+
+recipe=hbm1201machine:crafting_machines/machine_tape_drive result=hbm1201machine:machine_tape_drive count=1
+
+recipe=hbm1201machine:crafting_storage/crate_iron result=hbm1201machine:crate_iron count=1
+
+recipe=hbm1201machine:crafting_storage/barrel_steel result=hbm1201machine:barrel_steel count=1
+
+recipe=hbm1201machine:crafting_storage/barrel_tcalloy result=hbm1201machine:barrel_tcalloy count=1
+
+recipe=hbm1201machine:crafting_materials/tank_steel result=hbm1201resource:tank_steel count=2
+
+recipe=hbm1201machine:crafting_machines/machine_storage_drum result=hbm1201machine:machine_storage_drum count=1
+
+recipe=hbm1201machine:crafting_machines/machine_drain result=hbm1201machine:machine_drain count=1
+
+recipe=hbm1201machine:crafting_machines/machine_intake result=hbm1201machine:machine_intake count=1
+
+recipe=hbm1201machine:assembly_machines/ass_diesel_generator result=hbm1201machine:machine_diesel count=1
+
+recipe=hbm1201machine:assembly_machines/ass_shredder result=hbm1201machine:machine_shredder count=1
+
+recipe=hbm1201machine:assembly_machines/ass_refinery result=hbm1201machine:machine_refinery count=1
+
+recipe=hbm1201machine:assembly_machines/ass_purex result=hbm1201machine:machine_purex count=1
+
+recipe=hbm1201machine:assembly_machines/ass_silex result=hbm1201machine:machine_silex count=1
+
+recipe=hbm1201machine:assembly_machines/ass_pumpjack result=hbm1201machine:machine_pumpjack count=1
+
+recipe=hbm1201machine:assembly_machines/ass_centrifuge_element result=hbm1201resource:centrifuge_element count=1
+
+recipe=hbm1201machine:assembly_machines/ass_centrifuge result=hbm1201machine:machine_centrifuge count=1
+
+recipe=hbm1201machine:assembly_machines/ass_gascent result=hbm1201machine:machine_gascent count=1
+
+recipe=hbm1201machine:crafting_materials/arc_electrode_graphite result=hbm1201resource:arc_electrode_graphite count=1
+
+recipe=hbm1201machine:assembly_machines/ass_electrolyser result=hbm1201machine:machine_electrolyser count=1
+
+recipe=hbm1201machine:assembly_machines/ass_arc_welder result=hbm1201machine:machine_arc_welder count=1
+
+recipe=hbm1201machine:crafting_materials/crt_display result=hbm1201resource:crt_display count=4
+
+recipe=hbm1201machine:assembly_machines/ass_radar result=hbm1201machine:machine_radar count=1
+
+recipe=hbm1201machine:assembly_machines/ass_radar_large result=hbm1201machine:machine_radar_large count=1
+
+recipe=hbm1201machine:crafting_materials/turbine_titanium result=hbm1201resource:turbine_titanium count=1
+
+recipe=hbm1201machine:crafting_materials/turbine_tungsten result=hbm1201resource:turbine_tungsten count=1
+
+recipe=hbm1201machine:assembly_machines/ass_turbofan result=hbm1201machine:machine_turbofan count=1
+
+recipe=hbm1201machine:assembly_machines/ass_gasturbine result=hbm1201machine:machine_turbinegas count=1
+
+recipe=hbm1201machine:assembly_machines/ass_iturbine result=hbm1201machine:machine_industrial_turbine count=1
+
+recipe=hbm1201machine:assembly_machines/ass_leviturbine result=hbm1201machine:machine_chungus count=1
+
+recipe=hbm1201machine:crafting_storage/steel_scaffold_steel result=hbm1201machine:steel_scaffold_steel count=8
+
+recipe=hbm1201machine:assembly_machines/ass_crackingtower result=hbm1201machine:machine_catalytic_cracker count=1
+
+recipe=hbm1201machine:assembly_machines/ass_thermoelement result=hbm1201resource:thermo_element count=1
+
+recipe=hbm1201machine:assembly_machines/ass_rtgunit result=hbm1201resource:rtg_unit count=1
+
+recipe=hbm1201machine:assembly_machines/ass_rtg result=hbm1201machine:machine_rtg_grey count=1
+

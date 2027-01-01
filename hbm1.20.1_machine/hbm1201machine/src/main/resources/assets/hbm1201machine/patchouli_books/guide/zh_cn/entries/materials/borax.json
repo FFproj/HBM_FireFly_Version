@@ -1,0 +1,12 @@
+{
+  "name": "硼砂",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:powder_borax",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "可在基岩附近的深层岩石团簇中发现，需要爆炸才能开采。$(br)是$(l:materials/boron)硼$()的来源，也是高效的助熔剂原料。"
+    }
+  ]
+}

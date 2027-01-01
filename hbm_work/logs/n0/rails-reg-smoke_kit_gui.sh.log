@@ -1,0 +1,19 @@
+  PASS  no server exceptions
+  PASS  menu binds 4 machine slots
+  PASS  spec size is reported
+  PASS  tank is declared and empty
+  PASS  progress bar duration is synced
+  PASS  idle state reports NO_INPUT
+  PASS  energy is mirrored from the host
+  PASS  running state reports WORKING
+  PASS  energy decreases while running
+  PASS  tank data is mirrored (water 4000)
+  PASS  progress advanced
+  PASS  input consumed and product produced
+  PASS  declarative toggle starts on
+  PASS  button press handled and state flips
+  PASS  shift-click both directions
+  PASS  custom-menu machine reports its menu
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/p3/kit-gui-20261108-110113.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/p3/kit-gui-20261108-110113.rcon.txt
+[kit-gui] PASS

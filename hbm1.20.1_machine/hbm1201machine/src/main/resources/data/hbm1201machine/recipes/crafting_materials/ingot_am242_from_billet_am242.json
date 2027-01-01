@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:billet_am242"
+    },
+    {
+      "item": "hbm1201resource:billet_am242"
+    },
+    {
+      "item": "hbm1201resource:billet_am242"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:ingot_am242",
+    "count": 2
+  }
+}

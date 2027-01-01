@@ -1,0 +1,13 @@
+{
+  "type": "hbm1201machine:gas_centrifuge",
+  "stage": "puf6",
+  "consumed": 300,
+  "produced": 0,
+  "output": "",
+  "high_speed": false,
+  "results": [
+    { "item": "hbm1201resource:nugget_pu238", "count": 1 },
+    { "item": "hbm1201resource:nugget_pu_mix", "count": 2 },
+    { "item": "hbm1201resource:fluorite", "count": 1 }
+  ]
+}

@@ -1,0 +1,94 @@
+Compiled from "Satellite.java"
+public final class com.hbm.saveddata.satellites.Satellite$InterfaceActions extends java.lang.Enum<com.hbm.saveddata.satellites.Satellite$InterfaceActions> {
+  public static final com.hbm.saveddata.satellites.Satellite$InterfaceActions HAS_MAP;
+
+  public static final com.hbm.saveddata.satellites.Satellite$InterfaceActions CAN_CLICK;
+
+  public static final com.hbm.saveddata.satellites.Satellite$InterfaceActions SHOW_COORDS;
+
+  public static final com.hbm.saveddata.satellites.Satellite$InterfaceActions HAS_RADAR;
+
+  public static final com.hbm.saveddata.satellites.Satellite$InterfaceActions HAS_ORES;
+
+  private static final com.hbm.saveddata.satellites.Satellite$InterfaceActions[] $VALUES;
+
+  public static com.hbm.saveddata.satellites.Satellite$InterfaceActions[] values();
+    Code:
+       0: getstatic     #21                 // Field $VALUES:[Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;
+       3: invokevirtual #26                 // Method "[Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;".clone:()Ljava/lang/Object;
+       6: checkcast     #22                 // class "[Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;"
+       9: areturn
+
+  public static com.hbm.saveddata.satellites.Satellite$InterfaceActions valueOf(java.lang.String);
+    Code:
+       0: ldc           #2                  // class com/hbm/saveddata/satellites/Satellite$InterfaceActions
+       2: aload_0
+       3: invokestatic  #31                 // Method java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+       6: checkcast     #2                  // class com/hbm/saveddata/satellites/Satellite$InterfaceActions
+       9: areturn
+
+  private com.hbm.saveddata.satellites.Satellite$InterfaceActions();
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #38                 // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+       6: return
+
+  static {};
+    Code:
+       0: new           #2                  // class com/hbm/saveddata/satellites/Satellite$InterfaceActions
+       3: dup
+       4: ldc           #41                 // String HAS_MAP
+       6: iconst_0
+       7: invokespecial #42                 // Method "<init>":(Ljava/lang/String;I)V
+      10: putstatic     #44                 // Field HAS_MAP:Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;
+      13: new           #2                  // class com/hbm/saveddata/satellites/Satellite$InterfaceActions
+      16: dup
+      17: ldc           #45                 // String CAN_CLICK
+      19: iconst_1
+      20: invokespecial #42                 // Method "<init>":(Ljava/lang/String;I)V
+      23: putstatic     #47                 // Field CAN_CLICK:Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;
+      26: new           #2                  // class com/hbm/saveddata/satellites/Satellite$InterfaceActions
+      29: dup
+      30: ldc           #48                 // String SHOW_COORDS
+      32: iconst_2
+      33: invokespecial #42                 // Method "<init>":(Ljava/lang/String;I)V
+      36: putstatic     #50                 // Field SHOW_COORDS:Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;
+      39: new           #2                  // class com/hbm/saveddata/satellites/Satellite$InterfaceActions
+      42: dup
+      43: ldc           #51                 // String HAS_RADAR
+      45: iconst_3
+      46: invokespecial #42                 // Method "<init>":(Ljava/lang/String;I)V
+      49: putstatic     #53                 // Field HAS_RADAR:Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;
+      52: new           #2                  // class com/hbm/saveddata/satellites/Satellite$InterfaceActions
+      55: dup
+      56: ldc           #54                 // String HAS_ORES
+      58: iconst_4
+      59: invokespecial #42                 // Method "<init>":(Ljava/lang/String;I)V
+      62: putstatic     #56                 // Field HAS_ORES:Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;
+      65: iconst_5
+      66: anewarray     #2                  // class com/hbm/saveddata/satellites/Satellite$InterfaceActions
+      69: dup
+      70: iconst_0
+      71: getstatic     #44                 // Field HAS_MAP:Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;
+      74: aastore
+      75: dup
+      76: iconst_1
+      77: getstatic     #47                 // Field CAN_CLICK:Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;
+      80: aastore
+      81: dup
+      82: iconst_2
+      83: getstatic     #50                 // Field SHOW_COORDS:Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;
+      86: aastore
+      87: dup
+      88: iconst_3
+      89: getstatic     #53                 // Field HAS_RADAR:Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;
+      92: aastore
+      93: dup
+      94: iconst_4
+      95: getstatic     #56                 // Field HAS_ORES:Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;
+      98: aastore
+      99: putstatic     #21                 // Field $VALUES:[Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;
+     102: return
+}

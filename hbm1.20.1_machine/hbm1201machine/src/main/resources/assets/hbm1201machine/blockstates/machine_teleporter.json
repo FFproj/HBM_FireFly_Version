@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hbm1201machine:block/machine_teleporter" },
+    "facing=east":  { "model": "hbm1201machine:block/machine_teleporter" },
+    "facing=south": { "model": "hbm1201machine:block/machine_teleporter" },
+    "facing=west":  { "model": "hbm1201machine:block/machine_teleporter" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:rangefinder"
+    },
+    {
+      "item": "hbm1201resource:circuit_advanced"
+    },
+    {
+      "item": "hbm1201resource:ingot_polymer"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:designator_arty_range"
+  }
+}

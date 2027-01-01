@@ -1,0 +1,19 @@
+id	file	pattern	result
+GEN-extract	hbm_work/gen/extract_port_dirs.mjs	extract_port_dirs	PASS
+GEN-emit	hbm_work/gen/emit_machine_port_dirs.mjs	MachinePortDirections	PASS
+GEN-tsv	hbm_work/ports/old_port_dirs.tsv	machine_stirling	PASS
+DATA-class	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachinePortDirections.java	class MachinePortDirections	PASS
+DATA-api	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachinePortDirections.java	List<Direction> of\(	PASS
+DATA-parse	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachinePortDirections.java	Direction.byName	PASS
+OVERLAY-uses	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/PortOverlayRenderer.java	MachinePortDirections\.of	PASS
+OVERLAY-rotate	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/PortOverlayRenderer.java	rotation\.rotate	PASS
+OVERLAY-arrow	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/PortOverlayRenderer.java	drawArrow	PASS
+OVERLAY-box	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/PortOverlayRenderer.java	renderLineBox	PASS
+OVERLAY-cache	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/PortOverlayRenderer.java	PortMarker	PASS
+SIZE-MachinePortDirections	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachinePortDirections.java	lines=96	PASS
+SIZE-PortOverlayRenderer	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/PortOverlayRenderer.java	lines=192	PASS
+LOG-n4a-machine-compile.log	hbm_work/logs/n0/n4a-machine-compile.log	BUILD SUCCESSFUL	PASS
+LOG-n4a-machine-publish.log	hbm_work/logs/n0/n4a-machine-publish.log	BUILD SUCCESSFUL	PASS
+LOG-n4a-nuclear-compile.log	hbm_work/logs/n0/n4a-nuclear-compile.log	BUILD SUCCESSFUL	PASS
+LOG-n4a-client-smoke.log	hbm_work/logs/n0/n4a-client-smoke.log	BUILD SUCCESSFUL	PASS
+LOG-server-smoke	hbm_work/logs/n0/n4a-server-smoke.log	Done (startup)	PASS

@@ -1,0 +1,15 @@
+{
+  "type": "hbm1201machine:fraction",
+  "input": "hbm1201resource:naphtha_crack",
+  "inputAmount": 100,
+  "outputs": [
+    {
+      "fluid": "hbm1201resource:heatingoil",
+      "amount": 30
+    },
+    {
+      "fluid": "hbm1201resource:diesel_crack",
+      "amount": 70
+    }
+  ]
+}

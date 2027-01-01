@@ -1,0 +1,14 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201nuclear:models/entity/debris/concrete.obj",
+  "mtl_override": "hbm1201nuclear:models/entity/debris/concrete.mtl",
+  "flip_v": true,
+  "automatic_culling": false,
+  "render_type": "cutout",
+  "textures": {
+    "particle": "hbm1201nuclear:block/debris_concrete"
+  },
+  "display": {
+    "none": {}
+  }
+}

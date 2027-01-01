@@ -1,0 +1,12 @@
+{
+  "name": "无线红石物品计数器",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:radio_torch_counter",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "高级的$(l:advanced/redstoneoverradio)无线红石信号$()发射装置，最多可同时向三个频率广播。当连接至 箱子等容器时，其会统计符合特定过滤器的物品数量，并将结果数值作为无线 红石信号输出。"
+    }
+  ]
+}

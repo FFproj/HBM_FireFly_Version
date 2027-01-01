@@ -1,0 +1,19 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 1,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:deco_asbestos"
+      },
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201resource:ingot_asbestos",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

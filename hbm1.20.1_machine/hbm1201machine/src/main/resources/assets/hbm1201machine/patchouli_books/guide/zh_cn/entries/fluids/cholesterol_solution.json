@@ -1,0 +1,12 @@
+{
+  "name": "胆固醇溶液",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对$(l:fluids/dissolved_egg)蛋溶解液$()进行$(l:machines/fractioning)分馏$()可获得胆固醇溶液。主要用于生产雌二醇溶液，并通过重整产出额外的$(l:fluids/reformate_gas)重整气$()。"
+    }
+  ]
+}

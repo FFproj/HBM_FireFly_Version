@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:wires/dense_bscco"
+      },
+      "count": 64
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/polymer"
+      },
+      "count": 64
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:pa_coil_bscco",
+    "count": 1
+  },
+  "duration": 400,
+  "power": 100
+}

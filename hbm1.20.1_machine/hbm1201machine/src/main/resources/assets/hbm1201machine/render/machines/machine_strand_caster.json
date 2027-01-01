@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_strand_caster",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_strand_caster.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_strand_caster",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "caster"
+  ],
+  "animated_groups": [
+    {
+      "group": "plate",
+      "mode": "CUSTOM",
+      "controller": "hbm1201machine:foundry_molten_caster"
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_strand_caster.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 2,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:deco_toaster"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201resource:plate_iron",
+      "count": 3,
+      "chance": 1
+    },
+    {
+      "item": "hbm1201resource:scrap",
+      "count": 1,
+      "chance": 1
+    },
+    {
+      "item": "hbm1201resource:coil_tungsten",
+      "count": 1,
+      "chance": 1
+    },
+    {
+      "item": "minecraft:bread",
+      "count": 1,
+      "chance": 0.5
+    },
+    {
+      "item": "hbm1201machine:fusion_core",
+      "count": 1,
+      "chance": 0.01
+    }
+  ]
+}

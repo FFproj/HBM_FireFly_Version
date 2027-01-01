@@ -1,0 +1,16 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "machine": "sliding_seal_door",
+  "namespace": "hbm1201machine",
+  "model": "hbm1201machine:models/machines/sliding_seal_door.obj",
+  "mtl_override": "hbm1201machine:models/machines/sliding_seal_door.mtl",
+  "automatic_culling": false,
+  "ambientocclusion": false,
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201machine:block/legacy_sliding_seal_door"
+  },
+  "render_type": "cutout",
+  "mode": "whole"
+}

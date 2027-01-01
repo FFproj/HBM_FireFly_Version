@@ -1,0 +1,16 @@
+{
+  "name": "二极磁铁",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:pa_dipole",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "属于$(l:advanced/pa_particleaccelerator)粒子加速器$()的有源组件，用于让粒子转弯，从而构建环路和分支。$(br2)二极磁铁需要配置后才能使用。第一个输出设置决定粒子未达到速度阈值时的方向，第二个决定达到阈值时的方向，第三个决定达到阈值且二极磁铁某个端口收到红石信号时的方向。方向设置下方有一个文本框，用于配置阈值速度。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "理想情况下，阈值应设置在同一加速器环所用线圈上限速度以下。这样粒子会在超过线圈最大速度并崩溃前离开环。$(br2)该组件使用$(l:advanced/pa_coil)大型线圈$()，建造加速器时请注意线圈限制！$(br2)该组件需要通过冷四氟甲烷冷却。回收的室温流体可以再次用$(l:machines/compressor)压缩机$()冷却。"
+    }
+  ]
+}

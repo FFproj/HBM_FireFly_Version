@@ -1,0 +1,8 @@
+[explosion] nuke radius=80 pending=1
+
+[explosion] pending=1
+
+[explosion] pending=1
+
+[explosion] cleared=1
+

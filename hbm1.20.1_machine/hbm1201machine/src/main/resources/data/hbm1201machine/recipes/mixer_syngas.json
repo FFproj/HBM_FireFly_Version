@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:mixer",
+  "output": {
+    "fluid": "hbm1201resource:syngas",
+    "amount": 1000,
+    "duration": 50
+  },
+  "input1": {
+    "fluid": "hbm1201resource:coaloil",
+    "amount": 500
+  },
+  "input2": {
+    "fluid": "hbm1201resource:steam",
+    "amount": 500
+  }
+}

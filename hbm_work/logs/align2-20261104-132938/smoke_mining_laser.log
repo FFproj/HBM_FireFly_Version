@@ -1,0 +1,8 @@
+Test passed
+4, 50, 4 has the following block data: {beam: 0b, targetZ: 4, targetY: 3, targetX: 4, progress: 0.0d, inventory: {Size: 30, Items: [{Slot: 9, id: "minecraft:cobblestone", Count: 1b}]}, lastTargetX: 4, oil_p: 0s, lastTargetZ: 4, on: 1b, lastTargetY: 3}
+  PASS no server exceptions
+  PASS stone below the laser was broken
+  PASS drop collected into the output slots
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/mining-laser-20261104-133606.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/mining-laser-20261104-133606.rcon.txt
+[mining-laser] PASS

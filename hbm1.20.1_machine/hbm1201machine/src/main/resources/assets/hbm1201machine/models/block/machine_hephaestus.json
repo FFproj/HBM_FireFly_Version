@@ -1,0 +1,16 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "machine": "machine_hephaestus",
+  "namespace": "hbm1201machine",
+  "model": "hbm1201machine:models/machines/machine_hephaestus.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_hephaestus.mtl",
+  "automatic_culling": false,
+  "ambientocclusion": false,
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201machine:block/machine_hephaestus"
+  },
+  "render_type": "cutout",
+  "mode": "whole"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "I I",
+    "RRR"
+  ],
+  "key": {
+    "R": { "tag": "forge:ingots/rubber" },
+    "I": { "tag": "forge:ingots/iron" }
+  },
+  "result": { "item": "hbm1201machine:conveyor", "count": 8 }
+}

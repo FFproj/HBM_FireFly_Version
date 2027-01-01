@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201machine:rbmk_fuel_empty"
+    },
+    {
+      "item": "hbm1201resource:billet_australium_lesser"
+    },
+    {
+      "item": "hbm1201resource:billet_australium_lesser"
+    },
+    {
+      "item": "hbm1201resource:billet_australium_lesser"
+    },
+    {
+      "item": "hbm1201resource:billet_australium_lesser"
+    },
+    {
+      "item": "hbm1201resource:billet_australium_lesser"
+    },
+    {
+      "item": "hbm1201resource:billet_australium_lesser"
+    },
+    {
+      "item": "hbm1201resource:billet_australium_lesser"
+    },
+    {
+      "item": "hbm1201resource:billet_australium_lesser"
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:rbmk_fuel_leaus",
+    "count": 1
+  }
+}

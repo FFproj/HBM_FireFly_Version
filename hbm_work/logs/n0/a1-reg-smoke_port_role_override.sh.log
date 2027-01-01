@@ -1,0 +1,8 @@
+  PASS no server exceptions
+  PASS override persisted on the block entity
+  PASS OUTPUT port refuses the incoming steam (source untouched)
+  PASS INPUT override resumes delivery
+  PASS spent steam still leaves through the EAST port
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/port-override-20261107-181741.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/port-override-20261107-181741.rcon.txt
+[port-override] PASS

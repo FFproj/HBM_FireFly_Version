@@ -1,0 +1,12 @@
+{
+  "name": "Oil Derrick",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_well",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The cheapest way of extracting $(l:fluids/crude_oil)oil$(). When placed on top of an $(l:oil/oil)oil depsoit$() and powered, it will slowly drill down and pump up oil and natural gas. A less powerful version of the $(l:machines/pumpjack)pumpjack$().$(br2)A green indicator means that the derrick is currently drilling or pumping up oil. A red indicator means that the drill is jammed, the tanks are full or the derrick is out of power. A crossed out droplet means that the derrick's drill has reached the max depth, and there's no oil to gather.$(br2)See also:$(br)$(l:oil/oil1)Basic Oil Processing$()"
+    }
+  ]
+}

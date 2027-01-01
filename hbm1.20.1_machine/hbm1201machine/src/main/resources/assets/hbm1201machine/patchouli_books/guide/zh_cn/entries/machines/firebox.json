@@ -1,0 +1,12 @@
+{
+  "name": "燃烧室",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:heater_firebox",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "最廉价的$(l:machines/heatsource)外部热源$()。在其中燃烧煤炭、$(l:materials/coke)焦炭$()或$(l:materials/solidfuel)固体燃料$()等物品可提高燃烧室的TU输出，同时也可提高燃料效率。$(br2)在其下方放置$(l:machines/ashpit)储灰槽$()可收集灰烬，收集的灰烬可回收或者再次燃烧。"
+    }
+  ]
+}

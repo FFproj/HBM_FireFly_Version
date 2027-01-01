@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "tag": "forge:ingots/steel" },
+    { "tag": "forge:ingots/lead" },
+    { "item": "minecraft:gunpowder" }
+  ],
+  "result": { "item": "hbm1201machine:ammo_bmg50", "count": 8 }
+}

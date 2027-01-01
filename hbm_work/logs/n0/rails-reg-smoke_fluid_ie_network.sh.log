@@ -1,0 +1,9 @@
+  PASS no server exceptions
+  PASS pipes hold no fluid (no Buffer tag)
+  PASS full target leaves the source untouched (no pipe backpressure storage)
+  PASS source drained after freeing the target
+  PASS target received fluid directly
+  PASS source resumes after reconnecting
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/fluid-ie-20261108-111243.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/fluid-ie-20261108-111243.rcon.txt
+[fluid-ie] PASS

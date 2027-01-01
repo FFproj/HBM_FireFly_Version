@@ -1,0 +1,12 @@
+{
+  "name": "速调管",
+  "category": "hbm1201machine:power",
+  "icon": "hbm1201machine:fusion_klystron",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:power/fusionreactor)聚变反应堆$()的主要能量源，使用电能和压缩空气向相连接的$(l:power/torus)环形容器$()输入能量（称作速调管能量或KyU）。 需要在GUI中设定输出的能量数值。当内部电力或压缩空气低于50%时， 能量输出会受限。如果速调管的能量输出下降至相连环形容器需求的启动能量 以下，那么速调管输出不会被限制，同时聚变反应会立即停止。"
+    }
+  ]
+}

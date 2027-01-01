@@ -1,0 +1,13 @@
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'org.ow2.asm:asm:9.6'
+    implementation 'org.ow2.asm:asm-commons:9.6'
+}
+
+// buildSrc 自身也用 UTF-8 编译（避免中文注释在 GBK 平台默认编码下报不可映射字符）
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

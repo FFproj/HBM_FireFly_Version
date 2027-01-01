@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PSP",
+    "SDS",
+    "PSP"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:powder_magic"
+    },
+    "S": {
+      "tag": "forge:ingots/starmetal"
+    },
+    "D": {
+      "item": "hbm1201resource:circuit_bismoid"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:rune_blank",
+    "count": 1
+  }
+}

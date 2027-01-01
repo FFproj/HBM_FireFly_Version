@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201nuclear:frozen_oak_leaves",
+    "hbm1201nuclear:frozen_birch_leaves",
+    "hbm1201nuclear:frozen_spruce_leaves",
+    "hbm1201nuclear:frozen_jungle_leaves",
+    "hbm1201nuclear:frozen_acacia_leaves",
+    "hbm1201nuclear:frozen_dark_oak_leaves",
+    "hbm1201nuclear:frozen_mangrove_leaves",
+    "hbm1201nuclear:frozen_cherry_leaves"
+  ]
+}

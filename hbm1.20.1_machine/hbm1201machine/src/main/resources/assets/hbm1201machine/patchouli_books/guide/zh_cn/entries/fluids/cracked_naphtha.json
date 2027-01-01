@@ -1,0 +1,12 @@
+{
+  "name": "裂化石脑油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对$(l:machines/boiler)加热$()后的裂化原油进行$(l:machines/refinery)精炼$()获得。它是生产$(l:fluids/solvent)有机溶剂$()的关键原料。通过$(l:machines/fractioning)分馏$()，裂化石脑油还能产出高燃料等级的$(l:fluids/cracked_diesel)裂化柴油$()。裂化石脑油也可重整得到$(l:fluids/reformate)重整油$()及其他副产物。"
+    }
+  ]
+}

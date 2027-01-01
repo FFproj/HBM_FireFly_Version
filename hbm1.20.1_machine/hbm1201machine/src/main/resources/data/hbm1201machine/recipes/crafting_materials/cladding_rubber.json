@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RCR",
+    "CDC",
+    "RCR"
+  ],
+  "key": {
+    "R": {
+      "item": "hbm1201resource:ingot_rubber"
+    },
+    "C": {
+      "item": "hbm1201resource:powder_coal"
+    },
+    "D": {
+      "item": "hbm1201resource:ducttape"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:cladding_rubber"
+  }
+}

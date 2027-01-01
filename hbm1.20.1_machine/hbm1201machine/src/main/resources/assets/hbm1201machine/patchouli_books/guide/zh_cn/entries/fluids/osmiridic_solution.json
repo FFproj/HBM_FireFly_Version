@@ -1,0 +1,12 @@
+{
+  "name": "锇酸溶液",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "锇酸溶液是杰拉德之后的流体，可在$(l:machines/chemplant)化工厂$()中由古生矿粉和其他材料制得。可以在 SILEX 中用伽马波分解，得到不纯的锇铱粉。"
+    }
+  ]
+}

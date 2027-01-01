@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "facing=east,open=false": {
+      "model": "hbm1201machine:block/transition_seal"
+    },
+    "facing=east,open=true": {
+      "model": "hbm1201machine:block/transition_seal"
+    },
+    "facing=south,open=false": {
+      "model": "hbm1201machine:block/transition_seal"
+    },
+    "facing=south,open=true": {
+      "model": "hbm1201machine:block/transition_seal"
+    },
+    "facing=west,open=false": {
+      "model": "hbm1201machine:block/transition_seal"
+    },
+    "facing=west,open=true": {
+      "model": "hbm1201machine:block/transition_seal"
+    },
+    "facing=north,open=false": {
+      "model": "hbm1201machine:block/transition_seal"
+    },
+    "facing=north,open=true": {
+      "model": "hbm1201machine:block/transition_seal"
+    }
+  }
+}

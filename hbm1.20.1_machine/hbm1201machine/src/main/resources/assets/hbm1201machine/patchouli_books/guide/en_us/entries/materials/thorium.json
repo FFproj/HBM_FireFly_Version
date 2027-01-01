@@ -1,0 +1,12 @@
+{
+  "name": "Thorium-232",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_th232",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fertile (i.e. can be bred) isotope which yields $(l:materials/uranium-233)uranium-233$(). Can either be irradiated in an RBMK to produce thorium fuel or combined with uranium-233. Thorium-derived fuels are generally cost-effective but not very powerful. Also usable in liquid thorium salt, a powerful PWR coolant (turning it into a molten salt reactor) which yields tons of uranium-233 quickly.$(br2)Slightly radioactive."
+    }
+  ]
+}

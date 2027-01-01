@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "hbm1201nuclear:waste_trinitite_red"
+  },
+  "result": "hbm1201machine:glass_trinitite",
+  "experience": 0.25,
+  "cookingtime": 200
+}

@@ -1,0 +1,12 @@
+{
+  "name": "锝",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_technetium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "合成金属，早期可从 ZIRNOX 或 PWR 乏燃料后处理获得。也可用高性能溶剂从某些 RBMK 燃料或基岩矿中提取。$(br2)主要用于制造$(l:materials/technetium_steel)锝钢$()。$(br2)中等放射性。"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": { "tag": "forge:ores/tungsten" },
+  "fluid": { "id": "sulfuric_acid", "amount": 250 },
+  "result": { "item": "hbm1201resource:crystal_tungsten", "count": 1 },
+  "duration": 600,
+  "productivity": 0.05
+}

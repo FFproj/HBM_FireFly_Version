@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:ore_lignite",
+    "hbm1201resource:ore_lignite_deepslate"
+  ]
+}

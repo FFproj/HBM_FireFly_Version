@@ -1,0 +1,12 @@
+{
+  "name": "含铅汽油基油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在$(l:machines/chemplant)化工厂$()中加工$(l:fluids/naphtha)石脑油$()可获得。主要作为可燃$(l:fluids/type_fuels)燃料$()。也可混合制成$(l:fluids/leaded_gasoline)含铅汽油$()以提高发电量。"
+    }
+  ]
+}

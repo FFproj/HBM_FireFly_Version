@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_steel"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:neutron_reflector"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:pwr_reflector",
+    "count": 4
+  },
+  "duration": 200,
+  "power": 500
+}

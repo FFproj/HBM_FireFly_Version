@@ -1,0 +1,12 @@
+{
+  "name": "Heating Oven",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:heater_oven",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Advanced version of the $(l:machines/firebox)firebox$(), an $(l:machines/heatsource)external heat source$(). Burns 5x hotter, but uses up fuel 8x quicker, making it less efficient. Heating ovens have a copper contact at the bottom, allowing them to be stacked, however they only receive heat from below at half efficiency.$(br2)Placing an $(l:machines/ashpit)ashpit$() under it will capture ashes, which can be burned again or recycled."
+    }
+  ]
+}

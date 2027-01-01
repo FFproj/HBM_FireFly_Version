@@ -1,0 +1,20 @@
+{
+  "name": "氯方解石溶液",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "将氯方解石在$(l:machines/chemplant)化工厂$()中加工成液体即可获得氯方解石溶液。它用于一条较长流程来生产$(l:fluids/chlorine_gas)氯气$()和钙粉。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "该流程需要先把氯方解石溶液与$(l:fluids/sulfuric_acid)硫酸$()及助熔剂混合，得到混合氯方解石溶液；再经$(l:machines/fractioning)分馏$()得到胶体和纯净氯方解石溶液。将纯净氯方解石溶液与$(l:fluids/sulfuric_acid)硫酸$()在$(l:machines/chemplant)化工厂$()中处理，会产出氯化钾溶液和氯化钙溶液。氯化钾溶液可电解为$(l:fluids/chlorine_gas)氯气$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "氯化钙溶液同样可电解产生$(l:fluids/chlorine_gas)氯气$()和钙溶液。最后，钙溶液可经$(l:machines/coker)焦化$()得到钙粉和$(l:fluids/steam)低压蒸汽$()。"
+    }
+  ]
+}

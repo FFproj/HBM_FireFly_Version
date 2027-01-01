@@ -1,0 +1,16 @@
+{
+  "name": "MHD Turbine",
+  "category": "hbm1201machine:power",
+  "icon": "hbm1201machine:fusion_mhdt",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Magnetohydrodynamic turbines are advanced components of the $(l:power/fusionreactor)fusion reactor$() that make electric energy out of plasma energy directly without needing steam or turbines, as a $(l:power/boiler)boiler$() would. While more expensive and requiring perfluoromethyl cooling, they do have an innate +35% conversion bonus from TU to HE. In addition, the MHD turbine requires a minimum input of 5MTU/t of plasma energy to operate normally, otherwise efficiency will be halved."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Due to using plasma energy, MHDTs are affected by port sharing rules, meaning that having multiple connected MHDTs (or boilers) decreases the amount of energy each turbine gets, but overall increases the total amount extracted from the torus.$(br2)MHDTs do in fact not have any moving parts, instead the large rotating copper wheel is part of its cooling system. Ya dweeb."
+    }
+  ]
+}

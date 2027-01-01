@@ -1,0 +1,12 @@
+{
+  "name": "脱硫石脑油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对热的脱硫$(l:fluids/desulfurized_cracked_oil)裂化油$()或$(l:fluids/desulfurized_hot_crude_oil)脱硫原油$()进行$(l:machines/refinery)精炼$()可获得脱硫石脑油。主要经$(l:machines/fractioning)分馏$()生产$(l:fluids/btx)BTX$()和$(l:fluids/high_cetane_diesel)高十六烷值柴油$()。也可与$(l:fluids/aromatic_hydrocarbons)芳香烃$()混合，获得额外的$(l:fluids/solvent)有机溶剂$()。"
+    }
+  ]
+}

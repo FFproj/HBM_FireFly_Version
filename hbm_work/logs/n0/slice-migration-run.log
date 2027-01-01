@@ -1,0 +1,17 @@
+[slice-migration] phase 1
+1000, 154, 1000 has the following block data: {masterZ: 1000, offsetX: 0, offsetZ: 0, offsetY: 4, x: 1000, y: 154, z: 1000, id: "hbm1201machine:sliced_machine_part", masterX: 1000, masterY: 150}
+1040, 153, 1000 has the following block data: {masterZ: 1000, offsetX: 0, offsetZ: 0, offsetY: 3, x: 1040, y: 153, z: 1000, id: "hbm1201machine:sliced_machine_part", masterX: 1040, masterY: 150}
+[slice-migration] phase 2
+GONE1: The target block is not a block entity
+GONE2: The target block is not a block entity
+KEPT_A: 999, 150, 1000 has the following block data: {masterZ: 1000, offsetX: 1, offsetZ: 0, offsetY: 0, x: 999, y: 150, z: 1000, id: "hbm1201machine:sliced_machine_part", masterX: 1000, masterY: 150}
+KEPT_B: 1001, 150, 1000 has the following block data: {masterZ: 1000, offsetX: -1, offsetZ: 0, offsetY: 0, x: 1001, y: 150, z: 1000, id: "hbm1201machine:sliced_machine_part", masterX: 1000, masterY: 150}
+[slice-migration] checks
+  PASS  stale electrolyser part removed
+  PASS  stale fluidtank part removed
+  PASS  kept electrolyser part survived
+  PASS  electrolyser still formed
+  PASS  fluidtank still formed
+  PASS  no tick exceptions
+[slice-migration] logs: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/slice-migration-1-20261025-193201.log /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/slice-migration-2-20261025-193201.log
+[slice-migration] PASS

@@ -1,0 +1,12 @@
+{
+  "name": "金属链",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201resource:dungeon_chain",
+  "sortnum": 107,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "金属链可以像旧版地牢锁链一样从上方固体方块垂下，也可以贴着墙面平挂。它没有碰撞箱，支撑被移除时会掉落；下方没有支撑时会切换为末端贴图。它还可以含水。"
+    }
+  ]
+}

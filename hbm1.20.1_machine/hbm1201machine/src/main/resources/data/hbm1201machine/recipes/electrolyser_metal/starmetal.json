@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:electrolyser_metal",
+  "input": "hbm1201resource:crystal_starmetal",
+  "output1": [
+    "dura",
+    288
+  ],
+  "output2": [
+    "cobalt",
+    288
+  ],
+  "byproducts": [
+    {
+      "item": "hbm1201resource:powder_astatine",
+      "count": 3
+    },
+    {
+      "item": "hbm1201resource:ingot_mercury",
+      "count": 8
+    }
+  ],
+  "duration": 600
+}

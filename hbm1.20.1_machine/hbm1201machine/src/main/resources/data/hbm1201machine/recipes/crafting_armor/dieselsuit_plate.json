@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "W W",
+    "CDC",
+    "SWS"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:red_wool"
+    },
+    "S": {
+      "item": "hbm1201resource:ingot_steel"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_analog"
+    },
+    "D": {
+      "item": "hbm1201machine:machine_diesel"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:dieselsuit_plate"
+  }
+}

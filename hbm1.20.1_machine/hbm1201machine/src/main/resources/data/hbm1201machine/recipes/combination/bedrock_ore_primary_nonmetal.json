@@ -1,0 +1,14 @@
+{
+  "type": "hbm1201machine:combination",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_primary_nonmetal"
+  },
+  "output": {
+    "item": "hbm1201resource:bedrock_ore_primary_roasted_nonmetal",
+    "count": 1
+  },
+  "fluid": {
+    "fluid": "hbm1201resource:vitriol",
+    "amount": 50
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:crystal_lapis"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:powder_lapis",
+      "count": 4
+    },
+    {
+      "item": "hbm1201resource:powder_lapis",
+      "count": 4
+    },
+    {
+      "item": "hbm1201resource:powder_cobalt",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:gem_sodalite",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Graphite",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_graphite",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Made from pressing coke. Used in nuclear reactors, graphite electrodes for the electric arc furnace or as a source for carbon in various crucible recipes."
+    }
+  ]
+}

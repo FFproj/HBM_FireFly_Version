@@ -1,0 +1,50 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [2, 2] to be force loaded
+
+No blocks were filled
+
+No blocks were filled
+
+Changed the block at 8, 60, 8
+
+Modified block data of 8, 60, 8
+
+Modified block data of 8, 60, 8
+
+Changed the block at 8, 60, 6
+
+[compact] canLaunch=false designator=true valid=false energy=25000 solid=0 pad=SIZE_10 ringSignal=1
+
+Test passed, count: 1
+
+8, 60, 8 has the following block data: 25000L
+
+8, 60, 8 has the following block data: {Size: 8, Items: [{Slot: 1, id: "hbm1201machine:designator", Count: 1b, tag: {xCoord: 100, zCoord: 100}}]}
+
+Modified block data of 8, 60, 8
+
+8, 60, 8 has the following block data: 25000
+
+Modified block data of 8, 60, 8
+
+8, 60, 8 has the following block data: 25000
+
+Changed the block at 8, 60, 8
+
+Test passed, count: 1
+
+Changed the block at 8, 60, 6
+
+Changed the block at 8, 60, 8
+
+Modified block data of 8, 60, 8
+
+Changed the block at 24, 60, 8
+
+Modified block data of 24, 60, 8
+
+[radar] linker slot 0 -> 7, 60, 7
+
+[radar] spawned blip id=10 at 40,160,32
+
+[radar] fired=true slot=0 entity=10 target=40,687,32
+

@@ -1,0 +1,53 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:shell_aluminium"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/rubber"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:rocket_fuel"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:thruster_small"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_controller_advanced"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:part_generic_low_density_element"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:drive_flash_flightsim"
+      },
+      "count": 8
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:missile_soyuz_lander",
+    "count": 1
+  },
+  "duration": 2400,
+  "power": 25000
+}

@@ -1,0 +1,9 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "hbm1201machine:block/red_cable_paintable"
+      }
+    }
+  ]
+}

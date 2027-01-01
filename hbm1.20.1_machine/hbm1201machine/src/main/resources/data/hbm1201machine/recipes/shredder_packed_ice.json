@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:shredder",
+  "ingredient": {
+    "item": "minecraft:packed_ice"
+  },
+  "result": {
+    "item": "hbm1201resource:powder_ice",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "hbm1201machine:combination",
+  "input": { "item": "hbm1201resource:briquette_wood" },
+  "output": { "item": "minecraft:charcoal", "count": 1 },
+  "fluid": { "fluid": "hbm1201resource:woodoil", "amount": 500 }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cadmium Steel",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_cdalloy",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Corrosion-resistant alloy, made from $(l:materials/steel)steel$() and $(l:materials/cadmium)cadmium$(). Alternative to $(l:materials/technetium_steel)technetium steel$() in most recipes."
+    }
+  ]
+}

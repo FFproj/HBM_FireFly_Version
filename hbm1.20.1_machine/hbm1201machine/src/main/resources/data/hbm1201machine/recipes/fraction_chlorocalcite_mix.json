@@ -1,0 +1,15 @@
+{
+  "type": "hbm1201machine:fraction",
+  "input": "hbm1201resource:chlorocalcite_mix",
+  "inputAmount": 100,
+  "outputs": [
+    {
+      "fluid": "hbm1201resource:chlorocalcite_cleaned",
+      "amount": 50
+    },
+    {
+      "fluid": "hbm1201resource:colloid",
+      "amount": 50
+    }
+  ]
+}

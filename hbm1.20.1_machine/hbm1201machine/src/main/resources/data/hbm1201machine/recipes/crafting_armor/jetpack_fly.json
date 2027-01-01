@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ACA",
+    "TLT",
+    "D D"
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:plates/aluminium"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_basic"
+    },
+    "T": {
+      "item": "hbm1201resource:tank_steel"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "D": {
+      "item": "hbm1201machine:thruster_small"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:jetpack_fly"
+  }
+}

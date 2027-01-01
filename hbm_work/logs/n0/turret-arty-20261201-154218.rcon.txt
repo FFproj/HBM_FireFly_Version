@@ -1,0 +1,60 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [4, 4] to be force loaded
+
+The difficulty has been set to Easy
+
+Set the time to 18000
+
+Set the weather to clear
+
+Gamerule doMobSpawning is now set to: false
+
+Changed the block at 0, -59, 0
+
+Block hbm1201machine:turret_part_large does not accept '0' for dx property
+...=north,dx=0,dz=1]<--[HERE]
+
+Block hbm1201machine:turret_part_large does not accept '0' for dx property
+...=north,dx=0,dz=2]<--[HERE]
+
+Block hbm1201machine:turret_part_large does not accept '0' for dx property
+...=north,dx=0,dz=3]<--[HERE]
+
+Block hbm1201machine:turret_part_large does not accept '0' for dz property
+...h,dx=1,dz=0]<--[HERE]
+
+Changed the block at 1, -59, 1
+
+Changed the block at 1, -59, 2
+
+Changed the block at 1, -59, 3
+
+Block hbm1201machine:turret_part_large does not accept '0' for dz property
+...h,dx=2,dz=0]<--[HERE]
+
+Changed the block at 2, -59, 1
+
+Changed the block at 2, -59, 2
+
+Changed the block at 2, -59, 3
+
+Block hbm1201machine:turret_part_large does not accept '0' for dz property
+...h,dx=3,dz=0]<--[HERE]
+
+Changed the block at 3, -59, 1
+
+Changed the block at 3, -59, 2
+
+Changed the block at 3, -59, 3
+
+Modified block data of 0, -59, 0
+
+Summoned new Zombie
+
+[turret] target=entity.minecraft.zombie@2, -59, 40 energy=95500 ammo=16 yaw=138.0 pitch=-1.8743076 search=10
+
+[turret] target=entity.minecraft.zombie@2, -59, 40 energy=95500 ammo=16 yaw=138.0 pitch=-1.8743076 search=10
+
+0, -59, 0 has the following block data: 55000
+
+0, -59, 0 has the following block data: {Size: 11, Items: [{Slot: 1, id: "hbm1201machine:ammo_arty_classic", Count: 15b}]}
+

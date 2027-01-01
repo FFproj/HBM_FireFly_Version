@@ -1,0 +1,10 @@
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+4, -60, 4 has the following block data: {inventory: {Size: 8, Items: [{Slot: 0, id: "minecraft:dirt", Count: 1b}]}}
+
+[gui] custom menu FilingCabinetMenu data=0:
+
+Stopping the server
+

@@ -1,0 +1,73 @@
+Compiled from "ItemSatDesignator.java"
+public class com.hbm.items.tool.ItemSatDesignator extends com.hbm.items.machine.ItemSatChip {
+  public com.hbm.items.tool.ItemSatDesignator();
+    Code:
+       0: aload_0
+       1: invokespecial #14                 // Method com/hbm/items/machine/ItemSatChip."<init>":()V
+       4: return
+
+  public net.minecraft.item.ItemStack func_77659_a(net.minecraft.item.ItemStack, net.minecraft.world.World, net.minecraft.entity.player.EntityPlayer);
+    Code:
+       0: aload_2
+       1: getfield      #24                 // Field net/minecraft/world/World.field_72995_K:Z
+       4: ifne          133
+       7: aload_2
+       8: invokestatic  #30                 // Method com/hbm/saveddata/SatelliteSavedData.getData:(Lnet/minecraft/world/World;)Lcom/hbm/saveddata/SatelliteSavedData;
+      11: aload_0
+      12: aload_1
+      13: invokevirtual #34                 // Method getFreq:(Lnet/minecraft/item/ItemStack;)I
+      16: invokevirtual #38                 // Method com/hbm/saveddata/SatelliteSavedData.getSatFromFreq:(I)Lcom/hbm/saveddata/satellites/Satellite;
+      19: astore        4
+      21: aload         4
+      23: ifnull        133
+      26: aload_3
+      27: ldc2_w        #39                 // double 300.0d
+      30: fconst_1
+      31: invokestatic  #46                 // Method com/hbm/lib/Library.rayTrace:(Lnet/minecraft/entity/player/EntityPlayer;DF)Lnet/minecraft/util/MovingObjectPosition;
+      34: astore        5
+      36: aload         5
+      38: getfield      #52                 // Field net/minecraft/util/MovingObjectPosition.field_72310_e:I
+      41: invokestatic  #58                 // Method net/minecraftforge/common/util/ForgeDirection.getOrientation:(I)Lnet/minecraftforge/common/util/ForgeDirection;
+      44: astore        6
+      46: aload         5
+      48: getfield      #61                 // Field net/minecraft/util/MovingObjectPosition.field_72311_b:I
+      51: aload         6
+      53: getfield      #64                 // Field net/minecraftforge/common/util/ForgeDirection.offsetX:I
+      56: iadd
+      57: istore        7
+      59: aload         5
+      61: getfield      #67                 // Field net/minecraft/util/MovingObjectPosition.field_72312_c:I
+      64: aload         6
+      66: getfield      #70                 // Field net/minecraftforge/common/util/ForgeDirection.offsetY:I
+      69: iadd
+      70: istore        8
+      72: aload         5
+      74: getfield      #73                 // Field net/minecraft/util/MovingObjectPosition.field_72309_d:I
+      77: aload         6
+      79: getfield      #76                 // Field net/minecraftforge/common/util/ForgeDirection.offsetZ:I
+      82: iadd
+      83: istore        9
+      85: aload         4
+      87: getfield      #80                 // Field com/hbm/saveddata/satellites/Satellite.satIface:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+      90: getstatic     #83                 // Field com/hbm/saveddata/satellites/Satellite$Interfaces.SAT_COORD:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+      93: if_acmpne     112
+      96: aload         4
+      98: aload_2
+      99: aload_3
+     100: iload         7
+     102: iload         8
+     104: iload         9
+     106: invokevirtual #87                 // Method com/hbm/saveddata/satellites/Satellite.onCoordAction:(Lnet/minecraft/world/World;Lnet/minecraft/entity/player/EntityPlayer;III)V
+     109: goto          133
+     112: aload         4
+     114: getfield      #80                 // Field com/hbm/saveddata/satellites/Satellite.satIface:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+     117: getstatic     #94                 // Field com/hbm/saveddata/satellites/Satellite$Interfaces.SAT_PANEL:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+     120: if_acmpne     133
+     123: aload         4
+     125: aload_2
+     126: iload         7
+     128: iload         9
+     130: invokevirtual #98                 // Method com/hbm/saveddata/satellites/Satellite.onClick:(Lnet/minecraft/world/World;II)V
+     133: aload_1
+     134: areturn
+}

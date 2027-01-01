@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OOO",
+    "PDP",
+    "OOO"
+  ],
+  "key": {
+    "O": {
+      "tag": "forge:plates/iron"
+    },
+    "P": {
+      "item": "hbm1201resource:plate_polymer"
+    },
+    "D": {
+      "item": "hbm1201resource:ducttape"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:cladding_iron"
+  }
+}

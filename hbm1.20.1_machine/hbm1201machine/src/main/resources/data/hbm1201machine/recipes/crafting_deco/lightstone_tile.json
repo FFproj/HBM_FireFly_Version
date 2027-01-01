@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CC",
+    "CC"
+  ],
+  "key": {
+    "C": {
+      "item": "hbm1201machine:lightstone_unrefined"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:lightstone_tile",
+    "count": 4
+  }
+}

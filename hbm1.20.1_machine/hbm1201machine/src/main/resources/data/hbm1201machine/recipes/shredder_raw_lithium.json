@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:shredder",
+  "ingredient": {
+    "tag": "forge:raw_materials/lithium"
+  },
+  "result": {
+    "item": "hbm1201resource:powder_lithium",
+    "count": 2
+  }
+}

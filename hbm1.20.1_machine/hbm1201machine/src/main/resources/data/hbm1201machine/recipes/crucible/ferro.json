@@ -1,0 +1,21 @@
+{
+  "type": "hbm1201machine:crucible",
+  "name": "crucible.ferro",
+  "frequency": 3,
+  "input": [
+    [
+      "steel",
+      16
+    ],
+    [
+      "u238",
+      8
+    ]
+  ],
+  "output": [
+    [
+      "ferro",
+      24
+    ]
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Scavenging & World Hazards",
+  "category": "hbm1201machine:starter",
+  "icon": "minecraft:iron_ingot",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "This port does not generate the old ruin or loot structures, so do not expect to find machines or chests by exploring ruins.$(br2)What you can find in the world: surface meteor impact craters (with meteorite blocks and a small chance of treasure meteor blocks), NML-style waste patches, and the usual ores and rock layers. Radioactive zones and toxic clouds are still dangerous — check the area before digging in."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "hbm1201machine:block/mass_storage_top_iron",
+    "bottom": "hbm1201machine:block/mass_storage_top_iron",
+    "side": "hbm1201machine:block/mass_storage_side_iron",
+    "front": "hbm1201machine:block/mass_storage_front_iron"
+  }
+}

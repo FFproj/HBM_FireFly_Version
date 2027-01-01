@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "CBC",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "item": "hbm1201resource:ingot_rubber"
+    },
+    "C": {
+      "item": "hbm1201nuclear:cladding_lead"
+    },
+    "B": {
+      "item": "hbm1201nuclear:hazmat_helmet_grey"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:liquidator_helmet"
+  }
+}

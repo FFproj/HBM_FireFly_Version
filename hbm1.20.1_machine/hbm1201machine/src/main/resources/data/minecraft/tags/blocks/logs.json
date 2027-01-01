@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201nuclear:frozen_oak_log",
+    "hbm1201nuclear:frozen_birch_log",
+    "hbm1201nuclear:frozen_spruce_log",
+    "hbm1201nuclear:frozen_jungle_log",
+    "hbm1201nuclear:frozen_acacia_log",
+    "hbm1201nuclear:frozen_dark_oak_log",
+    "hbm1201nuclear:frozen_mangrove_log",
+    "hbm1201nuclear:frozen_cherry_log",
+    "hbm1201nuclear:frozen_log"
+  ]
+}

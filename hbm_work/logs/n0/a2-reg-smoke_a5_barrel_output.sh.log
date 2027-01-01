@@ -1,0 +1,8 @@
+  PASS no server exceptions
+  PASS tank -> container (8000 -> 7000)
+  PASS filled canister in the output slot
+  PASS mode persisted
+  PASS pipe attaches to empty generic tank
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/a5-barrel-out-20261107-203437.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/a5-barrel-out-20261107-203437.rcon.txt
+[a5-barrel-out] PASS

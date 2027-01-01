@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "W",
+    "W",
+    "W"
+  ],
+  "key": {
+    "W": {
+      "item": "hbm1201nuclear:plant_flower"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:plant_item_rope",
+    "count": 4
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hbm1201machine:block/heater_oven", "y": 180 },
+    "facing=east":  { "model": "hbm1201machine:block/heater_oven", "y": 270 },
+    "facing=south": { "model": "hbm1201machine:block/heater_oven", "y": 0 },
+    "facing=west":  { "model": "hbm1201machine:block/heater_oven", "y": 90 }
+  }
+}

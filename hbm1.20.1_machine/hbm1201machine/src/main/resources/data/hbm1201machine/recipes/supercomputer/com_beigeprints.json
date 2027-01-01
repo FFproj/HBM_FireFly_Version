@@ -1,0 +1,27 @@
+{
+  "type": "hbm1201machine:supercomputer",
+  "duration": 18000,
+  "power": 50000,
+  "item_inputs": [
+    {
+      "item": "minecraft:paper",
+      "count": 24
+    },
+    {
+      "item": "hbm1201resource:cinnebar",
+      "count": 24
+    }
+  ],
+  "chance_outputs": [
+    {
+      "item": "hbm1201resource:blueprint_folder_beige",
+      "count": 1,
+      "weight": 10
+    },
+    {
+      "item": "minecraft:paper",
+      "count": 24,
+      "weight": 90
+    }
+  ]
+}

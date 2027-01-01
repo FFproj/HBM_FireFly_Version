@@ -1,0 +1,801 @@
+Compiled from "MaterialShapes.java"
+public class com.hbm.inventory.material.MaterialShapes {
+  public static final java.util.List<com.hbm.inventory.material.MaterialShapes> allShapes;
+
+  public static final com.hbm.inventory.material.MaterialShapes ANY;
+
+  public static final com.hbm.inventory.material.MaterialShapes ONLY_ORE;
+
+  public static final com.hbm.inventory.material.MaterialShapes ORE;
+
+  public static final com.hbm.inventory.material.MaterialShapes ORENETHER;
+
+  public static final com.hbm.inventory.material.MaterialShapes QUANTUM;
+
+  public static final com.hbm.inventory.material.MaterialShapes NUGGET;
+
+  public static final com.hbm.inventory.material.MaterialShapes TINY;
+
+  public static final com.hbm.inventory.material.MaterialShapes FRAGMENT;
+
+  public static final com.hbm.inventory.material.MaterialShapes DUSTTINY;
+
+  public static final com.hbm.inventory.material.MaterialShapes WIRE;
+
+  public static final com.hbm.inventory.material.MaterialShapes BOLT;
+
+  public static final com.hbm.inventory.material.MaterialShapes BILLET;
+
+  public static final com.hbm.inventory.material.MaterialShapes INGOT;
+
+  public static final com.hbm.inventory.material.MaterialShapes GEM;
+
+  public static final com.hbm.inventory.material.MaterialShapes CRYSTAL;
+
+  public static final com.hbm.inventory.material.MaterialShapes DUST;
+
+  public static final com.hbm.inventory.material.MaterialShapes DENSEWIRE;
+
+  public static final com.hbm.inventory.material.MaterialShapes PLATE;
+
+  public static final com.hbm.inventory.material.MaterialShapes CASTPLATE;
+
+  public static final com.hbm.inventory.material.MaterialShapes WELDEDPLATE;
+
+  public static final com.hbm.inventory.material.MaterialShapes SHELL;
+
+  public static final com.hbm.inventory.material.MaterialShapes PIPE;
+
+  public static final com.hbm.inventory.material.MaterialShapes QUART;
+
+  public static final com.hbm.inventory.material.MaterialShapes BLOCK;
+
+  public static final com.hbm.inventory.material.MaterialShapes LIGHTBARREL;
+
+  public static final com.hbm.inventory.material.MaterialShapes HEAVYBARREL;
+
+  public static final com.hbm.inventory.material.MaterialShapes LIGHTRECEIVER;
+
+  public static final com.hbm.inventory.material.MaterialShapes HEAVYRECEIVER;
+
+  public static final com.hbm.inventory.material.MaterialShapes MECHANISM;
+
+  public static final com.hbm.inventory.material.MaterialShapes STOCK;
+
+  public static final com.hbm.inventory.material.MaterialShapes GRIP;
+
+  public boolean noAutogen;
+
+  private int quantity;
+
+  public final java.lang.String[] prefixes;
+
+  public static void registerCompatShapes();
+    Code:
+       0: ldc           #50                 // String gregtech
+       2: invokestatic  #56                 // Method com/hbm/util/Compat.isModLoaded:(Ljava/lang/String;)Z
+       5: ifeq          443
+       8: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+      11: dup
+      12: getstatic     #58                 // Field BLOCK:Lcom/hbm/inventory/material/MaterialShapes;
+      15: iconst_1
+      16: invokevirtual #62                 // Method q:(I)I
+      19: iconst_1
+      20: anewarray     #64                 // class java/lang/String
+      23: dup
+      24: iconst_0
+      25: ldc           #66                 // String blockDust
+      27: aastore
+      28: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+      31: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+      34: pop
+      35: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+      38: dup
+      39: getstatic     #58                 // Field BLOCK:Lcom/hbm/inventory/material/MaterialShapes;
+      42: iconst_1
+      43: invokevirtual #62                 // Method q:(I)I
+      46: iconst_1
+      47: anewarray     #64                 // class java/lang/String
+      50: dup
+      51: iconst_0
+      52: ldc           #75                 // String blockGem
+      54: aastore
+      55: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+      58: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+      61: pop
+      62: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+      65: dup
+      66: getstatic     #58                 // Field BLOCK:Lcom/hbm/inventory/material/MaterialShapes;
+      69: iconst_1
+      70: invokevirtual #62                 // Method q:(I)I
+      73: iconst_1
+      74: anewarray     #64                 // class java/lang/String
+      77: dup
+      78: iconst_0
+      79: ldc           #77                 // String blockIngot
+      81: aastore
+      82: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+      85: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+      88: pop
+      89: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+      92: dup
+      93: getstatic     #58                 // Field BLOCK:Lcom/hbm/inventory/material/MaterialShapes;
+      96: iconst_1
+      97: invokevirtual #62                 // Method q:(I)I
+     100: iconst_1
+     101: anewarray     #64                 // class java/lang/String
+     104: dup
+     105: iconst_0
+     106: ldc           #79                 // String blockSolid
+     108: aastore
+     109: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     112: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+     115: pop
+     116: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     119: dup
+     120: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     123: bipush        9
+     125: bipush        8
+     127: invokevirtual #84                 // Method q:(II)I
+     130: iconst_1
+     131: anewarray     #64                 // class java/lang/String
+     134: dup
+     135: iconst_0
+     136: ldc           #86                 // String crushed
+     138: aastore
+     139: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     142: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+     145: pop
+     146: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     149: dup
+     150: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     153: bipush        9
+     155: bipush        72
+     157: invokevirtual #84                 // Method q:(II)I
+     160: iconst_1
+     161: anewarray     #64                 // class java/lang/String
+     164: dup
+     165: iconst_0
+     166: ldc           #88                 // String crushedTiny
+     168: aastore
+     169: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     172: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+     175: pop
+     176: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     179: dup
+     180: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     183: bipush        10
+     185: bipush        8
+     187: invokevirtual #84                 // Method q:(II)I
+     190: iconst_1
+     191: anewarray     #64                 // class java/lang/String
+     194: dup
+     195: iconst_0
+     196: ldc           #90                 // String crushedPurified
+     198: aastore
+     199: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     202: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+     205: pop
+     206: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     209: dup
+     210: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     213: bipush        10
+     215: bipush        72
+     217: invokevirtual #84                 // Method q:(II)I
+     220: iconst_1
+     221: anewarray     #64                 // class java/lang/String
+     224: dup
+     225: iconst_0
+     226: ldc           #92                 // String crushedPurifiedTiny
+     228: aastore
+     229: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     232: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+     235: pop
+     236: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     239: dup
+     240: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     243: bipush        11
+     245: bipush        8
+     247: invokevirtual #84                 // Method q:(II)I
+     250: iconst_1
+     251: anewarray     #64                 // class java/lang/String
+     254: dup
+     255: iconst_0
+     256: ldc           #94                 // String crushedCentrifuged
+     258: aastore
+     259: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     262: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+     265: pop
+     266: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     269: dup
+     270: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     273: bipush        11
+     275: bipush        72
+     277: invokevirtual #84                 // Method q:(II)I
+     280: iconst_1
+     281: anewarray     #64                 // class java/lang/String
+     284: dup
+     285: iconst_0
+     286: ldc           #96                 // String crushedCentrifugedTiny
+     288: aastore
+     289: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     292: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+     295: pop
+     296: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     299: dup
+     300: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     303: iconst_1
+     304: iconst_4
+     305: invokevirtual #84                 // Method q:(II)I
+     308: iconst_1
+     309: anewarray     #64                 // class java/lang/String
+     312: dup
+     313: iconst_0
+     314: ldc           #98                 // String dustSmall
+     316: aastore
+     317: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     320: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+     323: pop
+     324: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     327: dup
+     328: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     331: iconst_1
+     332: bipush        72
+     334: invokevirtual #84                 // Method q:(II)I
+     337: iconst_1
+     338: anewarray     #64                 // class java/lang/String
+     341: dup
+     342: iconst_0
+     343: ldc           #100                // String dustDiv72
+     345: aastore
+     346: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     349: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+     352: pop
+     353: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     356: dup
+     357: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     360: bipush        10
+     362: bipush        9
+     364: invokevirtual #84                 // Method q:(II)I
+     367: iconst_1
+     368: anewarray     #64                 // class java/lang/String
+     371: dup
+     372: iconst_0
+     373: ldc           #102                // String dustImpure
+     375: aastore
+     376: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     379: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+     382: pop
+     383: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     386: dup
+     387: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     390: bipush        11
+     392: bipush        9
+     394: invokevirtual #84                 // Method q:(II)I
+     397: iconst_1
+     398: anewarray     #64                 // class java/lang/String
+     401: dup
+     402: iconst_0
+     403: ldc           #104                // String dustPure
+     405: aastore
+     406: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     409: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+     412: pop
+     413: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     416: dup
+     417: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     420: bipush        12
+     422: bipush        9
+     424: invokevirtual #84                 // Method q:(II)I
+     427: iconst_1
+     428: anewarray     #64                 // class java/lang/String
+     431: dup
+     432: iconst_0
+     433: ldc           #106                // String dustRefined
+     435: aastore
+     436: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     439: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+     442: pop
+     443: return
+
+  private com.hbm.inventory.material.MaterialShapes(int, java.lang.String...);
+    Code:
+       0: aload_0
+       1: invokespecial #108                // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: iconst_0
+       6: putfield      #110                // Field noAutogen:Z
+       9: aload_0
+      10: iload_1
+      11: putfield      #112                // Field quantity:I
+      14: aload_0
+      15: aload_2
+      16: putfield      #114                // Field prefixes:[Ljava/lang/String;
+      19: aload_2
+      20: astore_3
+      21: aload_3
+      22: arraylength
+      23: istore        4
+      25: iconst_0
+      26: istore        5
+      28: iload         5
+      30: iload         4
+      32: if_icmpge     57
+      35: aload_3
+      36: iload         5
+      38: aaload
+      39: astore        6
+      41: getstatic     #121                // Field com/hbm/inventory/material/Mats.prefixByName:Ljava/util/HashMap;
+      44: aload         6
+      46: aload_0
+      47: invokevirtual #127                // Method java/util/HashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      50: pop
+      51: iinc          5, 1
+      54: goto          28
+      57: getstatic     #129                // Field allShapes:Ljava/util/List;
+      60: aload_0
+      61: invokeinterface #135,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      66: pop
+      67: return
+
+  public com.hbm.inventory.material.MaterialShapes noAutogen();
+    Code:
+       0: aload_0
+       1: iconst_1
+       2: putfield      #110                // Field noAutogen:Z
+       5: aload_0
+       6: areturn
+
+  public int q(int);
+    Code:
+       0: aload_0
+       1: getfield      #112                // Field quantity:I
+       4: iload_1
+       5: imul
+       6: ireturn
+
+  public int q(int, int);
+    Code:
+       0: aload_0
+       1: getfield      #112                // Field quantity:I
+       4: iload_1
+       5: imul
+       6: iload_2
+       7: idiv
+       8: ireturn
+
+  public java.lang.String name();
+    Code:
+       0: aload_0
+       1: getfield      #114                // Field prefixes:[Ljava/lang/String;
+       4: ifnull        24
+       7: aload_0
+       8: getfield      #114                // Field prefixes:[Ljava/lang/String;
+      11: arraylength
+      12: ifle          24
+      15: aload_0
+      16: getfield      #114                // Field prefixes:[Ljava/lang/String;
+      19: iconst_0
+      20: aaload
+      21: goto          26
+      24: ldc           #145                // String unknown
+      26: areturn
+
+  public java.lang.String make(com.hbm.inventory.material.NTMMaterial);
+    Code:
+       0: new           #149                // class java/lang/StringBuilder
+       3: dup
+       4: invokespecial #150                // Method java/lang/StringBuilder."<init>":()V
+       7: aload_0
+       8: invokevirtual #152                // Method name:()Ljava/lang/String;
+      11: invokevirtual #156                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      14: aload_1
+      15: getfield      #161                // Field com/hbm/inventory/material/NTMMaterial.names:[Ljava/lang/String;
+      18: iconst_0
+      19: aaload
+      20: invokevirtual #156                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      23: invokevirtual #164                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      26: areturn
+
+  static {};
+    Code:
+       0: new           #169                // class java/util/ArrayList
+       3: dup
+       4: invokespecial #170                // Method java/util/ArrayList."<init>":()V
+       7: putstatic     #129                // Field allShapes:Ljava/util/List;
+      10: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+      13: dup
+      14: iconst_0
+      15: iconst_1
+      16: anewarray     #64                 // class java/lang/String
+      19: dup
+      20: iconst_0
+      21: ldc           #172                // String any
+      23: aastore
+      24: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+      27: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+      30: putstatic     #174                // Field ANY:Lcom/hbm/inventory/material/MaterialShapes;
+      33: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+      36: dup
+      37: iconst_0
+      38: iconst_1
+      39: anewarray     #64                 // class java/lang/String
+      42: dup
+      43: iconst_0
+      44: ldc           #176                // String ore
+      46: aastore
+      47: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+      50: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+      53: putstatic     #178                // Field ONLY_ORE:Lcom/hbm/inventory/material/MaterialShapes;
+      56: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+      59: dup
+      60: iconst_0
+      61: iconst_2
+      62: anewarray     #64                 // class java/lang/String
+      65: dup
+      66: iconst_0
+      67: ldc           #176                // String ore
+      69: aastore
+      70: dup
+      71: iconst_1
+      72: ldc           #180                // String oreNether
+      74: aastore
+      75: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+      78: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+      81: putstatic     #182                // Field ORE:Lcom/hbm/inventory/material/MaterialShapes;
+      84: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+      87: dup
+      88: iconst_0
+      89: iconst_1
+      90: anewarray     #64                 // class java/lang/String
+      93: dup
+      94: iconst_0
+      95: ldc           #180                // String oreNether
+      97: aastore
+      98: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     101: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+     104: putstatic     #184                // Field ORENETHER:Lcom/hbm/inventory/material/MaterialShapes;
+     107: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     110: dup
+     111: iconst_1
+     112: iconst_0
+     113: anewarray     #64                 // class java/lang/String
+     116: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     119: putstatic     #186                // Field QUANTUM:Lcom/hbm/inventory/material/MaterialShapes;
+     122: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     125: dup
+     126: bipush        8
+     128: iconst_2
+     129: anewarray     #64                 // class java/lang/String
+     132: dup
+     133: iconst_0
+     134: ldc           #188                // String nugget
+     136: aastore
+     137: dup
+     138: iconst_1
+     139: ldc           #190                // String tiny
+     141: aastore
+     142: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     145: putstatic     #192                // Field NUGGET:Lcom/hbm/inventory/material/MaterialShapes;
+     148: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     151: dup
+     152: bipush        8
+     154: iconst_1
+     155: anewarray     #64                 // class java/lang/String
+     158: dup
+     159: iconst_0
+     160: ldc           #190                // String tiny
+     162: aastore
+     163: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     166: invokevirtual #73                 // Method noAutogen:()Lcom/hbm/inventory/material/MaterialShapes;
+     169: putstatic     #194                // Field TINY:Lcom/hbm/inventory/material/MaterialShapes;
+     172: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     175: dup
+     176: bipush        8
+     178: iconst_1
+     179: anewarray     #64                 // class java/lang/String
+     182: dup
+     183: iconst_0
+     184: ldc           #196                // String bedrockorefragment
+     186: aastore
+     187: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     190: putstatic     #198                // Field FRAGMENT:Lcom/hbm/inventory/material/MaterialShapes;
+     193: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     196: dup
+     197: getstatic     #192                // Field NUGGET:Lcom/hbm/inventory/material/MaterialShapes;
+     200: getfield      #112                // Field quantity:I
+     203: iconst_1
+     204: anewarray     #64                 // class java/lang/String
+     207: dup
+     208: iconst_0
+     209: ldc           #200                // String dustTiny
+     211: aastore
+     212: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     215: putstatic     #202                // Field DUSTTINY:Lcom/hbm/inventory/material/MaterialShapes;
+     218: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     221: dup
+     222: bipush        9
+     224: iconst_1
+     225: anewarray     #64                 // class java/lang/String
+     228: dup
+     229: iconst_0
+     230: ldc           #204                // String wireFine
+     232: aastore
+     233: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     236: putstatic     #206                // Field WIRE:Lcom/hbm/inventory/material/MaterialShapes;
+     239: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     242: dup
+     243: bipush        9
+     245: iconst_1
+     246: anewarray     #64                 // class java/lang/String
+     249: dup
+     250: iconst_0
+     251: ldc           #208                // String bolt
+     253: aastore
+     254: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     257: putstatic     #210                // Field BOLT:Lcom/hbm/inventory/material/MaterialShapes;
+     260: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     263: dup
+     264: getstatic     #192                // Field NUGGET:Lcom/hbm/inventory/material/MaterialShapes;
+     267: getfield      #112                // Field quantity:I
+     270: bipush        6
+     272: imul
+     273: iconst_1
+     274: anewarray     #64                 // class java/lang/String
+     277: dup
+     278: iconst_0
+     279: ldc           #212                // String billet
+     281: aastore
+     282: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     285: putstatic     #214                // Field BILLET:Lcom/hbm/inventory/material/MaterialShapes;
+     288: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     291: dup
+     292: getstatic     #192                // Field NUGGET:Lcom/hbm/inventory/material/MaterialShapes;
+     295: getfield      #112                // Field quantity:I
+     298: bipush        9
+     300: imul
+     301: iconst_1
+     302: anewarray     #64                 // class java/lang/String
+     305: dup
+     306: iconst_0
+     307: ldc           #216                // String ingot
+     309: aastore
+     310: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     313: putstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     316: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     319: dup
+     320: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     323: getfield      #112                // Field quantity:I
+     326: iconst_1
+     327: anewarray     #64                 // class java/lang/String
+     330: dup
+     331: iconst_0
+     332: ldc           #218                // String gem
+     334: aastore
+     335: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     338: putstatic     #220                // Field GEM:Lcom/hbm/inventory/material/MaterialShapes;
+     341: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     344: dup
+     345: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     348: getfield      #112                // Field quantity:I
+     351: iconst_1
+     352: anewarray     #64                 // class java/lang/String
+     355: dup
+     356: iconst_0
+     357: ldc           #222                // String crystal
+     359: aastore
+     360: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     363: putstatic     #224                // Field CRYSTAL:Lcom/hbm/inventory/material/MaterialShapes;
+     366: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     369: dup
+     370: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     373: getfield      #112                // Field quantity:I
+     376: iconst_1
+     377: anewarray     #64                 // class java/lang/String
+     380: dup
+     381: iconst_0
+     382: ldc           #226                // String dust
+     384: aastore
+     385: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     388: putstatic     #228                // Field DUST:Lcom/hbm/inventory/material/MaterialShapes;
+     391: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     394: dup
+     395: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     398: getfield      #112                // Field quantity:I
+     401: iconst_1
+     402: anewarray     #64                 // class java/lang/String
+     405: dup
+     406: iconst_0
+     407: ldc           #230                // String wireDense
+     409: aastore
+     410: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     413: putstatic     #232                // Field DENSEWIRE:Lcom/hbm/inventory/material/MaterialShapes;
+     416: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     419: dup
+     420: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     423: getfield      #112                // Field quantity:I
+     426: iconst_1
+     427: anewarray     #64                 // class java/lang/String
+     430: dup
+     431: iconst_0
+     432: ldc           #234                // String plate
+     434: aastore
+     435: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     438: putstatic     #236                // Field PLATE:Lcom/hbm/inventory/material/MaterialShapes;
+     441: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     444: dup
+     445: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     448: getfield      #112                // Field quantity:I
+     451: iconst_3
+     452: imul
+     453: iconst_1
+     454: anewarray     #64                 // class java/lang/String
+     457: dup
+     458: iconst_0
+     459: ldc           #238                // String plateTriple
+     461: aastore
+     462: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     465: putstatic     #240                // Field CASTPLATE:Lcom/hbm/inventory/material/MaterialShapes;
+     468: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     471: dup
+     472: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     475: getfield      #112                // Field quantity:I
+     478: bipush        6
+     480: imul
+     481: iconst_1
+     482: anewarray     #64                 // class java/lang/String
+     485: dup
+     486: iconst_0
+     487: ldc           #242                // String plateSextuple
+     489: aastore
+     490: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     493: putstatic     #244                // Field WELDEDPLATE:Lcom/hbm/inventory/material/MaterialShapes;
+     496: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     499: dup
+     500: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     503: getfield      #112                // Field quantity:I
+     506: iconst_4
+     507: imul
+     508: iconst_1
+     509: anewarray     #64                 // class java/lang/String
+     512: dup
+     513: iconst_0
+     514: ldc           #246                // String shell
+     516: aastore
+     517: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     520: putstatic     #248                // Field SHELL:Lcom/hbm/inventory/material/MaterialShapes;
+     523: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     526: dup
+     527: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     530: getfield      #112                // Field quantity:I
+     533: iconst_3
+     534: imul
+     535: iconst_1
+     536: anewarray     #64                 // class java/lang/String
+     539: dup
+     540: iconst_0
+     541: ldc           #250                // String ntmpipe
+     543: aastore
+     544: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     547: putstatic     #252                // Field PIPE:Lcom/hbm/inventory/material/MaterialShapes;
+     550: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     553: dup
+     554: sipush        162
+     557: iconst_0
+     558: anewarray     #64                 // class java/lang/String
+     561: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     564: putstatic     #254                // Field QUART:Lcom/hbm/inventory/material/MaterialShapes;
+     567: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     570: dup
+     571: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     574: getfield      #112                // Field quantity:I
+     577: bipush        9
+     579: imul
+     580: iconst_1
+     581: anewarray     #64                 // class java/lang/String
+     584: dup
+     585: iconst_0
+     586: ldc_w         #256                // String block
+     589: aastore
+     590: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     593: putstatic     #58                 // Field BLOCK:Lcom/hbm/inventory/material/MaterialShapes;
+     596: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     599: dup
+     600: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     603: getfield      #112                // Field quantity:I
+     606: iconst_3
+     607: imul
+     608: iconst_1
+     609: anewarray     #64                 // class java/lang/String
+     612: dup
+     613: iconst_0
+     614: ldc_w         #258                // String barrelLight
+     617: aastore
+     618: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     621: putstatic     #260                // Field LIGHTBARREL:Lcom/hbm/inventory/material/MaterialShapes;
+     624: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     627: dup
+     628: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     631: getfield      #112                // Field quantity:I
+     634: bipush        6
+     636: imul
+     637: iconst_1
+     638: anewarray     #64                 // class java/lang/String
+     641: dup
+     642: iconst_0
+     643: ldc_w         #262                // String barrelHeavy
+     646: aastore
+     647: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     650: putstatic     #264                // Field HEAVYBARREL:Lcom/hbm/inventory/material/MaterialShapes;
+     653: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     656: dup
+     657: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     660: getfield      #112                // Field quantity:I
+     663: iconst_4
+     664: imul
+     665: iconst_1
+     666: anewarray     #64                 // class java/lang/String
+     669: dup
+     670: iconst_0
+     671: ldc_w         #266                // String receiverLight
+     674: aastore
+     675: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     678: putstatic     #268                // Field LIGHTRECEIVER:Lcom/hbm/inventory/material/MaterialShapes;
+     681: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     684: dup
+     685: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     688: getfield      #112                // Field quantity:I
+     691: bipush        9
+     693: imul
+     694: iconst_1
+     695: anewarray     #64                 // class java/lang/String
+     698: dup
+     699: iconst_0
+     700: ldc_w         #270                // String receiverHeavy
+     703: aastore
+     704: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     707: putstatic     #272                // Field HEAVYRECEIVER:Lcom/hbm/inventory/material/MaterialShapes;
+     710: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     713: dup
+     714: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     717: getfield      #112                // Field quantity:I
+     720: iconst_4
+     721: imul
+     722: iconst_1
+     723: anewarray     #64                 // class java/lang/String
+     726: dup
+     727: iconst_0
+     728: ldc_w         #274                // String gunMechanism
+     731: aastore
+     732: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     735: putstatic     #276                // Field MECHANISM:Lcom/hbm/inventory/material/MaterialShapes;
+     738: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     741: dup
+     742: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     745: getfield      #112                // Field quantity:I
+     748: iconst_4
+     749: imul
+     750: iconst_1
+     751: anewarray     #64                 // class java/lang/String
+     754: dup
+     755: iconst_0
+     756: ldc_w         #278                // String stock
+     759: aastore
+     760: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     763: putstatic     #280                // Field STOCK:Lcom/hbm/inventory/material/MaterialShapes;
+     766: new           #2                  // class com/hbm/inventory/material/MaterialShapes
+     769: dup
+     770: getstatic     #81                 // Field INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     773: getfield      #112                // Field quantity:I
+     776: iconst_2
+     777: imul
+     778: iconst_1
+     779: anewarray     #64                 // class java/lang/String
+     782: dup
+     783: iconst_0
+     784: ldc_w         #282                // String grip
+     787: aastore
+     788: invokespecial #70                 // Method "<init>":(I[Ljava/lang/String;)V
+     791: putstatic     #284                // Field GRIP:Lcom/hbm/inventory/material/MaterialShapes;
+     794: return
+}

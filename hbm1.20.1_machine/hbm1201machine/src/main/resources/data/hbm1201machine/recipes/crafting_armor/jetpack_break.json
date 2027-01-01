@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ICI",
+    "TJT",
+    "I I"
+  ],
+  "key": {
+    "C": {
+      "item": "hbm1201resource:circuit_basic"
+    },
+    "T": {
+      "item": "hbm1201resource:ingot_dura_steel"
+    },
+    "J": {
+      "item": "hbm1201nuclear:jetpack_fly"
+    },
+    "I": {
+      "item": "hbm1201resource:plate_polymer"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:jetpack_break"
+  }
+}

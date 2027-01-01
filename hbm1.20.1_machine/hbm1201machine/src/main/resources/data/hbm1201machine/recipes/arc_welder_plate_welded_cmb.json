@@ -1,0 +1,21 @@
+{
+  "type": "hbm1201machine:arc_welder",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_cmb"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:plate_welded_cmb",
+    "count": 1
+  },
+  "duration": 1200,
+  "consumption": 10000000,
+  "fluid": {
+    "fluid": "hbm1201resource:reformgas",
+    "amount": 1000
+  }
+}

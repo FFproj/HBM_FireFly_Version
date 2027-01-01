@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201nuclear:frozen_oak_planks",
+    "hbm1201nuclear:frozen_birch_planks",
+    "hbm1201nuclear:frozen_spruce_planks",
+    "hbm1201nuclear:frozen_jungle_planks",
+    "hbm1201nuclear:frozen_acacia_planks",
+    "hbm1201nuclear:frozen_dark_oak_planks",
+    "hbm1201nuclear:frozen_mangrove_planks",
+    "hbm1201nuclear:frozen_cherry_planks",
+    "hbm1201nuclear:frozen_planks"
+  ]
+}

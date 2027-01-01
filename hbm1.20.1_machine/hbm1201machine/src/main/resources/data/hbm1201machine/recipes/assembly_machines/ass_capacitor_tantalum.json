@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_polymer"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/tantalium"
+      },
+      "count": 24
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:capacitor_tantalum",
+    "count": 1
+  },
+  "duration": 100,
+  "power": 10000
+}

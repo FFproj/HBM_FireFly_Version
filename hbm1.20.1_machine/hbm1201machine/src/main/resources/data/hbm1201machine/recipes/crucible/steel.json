@@ -1,0 +1,21 @@
+{
+  "type": "hbm1201machine:crucible",
+  "name": "crucible.steel",
+  "frequency": 2,
+  "input": [
+    [
+      "iron",
+      16
+    ],
+    [
+      "carbon",
+      8
+    ]
+  ],
+  "output": [
+    [
+      "steel",
+      16
+    ]
+  ]
+}

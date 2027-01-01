@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "mode=extract": { "model": "hbm1201machine:block/item_endpoint_extract" },
+    "mode=insert": { "model": "hbm1201machine:block/item_endpoint_insert" }
+  }
+}

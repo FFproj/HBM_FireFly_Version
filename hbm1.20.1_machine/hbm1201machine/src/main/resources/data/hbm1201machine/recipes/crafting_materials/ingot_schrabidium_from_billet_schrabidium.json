@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:billet_schrabidium"
+    },
+    {
+      "item": "hbm1201resource:billet_schrabidium"
+    },
+    {
+      "item": "hbm1201resource:billet_schrabidium"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:ingot_schrabidium",
+    "count": 2
+  }
+}

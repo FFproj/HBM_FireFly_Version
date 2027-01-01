@@ -1,0 +1,6 @@
+{
+  "name": "机器",
+  "description": "机器与供电系统参考。",
+  "icon": "hbm1201machine:machine_assembly_machine",
+  "sortnum": 2
+}

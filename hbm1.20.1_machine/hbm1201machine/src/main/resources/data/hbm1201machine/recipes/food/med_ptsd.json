@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:med_ipecac"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:med_ptsd",
+    "count": 1
+  }
+}

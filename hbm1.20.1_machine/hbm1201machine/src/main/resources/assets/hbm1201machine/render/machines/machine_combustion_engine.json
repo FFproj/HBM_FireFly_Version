@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_combustion_engine",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_combustion_engine.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_combustion_engine",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Engine",
+    "Canister"
+  ],
+  "animated_groups": [
+    {
+      "group": "Hatch",
+      "pivot": [0.5, 1.0, 1.0],
+      "axis": "Y",
+      "mode": "lid",
+      "state": "lid",
+      "distance": 0.0,
+      "speed": 1.0
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_combustion_engine.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

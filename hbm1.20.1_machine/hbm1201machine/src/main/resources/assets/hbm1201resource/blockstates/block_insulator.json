@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "hbm1201resource:block/block_insulator"
+    },
+    "axis=z": {
+      "model": "hbm1201resource:block/block_insulator",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "hbm1201resource:block/block_insulator",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

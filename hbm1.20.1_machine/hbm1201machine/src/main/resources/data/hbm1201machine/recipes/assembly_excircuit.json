@@ -1,0 +1,33 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_basic"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_capacitor"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/rubber"
+      },
+      "count": 4
+    }
+  ],
+  "fluid_input": {
+    "fluid": "hbm1201resource:sulfuric_acid",
+    "amount": 1000
+  },
+  "result": {
+    "item": "hbm1201resource:item_expensive_circuit",
+    "count": 1
+  },
+  "duration": 400,
+  "power": 4000
+}

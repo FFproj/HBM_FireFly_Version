@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_sawmill",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_sawmill.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_sawmill",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Main"
+  ],
+  "animated_groups": [
+    {
+      "group": "Blade",
+      "pivot": [0.5, 1.375, 1.4375],
+      "axis": "Z",
+      "mode": "CUSTOM",
+      "state": "working",
+      "speed": 1,
+      "controller": "hbm1201machine:sawmill_blade"
+    },
+    {
+      "group": "GearLeft",
+      "pivot": [1.0625, 1.375, -0.625],
+      "axis": "Z",
+      "mode": "CUSTOM",
+      "state": "working",
+      "speed": 1,
+      "controller": "hbm1201machine:sawmill_gear_left"
+    },
+    {
+      "group": "GearRight",
+      "pivot": [-0.0625, 1.375, -0.625],
+      "axis": "Z",
+      "mode": "CUSTOM",
+      "state": "working",
+      "speed": 1,
+      "controller": "hbm1201machine:sawmill_gear_right"
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_sawmill.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

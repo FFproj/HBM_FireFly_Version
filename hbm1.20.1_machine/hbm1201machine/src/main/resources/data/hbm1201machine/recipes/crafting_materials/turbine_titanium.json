@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    "BSB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "hbm1201resource:blade_titanium"
+    },
+    "S": {
+      "item": "hbm1201resource:ingot_steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:turbine_titanium",
+    "count": 1
+  }
+}

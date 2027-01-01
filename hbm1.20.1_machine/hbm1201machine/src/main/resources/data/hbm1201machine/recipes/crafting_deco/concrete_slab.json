@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "hbm1201resource:concrete"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:concrete_slab",
+    "count": 6
+  }
+}

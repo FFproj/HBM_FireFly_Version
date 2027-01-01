@@ -1,0 +1,16 @@
+{
+  "name": "SILEX (Laser Isotope Separation)",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_silex",
+  "sortnum": 102,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The SILEX is a laser enrichment machine. Aim a FEL beam through it with a matching laser crystal; the beam strength must be at least the recipe requirement and higher strengths run faster. It consumes peroxide as the process fluid."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Inputs can be items (uranium/plutonium powders, spent waste, RBMK pellets) or fluids (UF6/PUF6), and the tank stores the working fluid. Outputs are weighted: the JEI page lists each product and its percentage. RBMK pellet rows are matched by their depletion/xenon stage; see $(l:nuclear/rbmk_pellet_recycling)RBMK Pellet Recycling$()."
+    }
+  ]
+}

@@ -1,0 +1,701 @@
+Compiled from "ItemMold.java"
+public class com.hbm.items.machine.ItemMold extends net.minecraft.item.Item {
+  public static java.util.List<com.hbm.items.machine.ItemMold$Mold> molds;
+
+  public static java.util.HashMap<java.lang.Integer, com.hbm.items.machine.ItemMold$Mold> moldById;
+
+  public java.util.HashMap<com.hbm.inventory.material.NTMMaterial, net.minecraft.item.ItemStack> blockOverrides;
+
+  protected net.minecraft.util.IIcon[] icons;
+
+  public static int nextOrder;
+
+  public com.hbm.items.machine.ItemMold();
+    Code:
+       0: aload_0
+       1: invokespecial #46                 // Method net/minecraft/item/Item."<init>":()V
+       4: aload_0
+       5: new           #48                 // class java/util/HashMap
+       8: dup
+       9: invokespecial #49                 // Method java/util/HashMap."<init>":()V
+      12: putfield      #51                 // Field blockOverrides:Ljava/util/HashMap;
+      15: aload_0
+      16: iconst_1
+      17: invokevirtual #55                 // Method func_77627_a:(Z)Lnet/minecraft/item/Item;
+      20: pop
+      21: aload_0
+      22: iconst_0
+      23: invokevirtual #59                 // Method func_77656_e:(I)Lnet/minecraft/item/Item;
+      26: pop
+      27: aload_0
+      28: getfield      #51                 // Field blockOverrides:Ljava/util/HashMap;
+      31: getstatic     #65                 // Field com/hbm/inventory/material/Mats.MAT_STONE:Lcom/hbm/inventory/material/NTMMaterial;
+      34: new           #67                 // class net/minecraft/item/ItemStack
+      37: dup
+      38: getstatic     #73                 // Field net/minecraft/init/Blocks.field_150348_b:Lnet/minecraft/block/Block;
+      41: invokespecial #76                 // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/block/Block;)V
+      44: invokevirtual #80                 // Method java/util/HashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      47: pop
+      48: aload_0
+      49: getfield      #51                 // Field blockOverrides:Ljava/util/HashMap;
+      52: getstatic     #83                 // Field com/hbm/inventory/material/Mats.MAT_OBSIDIAN:Lcom/hbm/inventory/material/NTMMaterial;
+      55: new           #67                 // class net/minecraft/item/ItemStack
+      58: dup
+      59: getstatic     #86                 // Field net/minecraft/init/Blocks.field_150343_Z:Lnet/minecraft/block/Block;
+      62: invokespecial #76                 // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/block/Block;)V
+      65: invokevirtual #80                 // Method java/util/HashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      68: pop
+      69: iconst_0
+      70: istore_1
+      71: iconst_1
+      72: istore_2
+      73: aload_0
+      74: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+      77: dup
+      78: aload_0
+      79: iconst_0
+      80: iload_1
+      81: ldc           #88                 // String nugget
+      83: getstatic     #94                 // Field com/hbm/inventory/material/MaterialShapes.NUGGET:Lcom/hbm/inventory/material/MaterialShapes;
+      86: invokespecial #97                 // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;)V
+      89: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+      92: aload_0
+      93: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+      96: dup
+      97: aload_0
+      98: iconst_1
+      99: iload_1
+     100: ldc           #103                // String billet
+     102: getstatic     #106                // Field com/hbm/inventory/material/MaterialShapes.BILLET:Lcom/hbm/inventory/material/MaterialShapes;
+     105: invokespecial #97                 // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;)V
+     108: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     111: aload_0
+     112: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+     115: dup
+     116: aload_0
+     117: iconst_2
+     118: iload_1
+     119: ldc           #108                // String ingot
+     121: getstatic     #111                // Field com/hbm/inventory/material/MaterialShapes.INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     124: invokespecial #97                 // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;)V
+     127: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     130: aload_0
+     131: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+     134: dup
+     135: aload_0
+     136: iconst_3
+     137: iload_1
+     138: ldc           #113                // String plate
+     140: getstatic     #116                // Field com/hbm/inventory/material/MaterialShapes.PLATE:Lcom/hbm/inventory/material/MaterialShapes;
+     143: invokespecial #97                 // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;)V
+     146: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     149: aload_0
+     150: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+     153: dup
+     154: aload_0
+     155: iconst_4
+     156: iload_1
+     157: ldc           #118                // String wire
+     159: getstatic     #121                // Field com/hbm/inventory/material/MaterialShapes.WIRE:Lcom/hbm/inventory/material/MaterialShapes;
+     162: bipush        8
+     164: invokespecial #124                // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;I)V
+     167: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     170: aload_0
+     171: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+     174: dup
+     175: aload_0
+     176: bipush        19
+     178: iload_1
+     179: ldc           #126                // String plate_cast
+     181: getstatic     #129                // Field com/hbm/inventory/material/MaterialShapes.CASTPLATE:Lcom/hbm/inventory/material/MaterialShapes;
+     184: invokespecial #97                 // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;)V
+     187: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     190: aload_0
+     191: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+     194: dup
+     195: aload_0
+     196: bipush        20
+     198: iload_1
+     199: ldc           #131                // String wire_dense
+     201: getstatic     #134                // Field com/hbm/inventory/material/MaterialShapes.DENSEWIRE:Lcom/hbm/inventory/material/MaterialShapes;
+     204: invokespecial #97                 // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;)V
+     207: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     210: aload_0
+     211: new           #7                  // class com/hbm/items/machine/ItemMold$MoldMulti
+     214: dup
+     215: aload_0
+     216: iconst_5
+     217: iload_1
+     218: ldc           #136                // String blade
+     220: getstatic     #111                // Field com/hbm/inventory/material/MaterialShapes.INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     223: iconst_3
+     224: invokevirtual #140                // Method com/hbm/inventory/material/MaterialShapes.q:(I)I
+     227: iconst_4
+     228: anewarray     #142                // class java/lang/Object
+     231: dup
+     232: iconst_0
+     233: getstatic     #145                // Field com/hbm/inventory/material/Mats.MAT_TITANIUM:Lcom/hbm/inventory/material/NTMMaterial;
+     236: aastore
+     237: dup
+     238: iconst_1
+     239: new           #67                 // class net/minecraft/item/ItemStack
+     242: dup
+     243: getstatic     #151                // Field com/hbm/items/ModItems.blade_titanium:Lnet/minecraft/item/Item;
+     246: invokespecial #154                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     249: aastore
+     250: dup
+     251: iconst_2
+     252: getstatic     #157                // Field com/hbm/inventory/material/Mats.MAT_TUNGSTEN:Lcom/hbm/inventory/material/NTMMaterial;
+     255: aastore
+     256: dup
+     257: iconst_3
+     258: new           #67                 // class net/minecraft/item/ItemStack
+     261: dup
+     262: getstatic     #160                // Field com/hbm/items/ModItems.blade_tungsten:Lnet/minecraft/item/Item;
+     265: invokespecial #154                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     268: aastore
+     269: invokespecial #163                // Method com/hbm/items/machine/ItemMold$MoldMulti."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;I[Ljava/lang/Object;)V
+     272: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     275: aload_0
+     276: new           #7                  // class com/hbm/items/machine/ItemMold$MoldMulti
+     279: dup
+     280: aload_0
+     281: bipush        6
+     283: iload_1
+     284: ldc           #165                // String blades
+     286: getstatic     #111                // Field com/hbm/inventory/material/MaterialShapes.INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     289: iconst_4
+     290: invokevirtual #140                // Method com/hbm/inventory/material/MaterialShapes.q:(I)I
+     293: bipush        6
+     295: anewarray     #142                // class java/lang/Object
+     298: dup
+     299: iconst_0
+     300: getstatic     #168                // Field com/hbm/inventory/material/Mats.MAT_STEEL:Lcom/hbm/inventory/material/NTMMaterial;
+     303: aastore
+     304: dup
+     305: iconst_1
+     306: new           #67                 // class net/minecraft/item/ItemStack
+     309: dup
+     310: getstatic     #171                // Field com/hbm/items/ModItems.blades_steel:Lnet/minecraft/item/Item;
+     313: invokespecial #154                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     316: aastore
+     317: dup
+     318: iconst_2
+     319: getstatic     #145                // Field com/hbm/inventory/material/Mats.MAT_TITANIUM:Lcom/hbm/inventory/material/NTMMaterial;
+     322: aastore
+     323: dup
+     324: iconst_3
+     325: new           #67                 // class net/minecraft/item/ItemStack
+     328: dup
+     329: getstatic     #174                // Field com/hbm/items/ModItems.blades_titanium:Lnet/minecraft/item/Item;
+     332: invokespecial #154                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     335: aastore
+     336: dup
+     337: iconst_4
+     338: getstatic     #177                // Field com/hbm/inventory/material/Mats.MAT_ALLOY:Lcom/hbm/inventory/material/NTMMaterial;
+     341: aastore
+     342: dup
+     343: iconst_5
+     344: new           #67                 // class net/minecraft/item/ItemStack
+     347: dup
+     348: getstatic     #180                // Field com/hbm/items/ModItems.blades_advanced_alloy:Lnet/minecraft/item/Item;
+     351: invokespecial #154                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     354: aastore
+     355: invokespecial #163                // Method com/hbm/items/machine/ItemMold$MoldMulti."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;I[Ljava/lang/Object;)V
+     358: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     361: aload_0
+     362: new           #7                  // class com/hbm/items/machine/ItemMold$MoldMulti
+     365: dup
+     366: aload_0
+     367: bipush        7
+     369: iload_1
+     370: ldc           #182                // String stamp
+     372: getstatic     #111                // Field com/hbm/inventory/material/MaterialShapes.INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     375: iconst_4
+     376: invokevirtual #140                // Method com/hbm/inventory/material/MaterialShapes.q:(I)I
+     379: bipush        10
+     381: anewarray     #142                // class java/lang/Object
+     384: dup
+     385: iconst_0
+     386: getstatic     #65                 // Field com/hbm/inventory/material/Mats.MAT_STONE:Lcom/hbm/inventory/material/NTMMaterial;
+     389: aastore
+     390: dup
+     391: iconst_1
+     392: new           #67                 // class net/minecraft/item/ItemStack
+     395: dup
+     396: getstatic     #185                // Field com/hbm/items/ModItems.stamp_stone_flat:Lnet/minecraft/item/Item;
+     399: invokespecial #154                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     402: aastore
+     403: dup
+     404: iconst_2
+     405: getstatic     #188                // Field com/hbm/inventory/material/Mats.MAT_IRON:Lcom/hbm/inventory/material/NTMMaterial;
+     408: aastore
+     409: dup
+     410: iconst_3
+     411: new           #67                 // class net/minecraft/item/ItemStack
+     414: dup
+     415: getstatic     #191                // Field com/hbm/items/ModItems.stamp_iron_flat:Lnet/minecraft/item/Item;
+     418: invokespecial #154                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     421: aastore
+     422: dup
+     423: iconst_4
+     424: getstatic     #168                // Field com/hbm/inventory/material/Mats.MAT_STEEL:Lcom/hbm/inventory/material/NTMMaterial;
+     427: aastore
+     428: dup
+     429: iconst_5
+     430: new           #67                 // class net/minecraft/item/ItemStack
+     433: dup
+     434: getstatic     #194                // Field com/hbm/items/ModItems.stamp_steel_flat:Lnet/minecraft/item/Item;
+     437: invokespecial #154                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     440: aastore
+     441: dup
+     442: bipush        6
+     444: getstatic     #145                // Field com/hbm/inventory/material/Mats.MAT_TITANIUM:Lcom/hbm/inventory/material/NTMMaterial;
+     447: aastore
+     448: dup
+     449: bipush        7
+     451: new           #67                 // class net/minecraft/item/ItemStack
+     454: dup
+     455: getstatic     #197                // Field com/hbm/items/ModItems.stamp_titanium_flat:Lnet/minecraft/item/Item;
+     458: invokespecial #154                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     461: aastore
+     462: dup
+     463: bipush        8
+     465: getstatic     #83                 // Field com/hbm/inventory/material/Mats.MAT_OBSIDIAN:Lcom/hbm/inventory/material/NTMMaterial;
+     468: aastore
+     469: dup
+     470: bipush        9
+     472: new           #67                 // class net/minecraft/item/ItemStack
+     475: dup
+     476: getstatic     #200                // Field com/hbm/items/ModItems.stamp_obsidian_flat:Lnet/minecraft/item/Item;
+     479: invokespecial #154                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     482: aastore
+     483: invokespecial #163                // Method com/hbm/items/machine/ItemMold$MoldMulti."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;I[Ljava/lang/Object;)V
+     486: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     489: aload_0
+     490: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+     493: dup
+     494: aload_0
+     495: bipush        8
+     497: iload_1
+     498: ldc           #202                // String shell
+     500: getstatic     #205                // Field com/hbm/inventory/material/MaterialShapes.SHELL:Lcom/hbm/inventory/material/MaterialShapes;
+     503: invokespecial #97                 // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;)V
+     506: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     509: aload_0
+     510: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+     513: dup
+     514: aload_0
+     515: bipush        9
+     517: iload_1
+     518: ldc           #207                // String pipe
+     520: getstatic     #210                // Field com/hbm/inventory/material/MaterialShapes.PIPE:Lcom/hbm/inventory/material/MaterialShapes;
+     523: invokespecial #97                 // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;)V
+     526: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     529: aload_0
+     530: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+     533: dup
+     534: aload_0
+     535: bipush        10
+     537: iload_2
+     538: ldc           #212                // String ingots
+     540: getstatic     #111                // Field com/hbm/inventory/material/MaterialShapes.INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+     543: bipush        9
+     545: invokespecial #124                // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;I)V
+     548: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     551: aload_0
+     552: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+     555: dup
+     556: aload_0
+     557: bipush        11
+     559: iload_2
+     560: ldc           #214                // String plates
+     562: getstatic     #116                // Field com/hbm/inventory/material/MaterialShapes.PLATE:Lcom/hbm/inventory/material/MaterialShapes;
+     565: bipush        9
+     567: invokespecial #124                // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;I)V
+     570: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     573: aload_0
+     574: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+     577: dup
+     578: aload_0
+     579: bipush        13
+     581: iload_2
+     582: ldc           #216                // String plates_cast
+     584: getstatic     #129                // Field com/hbm/inventory/material/MaterialShapes.CASTPLATE:Lcom/hbm/inventory/material/MaterialShapes;
+     587: iconst_3
+     588: invokespecial #124                // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;I)V
+     591: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     594: aload_0
+     595: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+     598: dup
+     599: aload_0
+     600: bipush        21
+     602: iload_2
+     603: ldc           #218                // String wires_dense
+     605: getstatic     #134                // Field com/hbm/inventory/material/MaterialShapes.DENSEWIRE:Lcom/hbm/inventory/material/MaterialShapes;
+     608: bipush        9
+     610: invokespecial #124                // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;I)V
+     613: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     616: aload_0
+     617: new           #13                 // class com/hbm/items/machine/ItemMold$MoldBlock
+     620: dup
+     621: aload_0
+     622: bipush        12
+     624: iload_2
+     625: ldc           #220                // String block
+     627: getstatic     #223                // Field com/hbm/inventory/material/MaterialShapes.BLOCK:Lcom/hbm/inventory/material/MaterialShapes;
+     630: invokespecial #224                // Method com/hbm/items/machine/ItemMold$MoldBlock."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;)V
+     633: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     636: aload_0
+     637: new           #7                  // class com/hbm/items/machine/ItemMold$MoldMulti
+     640: dup
+     641: aload_0
+     642: bipush        16
+     644: iload_1
+     645: ldc           #226                // String c9
+     647: getstatic     #116                // Field com/hbm/inventory/material/MaterialShapes.PLATE:Lcom/hbm/inventory/material/MaterialShapes;
+     650: iconst_1
+     651: iconst_4
+     652: invokevirtual #229                // Method com/hbm/inventory/material/MaterialShapes.q:(II)I
+     655: iconst_4
+     656: anewarray     #142                // class java/lang/Object
+     659: dup
+     660: iconst_0
+     661: getstatic     #232                // Field com/hbm/inventory/material/Mats.MAT_GUNMETAL:Lcom/hbm/inventory/material/NTMMaterial;
+     664: aastore
+     665: dup
+     666: iconst_1
+     667: getstatic     #235                // Field com/hbm/items/ModItems.casing:Lnet/minecraft/item/Item;
+     670: getstatic     #239                // Field com/hbm/items/ItemEnums$EnumCasingType.SMALL:Lcom/hbm/items/ItemEnums$EnumCasingType;
+     673: invokestatic  #243                // Method com/hbm/inventory/OreDictManager$DictFrame.fromOne:(Lnet/minecraft/item/Item;Ljava/lang/Enum;)Lnet/minecraft/item/ItemStack;
+     676: aastore
+     677: dup
+     678: iconst_2
+     679: getstatic     #246                // Field com/hbm/inventory/material/Mats.MAT_WEAPONSTEEL:Lcom/hbm/inventory/material/NTMMaterial;
+     682: aastore
+     683: dup
+     684: iconst_3
+     685: getstatic     #235                // Field com/hbm/items/ModItems.casing:Lnet/minecraft/item/Item;
+     688: getstatic     #249                // Field com/hbm/items/ItemEnums$EnumCasingType.SMALL_STEEL:Lcom/hbm/items/ItemEnums$EnumCasingType;
+     691: invokestatic  #243                // Method com/hbm/inventory/OreDictManager$DictFrame.fromOne:(Lnet/minecraft/item/Item;Ljava/lang/Enum;)Lnet/minecraft/item/ItemStack;
+     694: aastore
+     695: invokespecial #163                // Method com/hbm/items/machine/ItemMold$MoldMulti."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;I[Ljava/lang/Object;)V
+     698: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     701: aload_0
+     702: new           #7                  // class com/hbm/items/machine/ItemMold$MoldMulti
+     705: dup
+     706: aload_0
+     707: bipush        17
+     709: iload_1
+     710: ldc           #251                // String c50
+     712: getstatic     #116                // Field com/hbm/inventory/material/MaterialShapes.PLATE:Lcom/hbm/inventory/material/MaterialShapes;
+     715: iconst_1
+     716: iconst_2
+     717: invokevirtual #229                // Method com/hbm/inventory/material/MaterialShapes.q:(II)I
+     720: iconst_4
+     721: anewarray     #142                // class java/lang/Object
+     724: dup
+     725: iconst_0
+     726: getstatic     #232                // Field com/hbm/inventory/material/Mats.MAT_GUNMETAL:Lcom/hbm/inventory/material/NTMMaterial;
+     729: aastore
+     730: dup
+     731: iconst_1
+     732: getstatic     #235                // Field com/hbm/items/ModItems.casing:Lnet/minecraft/item/Item;
+     735: getstatic     #254                // Field com/hbm/items/ItemEnums$EnumCasingType.LARGE:Lcom/hbm/items/ItemEnums$EnumCasingType;
+     738: invokestatic  #243                // Method com/hbm/inventory/OreDictManager$DictFrame.fromOne:(Lnet/minecraft/item/Item;Ljava/lang/Enum;)Lnet/minecraft/item/ItemStack;
+     741: aastore
+     742: dup
+     743: iconst_2
+     744: getstatic     #246                // Field com/hbm/inventory/material/Mats.MAT_WEAPONSTEEL:Lcom/hbm/inventory/material/NTMMaterial;
+     747: aastore
+     748: dup
+     749: iconst_3
+     750: getstatic     #235                // Field com/hbm/items/ModItems.casing:Lnet/minecraft/item/Item;
+     753: getstatic     #257                // Field com/hbm/items/ItemEnums$EnumCasingType.LARGE_STEEL:Lcom/hbm/items/ItemEnums$EnumCasingType;
+     756: invokestatic  #243                // Method com/hbm/inventory/OreDictManager$DictFrame.fromOne:(Lnet/minecraft/item/Item;Ljava/lang/Enum;)Lnet/minecraft/item/ItemStack;
+     759: aastore
+     760: invokespecial #163                // Method com/hbm/items/machine/ItemMold$MoldMulti."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;I[Ljava/lang/Object;)V
+     763: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     766: aload_0
+     767: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+     770: dup
+     771: aload_0
+     772: bipush        22
+     774: iload_1
+     775: ldc_w         #259                // String barrel_light
+     778: getstatic     #262                // Field com/hbm/inventory/material/MaterialShapes.LIGHTBARREL:Lcom/hbm/inventory/material/MaterialShapes;
+     781: invokespecial #97                 // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;)V
+     784: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     787: aload_0
+     788: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+     791: dup
+     792: aload_0
+     793: bipush        23
+     795: iload_1
+     796: ldc_w         #264                // String barrel_heavy
+     799: getstatic     #267                // Field com/hbm/inventory/material/MaterialShapes.HEAVYBARREL:Lcom/hbm/inventory/material/MaterialShapes;
+     802: invokespecial #97                 // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;)V
+     805: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     808: aload_0
+     809: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+     812: dup
+     813: aload_0
+     814: bipush        24
+     816: iload_1
+     817: ldc_w         #269                // String receiver_light
+     820: getstatic     #272                // Field com/hbm/inventory/material/MaterialShapes.LIGHTRECEIVER:Lcom/hbm/inventory/material/MaterialShapes;
+     823: invokespecial #97                 // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;)V
+     826: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     829: aload_0
+     830: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+     833: dup
+     834: aload_0
+     835: bipush        25
+     837: iload_1
+     838: ldc_w         #274                // String receiver_heavy
+     841: getstatic     #277                // Field com/hbm/inventory/material/MaterialShapes.HEAVYRECEIVER:Lcom/hbm/inventory/material/MaterialShapes;
+     844: invokespecial #97                 // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;)V
+     847: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     850: aload_0
+     851: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+     854: dup
+     855: aload_0
+     856: bipush        26
+     858: iload_1
+     859: ldc_w         #279                // String mechanism
+     862: getstatic     #282                // Field com/hbm/inventory/material/MaterialShapes.MECHANISM:Lcom/hbm/inventory/material/MaterialShapes;
+     865: invokespecial #97                 // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;)V
+     868: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     871: aload_0
+     872: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+     875: dup
+     876: aload_0
+     877: bipush        27
+     879: iload_1
+     880: ldc_w         #284                // String stock
+     883: getstatic     #287                // Field com/hbm/inventory/material/MaterialShapes.STOCK:Lcom/hbm/inventory/material/MaterialShapes;
+     886: invokespecial #97                 // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;)V
+     889: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     892: aload_0
+     893: new           #16                 // class com/hbm/items/machine/ItemMold$MoldShape
+     896: dup
+     897: aload_0
+     898: bipush        28
+     900: iload_1
+     901: ldc_w         #289                // String grip
+     904: getstatic     #292                // Field com/hbm/inventory/material/MaterialShapes.GRIP:Lcom/hbm/inventory/material/MaterialShapes;
+     907: invokespecial #97                 // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;)V
+     910: invokevirtual #101                // Method registerMold:(Lcom/hbm/items/machine/ItemMold$Mold;)V
+     913: return
+
+  public void registerMold(com.hbm.items.machine.ItemMold$Mold);
+    Code:
+       0: aload_0
+       1: pop
+       2: getstatic     #298                // Field molds:Ljava/util/List;
+       5: aload_1
+       6: invokeinterface #304,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      11: pop
+      12: aload_0
+      13: pop
+      14: getstatic     #306                // Field moldById:Ljava/util/HashMap;
+      17: aload_1
+      18: getfield      #309                // Field com/hbm/items/machine/ItemMold$Mold.id:I
+      21: invokestatic  #315                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      24: aload_1
+      25: invokevirtual #80                 // Method java/util/HashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      28: pop
+      29: return
+
+  public void func_150895_a(net.minecraft.item.Item, net.minecraft.creativetab.CreativeTabs, java.util.List);
+    Code:
+       0: iconst_0
+       1: istore        4
+       3: iload         4
+       5: getstatic     #298                // Field molds:Ljava/util/List;
+       8: invokeinterface #327,  1          // InterfaceMethod java/util/List.size:()I
+      13: if_icmpge     58
+      16: getstatic     #298                // Field molds:Ljava/util/List;
+      19: iload         4
+      21: invokeinterface #331,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      26: checkcast     #19                 // class com/hbm/items/machine/ItemMold$Mold
+      29: astore        5
+      31: aload_3
+      32: new           #67                 // class net/minecraft/item/ItemStack
+      35: dup
+      36: aload_1
+      37: iconst_1
+      38: aload         5
+      40: getfield      #309                // Field com/hbm/items/machine/ItemMold$Mold.id:I
+      43: invokespecial #334                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;II)V
+      46: invokeinterface #304,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      51: pop
+      52: iinc          4, 1
+      55: goto          3
+      58: return
+
+  public void func_94581_a(net.minecraft.client.renderer.texture.IIconRegister);
+    Code:
+       0: aload_0
+       1: getstatic     #298                // Field molds:Ljava/util/List;
+       4: invokeinterface #327,  1          // InterfaceMethod java/util/List.size:()I
+       9: anewarray     #343                // class net/minecraft/util/IIcon
+      12: putfield      #345                // Field icons:[Lnet/minecraft/util/IIcon;
+      15: iconst_0
+      16: istore_2
+      17: iload_2
+      18: getstatic     #298                // Field molds:Ljava/util/List;
+      21: invokeinterface #327,  1          // InterfaceMethod java/util/List.size:()I
+      26: if_icmpge     83
+      29: getstatic     #298                // Field molds:Ljava/util/List;
+      32: iload_2
+      33: invokeinterface #331,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      38: checkcast     #19                 // class com/hbm/items/machine/ItemMold$Mold
+      41: astore_3
+      42: aload_0
+      43: getfield      #345                // Field icons:[Lnet/minecraft/util/IIcon;
+      46: iload_2
+      47: aload_1
+      48: new           #347                // class java/lang/StringBuilder
+      51: dup
+      52: invokespecial #348                // Method java/lang/StringBuilder."<init>":()V
+      55: ldc_w         #350                // String hbm:mold_
+      58: invokevirtual #354                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      61: aload_3
+      62: getfield      #358                // Field com/hbm/items/machine/ItemMold$Mold.name:Ljava/lang/String;
+      65: invokevirtual #354                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      68: invokevirtual #362                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      71: invokeinterface #368,  2          // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      76: aastore
+      77: iinc          2, 1
+      80: goto          17
+      83: return
+
+  public net.minecraft.util.IIcon func_77617_a(int);
+    Code:
+       0: aload_0
+       1: pop
+       2: getstatic     #306                // Field moldById:Ljava/util/HashMap;
+       5: iload_1
+       6: invokestatic  #315                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+       9: invokevirtual #375                // Method java/util/HashMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      12: checkcast     #19                 // class com/hbm/items/machine/ItemMold$Mold
+      15: astore_2
+      16: aload_2
+      17: ifnull        30
+      20: aload_0
+      21: getfield      #345                // Field icons:[Lnet/minecraft/util/IIcon;
+      24: aload_2
+      25: getfield      #378                // Field com/hbm/items/machine/ItemMold$Mold.order:I
+      28: aaload
+      29: areturn
+      30: aload_0
+      31: getfield      #345                // Field icons:[Lnet/minecraft/util/IIcon;
+      34: iconst_0
+      35: aaload
+      36: areturn
+
+  public void func_77624_a(net.minecraft.item.ItemStack, net.minecraft.entity.player.EntityPlayer, java.util.List, boolean);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #385                // Method getMold:(Lnet/minecraft/item/ItemStack;)Lcom/hbm/items/machine/ItemMold$Mold;
+       5: astore        5
+       7: aload_3
+       8: new           #347                // class java/lang/StringBuilder
+      11: dup
+      12: invokespecial #348                // Method java/lang/StringBuilder."<init>":()V
+      15: getstatic     #391                // Field net/minecraft/util/EnumChatFormatting.YELLOW:Lnet/minecraft/util/EnumChatFormatting;
+      18: invokevirtual #394                // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+      21: aload         5
+      23: invokevirtual #397                // Method com/hbm/items/machine/ItemMold$Mold.getTitle:()Ljava/lang/String;
+      26: invokevirtual #354                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      29: invokevirtual #362                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      32: invokeinterface #304,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      37: pop
+      38: aload         5
+      40: getfield      #399                // Field com/hbm/items/machine/ItemMold$Mold.size:I
+      43: ifne          104
+      46: aload_3
+      47: new           #347                // class java/lang/StringBuilder
+      50: dup
+      51: invokespecial #348                // Method java/lang/StringBuilder."<init>":()V
+      54: getstatic     #402                // Field net/minecraft/util/EnumChatFormatting.GOLD:Lnet/minecraft/util/EnumChatFormatting;
+      57: invokevirtual #394                // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+      60: new           #347                // class java/lang/StringBuilder
+      63: dup
+      64: invokespecial #348                // Method java/lang/StringBuilder."<init>":()V
+      67: getstatic     #407                // Field com/hbm/blocks/ModBlocks.foundry_mold:Lnet/minecraft/block/Block;
+      70: invokevirtual #412                // Method net/minecraft/block/Block.func_149739_a:()Ljava/lang/String;
+      73: invokevirtual #354                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      76: ldc_w         #414                // String .name
+      79: invokevirtual #354                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      82: invokevirtual #362                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      85: iconst_0
+      86: anewarray     #142                // class java/lang/Object
+      89: invokestatic  #420                // Method com/hbm/util/i18n/I18nUtil.resolveKey:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      92: invokevirtual #354                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      95: invokevirtual #362                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      98: invokeinterface #304,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     103: pop
+     104: aload         5
+     106: getfield      #399                // Field com/hbm/items/machine/ItemMold$Mold.size:I
+     109: iconst_1
+     110: if_icmpne     171
+     113: aload_3
+     114: new           #347                // class java/lang/StringBuilder
+     117: dup
+     118: invokespecial #348                // Method java/lang/StringBuilder."<init>":()V
+     121: getstatic     #423                // Field net/minecraft/util/EnumChatFormatting.RED:Lnet/minecraft/util/EnumChatFormatting;
+     124: invokevirtual #394                // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     127: new           #347                // class java/lang/StringBuilder
+     130: dup
+     131: invokespecial #348                // Method java/lang/StringBuilder."<init>":()V
+     134: getstatic     #426                // Field com/hbm/blocks/ModBlocks.foundry_basin:Lnet/minecraft/block/Block;
+     137: invokevirtual #412                // Method net/minecraft/block/Block.func_149739_a:()Ljava/lang/String;
+     140: invokevirtual #354                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     143: ldc_w         #414                // String .name
+     146: invokevirtual #354                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     149: invokevirtual #362                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     152: iconst_0
+     153: anewarray     #142                // class java/lang/Object
+     156: invokestatic  #420                // Method com/hbm/util/i18n/I18nUtil.resolveKey:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     159: invokevirtual #354                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     162: invokevirtual #362                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     165: invokeinterface #304,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     170: pop
+     171: return
+
+  public com.hbm.items.machine.ItemMold$Mold getMold(net.minecraft.item.ItemStack);
+    Code:
+       0: getstatic     #306                // Field moldById:Ljava/util/HashMap;
+       3: aload_1
+       4: invokevirtual #435                // Method net/minecraft/item/ItemStack.func_77960_j:()I
+       7: invokestatic  #315                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      10: invokevirtual #375                // Method java/util/HashMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      13: checkcast     #19                 // class com/hbm/items/machine/ItemMold$Mold
+      16: astore_2
+      17: aload_2
+      18: ifnull        25
+      21: aload_2
+      22: goto          37
+      25: getstatic     #298                // Field molds:Ljava/util/List;
+      28: iconst_0
+      29: invokeinterface #331,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      34: checkcast     #19                 // class com/hbm/items/machine/ItemMold$Mold
+      37: areturn
+
+  static {};
+    Code:
+       0: new           #438                // class java/util/ArrayList
+       3: dup
+       4: invokespecial #439                // Method java/util/ArrayList."<init>":()V
+       7: putstatic     #298                // Field molds:Ljava/util/List;
+      10: new           #48                 // class java/util/HashMap
+      13: dup
+      14: invokespecial #49                 // Method java/util/HashMap."<init>":()V
+      17: putstatic     #306                // Field moldById:Ljava/util/HashMap;
+      20: iconst_0
+      21: putstatic     #441                // Field nextOrder:I
+      24: return
+}

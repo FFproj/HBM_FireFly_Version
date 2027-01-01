@@ -1,0 +1,16 @@
+{
+  "name": "黑金",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201machine:machine_pumpjack",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "使用$(l)油藏探测器$()寻找地下油田，然后在油田上方放置$(l)石油钻机$()或$(l)钻油塔$()开采原油。油田储量有限。$(br2)原油不能直接使用：先用管道把它送进$(l)锅炉$()加热成热原油。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "把$(l)热原油$()送入$(l)炼油厂$()，可分离出重油、石脑油、轻油和石油气。这些馏分可以在分馏塔和化工厂中进一步加工。"
+    }
+  ]
+}

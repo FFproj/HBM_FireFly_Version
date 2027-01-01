@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:coke_coal",
+    "hbm1201resource:coke_lignite",
+    "hbm1201resource:coke_petroleum"
+  ]
+}

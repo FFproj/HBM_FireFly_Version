@@ -1,0 +1,91 @@
+Compiled from "SatPanelPacket.java"
+public class com.hbm.packet.toclient.SatPanelPacket implements cpw.mods.fml.common.network.simpleimpl.IMessage {
+  net.minecraft.network.PacketBuffer buffer;
+
+  int type;
+
+  public com.hbm.packet.toclient.SatPanelPacket();
+    Code:
+       0: aload_0
+       1: invokespecial #18                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public com.hbm.packet.toclient.SatPanelPacket(com.hbm.saveddata.satellites.Satellite);
+    Code:
+       0: aload_0
+       1: invokespecial #18                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: invokevirtual #29                 // Method com/hbm/saveddata/satellites/Satellite.getID:()I
+       9: putfield      #31                 // Field type:I
+      12: aload_0
+      13: new           #33                 // class net/minecraft/network/PacketBuffer
+      16: dup
+      17: invokestatic  #38                 // Method io/netty/buffer/Unpooled.buffer:()Lio/netty/buffer/ByteBuf;
+      20: invokespecial #41                 // Method net/minecraft/network/PacketBuffer."<init>":(Lio/netty/buffer/ByteBuf;)V
+      23: putfield      #43                 // Field buffer:Lnet/minecraft/network/PacketBuffer;
+      26: new           #45                 // class net/minecraft/nbt/NBTTagCompound
+      29: dup
+      30: invokespecial #46                 // Method net/minecraft/nbt/NBTTagCompound."<init>":()V
+      33: astore_2
+      34: aload_1
+      35: aload_2
+      36: invokevirtual #50                 // Method com/hbm/saveddata/satellites/Satellite.writeToNBT:(Lnet/minecraft/nbt/NBTTagCompound;)V
+      39: aload_0
+      40: getfield      #43                 // Field buffer:Lnet/minecraft/network/PacketBuffer;
+      43: aload_2
+      44: invokevirtual #53                 // Method net/minecraft/network/PacketBuffer.func_150786_a:(Lnet/minecraft/nbt/NBTTagCompound;)V
+      47: goto          55
+      50: astore_3
+      51: aload_3
+      52: invokevirtual #56                 // Method java/io/IOException.printStackTrace:()V
+      55: return
+    Exception table:
+       from    to  target type
+          39    47    50   Class java/io/IOException
+
+  public void fromBytes(io.netty.buffer.ByteBuf);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #68                 // Method io/netty/buffer/ByteBuf.readInt:()I
+       5: putfield      #31                 // Field type:I
+       8: aload_0
+       9: getfield      #43                 // Field buffer:Lnet/minecraft/network/PacketBuffer;
+      12: ifnonnull     29
+      15: aload_0
+      16: new           #33                 // class net/minecraft/network/PacketBuffer
+      19: dup
+      20: invokestatic  #38                 // Method io/netty/buffer/Unpooled.buffer:()Lio/netty/buffer/ByteBuf;
+      23: invokespecial #41                 // Method net/minecraft/network/PacketBuffer."<init>":(Lio/netty/buffer/ByteBuf;)V
+      26: putfield      #43                 // Field buffer:Lnet/minecraft/network/PacketBuffer;
+      29: aload_0
+      30: getfield      #43                 // Field buffer:Lnet/minecraft/network/PacketBuffer;
+      33: aload_1
+      34: invokevirtual #72                 // Method net/minecraft/network/PacketBuffer.writeBytes:(Lio/netty/buffer/ByteBuf;)Lio/netty/buffer/ByteBuf;
+      37: pop
+      38: return
+
+  public void toBytes(io.netty.buffer.ByteBuf);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: getfield      #31                 // Field type:I
+       5: invokevirtual #79                 // Method io/netty/buffer/ByteBuf.writeInt:(I)Lio/netty/buffer/ByteBuf;
+       8: pop
+       9: aload_0
+      10: getfield      #43                 // Field buffer:Lnet/minecraft/network/PacketBuffer;
+      13: ifnonnull     30
+      16: aload_0
+      17: new           #33                 // class net/minecraft/network/PacketBuffer
+      20: dup
+      21: invokestatic  #38                 // Method io/netty/buffer/Unpooled.buffer:()Lio/netty/buffer/ByteBuf;
+      24: invokespecial #41                 // Method net/minecraft/network/PacketBuffer."<init>":(Lio/netty/buffer/ByteBuf;)V
+      27: putfield      #43                 // Field buffer:Lnet/minecraft/network/PacketBuffer;
+      30: aload_1
+      31: aload_0
+      32: getfield      #43                 // Field buffer:Lnet/minecraft/network/PacketBuffer;
+      35: invokevirtual #80                 // Method io/netty/buffer/ByteBuf.writeBytes:(Lio/netty/buffer/ByteBuf;)Lio/netty/buffer/ByteBuf;
+      38: pop
+      39: return
+}

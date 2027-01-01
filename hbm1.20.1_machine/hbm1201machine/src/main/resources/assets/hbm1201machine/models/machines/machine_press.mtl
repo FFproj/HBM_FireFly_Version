@@ -1,0 +1,4 @@
+newmtl body
+map_Kd hbm1201machine:block/machine_press
+newmtl head
+map_Kd hbm1201machine:block/machine_press_head

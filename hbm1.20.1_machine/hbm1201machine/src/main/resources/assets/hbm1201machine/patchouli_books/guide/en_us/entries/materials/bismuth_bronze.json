@@ -1,0 +1,12 @@
+{
+  "name": "Bismuth Bronze",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_bismuth_bronze",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Derivative of $(l:materials/bismuth)bismuth$() made in the crucible, therefore available only after building an RBMK.$(br2)Fully interchangeable with $(l:materials/arsenic_bronze)arsenic bronze$()."
+    }
+  ]
+}

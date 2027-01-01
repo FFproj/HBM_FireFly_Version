@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "I",
+    "B",
+    "I"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "B": {
+      "tag": "forge:bolts/steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:padlock_rusty"
+  }
+}

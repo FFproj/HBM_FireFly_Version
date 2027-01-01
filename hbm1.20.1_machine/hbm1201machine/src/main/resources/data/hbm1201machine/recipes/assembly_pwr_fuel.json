@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_lead"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/welded_zirconium"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:pwr_fuel",
+    "count": 4
+  },
+  "duration": 200,
+  "power": 500
+}

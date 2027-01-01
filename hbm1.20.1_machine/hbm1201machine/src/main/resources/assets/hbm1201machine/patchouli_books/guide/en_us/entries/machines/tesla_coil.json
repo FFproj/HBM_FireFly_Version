@@ -1,0 +1,16 @@
+{
+  "name": "Tesla Coil",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201resource:tesla",
+  "sortnum": 104,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Tesla Coil stores 100,000 FE and connects to the power network. Every tick it holds at least 5,000 FE, it spends 5,000 FE to arc at every living target within 10 blocks that is not blocked by a solid outline shape. Ocelots are ignored."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Creepers hit by the arc become charged instead of taking damage. Other targets take electricity damage (armor and enchantments do not reduce it). Full metal, hazmat or cladded armor acts as a Faraday cage and makes the wearer immune. Placing the coil directly above a meteor battery keeps it full for free. The coil uses the old tesla.obj model with arc beams and the original tesla sound. The Back-Mounted Tesla Coil is a chestplate armor mod that zaps targets within 5 blocks while a full powered suit is worn."
+    }
+  ]
+}

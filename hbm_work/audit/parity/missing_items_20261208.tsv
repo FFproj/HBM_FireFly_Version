@@ -1,0 +1,454 @@
+redstone_sword	RedstoneSword	other
+big_sword	BigSword	other
+blade_meteorite	ItemHot	other
+coal_eternal	Item	other
+nitra	Item	other
+nitra_small	Item	other
+cordite	Item	other
+ballistite	Item	other
+ball_dynamite	Item	other
+ball_resin	ItemCustomLore	other
+ore_centrifuged	ItemBedrockOre	other
+ore_cleaned	ItemBedrockOre	other
+ore_separated	ItemBedrockOre	other
+ore_purified	ItemBedrockOre	other
+ore_nitrated	ItemBedrockOre	other
+ore_nitrocrystalline	ItemBedrockOre	other
+ore_deepcleaned	ItemBedrockOre	other
+ore_seared	ItemBedrockOre	other
+ore_enriched	ItemBedrockOre	other
+bedrock_ore_base	ItemBedrockOreBase	other
+bedrock_ore_fragment	ItemAutogen	other
+bolt_spike	ItemCustomLore	other
+rag_damp	Item	other
+rag_piss	Item	other
+safety_fuse	Item	other
+photo_panel	Item	other
+chlorine_pinwheel	ItemInfiniteFluid	logistics/fluids
+chemical_dye	ItemChemicalDye	other
+crayon	ItemCrayon	other
+item_expensive	ItemExpensive	other
+item_secret	ItemEnumMulti	other
+parts_legendary	ItemEnumMulti	other
+part_barrel_light	ItemAutogen	other
+part_barrel_heavy	ItemAutogen	other
+part_receiver_light	ItemAutogen	other
+part_receiver_heavy	ItemAutogen	other
+part_mechanism	ItemAutogen	other
+part_stock	ItemAutogen	other
+part_grip	ItemAutogen	other
+customShape		other
+plant_item	ItemEnumMulti	other
+fins_flat	Item	other
+fins_small_steel	Item	other
+fins_big_steel	Item	other
+fins_tri_steel	Item	other
+fins_quad_titanium	Item	other
+pedestal_steel	Item	other
+dysfunctional_reactor	Item	other
+thruster_nuclear	Item	other
+shimmer_head	Item	other
+shimmer_axe_head	Item	other
+shimmer_handle	Item	other
+circuit_star_piece		other
+circuit_star_component		other
+circuit_star	ItemCustomLore	other
+assembly_nuke	Item	other
+wiring_red_copper	ItemWiring	other
+flame_pony	ItemCustomLore	other
+flame_conspiracy	ItemCustomLore	other
+flame_politics	ItemCustomLore	other
+flame_opinion	ItemCustomLore	other
+pellet_rtg_depleted	ItemRTGPelletDepleted	other
+pellet_buckshot	Item	other
+singularity	ItemDrop	other
+singularity_counter_resonant	ItemDrop	other
+singularity_super_heated	ItemDrop	other
+black_hole	ItemDrop	other
+singularity_spark	ItemDrop	other
+pellet_antimatter	ItemDrop	other
+inf_water	ItemInfiniteFluid	logistics/fluids
+inf_water_mk2	ItemInfiniteFluid	logistics/fluids
+fluid_pack_full	ItemFluidTank	logistics/fluids
+battery_pack	ItemBatteryPack	other
+cube_power	ItemBattery	other
+hev_battery	ItemFusionCore	other
+blueprints	ItemBlueprints	other
+blueprint_folder	ItemBlueprintFolder	other
+bobmazon_hidden	ItemCatalog	other
+stamp_book	ItemStampBook	other
+siren_track	ItemCassette	other
+fluid_identifier_multi	ItemFluidIDMulti	logistics/fluids
+fluid_icon	ItemFluidIcon	logistics/fluids
+acetylene_torch	ItemBlowtorch	other
+rune_blank	ItemCustomLore	other
+rune_isa	ItemCustomLore	other
+rune_dagaz	ItemCustomLore	other
+rune_hagalaz	ItemCustomLore	other
+rune_jera	ItemCustomLore	other
+rune_thurisaz	ItemCustomLore	other
+waste_natural_uranium	ItemDepletedFuel	other
+waste_uranium	ItemDepletedFuel	other
+waste_thorium	ItemDepletedFuel	other
+waste_mox	ItemDepletedFuel	other
+waste_plutonium	ItemDepletedFuel	other
+waste_u233	ItemDepletedFuel	other
+waste_u235	ItemDepletedFuel	other
+waste_schrabidium	ItemDepletedFuel	other
+waste_zfb_mox	ItemDepletedFuel	other
+undefined	ItemCustomLore	other
+nuclear_waste_tiny	ItemNuclearWaste	other
+spawn_chopper	ItemChopper	other
+spawn_worm	ItemChopper	other
+spawn_ufo	ItemChopper	other
+spawn_duck	ItemChopper	other
+drone_linker	ItemDroneLinker	other
+power_net_tool	ItemPowerNetTool	tools
+analysis_tool	ItemAnalysisTool	tools
+coupling_tool	ItemCouplingTool	tools
+settings_tool	ItemSettingsTool	tools
+containment_box	ItemLeadBox	other
+plastic_bag	ItemPlasticBag	other
+ammo_bag	ItemAmmoBag	other
+ammo_bag_infinite	ItemAmmoBag	other
+casing_bag	ItemCasingBag	other
+pin	ItemCustomLore	other
+mp_fuselage_10_kerosene_camo		other
+mp_fuselage_10_kerosene_desert		other
+mp_fuselage_10_kerosene_sky		other
+mp_fuselage_10_kerosene_flames		other
+mp_fuselage_10_kerosene_insulation		other
+mp_fuselage_10_kerosene_sleek		other
+mp_fuselage_10_kerosene_metal		other
+mp_fuselage_10_kerosene_taint		other
+mp_fuselage_10_solid_flames		other
+mp_fuselage_10_solid_insulation		other
+mp_fuselage_10_solid_sleek		other
+mp_fuselage_10_solid_soviet_glory		other
+mp_fuselage_10_solid_cathedral		other
+mp_fuselage_10_solid_moonlit		other
+mp_fuselage_10_solid_battery		other
+mp_fuselage_10_solid_duracell		other
+mp_fuselage_10_xenon_bhole		other
+mp_fuselage_10_long_kerosene_camo		other
+mp_fuselage_10_long_kerosene_desert		other
+mp_fuselage_10_long_kerosene_sky		other
+mp_fuselage_10_long_kerosene_flames		other
+mp_fuselage_10_long_kerosene_insulation		other
+mp_fuselage_10_long_kerosene_sleek		other
+mp_fuselage_10_long_kerosene_metal		other
+mp_fuselage_10_long_kerosene_dash		other
+mp_fuselage_10_long_kerosene_taint		other
+mp_fuselage_10_long_kerosene_vap		other
+mp_fuselage_10_long_solid_flames		other
+mp_fuselage_10_long_solid_insulation		other
+mp_fuselage_10_long_solid_sleek		other
+mp_fuselage_10_long_solid_soviet_glory		other
+mp_fuselage_10_long_solid_bullet		other
+mp_fuselage_10_long_solid_silvermoonlight		other
+mp_fuselage_15_kerosene_camo		other
+mp_fuselage_15_kerosene_desert		other
+mp_fuselage_15_kerosene_sky		other
+mp_fuselage_15_kerosene_insulation		other
+mp_fuselage_15_kerosene_metal		other
+mp_fuselage_15_kerosene_decorated		other
+mp_fuselage_15_kerosene_steampunk		other
+mp_fuselage_15_kerosene_polite		other
+mp_fuselage_15_kerosene_blackjack		other
+mp_fuselage_15_kerosene_lambda		other
+mp_fuselage_15_kerosene_minuteman		other
+mp_fuselage_15_kerosene_pip		other
+mp_fuselage_15_kerosene_taint		other
+mp_fuselage_15_kerosene_yuck		other
+mp_fuselage_15_solid_insulation		other
+mp_fuselage_15_solid_desh		other
+mp_fuselage_15_solid_soviet_glory		other
+mp_fuselage_15_solid_soviet_stank		other
+mp_fuselage_15_solid_faust		other
+mp_fuselage_15_solid_silvermoonlight		other
+mp_fuselage_15_solid_snowy		other
+mp_fuselage_15_solid_panorama		other
+mp_fuselage_15_solid_roses		other
+mp_fuselage_15_solid_mimi		other
+mp_fuselage_15_hydrogen_cathedral		other
+mp_fuselage_15_20_kerosene_magnusson		other
+mp_warhead_15_nuclear_shark		other
+mp_warhead_15_nuclear_mimi		other
+orbital_assembly	ItemOrbitalAssembly	other
+gun_b92	GunB92	other
+gun_debug		other
+ammo_debug		other
+gun_pepperbox		other
+gun_light_revolver		other
+gun_light_revolver_atlas		other
+gun_light_revolver_dani		other
+gun_henry		other
+gun_henry_lincoln		other
+gun_greasegun		other
+gun_maresleg		other
+gun_maresleg_akimbo		other
+gun_maresleg_broken		other
+gun_flaregun		other
+gun_heavy_revolver		other
+gun_heavy_revolver_lilmac		other
+gun_heavy_revolver_protege		other
+gun_carbine		other
+gun_am180		other
+gun_liberator		other
+gun_congolake		other
+gun_flamer		other
+gun_flamer_topaz		other
+gun_flamer_daybreaker		other
+gun_uzi		other
+gun_uzi_akimbo		other
+gun_spas12		other
+gun_panzerschreck		other
+gun_star_f		other
+gun_star_f_akimbo		other
+gun_g3		other
+gun_g3_zebra		other
+gun_mk108		other
+gun_chemthrower		other
+gun_amat		other
+gun_amat_subtlety		other
+gun_amat_penance		other
+gun_m2		other
+gun_autoshotgun		other
+gun_autoshotgun_shredder		other
+gun_autoshotgun_sexy		other
+gun_autoshotgun_heretic		other
+gun_quadro		other
+gun_lag		other
+gun_minigun		other
+gun_minigun_dual		other
+gun_minigun_lacunae		other
+gun_missile_launcher		other
+gun_tesla_cannon		other
+gun_laser_pistol		other
+gun_laser_pistol_pew_pew		other
+gun_laser_pistol_morning_glory		other
+gun_stg77		other
+gun_tau		other
+gun_fatman		other
+gun_lasrifle		other
+gun_stinger		other
+gun_coilgun		other
+gun_hangman		other
+gun_mas36		other
+gun_bolter		other
+gun_folly		other
+gun_aberrator		other
+gun_aberrator_eott		other
+gun_double_barrel		other
+gun_double_barrel_sacred_dragon		other
+gun_n_i_4_n_i		other
+gun_fireext		other
+gun_charge_thrower		other
+gun_drill		other
+gun_pa_melee		other
+gun_pa_ranged		other
+ammo_standard		other
+ammo_secret		other
+weapon_mod_test		other
+weapon_mod_generic		other
+weapon_mod_special		other
+weapon_mod_caliber		other
+gun_b92_ammo	GunB92Cell	other
+ammo_fireext		other
+ammo_container	ItemAmmoContainer	other
+stick_dynamite	ItemGrenadeDynamite	weapons(OUT)
+stick_dynamite_fishing	ItemGrenadeFishing	weapons(OUT)
+stick_tnt	Item	other
+stick_semtex	Item	other
+stick_c4	Item	other
+grenade_shell	ItemGrenadeShell	weapons(OUT)
+grenade_filling	ItemGrenadeFilling	weapons(OUT)
+grenade_fuze	ItemGrenadeFuze	weapons(OUT)
+grenade_extra	ItemGrenadeExtra	weapons(OUT)
+grenade_universal	ItemGrenadeUniversal	weapons(OUT)
+disperser_canister_empty	Item	other
+disperser_canister	ItemDisperser	other
+glyphid_gland_empty	Item	other
+glyphid_gland	ItemDisperser	other
+ullapool_caber	WeaponSpecial	weapons(OUT)
+weaponized_starblaster_cell	WeaponizedCell	weapons(OUT)
+schrabidium_sword	ItemSwordAbility	other
+schrabidium_hammer	WeaponSpecial	weapons(OUT)
+shimmer_sledge	WeaponSpecial	weapons(OUT)
+shimmer_axe	WeaponSpecial	weapons(OUT)
+wood_gavel	WeaponSpecial	weapons(OUT)
+lead_gavel	WeaponSpecial	weapons(OUT)
+diamond_gavel	WeaponSpecial	weapons(OUT)
+mese_gavel	ItemSwordAbility	other
+steel_sword	ItemSwordAbility	other
+titanium_sword	ItemSwordAbility	other
+cobalt_sword	ItemSwordAbility	other
+cobalt_decorated_sword	ItemSwordAbility	other
+starmetal_sword	ItemSwordAbility	other
+alloy_sword	ItemSwordAbility	other
+alloy_pickaxe	ItemToolAbility	tools
+alloy_axe	ItemToolAbility	tools
+alloy_shovel	ItemToolAbility	tools
+alloy_hoe	ModHoe	other
+cmb_sword	ItemSwordAbility	other
+desh_sword	ItemSwordAbility	other
+elec_sword	ItemSwordAbilityPower	other
+dnt_sword	ItemSwordAbility	other
+matchstick	ItemMatch	other
+balefire_and_steel	ItemBalefireMatch	other
+memespoon	WeaponSpecial	weapons(OUT)
+reer_graar	ModSword	other
+stopsign	WeaponSpecial	weapons(OUT)
+sopsign	WeaponSpecial	weapons(OUT)
+chernobylsign	WeaponSpecial	weapons(OUT)
+meteorite_sword	ItemSwordMeteorite	other
+meteorite_sword_seared	ItemSwordMeteorite	other
+meteorite_sword_reforged	ItemSwordMeteorite	other
+meteorite_sword_hardened	ItemSwordMeteorite	other
+meteorite_sword_alloyed	ItemSwordMeteorite	other
+meteorite_sword_machined	ItemSwordMeteorite	other
+meteorite_sword_treated	ItemSwordMeteorite	other
+meteorite_sword_etched	ItemSwordMeteorite	other
+meteorite_sword_bred	ItemSwordMeteorite	other
+meteorite_sword_irradiated	ItemSwordMeteorite	other
+meteorite_sword_fused	ItemSwordMeteorite	other
+meteorite_sword_baleful	ItemSwordMeteorite	other
+syringe_antidote		other
+syringe_poison		other
+syringe_awesome		other
+syringe_mkunicorn	ItemSyringe	other
+iv_empty		other
+iv_blood		other
+iv_xp_empty		other
+iv_xp		other
+xanax	ItemPill	other
+fmn	ItemPill	other
+five_htp	ItemPill	other
+stealth_boy	ItemStarterKit	other
+jetpack_tank	ItemSyringe	other
+gun_kit_1	ItemRepairKit	other
+gun_kit_2	ItemRepairKit	other
+balefire_scrambled	ItemSoup	other
+balefire_and_ham	ItemSoup	other
+spongebob_macaroni	ItemLemon	other
+peas	ItemPeas	other
+glyphid_meat	ItemLemon	other
+glyphid_meat_grilled	ItemLemon	other
+egg_glyphid	Item	other
+canteen_vodka	ItemCanteen	food/medical
+flask_infusion	ItemFlask	other
+canned_conserve		other
+protection_charm	ItemModCharm	other
+meteor_charm	ItemModCharm	other
+neutrino_lens	ItemModLens	other
+gas_tester	ItemModSensor	other
+ballistic_gauntlet	ItemModTwoKick	other
+card_aos	ItemModCard	other
+cbt_device	ItemSyringe	other
+cigarette	ItemCigarette	other
+crackpipe	ItemCigarette	other
+bdcl	ItemBDCL	other
+back_tesla	ItemModTesla	other
+injector_5htp	ItemModAuto	other
+injector_knife	ItemModKnife	other
+boat_rubber	ItemBoatRubber	other
+cart	ItemModMinecart	other
+train	ItemTrain	other
+drone	ItemDrone	other
+gas_mask_olde		other
+beta		other
+bomb_caller	ItemBombCaller	other
+meteor_remote	ItemMeteorRemote	other
+reacher	Item	other
+bismuth_tool	ItemAmatExtractor	other
+meltdown_tool	ItemDyatlov	other
+liquidator_plate	ArmorLiquidator	armor
+liquidator_legs	ArmorLiquidator	armor
+liquidator_boots	ArmorLiquidator	armor
+watch	ItemCustomLore	other
+mask_of_infamy	MaskOfInfamy	other
+wings_limp	WingsMurk	other
+wings_murk	WingsMurk	other
+rebar_placer	ItemRebarPlacer	other
+wand	ItemWand	other
+wand_s	ItemWandS	other
+wand_d	ItemWandD	other
+structure_single	ItemStructureSingle	other
+structure_solid	ItemStructureSolid	other
+structure_pattern	ItemStructurePattern	other
+structure_randomized	ItemStructureRandomized	other
+structure_randomly	ItemStructureRandomly	other
+structure_custommachine	ItemCMStructure	other
+rod_of_discord	ItemDiscord	other
+polaroid	ItemPolaroid	other
+glitch	ItemGlitch	other
+book_secret	ItemCustomLore	other
+book_of_	ItemBook	other
+page_of_	ItemEnumMulti	other
+book_lemegeton	ItemBookLemegeton	other
+burnt_bark	ItemCustomLore	other
+nuke_starter_kit	ItemStarterKit	other
+nuke_advanced_kit	ItemStarterKit	other
+nuke_commercially_kit	ItemStarterKit	other
+nuke_electric_kit	ItemStarterKit	other
+hazmat_kit	ItemStarterKit	other
+hazmat_red_kit	ItemStarterKit	other
+hazmat_grey_kit	ItemStarterKit	other
+kit_custom	ItemKitCustom	other
+euphemium_kit	ItemStarterKit	other
+toolbox	ItemToolBox	tools
+loot_10	ItemLootCrate	other
+loot_15	ItemLootCrate	other
+loot_misc	ItemLootCrate	other
+bucket_mud	ItemModBucket	other
+bucket_acid	ItemModBucket	other
+bucket_toxic	ItemModBucket	other
+bucket_schrabidic_acid	ItemModBucket	other
+record_lc	ItemModRecord	other
+record_ss	ItemModRecord	other
+record_vc	ItemModRecord	other
+record_glass	ItemModRecord	other
+holotape_image	ItemHolotapeImage	other
+holotape_damaged	Item	other
+clay_tablet	ItemClayTablet	other
+chlorine1	Item	other
+chlorine2	Item	other
+chlorine3	Item	other
+chlorine4	Item	other
+chlorine5	Item	other
+chlorine6	Item	other
+chlorine7	Item	other
+chlorine8	Item	other
+pc1	Item	other
+pc2	Item	other
+pc3	Item	other
+pc4	Item	other
+pc5	Item	other
+pc6	Item	other
+pc7	Item	other
+pc8	Item	other
+cloud1	Item	other
+cloud2	Item	other
+cloud3	Item	other
+cloud4	Item	other
+cloud5	Item	other
+cloud6	Item	other
+cloud7	Item	other
+cloud8	Item	other
+orange1	Item	other
+orange2	Item	other
+orange3	Item	other
+orange4	Item	other
+orange5	Item	other
+orange6	Item	other
+orange7	Item	other
+orange8	Item	other
+achievement_icon	ItemEnumMulti	other
+mysteryshovel	ItemMS	other
+memory	ItemBattery	other
+conveyor_wand	ItemConveyorWand	other
+template_folder	Item	other
+nothing	Item	other
+broken_item	BrokenItem	other
+rtty_card	ItemRTTYCard	other
+remap	ItemRemap	other

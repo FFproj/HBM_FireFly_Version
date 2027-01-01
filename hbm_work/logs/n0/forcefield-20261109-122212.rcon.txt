@@ -1,0 +1,30 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [4, 4] to be force loaded
+
+Gamerule doMobSpawning is now set to: false
+
+Set the time to 18000
+
+Successfully filled 369 block(s)
+
+Changed the block at 8, 60, 8
+
+Modified block data of 8, 60, 8
+
+[machine] machine_forcefield behavior=ForceFieldBehavior energy=978000/1000000 signal=0 status=FE 978000 / 1000000 — shield 100 / 100 HP — ON — radius 16
+
+Summoned new Zombie
+
+Teleported Zombie to 8.500000, 60.000000, 8.500000
+
+Zombie has the following entity data: [8.5d, 43.5d, 8.5d]
+
+Modified block data of 8, 60, 8
+
+Changed the block at 24, 60, 8
+
+Modified block data of 24, 60, 8
+
+[machine] machine_forcefield behavior=ForceFieldBehavior energy=1000000/1000000 signal=0 status=FE 1000000 / 1000000 — shield 144 / 200 HP — OFF — radius 48
+
+[gui] custom menu ForceFieldMenu data=8:16960,15,3,100,0,0,16,1000
+

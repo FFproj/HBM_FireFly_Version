@@ -1,0 +1,25 @@
+# Generated soyuz materials
+newmtl engineblock
+map_Kd hbm1201machine:block/soyuz_authentic_engineblock
+newmtl bottomstage
+map_Kd hbm1201machine:block/soyuz_authentic_bottomstage
+newmtl topstage
+map_Kd hbm1201machine:block/soyuz_authentic_topstage
+newmtl payload
+map_Kd hbm1201machine:block/soyuz_authentic_payload
+newmtl payloadblocks
+map_Kd hbm1201machine:block/soyuz_authentic_payloadblocks
+newmtl les
+map_Kd hbm1201machine:block/soyuz_authentic_les
+newmtl lesthrusters
+map_Kd hbm1201machine:block/soyuz_authentic_lesthrusters
+newmtl mainengines
+map_Kd hbm1201machine:block/soyuz_authentic_mainengines
+newmtl sideengines
+map_Kd hbm1201machine:block/soyuz_authentic_sideengines
+newmtl booster
+map_Kd hbm1201machine:block/soyuz_authentic_booster
+newmtl boosterside
+map_Kd hbm1201machine:block/soyuz_authentic_boosterside
+newmtl memento
+map_Kd hbm1201machine:block/soyuz_memento

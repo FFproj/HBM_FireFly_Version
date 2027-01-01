@@ -1,0 +1,43 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 3,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_pc"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_copper"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_steel"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:coil_tungsten"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_basic"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201machine:heater_electric",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

@@ -1,0 +1,1306 @@
+Picked up JAVA_TOOL_OPTIONS: -Xmx2G -XX:MaxMetaspaceSize=768m
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :buildSrc:compileJava UP-TO-DATE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+
+> Configure project :
+Java: 17.0.15, JVM: 17.0.15+6-LTS (Microsoft), Arch: amd64
+
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :downloadMcpConfig
+> Task :extractSrg UP-TO-DATE
+> Task :createSrgToMcp UP-TO-DATE
+> Task :downloadMCMeta UP-TO-DATE
+> Task :downloadAssets UP-TO-DATE
+> Task :extractNatives UP-TO-DATE
+> Task :makeSrcDirs
+> Task :prepareRuns
+> Task :prepareRunServer
+> Task :prepareRunServerCompile UP-TO-DATE
+
+> Task :runServer
+Picked up JAVA_TOOL_OPTIONS: -Xmx2G -XX:MaxMetaspaceSize=768m
+[0.437s][info][jfr,startup] Started recording 1. No limit specified, using maxsize=250MB as default.
+[0.437s][info][jfr,startup] 
+[0.437s][info][jfr,startup] Use jcmd 22972 JFR.dump name=1 to copy recording data to file.
+2026-10-21 21:29:18,999 main WARN Advanced terminal features are not available in this environment
+[21:29:19] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserveruserdev, --gameDir, ., --fml.forgeVersion, 47.3.10, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --nogui]
+[21:29:19] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.15 by Microsoft; OS Windows 11 arch amd64 version 10.0
+[21:29:19] [main/DEBUG] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Found launch services [fmlclientdev,forgeclient,minecraft,forgegametestserverdev,fmlserveruserdev,fmlclient,fmldatauserdev,forgeserverdev,forgeserveruserdev,forgeclientdev,forgeclientuserdev,forgeserver,forgedatadev,fmlserver,fmlclientuserdev,fmlserverdev,forgedatauserdev,testharness,forgegametestserveruserdev]
+[21:29:19] [main/DEBUG] [cp.mo.mo.NameMappingServiceHandler/MODLAUNCHER]: Found naming services : [srgtomcp]
+[21:29:19] [main/DEBUG] [cp.mo.mo.LaunchPluginHandler/MODLAUNCHER]: Found launch plugins: [mixin,eventbus,slf4jfixer,object_holder_definalize,runtime_enum_extender,capability_token_subclass,accesstransformer,runtimedistcleaner]
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Discovering transformation services
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path GAMEDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path MODSDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\mods
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path CONFIGDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path FMLCONFIG is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config\fml.toml
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Found additional transformation services from discovery services: 
+[21:29:19] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserveruserdev
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Found transformer services : [mixin,fml]
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Transformation services loading
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Loading service mixin
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Loaded service mixin
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Loading service fml
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.LauncherVersion/CORE]: Found FMLLauncher version 1.0
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML 1.0 loading
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML found ModLauncher version : 10.0.9+10.0.9+main.dcd20f30
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML found AccessTransformer version : 8.0.4+66+master.c09db6d7
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML found EventBus version : 6.0.5+6.0.5+master.eb8e549b
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Found Runtime Dist Cleaner
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML found CoreMod version : 5.1.6
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Found ForgeSPI package implementation version 7.0.1+7.0.1+master.d2b38bf6
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Found ForgeSPI package specification 5
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Loaded service fml
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Configuring option handling for services
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Transformation services initializing
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformation service mixin
+[21:29:19] [main/DEBUG] [mixin/]: MixinService [ModLauncher] was successfully booted in cpw.mods.cl.ModuleClassLoader@49cb9cb5
+[21:29:19] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/Administrator/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=SERVER
+[21:29:19] [main/DEBUG] [mixin/]: Initialising Mixin Platform Manager
+[21:29:19] [main/DEBUG] [mixin/]: Adding mixin platform agents for container ModLauncher Root Container(ModLauncher:4f56a0a2)
+[21:29:19] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for ModLauncher Root Container(ModLauncher:4f56a0a2)
+[21:29:19] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container ModLauncher Root Container(ModLauncher:4f56a0a2)
+[21:29:19] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for ModLauncher Root Container(ModLauncher:4f56a0a2)
+[21:29:19] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container ModLauncher Root Container(ModLauncher:4f56a0a2)
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformation service mixin
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformation service fml
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Setting up basic FML game directories
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path GAMEDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path MODSDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\mods
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path CONFIGDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path FMLCONFIG is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config\fml.toml
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Loading configuration
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Preparing ModFile
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Preparing launch handler
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Using forgeserveruserdev as launch service
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Received command line version data  : VersionInfo[forgeVersion=47.3.10, mcVersion=1.20.1, mcpVersion=20230612.114412, forgeGroup=net.minecraftforge]
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformation service fml
+[21:29:19] [main/DEBUG] [cp.mo.mo.NameMappingServiceHandler/MODLAUNCHER]: Current naming domain is 'mcp'
+[21:29:19] [main/DEBUG] [cp.mo.mo.NameMappingServiceHandler/MODLAUNCHER]: Identified name mapping providers {srg=srgtomcp:1234}
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Transformation services begin scanning
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Beginning scan trigger - transformation service mixin
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: End scan trigger - transformation service mixin
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Beginning scan trigger - transformation service fml
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Initiating mod scan
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModListHandler/CORE]: Found mod coordinates from lists: []
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModDiscoverer/CORE]: Found Mod Locators : (mods folder:null),(maven libs:null),(exploded directory:null),(minecraft:null),(userdev classpath:null)
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModDiscoverer/CORE]: Found Dependency Locators : (JarInJar:null)
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.ta.CommonLaunchHandler/CORE]: Got mod coordinates hbm1201machine%%C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\resources\main;hbm1201machine%%C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\classes\java\main from env
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.ta.CommonLaunchHandler/CORE]: Found supplied mod coordinates [{hbm1201machine=[C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\resources\main, C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\classes\java\main]}]
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar with {minecraft} mods - versions {1.20.1}
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.3.10\7a15037366722893d76a3d0b2e9d1fd13a63a22d\javafmllanguage-1.20.1-47.3.10.jar
+[21:29:19] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.3.10\7a15037366722893d76a3d0b2e9d1fd13a63a22d\javafmllanguage-1.20.1-47.3.10.jar is missing mods.toml file
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.3.10\e67d9b3451d64ccc812cbbd33c066bd3ebbf2167\lowcodelanguage-1.20.1-47.3.10.jar
+[21:29:19] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.3.10\e67d9b3451d64ccc812cbbd33c066bd3ebbf2167\lowcodelanguage-1.20.1-47.3.10.jar is missing mods.toml file
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.3.10\2023f9726a509c5ba5a925cac934944066093de8\mclanguage-1.20.1-47.3.10.jar
+[21:29:19] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.3.10\2023f9726a509c5ba5a925cac934944066093de8\mclanguage-1.20.1-47.3.10.jar is missing mods.toml file
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.3.10\523aa0cd9a773b2b56268d8689b2fb5c1f072941\fmlcore-1.20.1-47.3.10.jar
+[21:29:19] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.3.10\523aa0cd9a773b2b56268d8689b2fb5c1f072941\fmlcore-1.20.1-47.3.10.jar is missing mods.toml file
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\resources\main
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file main with {hbm1201machine,devmonitor} mods - versions {0.1.0,1.0.0}
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file  with {forge} mods - versions {47.3.10}
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file hbm1201core-0.1.0_mapped_official_1.20.1.jar with {hbm1201core} mods - versions {0.1.0}
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201resource\0.1.0_mapped_official_1.20.1\hbm1201resource-0.1.0_mapped_official_1.20.1.jar
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file hbm1201resource-0.1.0_mapped_official_1.20.1.jar with {hbm1201resource} mods - versions {0.1.0}
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file hbm1201core-0.1.0_mapped_official_1.20.1.jar with {hbm1201core} mods - versions {0.1.0}
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201resource\0.1.0_mapped_official_1.20.1\hbm1201resource-0.1.0_mapped_official_1.20.1.jar
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file hbm1201resource-0.1.0_mapped_official_1.20.1.jar with {hbm1201resource} mods - versions {0.1.0}
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.UniqueModListBuilder/]: Found 2 mods for first modid hbm1201core, selecting most recent based on version data
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.UniqueModListBuilder/]: Selected file hbm1201core-0.1.0_mapped_official_1.20.1.jar for modid hbm1201core with version 0.1.0
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.UniqueModListBuilder/]: Found 2 mods for first modid hbm1201resource, selecting most recent based on version data
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.UniqueModListBuilder/]: Selected file hbm1201resource-0.1.0_mapped_official_1.20.1.jar for modid hbm1201resource with version 0.1.0
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from hbm1201core-0.1.0_mapped_official_1.20.1.jar, it does not contain dependency information.
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar, it does not contain dependency information.
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from main, it does not contain dependency information.
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from , it does not contain dependency information.
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from hbm1201resource-0.1.0_mapped_official_1.20.1.jar, it does not contain dependency information.
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from mclanguage-1.20.1-47.3.10.jar, it does not contain dependency information.
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from javafmllanguage-1.20.1-47.3.10.jar, it does not contain dependency information.
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from fmlcore-1.20.1-47.3.10.jar, it does not contain dependency information.
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from lowcodelanguage-1.20.1-47.3.10.jar, it does not contain dependency information.
+[21:29:19] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar with {minecraft} mods - versions {1.20.1}
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Loading mod file C:\Users\Administrator\.gradle\caches\forge_gradle\minecraft_user_repo\net\minecraftforge\forge\1.20.1-47.3.10_mapped_official_1.20.1\forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar with languages [LanguageSpec[languageName=minecraft, acceptedVersions=1]]
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file hbm1201core-0.1.0_mapped_official_1.20.1.jar with {hbm1201core} mods - versions {0.1.0}
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Loading mod file C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=[47,)]]
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\resources\main
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file main with {hbm1201machine,devmonitor} mods - versions {0.1.0,1.0.0}
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Loading mod file C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\resources\main with languages [LanguageSpec[languageName=javafml, acceptedVersions=[47,)]]
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file  with {forge} mods - versions {47.3.10}
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Loading mod file / with languages [LanguageSpec[languageName=javafml, acceptedVersions=[24,]]]
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Found coremod field_to_method with Javascript path coremods/field_to_method.js
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Found coremod field_to_instanceof with Javascript path coremods/field_to_instanceof.js
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Found coremod add_bouncer_method with Javascript path coremods/add_bouncer_method.js
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Found coremod method_redirector with Javascript path coremods/method_redirector.js
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Found coremod coremods/field_to_method.js
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Found coremod coremods/field_to_instanceof.js
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Found coremod coremods/add_bouncer_method.js
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Found coremod coremods/method_redirector.js
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201resource\0.1.0_mapped_official_1.20.1\hbm1201resource-0.1.0_mapped_official_1.20.1.jar
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file hbm1201resource-0.1.0_mapped_official_1.20.1.jar with {hbm1201resource} mods - versions {0.1.0}
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Loading mod file C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201resource\0.1.0_mapped_official_1.20.1\hbm1201resource-0.1.0_mapped_official_1.20.1.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=[47,)]]
+[21:29:19] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: End scan trigger - transformation service fml
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.LanguageLoadingProvider/CORE]: Found 3 language providers
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.LanguageLoadingProvider/CORE]: Found language provider minecraft, version 1.0
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.LanguageLoadingProvider/CORE]: Found language provider lowcodefml, version 47
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.LanguageLoadingProvider/CORE]: Found language provider javafml, version 47
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.ModSorter/]: Configured system mods: [minecraft, forge]
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.ModSorter/]: Found system mod: minecraft
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.ModSorter/]: Found system mod: forge
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.ModSorter/LOADING]: Found 10 mod requirements (10 mandatory, 0 optional)
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.ModSorter/LOADING]: Found 0 mod requirements missing (0 mandatory, 0 optional)
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.MCPNamingService/CORE]: Loaded 33222 method mappings from methods.csv
+[21:29:19] [main/DEBUG] [ne.mi.fm.lo.MCPNamingService/CORE]: Loaded 31003 field mappings from fields.csv
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Transformation services loading transformers
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformers for transformation service mixin
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformers for transformation service mixin
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformers for transformation service fml
+[21:29:20] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Loading coremod transformers
+[21:29:20] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: Loading CoreMod from coremods/field_to_method.js
+[21:29:20] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[21:29:20] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: Loading CoreMod from coremods/field_to_instanceof.js
+[21:29:20] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[21:29:20] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: Loading CoreMod from coremods/add_bouncer_method.js
+[21:29:20] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[21:29:20] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: Loading CoreMod from coremods/method_redirector.js
+[21:29:20] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@36c7cbe1 to Target : CLASS {Lnet/minecraft/world/level/biome/Biome;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@2d258eff to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/Structure;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@64502326 to Target : CLASS {Lnet/minecraft/world/effect/MobEffectInstance;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6dca31eb to Target : CLASS {Lnet/minecraft/world/level/block/LiquidBlock;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@4a058df8 to Target : CLASS {Lnet/minecraft/world/item/BucketItem;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@4b56b031 to Target : CLASS {Lnet/minecraft/world/level/block/StairBlock;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@2e7af36e to Target : CLASS {Lnet/minecraft/world/level/block/FlowerPotBlock;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@1283ca23 to Target : CLASS {Lnet/minecraft/world/item/ItemStack;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@740fefc6 to Target : CLASS {Lnet/minecraft/network/play/client/CClientSettingsPacket;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/entity/monster/Evoker$EvokerSummonSpellGoal;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/OceanMonumentPieces$OceanMonumentPiece;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/entity/EntityType;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/entity/monster/Spider;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/level/levelgen/PatrolSpawner;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/entity/monster/Zombie;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/server/commands/RaidCommand;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/entity/npc/Villager;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/entity/animal/frog/Tadpole;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/server/commands/SummonCommand;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/entity/ai/village/VillageSiege;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/entity/monster/ZombieVillager;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/OceanRuinPieces$OceanRuinPiece;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/entity/monster/Strider;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/level/NaturalSpawner;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/entity/raid/Raid;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/level/levelgen/PhantomSpawner;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/entity/animal/horse/SkeletonTrapGoal;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/WoodlandMansionPieces$WoodlandMansionPiece;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/entity/npc/CatSpawner;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@aa61e4e to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/SwampHutPiece;} {} {V}
+[21:29:20] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformers for transformation service fml
+[21:29:22] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:ModLauncher Root Container(ModLauncher:4f56a0a2)]
+[21:29:22] [main/DEBUG] [mixin/]: Processing launch tasks for PlatformAgent[MixinPlatformAgentDefault:ModLauncher Root Container(ModLauncher:4f56a0a2)]
+[21:29:22] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(hbm1201core)
+[21:29:22] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(hbm1201core)
+[21:29:22] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(hbm1201core)
+[21:29:22] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(hbm1201core)
+[21:29:22] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(hbm1201core)
+[21:29:22] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbm1201core)]
+[21:29:22] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(minecraft)
+[21:29:22] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(minecraft)
+[21:29:22] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(minecraft)
+[21:29:22] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(minecraft)
+[21:29:22] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(minecraft)
+[21:29:22] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(minecraft)]
+[21:29:22] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(forge)
+[21:29:22] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(forge)
+[21:29:22] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(forge)
+[21:29:22] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(forge)
+[21:29:22] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(forge)
+[21:29:22] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(forge)]
+[21:29:22] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(hbm1201resource)
+[21:29:22] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(hbm1201resource)
+[21:29:22] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(hbm1201resource)
+[21:29:22] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(hbm1201resource)
+[21:29:22] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(hbm1201resource)
+[21:29:22] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbm1201resource)]
+[21:29:22] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(hbm1201machine)
+[21:29:22] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(hbm1201machine)
+[21:29:22] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(hbm1201machine)
+[21:29:22] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(hbm1201machine)
+[21:29:22] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(hbm1201machine)
+[21:29:22] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbm1201machine)]
+[21:29:22] [main/DEBUG] [mixin/]: inject() running with 6 agents
+[21:29:22] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:ModLauncher Root Container(ModLauncher:4f56a0a2)]
+[21:29:22] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbm1201core)]
+[21:29:22] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(minecraft)]
+[21:29:22] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(forge)]
+[21:29:22] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbm1201resource)]
+[21:29:22] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbm1201machine)]
+[21:29:22] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserveruserdev' with arguments [--gameDir, ., --nogui]
+[21:29:22] [main/DEBUG] [mixin/]: Error cleaning class output directory: .mixin.out
+[21:29:22] [main/DEBUG] [mixin/]: Preparing mixins for MixinEnvironment[DEFAULT]
+[21:29:22] [main/DEBUG] [io.ne.ut.in.lo.InternalLoggerFactory/]: Using SLF4J as the default logging framework
+[21:29:22] [main/DEBUG] [io.ne.ut.ResourceLeakDetector/]: -Dio.netty.leakDetection.level: simple
+[21:29:22] [main/DEBUG] [io.ne.ut.ResourceLeakDetector/]: -Dio.netty.leakDetection.targetRecords: 4
+[21:29:22] [main/DEBUG] [os.ut.FileUtil/]: No oshi.properties file found from ClassLoader cpw.mods.modlauncher.TransformingClassLoader@15639d09
+[21:29:23] [main/DEBUG] [os.ut.FileUtil/]: No oshi.architecture.properties file found from ClassLoader cpw.mods.modlauncher.TransformingClassLoader@15639d09
+[21:29:23] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/EntityType
+[21:29:23] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/block/LiquidBlock
+[21:29:23] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/block/StairBlock
+[21:29:24] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/block/FlowerPotBlock
+[21:29:24] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/item/ItemStack
+[21:29:24] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/animal/frog/Tadpole
+[21:29:24] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/item/BucketItem
+[21:29:25] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/Spider
+[21:29:25] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/Zombie
+[21:29:25] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/ZombieVillager
+[21:29:25] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/Evoker$EvokerSummonSpellGoal
+[21:29:25] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/animal/horse/SkeletonTrapGoal
+[21:29:25] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/Strider
+[21:29:25] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/npc/Villager
+[21:29:26] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/effect/MobEffectInstance
+[21:29:26] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/Structure
+[21:29:26] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/structures/OceanRuinPieces$OceanRuinPiece
+[21:29:26] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/structures/SwampHutPiece
+[21:29:26] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/structures/OceanMonumentPieces$OceanMonumentPiece
+[21:29:26] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/structures/WoodlandMansionPieces$WoodlandMansionPiece
+[21:29:26] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/biome/Biome
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Creating vanilla freeze snapshot
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:fluid Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:mob_effect Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:potion Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:enchantment Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:entity_type Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block_entity_type Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:particle_type Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:menu Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:painting_variant Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:recipe_type Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:recipe_serializer Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:attribute Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:stat_type Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:command_argument_type Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:villager_profession Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:point_of_interest_type Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:memory_module_type Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sensor_type Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:schedule Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:activity Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/carver Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/feature Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:chunk_status Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/block_state_provider_type Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/foliage_placer_type Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/tree_decorator_type Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/biome Sync: VANILLA -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Vanilla freeze snapshot created
+[21:29:27] [main/DEBUG] [ne.mi.co.ForgeI18n/CORE]: Loading I18N data entries: 6430
+[21:29:27] [main/DEBUG] [ne.mi.fm.ModWorkManager/LOADING]: Using 20 threads for parallel mod-loading
+[21:29:27] [main/DEBUG] [ne.mi.fm.ja.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@15639d09 - got cpw.mods.cl.ModuleClassLoader@6cd5122d
+[21:29:27] [main/DEBUG] [ne.mi.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for org.ffp.hbm1201core.Hbm1201core
+[21:29:27] [main/DEBUG] [ne.mi.fm.ja.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@15639d09 - got cpw.mods.cl.ModuleClassLoader@6cd5122d
+[21:29:27] [main/DEBUG] [ne.mi.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for net.minecraftforge.common.ForgeMod
+[21:29:27] [main/DEBUG] [ne.mi.fm.ja.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@15639d09 - got cpw.mods.cl.ModuleClassLoader@6cd5122d
+[21:29:27] [main/DEBUG] [ne.mi.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for org.ffp.hbm1201resource.Hbm1201resource
+[21:29:27] [main/DEBUG] [ne.mi.fm.ja.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@15639d09 - got cpw.mods.cl.ModuleClassLoader@6cd5122d
+[21:29:27] [main/DEBUG] [ne.mi.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for org.ffp.hbm1201machine.Hbm1201machine
+[21:29:27] [main/DEBUG] [ne.mi.fm.ja.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@15639d09 - got cpw.mods.cl.ModuleClassLoader@6cd5122d
+[21:29:27] [main/DEBUG] [ne.mi.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for devmonitor.DevMonitor
+[21:29:27] [modloading-worker-0/WARN] [de.DevMonitor/]: [devmonitor] 开发监视已启用（dev-only，生产发布前请移除本包）
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for hbm1201resource
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.ve.fo.ForgeVersion/CORE]: Forge Version package package net.minecraftforge.versions.forge, Forge, version 47.3 from cpw.mods.modlauncher.TransformingClassLoader@15639d09
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.ve.fo.ForgeVersion/CORE]: Found Forge version 47.3.10
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.ve.fo.ForgeVersion/CORE]: Found Forge spec 47.3
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.ve.fo.ForgeVersion/CORE]: Found Forge group net.minecraftforge
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.ve.mc.MCPVersion/CORE]: MCP Version package package net.minecraftforge.versions.mcp, Minecraft, version 1.20.1 from cpw.mods.modlauncher.TransformingClassLoader@15639d09
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.ve.mc.MCPVersion/CORE]: Found MC version information 1.20.1
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.ve.mc.MCPVersion/CORE]: Found MCP version information 20230612.114412
+[21:29:27] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.3.10, for MC 1.20.1 with MCP 20230612.114412
+[21:29:27] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.3.10 Initialized
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for devmonitor
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201resource.common.event.CommonSetupEvents to MOD
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Config file hbm1201core-common.toml for hbm1201core tracking
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for hbm1201core
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.common.event.WorldUnloadEvents to FORGE
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.common.event.ServerTickEvents to FORGE
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.common.event.CommonSetupEvents to MOD
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.common.event.CommandEvents to FORGE
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.common.config.Config to MOD
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for hbm1201machine
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201machine.common.event.CommonSetupEvents to MOD
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: -Dio.netty.noUnsafe: false
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: Java version: 17
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: sun.misc.Unsafe.theUnsafe: available
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: sun.misc.Unsafe.copyMemory: available
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: sun.misc.Unsafe.storeFence: available
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: java.nio.Buffer.address: available
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: direct buffer constructor: unavailable
+java.lang.UnsupportedOperationException: Reflective setAccessible(true) disabled
+	at io.netty.util.internal.ReflectionUtil.trySetAccessible(ReflectionUtil.java:31) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.internal.PlatformDependent0$5.run(PlatformDependent0.java:288) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at java.security.AccessController.doPrivileged(AccessController.java:318) ~[?:?] {}
+	at io.netty.util.internal.PlatformDependent0.<clinit>(PlatformDependent0.java:282) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.internal.PlatformDependent.isAndroid(PlatformDependent.java:333) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.internal.PlatformDependent.<clinit>(PlatformDependent.java:88) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.ConstantPool.<init>(ConstantPool.java:34) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.AttributeKey$1.<init>(AttributeKey.java:27) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.AttributeKey.<clinit>(AttributeKey.java:27) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at net.minecraftforge.network.NetworkConstants.<clinit>(NetworkConstants.java:34) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23190%23197!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeMod.<init>(ForgeMod.java:429) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23190%23197!/:?] {re:classloading}
+	at jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?] {}
+	at jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[?:?] {}
+	at jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?] {}
+	at java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500) ~[?:?] {}
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:481) ~[?:?] {}
+	at net.minecraftforge.fml.javafmlmod.FMLModContainer.constructMod(FMLModContainer.java:77) ~[javafmllanguage-1.20.1-47.3.10.jar%23192!/:?] {}
+	at net.minecraftforge.fml.ModContainer.lambda$buildTransitionHandler$4(ModContainer.java:124) ~[fmlcore-1.20.1-47.3.10.jar%23195!/:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796) ~[?:?] {}
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?] {}
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?] {}
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: java.nio.Bits.unaligned: available, true
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: jdk.internal.misc.Unsafe.allocateUninitializedArray(int): unavailable
+java.lang.IllegalAccessException: class io.netty.util.internal.PlatformDependent0$7 (in module io.netty.common) cannot access class jdk.internal.misc.Unsafe (in module java.base) because module java.base does not export jdk.internal.misc to module io.netty.common
+	at jdk.internal.reflect.Reflection.newIllegalAccessException(Reflection.java:392) ~[?:?] {}
+	at java.lang.reflect.AccessibleObject.checkAccess(AccessibleObject.java:674) ~[?:?] {}
+	at java.lang.reflect.Method.invoke(Method.java:561) ~[?:?] {}
+	at io.netty.util.internal.PlatformDependent0$7.run(PlatformDependent0.java:410) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at java.security.AccessController.doPrivileged(AccessController.java:318) ~[?:?] {}
+	at io.netty.util.internal.PlatformDependent0.<clinit>(PlatformDependent0.java:401) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.internal.PlatformDependent.isAndroid(PlatformDependent.java:333) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.internal.PlatformDependent.<clinit>(PlatformDependent.java:88) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.ConstantPool.<init>(ConstantPool.java:34) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.AttributeKey$1.<init>(AttributeKey.java:27) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.AttributeKey.<clinit>(AttributeKey.java:27) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at net.minecraftforge.network.NetworkConstants.<clinit>(NetworkConstants.java:34) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23190%23197!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeMod.<init>(ForgeMod.java:429) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23190%23197!/:?] {re:classloading}
+	at jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?] {}
+	at jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[?:?] {}
+	at jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?] {}
+	at java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500) ~[?:?] {}
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:481) ~[?:?] {}
+	at net.minecraftforge.fml.javafmlmod.FMLModContainer.constructMod(FMLModContainer.java:77) ~[javafmllanguage-1.20.1-47.3.10.jar%23192!/:?] {}
+	at net.minecraftforge.fml.ModContainer.lambda$buildTransitionHandler$4(ModContainer.java:124) ~[fmlcore-1.20.1-47.3.10.jar%23195!/:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796) ~[?:?] {}
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?] {}
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?] {}
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: java.nio.DirectByteBuffer.<init>(long, int): unavailable
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: sun.misc.Unsafe: available
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: maxDirectMemory: 2147483648 bytes (maybe)
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.tmpdir: C:\Users\Administrator\AppData\Local\Temp (java.io.tmpdir)
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.bitMode: 64 (sun.arch.data.model)
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: Platform: Windows
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.maxDirectMemory: -1 bytes
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.uninitializedArrayAllocationThreshold: -1
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.CleanerJava9/]: java.nio.ByteBuffer.cleaner(): available
+[21:29:27] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.noPreferDirect: false
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.co.ForgeMod/FORGEMOD]: Loading Network data for FML net version: FML3
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Config file forge-client.toml for forge tracking
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Config file forge-server.toml for forge tracking
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.fm.ModLoadingContext/]: Attempted to register an empty config for type COMMON on mod forge
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for forge
+[21:29:27] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing net.minecraftforge.common.ForgeSpawnEggItem$CommonHandler to MOD
+[21:29:27] [main/DEBUG] [ne.mi.re.ObjectHolderRegistry/REGISTRIES]: Processing ObjectHolder annotations
+[21:29:27] [main/DEBUG] [ne.mi.re.ObjectHolderRegistry/REGISTRIES]: Found 4276 ObjectHolder annotations
+[21:29:27] [main/DEBUG] [ne.mi.co.ca.CapabilityManager/CAPABILITIES]: Attempting to automatically register: Lnet/minecraftforge/energy/IEnergyStorage;
+[21:29:27] [main/DEBUG] [ne.mi.co.ca.CapabilityManager/CAPABILITIES]: Attempting to automatically register: Lnet/minecraftforge/fluids/capability/IFluidHandler;
+[21:29:27] [main/DEBUG] [ne.mi.co.ca.CapabilityManager/CAPABILITIES]: Attempting to automatically register: Lnet/minecraftforge/fluids/capability/IFluidHandlerItem;
+[21:29:27] [main/DEBUG] [ne.mi.co.ca.CapabilityManager/CAPABILITIES]: Attempting to automatically register: Lnet/minecraftforge/items/IItemHandler;
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Unfreezing vanilla registries
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:sound_event
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:sound_event
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:fluid
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:fluid
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:block
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:block
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:attribute
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:attribute
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:mob_effect
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:mob_effect
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:particle_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:particle_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:item
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:item
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:entity_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:entity_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:sensor_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:sensor_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:memory_module_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:memory_module_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:potion
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:potion
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:game_event
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:game_event
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:enchantment
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:enchantment
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:block_entity_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:block_entity_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:painting_variant
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:painting_variant
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:stat_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:stat_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:custom_stat
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:custom_stat
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:chunk_status
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:chunk_status
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:rule_test
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:rule_test
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:rule_block_entity_modifier
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:rule_block_entity_modifier
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:pos_rule_test
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:pos_rule_test
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:menu
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:menu
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:recipe_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:recipe_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:recipe_serializer
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:recipe_serializer
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:position_source_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:position_source_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:command_argument_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:command_argument_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:villager_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:villager_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:villager_profession
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:villager_profession
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:point_of_interest_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:point_of_interest_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:schedule
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:schedule
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:activity
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:activity
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_pool_entry_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_pool_entry_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_function_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_function_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_condition_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_condition_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_number_provider_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_number_provider_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_nbt_provider_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_nbt_provider_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_score_provider_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_score_provider_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:float_provider_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:float_provider_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:int_provider_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:int_provider_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:height_provider_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:height_provider_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:block_predicate_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:block_predicate_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/carver
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/carver
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/feature
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/feature
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_processor
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_processor
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_placement
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_placement
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_piece
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_piece
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/placement_modifier_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/placement_modifier_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/block_state_provider_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/block_state_provider_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/foliage_placer_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/foliage_placer_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/trunk_placer_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/trunk_placer_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/root_placer_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/root_placer_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/tree_decorator_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/tree_decorator_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/feature_size_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/feature_size_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/biome_source
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/biome_source
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/chunk_generator
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/chunk_generator
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/material_condition
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/material_condition
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/material_rule
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/material_rule
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/density_function_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/density_function_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_pool_element
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_pool_element
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:cat_variant
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:cat_variant
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:frog_variant
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:frog_variant
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:banner_pattern
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:banner_pattern
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:instrument
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:instrument
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:decorated_pot_patterns
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:decorated_pot_patterns
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:creative_mode_tab
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:creative_mode_tab
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:biome_modifier_serializers
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:biome_modifier_serializers
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:display_contexts
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:display_contexts
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:entity_data_serializers
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:entity_data_serializers
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:fluid_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:fluid_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:global_loot_modifier_serializers
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:global_loot_modifier_serializers
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:holder_set_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:holder_set_type
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:structure_modifier_serializers
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:structure_modifier_serializers
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/biome
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/biome
+[21:29:27] [main/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Loading configs type COMMON
+[21:29:27] [main/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Built TOML config for C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config\hbm1201core-common.toml
+[21:29:27] [main/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Loaded TOML config file C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config\hbm1201core-common.toml
+[21:29:27] [main/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Watching TOML config file C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config\hbm1201core-common.toml for changes
+[21:29:27] [main/DEBUG] [ne.mi.fm.DeferredWorkQueue/LOADING]: Dispatching synchronous work for work queue COMMON_SETUP: 1 jobs
+[21:29:27] [main/DEBUG] [ne.mi.fm.DeferredWorkQueue/LOADING]: Synchronous work queue completed in 4.910 ms
+[21:29:27] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Freezing registries
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:fluid Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:mob_effect Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:potion Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:enchantment Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:entity_type Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block_entity_type Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:particle_type Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:menu Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:painting_variant Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:recipe_type Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:recipe_serializer Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:attribute Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:stat_type Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:command_argument_type Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:villager_profession Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:point_of_interest_type Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:memory_module_type Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sensor_type Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:schedule Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:activity Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/carver Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/feature Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:chunk_status Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/block_state_provider_type Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/foliage_placer_type Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/tree_decorator_type Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/biome Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:entity_data_serializers Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:global_loot_modifier_serializers Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:biome_modifier_serializers Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:fluid_type Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:structure_modifier_serializers Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:holder_set_type Sync: FROZEN -> ACTIVE
+[21:29:27] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:display_contexts Sync: FROZEN -> ACTIVE
+[21:29:27] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[21:29:28] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: All registries frozen
+[21:29:28] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[21:29:28] [main/INFO] [ne.mi.re.GameData/REGISTRIES]: Injecting existing registry data into this CLIENT instance
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:barrel_antimatter: 1109 (init) -> 1108 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:barrel_corroded: 1105 (init) -> 1104 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:barrel_iron: 1106 (init) -> 1105 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:barrel_plastic: 1104 (init) -> 1103 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:barrel_steel: 1107 (init) -> 1106 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:barrel_tcalloy: 1108 (init) -> 1107 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:broadcaster_pc: 1126 (init) -> 1125 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:capacitor_bus: 1087 (init) -> 1086 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:capacitor_copper: 1088 (init) -> 1087 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:capacitor_gold: 1089 (init) -> 1088 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:capacitor_niobium: 1090 (init) -> 1089 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:capacitor_schrabidate: 1092 (init) -> 1091 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:capacitor_tantalium: 1091 (init) -> 1090 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:charger: 1080 (init) -> 1079 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:chimney_brick: 1143 (init) -> 1142 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:chimney_industrial: 1144 (init) -> 1143 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:fan: 1117 (init) -> 1116 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:field_disturber: 1127 (init) -> 1126 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:foundry_basin: 1099 (init) -> 1098 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:foundry_channel: 1100 (init) -> 1099 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:foundry_mold: 1098 (init) -> 1097 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:foundry_outlet: 1102 (init) -> 1101 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:foundry_slagtap: 1103 (init) -> 1102 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:foundry_tank: 1101 (init) -> 1100 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:fraction_spacer: 1146 (init) -> 1145 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:furnace_combination: 1038 (init) -> 1037 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:furnace_iron: 1036 (init) -> 1035 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:furnace_steel: 1037 (init) -> 1036 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:heater_electric: 1034 (init) -> 1033 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:heater_firebox: 1031 (init) -> 1030 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:heater_heatex: 1035 (init) -> 1034 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:heater_oilburner: 1033 (init) -> 1032 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:heater_oven: 1032 (init) -> 1031 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_arc_furnace: 1048 (init) -> 1047 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_arc_welder: 1071 (init) -> 1070 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_ashpit: 1096 (init) -> 1095 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_assembly_factory: 1069 (init) -> 1068 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_assembly_machine: 1068 (init) -> 1067 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_autocrafter: 1056 (init) -> 1055 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_autosaw: 1050 (init) -> 1049 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_bat9000: 1094 (init) -> 1093 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_battery: 1082 (init) -> 1081 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_battery_potato: 1081 (init) -> 1080 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_boiler: 1028 (init) -> 1027 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_catalytic_cracker: 1063 (init) -> 1062 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_catalytic_reformer: 1064 (init) -> 1063 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_chemical_factory: 1058 (init) -> 1057 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_chemical_plant: 1057 (init) -> 1056 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_chungus: 1026 (init) -> 1025 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_coker: 1066 (init) -> 1065 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_combustion_engine: 1013 (init) -> 1012 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_compressor: 1051 (init) -> 1050 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_compressor_compact: 1052 (init) -> 1051 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_condenser: 1110 (init) -> 1109 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_condenser_powered: 1111 (init) -> 1110 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_conveyor_press: 1044 (init) -> 1043 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_crucible: 1047 (init) -> 1046 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_detector: 1120 (init) -> 1119 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_diesel: 1012 (init) -> 1011 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_difurnace: 1039 (init) -> 1038 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_difurnace_extension: 1097 (init) -> 1096 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_dineutronium_battery: 1085 (init) -> 1084 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_drain: 1116 (init) -> 1115 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_electrolyser: 1053 (init) -> 1052 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_epress: 1043 (init) -> 1042 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_excavator: 1076 (init) -> 1075 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_fensu: 1086 (init) -> 1085 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_flare: 1145 (init) -> 1144 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_fluidtank: 1093 (init) -> 1092 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_forcefield: 1123 (init) -> 1122 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_fracking_tower: 1075 (init) -> 1074 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_fraction_tower: 1062 (init) -> 1061 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_funnel: 1119 (init) -> 1118 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_furnace_brick: 1040 (init) -> 1039 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_hephaestus: 1027 (init) -> 1026 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_hydrotreater: 1065 (init) -> 1064 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_industrial_boiler: 1030 (init) -> 1029 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_industrial_generator: 1018 (init) -> 1017 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_industrial_turbine: 1023 (init) -> 1022 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_intake: 1118 (init) -> 1117 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_large_turbine: 1022 (init) -> 1021 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_liquefactor: 1054 (init) -> 1053 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_lithium_battery: 1083 (init) -> 1082 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_microwave: 1049 (init) -> 1048 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_mining_laser: 1077 (init) -> 1076 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_mixer: 1059 (init) -> 1058 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_orbus: 1095 (init) -> 1094 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_ore_slopper: 1078 (init) -> 1077 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_chimney_brick: 1147 (init) -> 1193 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_chimney_industrial: 1148 (init) -> 1194 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_fraction_spacer: 1149 (init) -> 1147 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_heater_electric: 1150 (init) -> 1148 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_heater_firebox: 1151 (init) -> 1149 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_heater_oven: 1152 (init) -> 1150 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_arc_furnace: 1153 (init) -> 1151 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_assembly_factory: 1154 (init) -> 1146 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_assembly_machine: 1155 (init) -> 1195 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_bat9000: 1156 (init) -> 1153 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_boiler: 1157 (init) -> 1196 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_catalytic_cracker: 1158 (init) -> 1154 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_catalytic_reformer: 1159 (init) -> 1155 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_chemical_factory: 1160 (init) -> 1156 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_chemical_plant: 1161 (init) -> 1197 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_chungus: 1162 (init) -> 1157 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_coker: 1163 (init) -> 1158 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_combustion_engine: 1164 (init) -> 1159 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_compressor: 1165 (init) -> 1160 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_compressor_compact: 1166 (init) -> 1161 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_condenser_powered: 1167 (init) -> 1163 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_conveyor_press: 1168 (init) -> 1198 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_drain: 1169 (init) -> 1164 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_electrolyser: 1170 (init) -> 1165 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_epress: 1171 (init) -> 1199 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_excavator: 1172 (init) -> 1166 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_flare: 1173 (init) -> 1168 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_fluidtank: 1174 (init) -> 1169 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_fracking_tower: 1175 (init) -> 1170 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_fraction_tower: 1176 (init) -> 1200 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_hephaestus: 1177 (init) -> 1171 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_hydrotreater: 1178 (init) -> 1201 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_industrial_boiler: 1179 (init) -> 1202 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_industrial_generator: 1180 (init) -> 1172 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_industrial_turbine: 1181 (init) -> 1173 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_large_turbine: 1182 (init) -> 1174 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_liquefactor: 1183 (init) -> 1203 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_mining_laser: 1184 (init) -> 1204 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_mixer: 1185 (init) -> 1205 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_orbus: 1186 (init) -> 1175 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_ore_slopper: 1187 (init) -> 1176 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_press: 1188 (init) -> 1206 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_pumpjack: 1189 (init) -> 1177 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_pyrooven: 1190 (init) -> 1178 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_radar_large: 1191 (init) -> 1179 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_refinery: 1192 (init) -> 1207 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_solar_boiler: 1193 (init) -> 1181 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_solidifier: 1194 (init) -> 1208 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_steam_engine: 1195 (init) -> 1182 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_strand_caster: 1196 (init) -> 1183 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_tower_large: 1197 (init) -> 1184 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_tower_small: 1198 (init) -> 1185 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_turbinegas: 1199 (init) -> 1187 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_turbofan: 1200 (init) -> 1188 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_vacuum_distill: 1201 (init) -> 1209 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_machine_well: 1202 (init) -> 1210 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_pump_electric: 1203 (init) -> 1211 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_part_pump_steam: 1204 (init) -> 1212 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_precass: 1070 (init) -> 1069 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_press: 1042 (init) -> 1041 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_pumpjack: 1074 (init) -> 1073 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_pyrooven: 1067 (init) -> 1066 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_radar: 1129 (init) -> 1128 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_radar_large: 1130 (init) -> 1129 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_refinery: 1060 (init) -> 1059 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_satlinker: 1128 (init) -> 1127 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_sawmill: 1045 (init) -> 1044 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_schrabidium_battery: 1084 (init) -> 1083 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_shredder: 1041 (init) -> 1040 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_siren: 1122 (init) -> 1121 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_solar_boiler: 1019 (init) -> 1018 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_soldering_station: 1072 (init) -> 1071 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_solidifier: 1055 (init) -> 1054 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_steam_engine: 1020 (init) -> 1019 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_stirling: 1014 (init) -> 1013 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_stirling_creative: 1016 (init) -> 1015 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_stirling_steel: 1015 (init) -> 1014 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_strand_caster: 1046 (init) -> 1045 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_teleporter: 1132 (init) -> 1131 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_tower_large: 1113 (init) -> 1112 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_tower_small: 1112 (init) -> 1111 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_transformer: 1121 (init) -> 1120 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_turbine: 1021 (init) -> 1020 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_turbinegas: 1024 (init) -> 1023 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_turbofan: 1025 (init) -> 1024 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_vacuum_distill: 1061 (init) -> 1060 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_well: 1073 (init) -> 1072 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:machine_wood_burner: 1017 (init) -> 1016 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:mass_storage: 1138 (init) -> 1137 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:old_boiler: 1029 (init) -> 1028 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:pump_electric: 1079 (init) -> 1078 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:pump_steam: 1115 (init) -> 1114 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:radar_screen: 1131 (init) -> 1130 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:radiobox: 1124 (init) -> 1123 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:radiorec: 1125 (init) -> 1124 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:rail_booster: 1142 (init) -> 1141 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:rail_highspeed: 1141 (init) -> 1140 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:rail_narrow: 1140 (init) -> 1139 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:rail_wood: 1139 (init) -> 1138 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:sat_dock: 1134 (init) -> 1133 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:solar_mirror: 1114 (init) -> 1113 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:soyuz_capsule: 1136 (init) -> 1135 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:soyuz_launcher: 1135 (init) -> 1134 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:struct_soyuz_core: 1137 (init) -> 1136 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Fixed minecraft:block id mismatch hbm1201machine:teleanchor: 1133 (init) -> 1132 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:barrel_antimatter: 1372 (init) -> 1371 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:barrel_corroded: 1368 (init) -> 1367 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:barrel_iron: 1369 (init) -> 1368 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:barrel_plastic: 1367 (init) -> 1366 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:barrel_steel: 1370 (init) -> 1369 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:barrel_tcalloy: 1371 (init) -> 1370 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:broadcaster_pc: 1389 (init) -> 1388 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:capacitor_bus: 1350 (init) -> 1349 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:capacitor_copper: 1351 (init) -> 1350 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:capacitor_gold: 1352 (init) -> 1351 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:capacitor_niobium: 1353 (init) -> 1352 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:capacitor_schrabidate: 1355 (init) -> 1354 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:capacitor_tantalium: 1354 (init) -> 1353 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:charger: 1343 (init) -> 1342 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:chimney_brick: 1406 (init) -> 1405 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:chimney_industrial: 1407 (init) -> 1406 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:fan: 1380 (init) -> 1379 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:field_disturber: 1390 (init) -> 1389 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:foundry_basin: 1362 (init) -> 1361 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:foundry_channel: 1363 (init) -> 1362 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:foundry_mold: 1361 (init) -> 1360 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:foundry_outlet: 1365 (init) -> 1364 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:foundry_slagtap: 1366 (init) -> 1365 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:foundry_tank: 1364 (init) -> 1363 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:fraction_spacer: 1409 (init) -> 1408 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:furnace_combination: 1301 (init) -> 1300 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:furnace_iron: 1299 (init) -> 1298 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:furnace_steel: 1300 (init) -> 1299 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:heater_electric: 1297 (init) -> 1296 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:heater_firebox: 1294 (init) -> 1293 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:heater_heatex: 1298 (init) -> 1297 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:heater_oilburner: 1296 (init) -> 1295 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:heater_oven: 1295 (init) -> 1294 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_arc_furnace: 1311 (init) -> 1310 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_arc_welder: 1334 (init) -> 1333 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_ashpit: 1359 (init) -> 1358 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_assembly_factory: 1332 (init) -> 1331 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_assembly_machine: 1331 (init) -> 1330 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_autocrafter: 1319 (init) -> 1318 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_autosaw: 1313 (init) -> 1312 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_bat9000: 1357 (init) -> 1356 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_battery: 1345 (init) -> 1344 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_battery_potato: 1344 (init) -> 1343 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_boiler: 1291 (init) -> 1290 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_catalytic_cracker: 1326 (init) -> 1325 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_catalytic_reformer: 1327 (init) -> 1326 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_chemical_factory: 1321 (init) -> 1320 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_chemical_plant: 1320 (init) -> 1319 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_chungus: 1289 (init) -> 1288 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_coker: 1329 (init) -> 1328 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_combustion_engine: 1276 (init) -> 1275 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_compressor: 1314 (init) -> 1313 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_compressor_compact: 1315 (init) -> 1314 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_condenser: 1373 (init) -> 1372 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_condenser_powered: 1374 (init) -> 1373 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_conveyor_press: 1307 (init) -> 1306 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_crucible: 1310 (init) -> 1309 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_detector: 1383 (init) -> 1382 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_diesel: 1275 (init) -> 1274 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_difurnace: 1302 (init) -> 1301 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_difurnace_extension: 1360 (init) -> 1359 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_dineutronium_battery: 1348 (init) -> 1347 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_drain: 1379 (init) -> 1378 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_electrolyser: 1316 (init) -> 1315 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_epress: 1306 (init) -> 1305 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_excavator: 1339 (init) -> 1338 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_fensu: 1349 (init) -> 1348 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_flare: 1408 (init) -> 1407 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_fluidtank: 1356 (init) -> 1355 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_forcefield: 1386 (init) -> 1385 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_fracking_tower: 1338 (init) -> 1337 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_fraction_tower: 1325 (init) -> 1324 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_funnel: 1382 (init) -> 1381 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_furnace_brick: 1303 (init) -> 1302 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_hephaestus: 1290 (init) -> 1289 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_hydrotreater: 1328 (init) -> 1327 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_industrial_boiler: 1293 (init) -> 1292 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_industrial_generator: 1281 (init) -> 1280 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_industrial_turbine: 1286 (init) -> 1285 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_intake: 1381 (init) -> 1380 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_large_turbine: 1285 (init) -> 1284 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_liquefactor: 1317 (init) -> 1316 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_lithium_battery: 1346 (init) -> 1345 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_microwave: 1312 (init) -> 1311 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_mining_laser: 1340 (init) -> 1339 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_mixer: 1322 (init) -> 1321 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_orbus: 1358 (init) -> 1357 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_ore_slopper: 1341 (init) -> 1340 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_chimney_brick: 1410 (init) -> 1456 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_chimney_industrial: 1411 (init) -> 1457 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_fraction_spacer: 1412 (init) -> 1410 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_heater_electric: 1413 (init) -> 1411 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_heater_firebox: 1414 (init) -> 1412 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_heater_oven: 1415 (init) -> 1413 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_arc_furnace: 1416 (init) -> 1414 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_assembly_factory: 1417 (init) -> 1409 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_assembly_machine: 1418 (init) -> 1458 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_bat9000: 1419 (init) -> 1416 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_boiler: 1420 (init) -> 1459 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_catalytic_cracker: 1421 (init) -> 1417 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_catalytic_reformer: 1422 (init) -> 1418 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_chemical_factory: 1423 (init) -> 1419 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_chemical_plant: 1424 (init) -> 1460 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_chungus: 1425 (init) -> 1420 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_coker: 1426 (init) -> 1421 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_combustion_engine: 1427 (init) -> 1422 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_compressor: 1428 (init) -> 1423 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_compressor_compact: 1429 (init) -> 1424 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_condenser_powered: 1430 (init) -> 1426 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_conveyor_press: 1431 (init) -> 1461 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_drain: 1432 (init) -> 1427 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_electrolyser: 1433 (init) -> 1428 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_epress: 1434 (init) -> 1462 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_excavator: 1435 (init) -> 1429 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_flare: 1436 (init) -> 1431 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_fluidtank: 1437 (init) -> 1432 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_fracking_tower: 1438 (init) -> 1433 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_fraction_tower: 1439 (init) -> 1463 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_hephaestus: 1440 (init) -> 1434 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_hydrotreater: 1441 (init) -> 1464 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_industrial_boiler: 1442 (init) -> 1465 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_industrial_generator: 1443 (init) -> 1435 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_industrial_turbine: 1444 (init) -> 1436 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_large_turbine: 1445 (init) -> 1437 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_liquefactor: 1446 (init) -> 1466 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_mining_laser: 1447 (init) -> 1467 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_mixer: 1448 (init) -> 1468 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_orbus: 1449 (init) -> 1438 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_ore_slopper: 1450 (init) -> 1439 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_press: 1451 (init) -> 1469 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_pumpjack: 1452 (init) -> 1440 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_pyrooven: 1453 (init) -> 1441 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_radar_large: 1454 (init) -> 1442 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_refinery: 1455 (init) -> 1470 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_solar_boiler: 1456 (init) -> 1444 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_solidifier: 1457 (init) -> 1471 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_steam_engine: 1458 (init) -> 1445 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_strand_caster: 1459 (init) -> 1446 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_tower_large: 1460 (init) -> 1447 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_tower_small: 1461 (init) -> 1448 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_turbinegas: 1462 (init) -> 1450 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_turbofan: 1463 (init) -> 1451 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_vacuum_distill: 1464 (init) -> 1472 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_machine_well: 1465 (init) -> 1473 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_pump_electric: 1466 (init) -> 1474 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_part_pump_steam: 1467 (init) -> 1475 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_precass: 1333 (init) -> 1332 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_press: 1305 (init) -> 1304 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_pumpjack: 1337 (init) -> 1336 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_pyrooven: 1330 (init) -> 1329 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_radar: 1392 (init) -> 1391 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_radar_large: 1393 (init) -> 1392 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_refinery: 1323 (init) -> 1322 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_satlinker: 1391 (init) -> 1390 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_sawmill: 1308 (init) -> 1307 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_schrabidium_battery: 1347 (init) -> 1346 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_shredder: 1304 (init) -> 1303 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_siren: 1385 (init) -> 1384 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_solar_boiler: 1282 (init) -> 1281 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_soldering_station: 1335 (init) -> 1334 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_solidifier: 1318 (init) -> 1317 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_steam_engine: 1283 (init) -> 1282 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_stirling: 1277 (init) -> 1276 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_stirling_creative: 1279 (init) -> 1278 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_stirling_steel: 1278 (init) -> 1277 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_strand_caster: 1309 (init) -> 1308 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_teleporter: 1395 (init) -> 1394 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_tower_large: 1376 (init) -> 1375 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_tower_small: 1375 (init) -> 1374 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_transformer: 1384 (init) -> 1383 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_turbine: 1284 (init) -> 1283 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_turbinegas: 1287 (init) -> 1286 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_turbofan: 1288 (init) -> 1287 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_vacuum_distill: 1324 (init) -> 1323 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_well: 1336 (init) -> 1335 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:machine_wood_burner: 1280 (init) -> 1279 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:mass_storage: 1401 (init) -> 1400 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:old_boiler: 1292 (init) -> 1291 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:pump_electric: 1342 (init) -> 1341 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:pump_steam: 1378 (init) -> 1377 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:radar_screen: 1394 (init) -> 1393 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:radiobox: 1387 (init) -> 1386 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:radiorec: 1388 (init) -> 1387 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:rail_booster: 1405 (init) -> 1404 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:rail_highspeed: 1404 (init) -> 1403 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:rail_narrow: 1403 (init) -> 1402 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:rail_wood: 1402 (init) -> 1401 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:sat_dock: 1397 (init) -> 1396 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:solar_mirror: 1377 (init) -> 1376 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:soyuz_capsule: 1399 (init) -> 1398 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:soyuz_launcher: 1398 (init) -> 1397 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:struct_soyuz_core: 1400 (init) -> 1399 (map).
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Fixed minecraft:item id mismatch hbm1201machine:teleanchor: 1396 (init) -> 1395 (map).
+[21:29:28] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Object did not get ID it asked for. Name: hbm1201machine:fluid_pipe Expected: 1011 Got: 1152
+[21:29:28] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: hbm1201machine:fluid_pipe Expected: 1274 Got: 1415
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:fluid Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:mob_effect Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:potion Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:enchantment Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:entity_type Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block_entity_type Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:particle_type Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:menu Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:painting_variant Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:recipe_type Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:recipe_serializer Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:attribute Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:stat_type Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:command_argument_type Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:villager_profession Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:point_of_interest_type Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:memory_module_type Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sensor_type Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:schedule Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:activity Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/carver Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/feature Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:chunk_status Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/block_state_provider_type Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/foliage_placer_type Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/tree_decorator_type Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/biome Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:entity_data_serializers Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:global_loot_modifier_serializers Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:biome_modifier_serializers Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:fluid_type Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:structure_modifier_serializers Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:holder_set_type Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:display_contexts Sync: ACTIVE -> STAGING
+[21:29:28] [main/DEBUG] [ne.mi.re.ObjectHolderRegistry/REGISTRIES]: Applying holder lookups
+[21:29:28] [main/DEBUG] [ne.mi.re.ObjectHolderRegistry/REGISTRIES]: Holder lookups applied
+[21:29:28] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/Administrator/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.3.10_mapped_official_1.20.1/forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[21:29:28] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/Administrator/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.3.10_mapped_official_1.20.1/forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[21:29:28] [main/DEBUG] [ne.mi.se.ServerLifecycleHooks/CORE]: Generating PackInfo named mod:hbm1201core for mod file C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar
+[21:29:28] [main/DEBUG] [ne.mi.se.ServerLifecycleHooks/CORE]: Generating PackInfo named mod:forge for mod file /
+[21:29:28] [main/DEBUG] [ne.mi.se.ServerLifecycleHooks/CORE]: Generating PackInfo named mod:hbm1201resource for mod file C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201resource\0.1.0_mapped_official_1.20.1\hbm1201resource-0.1.0_mapped_official_1.20.1.jar
+[21:29:28] [main/DEBUG] [ne.mi.se.ServerLifecycleHooks/CORE]: Generating PackInfo named mod:hbm1201machine for mod file C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\resources\main
+[21:29:29] [Forge Version Check/DEBUG] [ne.mi.fm.VersionChecker/]: [forge] Received version check data:
+{
+  "homepage": "https://files.minecraftforge.net/net/minecraftforge/forge/",
+  "promos": {
+    "1.1-latest": "1.3.4.29",
+    "1.2.3-latest": "1.4.1.64",
+    "1.2.4-latest": "2.0.0.68",
+    "1.2.5-latest": "3.4.9.171",
+    "1.3.2-latest": "4.3.5.318",
+    "1.4.0-latest": "5.0.0.326",
+    "1.4.1-latest": "6.0.0.329",
+    "1.4.2-latest": "6.0.1.355",
+    "1.4.3-latest": "6.2.1.358",
+    "1.4.4-latest": "6.3.0.378",
+    "1.4.5-latest": "6.4.2.448",
+    "1.4.6-latest": "6.5.0.489",
+    "1.4.7-latest": "6.6.2.534",
+    "1.5-latest": "7.7.0.598",
+    "1.5.1-latest": "7.7.2.682",
+    "1.5.2-latest": "7.8.1.738",
+    "1.5.2-recommended": "7.8.1.738",
+    "1.6.1-latest": "8.9.0.775",
+    "1.6.2-latest": "9.10.1.871",
+    "1.6.2-recommended": "9.10.1.871",
+    "1.6.3-latest": "9.11.0.878",
+    "1.6.4-latest": "9.11.1.1345",
+    "1.6.4-recommended": "9.11.1.1345",
+    "1.7.2-latest": "10.12.2.1161",
+    "1.7.2-recommended": "10.12.2.1161",
+    "1.7.10-latest": "10.13.4.1614",
+    "1.7.10-recommended": "10.13.4.1614",
+    "1.8-latest": "11.14.4.1577",
+    "1.8-recommended": "11.14.4.1563",
+    "1.8.8-latest": "11.15.0.1655",
+    "1.8.9-latest": "11.15.1.2318",
+    "1.8.9-recommended": "11.15.1.2318",
+    "1.9-latest": "12.16.1.1938",
+    "1.9-recommended": "12.16.1.1887",
+    "1.9.4-latest": "12.17.0.2317",
+    "1.9.4-recommended": "12.17.0.2317",
+    "1.10-latest": "12.18.0.2000",
+    "1.10.2-latest": "12.18.3.2511",
+    "1.10.2-recommended": "12.18.3.2511",
+    "1.11-latest": "13.19.1.2199",
+    "1.11-recommended": "13.19.1.2189",
+    "1.11.2-latest": "13.20.1.2588",
+    "1.11.2-recommended": "13.20.1.2588",
+    "1.12-latest": "14.21.1.2443",
+    "1.12-recommended": "14.21.1.2387",
+    "1.12.1-latest": "14.22.1.2485",
+    "1.12.1-recommended": "14.22.1.2478",
+    "1.12.2-latest": "14.23.5.2864",
+    "1.12.2-recommended": "14.23.5.2859",
+    "1.13.2-latest": "25.0.223",
+    "1.14.2-latest": "26.0.63",
+    "1.14.3-latest": "27.0.60",
+    "1.14.4-latest": "28.2.30",
+    "1.14.4-recommended": "28.2.26",
+    "1.15-latest": "29.0.4",
+    "1.15.1-latest": "30.0.51",
+    "1.15.2-latest": "31.2.62",
+    "1.15.2-recommended": "31.2.57",
+    "1.16.1-latest": "32.0.108",
+    "1.16.2-latest": "33.0.61",
+    "1.16.3-latest": "34.1.42",
+    "1.16.3-recommended": "34.1.0",
+    "1.16.4-latest": "35.1.37",
+    "1.16.4-recommended": "35.1.4",
+    "1.16.5-latest": "36.2.42",
+    "1.16.5-recommended": "36.2.34",
+    "1.17.1-latest": "37.1.1",
+    "1.17.1-recommended": "37.1.1",
+    "1.18-latest": "38.0.17",
+    "1.18.1-latest": "39.1.2",
+    "1.18.1-recommended": "39.1.0",
+    "1.18.2-recommended": "40.3.0",
+    "1.18.2-latest": "40.3.12",
+    "1.19-latest": "41.1.0",
+    "1.19-recommended": "41.1.0",
+    "1.19.1-latest": "42.0.9",
+    "1.19.2-recommended": "43.5.0",
+    "1.19.2-latest": "43.5.2",
+    "1.19.3-latest": "44.1.23",
+    "1.19.3-recommended": "44.1.0",
+    "1.19.4-recommended": "45.4.0",
+    "1.19.4-latest": "45.4.5",
+    "1.20-latest": "46.0.14",
+    "1.20.1-recommended": "47.4.10",
+    "1.20.1-latest": "47.4.28",
+    "1.20.2-latest": "48.1.0",
+    "1.20.2-recommended": "48.1.0",
+    "1.20.3-latest": "49.0.2",
+    "1.20.4-latest": "49.2.13",
+    "1.20.4-recommended": "49.2.0",
+    "1.20.6-latest": "50.2.14",
+    "1.20.6-recommended": "50.2.0",
+    "1.21-latest": "51.0.33",
+    "1.21.1-latest": "52.1.20",
+    "1.21.1-recommended": "52.1.0",
+    "1.21.3-latest": "53.1.16",
+    "1.21.3-recommended": "53.1.0",
+    "1.21.4-latest": "54.1.22",
+    "1.21.4-recommended": "54.1.14",
+    "1.21.5-latest": "55.1.18",
+    "1.21.5-recommended": "55.1.0",
+    "1.21.6-latest": "56.0.9",
+    "1.21.7-latest": "57.0.3",
+    "1.21.8-latest": "58.1.26",
+    "1.21.8-recommended": "58.1.0",
+    "1.21.9-latest": "59.0.5",
+    "1.21.10-latest": "60.1.18",
+    "1.21.10-recommended": "60.1.0",
+    "1.21.11-latest": "61.2.4",
+    "1.21.11-recommended": "61.2.0",
+    "26.1-latest": "62.0.9",
+    "26.1.1-latest": "63.0.2",
+    "26.1.2-latest": "64.1.5",
+    "26.1.2-recommended": "64.1.0",
+    "26.2-latest": "65.1.5",
+    "26.2-recommended": "65.1.0",
+    "26.3-latest": "66.0.13"
+  }
+}
+[21:29:29] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.3.10 Target: 47.4.10
+[21:29:29] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/server/commands/SummonCommand
+[21:29:29] [Worker-Main-6/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/raid/Raid
+[21:29:29] [main/INFO] [minecraft/RecipeManager]: Loaded 8 recipes
+[21:29:29] [main/INFO] [minecraft/AdvancementList]: Loaded 1271 advancements
+[21:29:30] [main/DEBUG] [ne.mi.co.ForgeHooks/WP]: Gathering id map for writing to world save world
+[21:29:30] [main/DEBUG] [ne.mi.co.ForgeHooks/WP]: ID Map collection complete world
+[21:29:30] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.20.1
+[21:29:30] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[21:29:30] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[21:29:30] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[21:29:30] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on *:25565
+[21:29:30] [Server thread/DEBUG] [ne.mi.ne.DualStackUtils/]: Detected IPv6 address: "0:0:0:0:0:0:0:0"
+[21:29:30] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using default channel type
+[21:29:30] [Server thread/DEBUG] [io.ne.ch.MultithreadEventLoopGroup/]: -Dio.netty.eventLoopThreads: 40
+[21:29:30] [Server thread/DEBUG] [io.ne.ut.in.InternalThreadLocalMap/]: -Dio.netty.threadLocalMap.stringBuilder.initialSize: 1024
+[21:29:30] [Server thread/DEBUG] [io.ne.ut.in.InternalThreadLocalMap/]: -Dio.netty.threadLocalMap.stringBuilder.maxSize: 4096
+[21:29:30] [Server thread/DEBUG] [io.ne.ch.ni.NioEventLoop/]: -Dio.netty.noKeySetOptimization: false
+[21:29:30] [Server thread/DEBUG] [io.ne.ch.ni.NioEventLoop/]: -Dio.netty.selectorAutoRebuildThreshold: 512
+[21:29:30] [Server thread/DEBUG] [io.ne.ut.in.PlatformDependent/]: org.jctools-core.MpscChunkedArrayQueue: available
+[21:29:30] [Server thread/DEBUG] [io.ne.ch.DefaultChannelId/]: -Dio.netty.processId: 22972 (auto-detected)
+[21:29:30] [Server thread/DEBUG] [io.ne.ut.NetUtil/]: -Djava.net.preferIPv4Stack: false
+[21:29:30] [Server thread/DEBUG] [io.ne.ut.NetUtil/]: -Djava.net.preferIPv6Addresses: true
+[21:29:30] [Server thread/DEBUG] [io.ne.ut.NetUtilInitializations/]: Loopback interface: lo (Software Loopback Interface 1, 127.0.0.1)
+[21:29:30] [Server thread/DEBUG] [io.ne.ut.NetUtil/]: Failed to get SOMAXCONN from sysctl and file \proc\sys\net\core\somaxconn. Default: 200
+[21:29:30] [Server thread/DEBUG] [io.ne.ch.DefaultChannelId/]: -Dio.netty.machineId: 00:e0:4c:ff:fe:71:96:c1 (auto-detected)
+[21:29:30] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.numHeapArenas: 40
+[21:29:30] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.numDirectArenas: 40
+[21:29:30] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.pageSize: 8192
+[21:29:30] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.maxOrder: 9
+[21:29:30] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.chunkSize: 4194304
+[21:29:30] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.smallCacheSize: 256
+[21:29:30] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.normalCacheSize: 64
+[21:29:30] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.maxCachedBufferCapacity: 32768
+[21:29:30] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.cacheTrimInterval: 8192
+[21:29:30] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.cacheTrimIntervalMillis: 0
+[21:29:30] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.useCacheForAllThreads: false
+[21:29:30] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.maxCachedByteBuffersPerChunk: 1023
+[21:29:30] [Server thread/DEBUG] [io.ne.bu.ByteBufUtil/]: -Dio.netty.allocator.type: pooled
+[21:29:30] [Server thread/DEBUG] [io.ne.bu.ByteBufUtil/]: -Dio.netty.threadLocalDirectBufferSize: 0
+[21:29:30] [Server thread/DEBUG] [io.ne.bu.ByteBufUtil/]: -Dio.netty.maxThreadLocalCharBufferSize: 16384
+[21:29:30] [Server thread/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Loading configs type SERVER
+[21:29:30] [Server thread/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Built TOML config for .\world\serverconfig\forge-server.toml
+[21:29:30] [Server thread/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Loaded TOML config file .\world\serverconfig\forge-server.toml
+[21:29:30] [Server thread/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Watching TOML config file .\world\serverconfig\forge-server.toml for changes
+[21:29:30] [Server thread/DEBUG] [ne.mi.co.ForgeConfig/FORGEMOD]: Loaded forge config file forge-server.toml
+[21:29:30] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world"
+[21:29:30] [Server thread/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/PhantomSpawner
+[21:29:30] [Server thread/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/PatrolSpawner
+[21:29:30] [Server thread/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/npc/CatSpawner
+[21:29:30] [Server thread/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/ai/village/VillageSiege
+[21:29:32] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[21:29:33] [Worker-Main-12/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[21:29:33] [Worker-Main-12/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[21:29:33] [Worker-Main-11/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[21:29:33] [Worker-Main-11/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate
+[21:29:34] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 7%
+[21:29:34] [Worker-Main-4/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 7%
+[21:29:34] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 7%
+[21:29:35] [Worker-Main-16/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 11%
+[21:29:35] [Worker-Main-6/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 22%
+[21:29:36] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 55%
+[21:29:36] [Worker-Main-9/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 68%
+[21:29:37] [devmonitor-profiler-report/DEBUG] [de.DevMonitor/]: ==========================================
+[devmonitor] 模组方法采样 Top-20（近 10s，采样 5 次；heap used=610MB / max=2048MB；GC 次数=51 累计耗时=456ms）
+   20.0%       1  org.ffp.hbm1201core.common.config.Config.<clinit>
+   20.0%       1  net.minecraftforge.internal.ForgeBindings.getForgeBusSupplier
+   20.0%       1  net.minecraftforge.resource.ResourcePackLoader.createPackForMod
+   20.0%       1  org.joml.Matrix3f.set
+   20.0%       1  org.ffp.hbm1201machine.common.init.ModBlocks.registerSlicedParts
+==========================================
+[21:29:37] [Worker-Main-8/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 71%
+[21:29:37] [Worker-Main-12/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 71%
+[21:29:38] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 76%
+[21:29:38] [Worker-Main-17/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 83%
+[21:29:39] [Worker-Main-9/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 86%
+[21:29:39] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 88%
+[21:29:40] [Worker-Main-10/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 91%
+[21:29:40] [Worker-Main-17/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 96%
+[21:29:40] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 8721 ms
+[21:29:40] [Server thread/INFO] [minecraft/DedicatedServer]: Done (10.349s)! For help, type "help"
+[21:29:40] [Server thread/DEBUG] [ne.mi.ne.DualStackUtils/]: Detected IPv6 address: "0:0:0:0:0:0:0:0"
+[21:29:40] [Server thread/DEBUG] [ne.mi.co.ForgeI18n/CORE]: Loading I18N data entries: 432
+[21:29:40] [Server thread/INFO] [ne.mi.ga.ForgeGameTestHooks/]: Enabled Gametest Namespaces: [hbm1201machine]
+[21:29:40] [Server thread/INFO] [ne.mi.se.pe.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[21:29:40] [Server thread/DEBUG] [io.ne.bu.AbstractByteBuf/]: -Dio.netty.buffer.checkAccessible: true
+[21:29:40] [Server thread/DEBUG] [io.ne.bu.AbstractByteBuf/]: -Dio.netty.buffer.checkBounds: true
+[21:29:40] [Server thread/DEBUG] [io.ne.ut.ResourceLeakDetectorFactory/]: Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@43c8ce65
+[21:29:40] [Server thread/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/NaturalSpawner
+[21:29:50] [Server thread/INFO] [de.DevMonitor/]: [devmonitor] heap used=977MB max=2048MB | GC次数=56 耗时=497ms | 玩家=0 实体=0 已加载区块=2209
+[21:29:57] [devmonitor-profiler-report/DEBUG] [de.DevMonitor/]: ==========================================
+[devmonitor] 模组方法采样 Top-20（近 10s，采样 1 次；heap used=982MB / max=2048MB；GC 次数=56 累计耗时=497ms）
+  100.0%       1  net.minecraftforge.event.ForgeEventFactory.onPostServerTick
+==========================================
+[21:30:00] [Server thread/INFO] [de.DevMonitor/]: [devmonitor] heap used=984MB max=2048MB | GC次数=56 耗时=497ms | 玩家=0 实体=0 已加载区块=2209
+[21:30:10] [Server thread/INFO] [de.DevMonitor/]: [devmonitor] heap used=991MB max=2048MB | GC次数=56 耗时=497ms | 玩家=0 实体=0 已加载区块=2209
+[21:30:20] [Server thread/INFO] [de.DevMonitor/]: [devmonitor] heap used=998MB max=2048MB | GC次数=56 耗时=497ms | 玩家=0 实体=0 已加载区块=2209
+[devmonitor] 剖析报告已写入: C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\devmonitor-profile.json
+[21:30:30] [Server thread/INFO] [de.DevMonitor/]: [devmonitor] heap used=1013MB max=2048MB | GC次数=56 耗时=497ms | 玩家=0 实体=0 已加载区块=2209
+[21:30:40] [Server thread/INFO] [de.DevMonitor/]: [devmonitor] heap used=1020MB max=2048MB | GC次数=56 耗时=497ms | 玩家=0 实体=0 已加载区块=2209
+[21:30:50] [Server thread/INFO] [de.DevMonitor/]: [devmonitor] heap used=1026MB max=2048MB | GC次数=56 耗时=497ms | 玩家=0 实体=0 已加载区块=2209
+
+> Task :runServer FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':runServer'.
+> Process 'command 'C:\Users\Administrator\curseforge\minecraft\Install\runtime\java-runtime-gamma\windows-x64\java-runtime-gamma\bin\java.exe'' finished with non-zero exit value -1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 1m 52s
+12 actionable tasks: 3 executed, 9 up-to-date
+EXIT=1

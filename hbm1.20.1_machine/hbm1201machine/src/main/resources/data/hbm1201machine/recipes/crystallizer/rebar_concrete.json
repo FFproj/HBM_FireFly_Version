@@ -1,0 +1,15 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "item": "hbm1201resource:rebar"
+  },
+  "fluid": {
+    "id": "concrete",
+    "amount": 1000
+  },
+  "result": {
+    "item": "hbm1201machine:concrete_rebar",
+    "count": 1
+  },
+  "duration": 1
+}

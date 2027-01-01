@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:billet_bismuth"
+    },
+    {
+      "item": "hbm1201resource:billet_bismuth"
+    },
+    {
+      "item": "hbm1201resource:billet_bismuth"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:ingot_bismuth",
+    "count": 2
+  }
+}

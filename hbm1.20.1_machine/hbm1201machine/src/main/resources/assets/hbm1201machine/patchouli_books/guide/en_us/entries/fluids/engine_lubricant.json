@@ -1,0 +1,12 @@
+{
+  "name": "Engine Lubricant",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Engine lubricant is primarily obtained from $(l:machines/fractioning)fractioning$() $(l:fluids/industrial_oil)industrial oil$(). It can be used to produce paraffin wax which allows for early production of $(l:fluids/high_performance_solvent)high-performance solvent$() or the production of $(l:fluids/petroil)petroil$(). It is also required to lubricate the combined cycle gas turbine."
+    }
+  ]
+}

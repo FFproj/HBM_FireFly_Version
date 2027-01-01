@@ -1,0 +1,44 @@
+{
+  "parent": "hbm1201nuclear:ecology/root",
+  "display": {
+    "icon": {
+      "item": "hbm1201nuclear:waste_earth"
+    },
+    "title": {
+      "translate": "advancements.hbm1201nuclear.nuclear_wasteland.title"
+    },
+    "description": {
+      "translate": "advancements.hbm1201nuclear.nuclear_wasteland.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "in_biome": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "hbm1201nuclear:nuclear_wasteland"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "in_biome"
+    ]
+  ],
+  "rewards": {
+    "experience": 10
+  }
+}

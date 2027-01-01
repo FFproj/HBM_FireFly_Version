@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "hbm1201machine:block/concrete_pillar_top",
+    "side": "hbm1201machine:block/concrete_pillar_side"
+  }
+}

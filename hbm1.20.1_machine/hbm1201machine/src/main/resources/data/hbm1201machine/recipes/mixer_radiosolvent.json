@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:mixer",
+  "output": {
+    "fluid": "hbm1201resource:radiosolvent",
+    "amount": 1000,
+    "duration": 50
+  },
+  "input1": {
+    "fluid": "hbm1201resource:reformgas",
+    "amount": 750
+  },
+  "input2": {
+    "fluid": "hbm1201resource:chlorine",
+    "amount": 250
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Weapon Steel",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_weaponsteel",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "High-purity version of $(l:materials/steel)steel$() made in a $(l:machines/rotaryfurnace)rotary furnace$(). Requires $(l:fluids/coker_gas)coker gas$(), and therefore a $(l:machines/coker)coker unit$(). Used in many mid-game weapons, weapon modifications and missile warheads."
+    }
+  ]
+}

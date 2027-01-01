@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "I",
+    "F"
+  ],
+  "key": {
+    "I": {
+      "item": "hbm1201resource:plate_iron"
+    },
+    "F": {
+      "item": "hbm1201resource:filter_coal"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:gas_mask_filter",
+    "count": 1
+  }
+}

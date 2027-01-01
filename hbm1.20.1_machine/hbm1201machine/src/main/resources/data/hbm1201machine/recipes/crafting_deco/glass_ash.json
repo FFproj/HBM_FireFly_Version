@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "hbm1201resource:ash_digamma"
+  },
+  "result": "hbm1201machine:glass_ash",
+  "experience": 10,
+  "cookingtime": 200
+}

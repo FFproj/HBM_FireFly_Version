@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["B B", "BSB"],
+  "key": {
+    "B": { "tag": "forge:ingots/firebrick" },
+    "S": { "item": "minecraft:stone_slab" }
+  },
+  "result": { "item": "hbm1201machine:foundry_mold", "count": 1 }
+}

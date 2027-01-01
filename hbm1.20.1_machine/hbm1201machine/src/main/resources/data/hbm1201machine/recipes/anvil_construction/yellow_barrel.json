@@ -1,0 +1,31 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 3,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:tank_steel"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/lead"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:nuclear_waste"
+      },
+      "count": 10
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201nuclear:yellow_barrel",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

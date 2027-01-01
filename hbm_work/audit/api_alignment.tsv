@@ -1,0 +1,23 @@
+axis	scope	value	total	pct	note
+registration.kit.first	first-party machines	0	167	0	MachineKit registration files in hbm1201machine (expected 0; first-party uses MachineRegistry)
+registration.kit.addon	addon files	1	13	7.7	addon files using MachineKit
+behavior.processing	behavior classes	16	147	10.9	shared ProcessingMachineBehavior
+behavior.contract	behavior classes	129	147	87.8	implement MachineBehavior (directly, via interface list, or ProcessingMachineBehavior)
+status.core	behavior classes	0	147	0	text status provider from core
+status.structured	behavior classes	85	147	57.8	structured statusLine() override (direct or via ProcessingMachineBehavior)
+status.semantic	machine module files	84	1098	7.7	semantic MachineStatus enum usage
+upgrade.core	behavior+menu files	52	294	17.7	core upgrade API (MachineUpgrades / UpgradeItem)
+upgrade.scanner	behavior classes	23	147	15.6	level aggregation through MachineUpgrades (not hand-rolled loops)
+upgrade.legacy	machine module files	1	1098	0.1	direct resource-module LegacyUpgradeItem references (target 0)
+menu.contract	menu classes	135	147	91.8	BaseMenu
+menu.quickMove	menu classes	129	147	87.8	shift-click override
+menu.dataBuilder	menu classes	109	147	74.1	MenuDataBuilder (declarative data slots)
+gui.declarative.first	machine module files	0	1098	0	declarative MachineGuiSpec
+gui.declarative.addon	addon files	1	13	7.7	addon adoption
+helper.autoOutput	behavior classes	0	147	0	shared auto-output helper
+helper.itemInteractions	behavior classes	41	147	27.9	shared item/tank/energy interaction helper
+render.stateSource	behavior classes	48	147	32.7	animation state source
+render.stateSource.descriptors	state-driven descriptors	52	62	83.9	animated/controller descriptors whose behaviour has a state source
+render.codeSpec	machine module files	0	1098	0	code-authored render descriptor (first-party target is JSON today)
+datagen.machine	machine+addon files	1	1111	0.1	MachineDataProvider adoption
+datagen.recipe	machine+addon files	1	1111	0.1	MachineRecipeProvider adoption

@@ -1,0 +1,16 @@
+{
+  "name": "芝加哥反应堆燃料装填器",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:pile_rod_uranium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "燃料装填器用于向$(l:nuclear/pile)芝加哥反应堆$()的燃料通道装入燃料棒。手持燃料棒右键可将其放入装填器，再次右键可手动装入反应堆。也可通过漏斗或传送带供给燃料；向装填器背面（浅灰色圆圈处）提供红石信号可触发装填动作。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "此外，装填器可以将所连接通道的信息转发给$(l:advanced/rorreader)无线红石读取器$()，例如最深处已装燃料棒的类型（元数据）和消耗程度，或通道当前温度。$(br2)另见：$(br)* $(l:nuclear/pilevent)芝加哥反应堆通风口$()$(br)* $(l:nuclear/pilecontrol)芝加哥反应堆控制棒$()"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "type": "hbm1201machine:purex",
+  "duration": 100,
+  "power": 1000,
+  "item_inputs": [
+    {
+      "item": "hbm1201resource:waste_thorium",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:kerosene",
+      "amount": 500
+    },
+    {
+      "fluid": "hbm1201resource:nitric_acid",
+      "amount": 250
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201resource:nugget_u238",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:nugget_th232",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:nugget_u233",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:nuclear_waste_tiny",
+      "count": 2
+    }
+  ]
+}

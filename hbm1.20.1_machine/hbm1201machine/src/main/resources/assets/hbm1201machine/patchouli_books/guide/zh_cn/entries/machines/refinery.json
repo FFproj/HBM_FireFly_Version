@@ -1,0 +1,12 @@
+{
+  "name": "炼油厂",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_refinery",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "用于$(l:oil/oil1)精炼$()$(l:fluids/crude_oil)原油$()或$(l:fluids/cracked_oil)裂化油$()，这些油在精炼前需要在$(l:machines/boiler)锅炉$()中加热。具有四个流体输出槽和一个固体输出槽。"
+    }
+  ]
+}

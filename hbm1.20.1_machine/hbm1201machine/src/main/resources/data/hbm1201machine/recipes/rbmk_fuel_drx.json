@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201machine:rbmk_fuel_balefire"
+    },
+    {
+      "item": "hbm1201machine:particle_digamma"
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:rbmk_fuel_drx",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_base_washed_actinide"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:bedrock_ore_primary_actinide",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:bedrock_ore_primary_actinide",
+      "count": 1
+    },
+    {
+      "item": "minecraft:gravel",
+      "count": 1
+    }
+  ]
+}

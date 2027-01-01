@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:chemical_dye_gray"
+    },
+    {
+      "item": "hbm1201resource:chemical_dye_white"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:chemical_dye_silver",
+    "count": 2
+  }
+}

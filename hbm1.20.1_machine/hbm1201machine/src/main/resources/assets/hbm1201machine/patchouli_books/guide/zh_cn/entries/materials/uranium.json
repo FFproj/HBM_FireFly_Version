@@ -1,0 +1,12 @@
+{
+  "name": "铀",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_uranium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "天然铀，轻微放射性。自身裂变能力不强，可转化为六氟化铀后在气体离心机中浓缩。ZIRNOX、RBMK 和芝加哥反应堆可以直接使用未浓缩的天然铀作为燃料。$(br2)另见：$(br)$(l:materials/uranium-233)铀-233$()$(br)$(l:materials/uranium-235)铀-235$()$(br)$(l:materials/uranium-238)铀-238$()"
+    }
+  ]
+}

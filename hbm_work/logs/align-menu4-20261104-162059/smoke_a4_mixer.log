@@ -1,0 +1,10 @@
+  PASS no server exceptions
+  PASS recipes parsed
+  PASS mixer produced solvent
+  PASS mixer working
+  PASS mixer coolant (solid input)
+  PASS mixer swapped input tanks
+  PASS mixer menu uses MenuDataBuilder (in1=3500, recipes=4, index=0)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/a4-mixer-20261104-162200.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/a4-mixer-20261104-162200.rcon.txt
+[a4-mixer] PASS

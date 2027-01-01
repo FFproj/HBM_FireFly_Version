@@ -1,0 +1,263 @@
+Compiled from "RenderCrucible.java"
+public class com.hbm.render.tileentity.RenderCrucible extends net.minecraft.client.renderer.tileentity.TileEntitySpecialRenderer implements com.hbm.render.tileentity.IItemRendererProvider,com.hbm.wiaj.actors.ITileActorRenderer {
+  public static final net.minecraft.util.ResourceLocation lava;
+
+  public com.hbm.render.tileentity.RenderCrucible();
+    Code:
+       0: aload_0
+       1: invokespecial #22                 // Method net/minecraft/client/renderer/tileentity/TileEntitySpecialRenderer."<init>":()V
+       4: return
+
+  public void func_147500_a(net.minecraft.tileentity.TileEntity, double, double, double, float);
+    Code:
+       0: invokestatic  #31                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+       3: dload_2
+       4: ldc2_w        #32                 // double 0.5d
+       7: dadd
+       8: dload         4
+      10: dload         6
+      12: ldc2_w        #32                 // double 0.5d
+      15: dadd
+      16: invokestatic  #37                 // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+      19: sipush        2896
+      22: invokestatic  #41                 // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+      25: sipush        2884
+      28: invokestatic  #41                 // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+      31: aload_1
+      32: invokevirtual #47                 // Method net/minecraft/tileentity/TileEntity.func_145832_p:()I
+      35: bipush        10
+      37: isub
+      38: tableswitch   { // 2 to 5
+
+                     2: 89
+
+                     3: 68
+
+                     4: 100
+
+                     5: 79
+               default: 108
+          }
+      68: ldc           #48                 // float 270.0f
+      70: fconst_0
+      71: fconst_1
+      72: fconst_0
+      73: invokestatic  #52                 // Method org/lwjgl/opengl/GL11.glRotatef:(FFFF)V
+      76: goto          108
+      79: fconst_0
+      80: fconst_0
+      81: fconst_1
+      82: fconst_0
+      83: invokestatic  #52                 // Method org/lwjgl/opengl/GL11.glRotatef:(FFFF)V
+      86: goto          108
+      89: ldc           #53                 // float 90.0f
+      91: fconst_0
+      92: fconst_1
+      93: fconst_0
+      94: invokestatic  #52                 // Method org/lwjgl/opengl/GL11.glRotatef:(FFFF)V
+      97: goto          108
+     100: ldc           #54                 // float 180.0f
+     102: fconst_0
+     103: fconst_1
+     104: fconst_0
+     105: invokestatic  #52                 // Method org/lwjgl/opengl/GL11.glRotatef:(FFFF)V
+     108: getstatic     #59                 // Field com/hbm/main/ResourceManager.crucible_tex:Lnet/minecraft/util/ResourceLocation;
+     111: invokestatic  #63                 // InterfaceMethod com/hbm/wiaj/actors/ITileActorRenderer.bindTexture:(Lnet/minecraft/util/ResourceLocation;)V
+     114: getstatic     #67                 // Field com/hbm/main/ResourceManager.crucible_heat:Lnet/minecraftforge/client/model/IModelCustom;
+     117: invokeinterface #72,  1           // InterfaceMethod net/minecraftforge/client/model/IModelCustom.renderAll:()V
+     122: aload_1
+     123: checkcast     #74                 // class com/hbm/tileentity/machine/TileEntityCrucible
+     126: astore        9
+     128: aload         9
+     130: getfield      #78                 // Field com/hbm/tileentity/machine/TileEntityCrucible.recipeStack:Ljava/util/List;
+     133: invokeinterface #84,  1           // InterfaceMethod java/util/List.isEmpty:()Z
+     138: ifeq          154
+     141: aload         9
+     143: getfield      #87                 // Field com/hbm/tileentity/machine/TileEntityCrucible.wasteStack:Ljava/util/List;
+     146: invokeinterface #84,  1           // InterfaceMethod java/util/List.isEmpty:()Z
+     151: ifne          419
+     154: aload         9
+     156: pop
+     157: getstatic     #91                 // Field com/hbm/tileentity/machine/TileEntityCrucible.recipeZCapacity:I
+     160: aload         9
+     162: pop
+     163: getstatic     #94                 // Field com/hbm/tileentity/machine/TileEntityCrucible.wasteZCapacity:I
+     166: iadd
+     167: istore        10
+     169: iconst_0
+     170: istore        11
+     172: aload         9
+     174: getfield      #78                 // Field com/hbm/tileentity/machine/TileEntityCrucible.recipeStack:Ljava/util/List;
+     177: invokeinterface #98,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     182: astore        12
+     184: aload         12
+     186: invokeinterface #103,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     191: ifeq          219
+     194: aload         12
+     196: invokeinterface #107,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     201: checkcast     #13                 // class com/hbm/inventory/material/Mats$MaterialStack
+     204: astore        13
+     206: iload         11
+     208: aload         13
+     210: getfield      #110                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+     213: iadd
+     214: istore        11
+     216: goto          184
+     219: aload         9
+     221: getfield      #87                 // Field com/hbm/tileentity/machine/TileEntityCrucible.wasteStack:Ljava/util/List;
+     224: invokeinterface #98,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     229: astore        12
+     231: aload         12
+     233: invokeinterface #103,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     238: ifeq          266
+     241: aload         12
+     243: invokeinterface #107,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     248: checkcast     #13                 // class com/hbm/inventory/material/Mats$MaterialStack
+     251: astore        13
+     253: iload         11
+     255: aload         13
+     257: getfield      #110                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+     260: iadd
+     261: istore        11
+     263: goto          231
+     266: iload         11
+     268: i2d
+     269: iload         10
+     271: i2d
+     272: ddiv
+     273: ldc2_w        #111                // double 0.875d
+     276: dmul
+     277: dstore        12
+     279: invokestatic  #31                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+     282: bipush        64
+     284: invokestatic  #115                // Method org/lwjgl/opengl/GL11.glPushAttrib:(I)V
+     287: sipush        2896
+     290: invokestatic  #118                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+     293: sipush        2884
+     296: invokestatic  #118                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+     299: getstatic     #123                // Field net/minecraft/client/renderer/OpenGlHelper.field_77476_b:I
+     302: ldc           #124                // float 240.0f
+     304: ldc           #124                // float 240.0f
+     306: invokestatic  #128                // Method net/minecraft/client/renderer/OpenGlHelper.func_77475_a:(IFF)V
+     309: getstatic     #130                // Field lava:Lnet/minecraft/util/ResourceLocation;
+     312: invokestatic  #63                 // InterfaceMethod com/hbm/wiaj/actors/ITileActorRenderer.bindTexture:(Lnet/minecraft/util/ResourceLocation;)V
+     315: getstatic     #136                // Field net/minecraft/client/renderer/Tessellator.field_78398_a:Lnet/minecraft/client/renderer/Tessellator;
+     318: astore        14
+     320: aload         14
+     322: fconst_0
+     323: fconst_1
+     324: fconst_0
+     325: invokevirtual #140                // Method net/minecraft/client/renderer/Tessellator.func_78375_b:(FFF)V
+     328: aload         14
+     330: invokevirtual #143                // Method net/minecraft/client/renderer/Tessellator.func_78382_b:()V
+     333: aload         14
+     335: ldc2_w        #144                // double -1.0d
+     338: ldc2_w        #32                 // double 0.5d
+     341: dload         12
+     343: dadd
+     344: ldc2_w        #144                // double -1.0d
+     347: dconst_0
+     348: dconst_0
+     349: invokevirtual #149                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     352: aload         14
+     354: ldc2_w        #144                // double -1.0d
+     357: ldc2_w        #32                 // double 0.5d
+     360: dload         12
+     362: dadd
+     363: dconst_1
+     364: dconst_0
+     365: dconst_1
+     366: invokevirtual #149                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     369: aload         14
+     371: dconst_1
+     372: ldc2_w        #32                 // double 0.5d
+     375: dload         12
+     377: dadd
+     378: dconst_1
+     379: dconst_1
+     380: dconst_1
+     381: invokevirtual #149                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     384: aload         14
+     386: dconst_1
+     387: ldc2_w        #32                 // double 0.5d
+     390: dload         12
+     392: dadd
+     393: ldc2_w        #144                // double -1.0d
+     396: dconst_1
+     397: dconst_0
+     398: invokevirtual #149                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     401: aload         14
+     403: invokevirtual #152                // Method net/minecraft/client/renderer/Tessellator.func_78381_a:()I
+     406: pop
+     407: sipush        2896
+     410: invokestatic  #41                 // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+     413: invokestatic  #155                // Method org/lwjgl/opengl/GL11.glPopAttrib:()V
+     416: invokestatic  #158                // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     419: invokestatic  #158                // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     422: return
+
+  public net.minecraft.item.Item getItemForRenderer();
+    Code:
+       0: getstatic     #182                // Field com/hbm/blocks/ModBlocks.machine_crucible:Lnet/minecraft/block/Block;
+       3: invokestatic  #188                // Method net/minecraft/item/Item.func_150898_a:(Lnet/minecraft/block/Block;)Lnet/minecraft/item/Item;
+       6: areturn
+
+  public net.minecraftforge.client.IItemRenderer getRenderer();
+    Code:
+       0: new           #11                 // class com/hbm/render/tileentity/RenderCrucible$1
+       3: dup
+       4: aload_0
+       5: invokespecial #193                // Method com/hbm/render/tileentity/RenderCrucible$1."<init>":(Lcom/hbm/render/tileentity/RenderCrucible;)V
+       8: areturn
+
+  public void renderActor(com.hbm.wiaj.WorldInAJar, int, float, net.minecraft.nbt.NBTTagCompound);
+    Code:
+       0: aload         4
+       2: ldc           #196                // String x
+       4: invokevirtual #202                // Method net/minecraft/nbt/NBTTagCompound.func_74762_e:(Ljava/lang/String;)I
+       7: istore        5
+       9: aload         4
+      11: ldc           #203                // String y
+      13: invokevirtual #202                // Method net/minecraft/nbt/NBTTagCompound.func_74762_e:(Ljava/lang/String;)I
+      16: istore        6
+      18: aload         4
+      20: ldc           #204                // String z
+      22: invokevirtual #202                // Method net/minecraft/nbt/NBTTagCompound.func_74762_e:(Ljava/lang/String;)I
+      25: istore        7
+      27: aload_0
+      28: aload_1
+      29: iload         5
+      31: iload         6
+      33: iload         7
+      35: invokevirtual #210                // Method com/hbm/wiaj/WorldInAJar.func_147438_o:(III)Lnet/minecraft/tileentity/TileEntity;
+      38: iload         5
+      40: i2d
+      41: iload         6
+      43: i2d
+      44: iload         7
+      46: i2d
+      47: fload_3
+      48: invokevirtual #212                // Method func_147500_a:(Lnet/minecraft/tileentity/TileEntity;DDDF)V
+      51: return
+
+  public void updateActor(int, net.minecraft.nbt.NBTTagCompound);
+    Code:
+       0: return
+
+  static void access$000(com.hbm.render.tileentity.RenderCrucible, net.minecraft.util.ResourceLocation);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #224                // Method func_147499_a:(Lnet/minecraft/util/ResourceLocation;)V
+       5: return
+
+  static {};
+    Code:
+       0: new           #229                // class net/minecraft/util/ResourceLocation
+       3: dup
+       4: ldc           #231                // String hbm
+       6: ldc           #233                // String textures/models/machines/lava.png
+       8: invokespecial #236                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      11: putstatic     #130                // Field lava:Lnet/minecraft/util/ResourceLocation;
+      14: return
+}

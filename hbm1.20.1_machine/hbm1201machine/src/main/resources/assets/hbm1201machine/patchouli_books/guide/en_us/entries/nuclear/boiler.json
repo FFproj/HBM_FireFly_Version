@@ -1,0 +1,20 @@
+{
+  "name": "RBMK Steam Channel",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_boiler",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The RBMK steam channel is the primary way for the RBMK to be cooled, and to extract energy from it. The steam channel will use as much water as it can at once to cool itself down to the target temperature, i.e. the temperature of the steam type that is configured in the compressor. Since $(l:nuclear/rod)fuel channels$() are the only parts in the RBMK that actively heat up, it's recommended to put the steam channels as close as possible to them. Like most RBMK components, the steam channels do not block neutrons, so they can be connected cardinally to fuel channels."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The compressor settings allow higher density steam to be output, but higher density steam is hotter, which means that the reactor as a whole must run at a higher temperature, leaving less margin for safety. However, higher density steam generates more power, assuming the reactor can handle the higher temperature without having to be throttled. In practice, most reactors will work fine with regular uncompressed steam. The compression level can be configured remotely via the $(l:nuclear/console)console$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The steam channel only accepts water from the bottom and outputs steam at the top. An $(l:nuclear/loader)RBMK steam connector$() can be placed underneath the water pipe on a steam channel to allow steam extraction from the bottom as well."
+    }
+  ]
+}

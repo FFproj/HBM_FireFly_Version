@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:silex",
+  "input": { "item": "hbm1201resource:ingot_am_mix" },
+  "fluid_produced": 900,
+  "fluid_consumed": 100,
+  "laser": "VISIBLE",
+  "outputs": [
+    { "item": "hbm1201resource:nugget_am241", "count": 1, "weight": 3 },
+    { "item": "hbm1201resource:nugget_am242", "count": 1, "weight": 6 }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Plutonium-241",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_pu241",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Secondary fissile isotope of $(l:materials/plutonium)plutonium$(). Can be recovered from $(l:materials/plutonium-240)plutonium-240$()-rich spent RBMK fuels, as well as certain types of zirconium fast breefer fuels. Only used in specialized breeding fuels and as high enriched fuel, which is more powerful than its $(l:materials/plutonium-239)plutonium-239$() counterpart. Plutonium-241 in RBMKs yields americium-241 and americium-242 when reprocessed.$(br2)Highly radioactive."
+    }
+  ]
+}

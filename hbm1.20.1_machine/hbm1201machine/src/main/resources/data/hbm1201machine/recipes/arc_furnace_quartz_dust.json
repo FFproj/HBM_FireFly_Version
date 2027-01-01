@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:arc_furnace",
+  "ingredient": {
+    "tag": "forge:dusts/quartz"
+  },
+  "result": {
+    "item": "hbm1201resource:nugget_silicon",
+    "count": 3
+  },
+  "energy": 1000,
+  "processingTime": 400
+}

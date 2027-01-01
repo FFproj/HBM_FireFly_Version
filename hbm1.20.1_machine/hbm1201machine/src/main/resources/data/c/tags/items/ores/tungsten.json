@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:ore_tungsten",
+    "hbm1201resource:ore_tungsten_deepslate",
+    "hbm1201resource:ore_nether_tungsten"
+  ]
+}

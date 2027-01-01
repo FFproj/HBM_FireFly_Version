@@ -1,0 +1,29 @@
+Marked [1, 1] chunks in minecraft:overworld from [1, 1] to [2, 2] to be force loaded
+
+Changed the block at 20, 150, 20
+
+Changed the block at 24, 150, 20
+
+[gui] slots=4 tanks=1 tank0=0/8000:minecraft:empty energy=0/100000 progress=0 duration=100 status=NO_INPUT buttons=1 button0=1 spec=176x186
+
+[gui] custom menu DemoMachineMenu
+
+Modified block data of 20, 150, 20
+
+[gui] slots=4 tanks=1 tank0=4000/8000:minecraft:water energy=99560/100000 progress=22 duration=100 status=WORKING buttons=1 button0=1 spec=176x186
+
+[gui] slots=4 tanks=1 tank0=4000/8000:minecraft:water energy=97120/100000 progress=44 duration=100 status=WORKING buttons=1 button0=1 spec=176x186
+
+20, 150, 20 has the following block data: {Size: 4, Items: [{Slot: 0, id: "minecraft:stone", Count: 1b}, {Slot: 1, id: "minecraft:stone", Count: 1b}]}
+
+[gui] button id=0 handled=true buttons=1 button0=0
+
+[gui] slots=4 tanks=1 tank0=4000/8000:minecraft:water energy=97020/100000 progress=49 duration=100 status=WORKING buttons=1 button0=0 spec=176x186
+
+[gui] quickmove player_to_machine=true machine_to_player=true
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

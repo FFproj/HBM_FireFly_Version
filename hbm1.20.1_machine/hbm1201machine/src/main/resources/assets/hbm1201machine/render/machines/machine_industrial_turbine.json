@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_industrial_turbine",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_industrial_turbine.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_industrial_turbine",
+      "render_type": "cutout",
+      "cull": false
+    }
+  },
+  "static_groups": [
+    "Turbine"
+  ],
+  "animated_groups": [
+    {
+      "group": "Flywheel",
+      "pivot": [0.5, 1.5, 0.5],
+      "axis": "Z",
+      "mode": "continuous",
+      "state": "working",
+      "speed": 6.6667
+    },
+    {
+      "group": "Gauge",
+      "pivot": [0.5, 1.5, 0.5],
+      "axis": "Z",
+      "mode": "custom",
+      "controller": "hbm1201machine:industrial_turbine_gauge"
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_industrial_turbine.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

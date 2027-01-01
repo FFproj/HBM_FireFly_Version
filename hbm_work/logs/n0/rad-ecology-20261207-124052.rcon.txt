@@ -1,0 +1,22 @@
+Changed the block at 4, -60, 4
+
+Changed the block at 5, -60, 4
+
+field chunk (0,0) = 20.00 RAD/s, contaminated chunks=1
+
+field chunk (0,0) = 20.00 RAD/s, contaminated chunks=25
+
+field chunk (0,0) = 20.00 RAD/s, contaminated chunks=57
+
+field chunk (0,0) = 20.00 RAD/s, contaminated chunks=105
+
+field chunk (0,0) = 200.00 RAD/s, contaminated chunks=169
+
+field chunk (0,0) = 200.00 RAD/s, contaminated chunks=305
+
+field chunk (0,0) = 200.00 RAD/s, contaminated chunks=305
+
+field chunk (0,0) = 200.00 RAD/s, contaminated chunks=305
+
+Stopping the server
+

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CDC",
+    "ISI",
+    "CDC"
+  ],
+  "key": {
+    "C": {
+      "tag": "forge:ingots/copper"
+    },
+    "D": {
+      "item": "hbm1201resource:ducttape"
+    },
+    "I": {
+      "tag": "forge:ingots/rubber"
+    },
+    "S": {
+      "item": "hbm1201nuclear:pads_slime"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:pads_static"
+  }
+}

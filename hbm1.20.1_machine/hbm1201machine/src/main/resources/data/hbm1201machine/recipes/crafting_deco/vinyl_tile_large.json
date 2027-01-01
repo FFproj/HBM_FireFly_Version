@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " I ",
+    "IBI",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "item": "hbm1201resource:plate_polymer"
+    },
+    "B": {
+      "item": "hbm1201machine:brick_light"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:vinyl_tile_large",
+    "count": 4
+  }
+}

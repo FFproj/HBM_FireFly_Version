@@ -1,0 +1,9 @@
+compile	PASS	16:47:53
+dev_gate	PASS	16:48:17
+smoke_power	PASS	16:49:26	exit=0
+smoke_processing_batch	PASS	16:51:05	exit=0
+smoke_machine_recipes	FAIL	16:52:33	exit=1
+smoke_port_types	FAIL	16:53:23	exit=1
+smoke_tag_compat	FAIL	16:54:08	exit=1
+smoke_mass_storage	FAIL	16:54:26	exit=1
+smoke_foundry	FAIL	16:55:10	exit=1

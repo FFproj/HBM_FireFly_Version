@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:five_htp"
+    },
+    {
+      "item": "hbm1201resource:circuit_basic"
+    },
+    {
+      "tag": "forge:plates/saturnite"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:injector_5htp"
+  }
+}

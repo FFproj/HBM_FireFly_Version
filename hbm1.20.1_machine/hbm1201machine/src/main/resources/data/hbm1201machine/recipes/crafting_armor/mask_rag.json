@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": {
+      "item": "hbm1201resource:rag_damp"
+    }
+  },
+  "pattern": [
+    "RRR"
+  ],
+  "result": {
+    "item": "hbm1201nuclear:mask_rag",
+    "count": 1
+  }
+}

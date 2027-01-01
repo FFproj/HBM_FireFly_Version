@@ -1,0 +1,41 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:shell_steel"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_cast_titanium"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:magnetron"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:coil_gold"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_advanced"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:sat_head_radar",
+    "count": 1
+  },
+  "duration": 600,
+  "power": 100
+}

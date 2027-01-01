@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RCA",
+    "CIC",
+    "KCR"
+  ],
+  "key": {
+    "R": { "item": "minecraft:red_dye" },
+    "C": { "tag": "forge:wires/dense_star" },
+    "A": { "item": "hbm1201resource:gem_alexandrite" },
+    "I": { "item": "hbm1201resource:ingot_chainsteel" },
+    "K": { "item": "hbm1201machine:key" }
+  },
+  "result": { "item": "hbm1201machine:key_red" }
+}

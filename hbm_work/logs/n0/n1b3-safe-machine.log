@@ -1,0 +1,69 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :buildSrc:compileJava UP-TO-DATE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar
+
+> Configure project :
+Java: 17.0.15, JVM: 17.0.15+6-LTS (Microsoft), Arch: amd64
+
+> Task :clean
+> Task :generatePomFileForMavenJavaPublication
+
+> Task :compileJava
+C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\src\main\java\org\ffp\hbm1201machine\Hbm1201machine.java:26: 警告: [removal] FMLJavaModLoadingContext 中的 get() 已过时, 且标记为待删除
+        IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
+                                                        ^
+注: C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\src\main\java\org\ffp\hbm1201machine\client\model\MultiblockSliceBakedModel.java使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+1 个警告
+
+> Task :processResources
+> Task :classes
+> Task :jar
+> Task :downloadMcpConfig
+> Task :extractSrg
+> Task :createMcpToSrg
+The message received from the daemon indicates that the daemon has disappeared.
+Build request sent: Build{id=a70704fc-b6dd-4904-9634-5a589c126552, currentDir=C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine}
+Attempting to read last messages from the daemon log...
+Daemon pid: 14152
+  log file: C:\Users\Administrator\.gradle\daemon\8.8\daemon-14152.out.log
+----- Last  20 lines from daemon log file - daemon-14152.out.log -----
+2026-10-22T09:42:23.264+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment] Configuring env variables: [PATH, USERDOMAIN_ROAMINGPROFILE, PROCESSOR_LEVEL, SYSTEMDRIVE, ANTHROPIC_DEFAULT_OPUS_MODEL, ANTHROPIC_DEFAULT_SONNET_MODEL, SESSIONNAME, ALLUSERSPROFILE, PROCESSOR_ARCHITECTURE, PSModulePath, COREPACK_ENABLE_AUTO_PIN, PROGRAMFILES, CLAUDE_CODE_ENTRYPOINT, CLAUDECODE, CLAUDE_CODE_SUBAGENT_MODEL, USERNAME, PWD, ProgramFiles(x86), PATHEXT, SHELL, DriverData, OneDriveConsumer, CLAUDE_EFFORT, AI_AGENT, NoDefaultCurrentDirectoryInExePath, OLDPWD, WINDIR, ProgramData, ProgramW6432, HOMEPATH, ANTHROPIC_DEFAULT_FABLE_MODEL_NAME, PROCESSOR_IDENTIFIER, PUBLIC, ANTHROPIC_BASE_URL, ANTHROPIC_DEFAULT_SONNET_MODEL_NAME, ANTHROPIC_DEFAULT_HAIKU_MODEL, EXEPATH, SHLVL, LOCALAPPDATA, IntelliJ IDEA, USERDOMAIN, LOGONSERVER, JAVA_HOME, PLINK_PROTOCOL, GIT_EDITOR, TERM, CLAUDE_CODE_MESSAGING_TOKEN, MSYSTEM, OneDrive, APPDATA, ANTHROPIC_AUTH_TOKEN, CLAUDE_CODE_SESSION_ID, ANTHROPIC_MODEL, SYSTEMROOT, CLAUDE_CODE_AUTO_MODE_SERVER, CLAUDE_CODE_SESSION_ATTENDED, ANTHROPIC_DEFAULT_FABLE_MODEL, CLAUDE_CODE_CHILD_SESSION, CLAUDE_CODE_EXECPATH, CLAUDE_PID, EFC_15560, OS, COMPUTERNAME, COMMONPROGRAMFILES, COMSPEC, CLAUDE_CODE_MESSAGING_SOCKET, PROCESSOR_REVISION, CommonProgramW6432, TEMP, HOMEDRIVE, USERPROFILE, TMP, CommonProgramFiles(x86), NUMBER_OF_PROCESSORS, ANTHROPIC_DEFAULT_OPUS_MODEL_NAME, HOME]
+2026-10-22T09:42:23.265+0800 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 30: received class org.gradle.launcher.daemon.protocol.CloseInput
+2026-10-22T09:42:23.265+0800 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 30: Received IO message from client: org.gradle.launcher.daemon.protocol.CloseInput@79db55ab
+2026-10-22T09:42:23.268+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.LogToClient] About to start relaying all logs to the client via the connection.
+2026-10-22T09:42:23.268+0800 [INFO] [org.gradle.launcher.daemon.server.exec.LogToClient] The client will now receive all logging from the daemon (pid: 14152). The daemon log file: C:\Users\Administrator\.gradle\daemon\8.8\daemon-14152.out.log
+2026-10-22T09:42:23.269+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.RequestStopIfSingleUsedDaemon] Requesting daemon stop after processing Build{id=a70704fc-b6dd-4904-9634-5a589c126552, currentDir=C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine}
+2026-10-22T09:42:23.269+0800 [DEBUG] [org.gradle.launcher.daemon.server.clientinput.ClientInputForwarder] Closing this process' stdin at end of input.
+2026-10-22T09:42:23.269+0800 [LIFECYCLE] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Daemon will be stopped at the end of the build 
+2026-10-22T09:42:23.269+0800 [DEBUG] [org.gradle.launcher.daemon.server.clientinput.ClientInputForwarder] This process will no longer process any forwarded input.
+2026-10-22T09:42:23.269+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Stop as soon as idle requested. The daemon is busy: true
+2026-10-22T09:42:23.269+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon stop has been requested. Sleeping until state changes.
+2026-10-22T09:42:23.270+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2026-10-22T09:42:23.270+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=c330095a-ffc1-432e-90d2-036c21f47173,javaHome=C:\Users\Administrator\curseforge\minecraft\Install\runtime\java-runtime-gamma\windows-x64\java-runtime-gamma,javaVersion=17,daemonRegistryDir=C:\Users\Administrator\.gradle\daemon,pid=14152,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=--add-opens=java.base/java.util=ALL-UNNAMED,--add-opens=java.base/java.lang=ALL-UNNAMED,--add-opens=java.base/java.lang.invoke=ALL-UNNAMED,--add-opens=java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens=java.base/java.nio.charset=ALL-UNNAMED,--add-opens=java.base/java.net=ALL-UNNAMED,--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx3G,-Dfile.encoding=GBK,-Duser.country=CN,-Duser.language=zh,-Duser.variant]
+Java: 17.0.15, JVM: 17.0.15+6-LTS (Microsoft), Arch: amd64
+C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\src\main\java\org\ffp\hbm1201machine\Hbm1201machine.java:26: 警告: [removal] FMLJavaModLoadingContext 中的 get() 已过时, 且标记为待删除
+        IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
+                                                        ^
+注: C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\src\main\java\org\ffp\hbm1201machine\client\model\MultiblockSliceBakedModel.java使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+1 个警告
+----- End of the daemon log -----
+
+JVM crash log found: file:///C:/Users/Administrator/Desktop/HBM-1.20.1%E9%87%8D%E7%BD%AE%E6%96%B9%E6%A1%88/hbm1.20.1_machine/hbm1201machine/hs_err_pid14152.log
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Gradle build daemon disappeared unexpectedly (it may have been killed or may have crashed)
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+> Task :reobfJar

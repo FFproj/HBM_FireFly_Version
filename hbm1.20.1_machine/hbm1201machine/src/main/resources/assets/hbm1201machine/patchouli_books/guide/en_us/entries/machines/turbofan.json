@@ -1,0 +1,12 @@
+{
+  "name": "Turbofan",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_turbofan",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "An advanced generator using aviation-grade combustible fuel like $(l:fluids/kerosene)kerosene$(). Can be stopped by supplying a redstone signal to one of its ports. Beware its intake.$(br2)See also:$(br)$(l:machines/dieselgen)Diesel Generator$()$(br)$(l:machines/ice)Industrial Combustion Engine$()$(br)Combined Cycle Gas Turbine"
+    }
+  ]
+}

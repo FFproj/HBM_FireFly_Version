@@ -1,0 +1,16 @@
+{
+  "name": "Crude Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fluid obtained after extracting $(l:oil/oil)oil deposits$(). Used as the base material for all oil products, it must first be $(l:machines/boiler)heated$() and $(l:machines/refinery)processed$() to obtain products such as: $(br)$(l:fluids/heavy_oil)Heavy Oil$() $(br)$(l:fluids/naphtha)Naphtha$() $(br)$(l:fluids/light_oil)Light Oil$() $(br)$(l:fluids/petroleum_gas)Petroleum Gas$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It is also used to obtain $(l:fluids/cracked_oil)cracked oil$() and related byproducts through $(l:machines/crackingtower)cracking$(). Other methods of processing include vacuum refining, radiolysis, hydrotreating and solidification."
+    }
+  ]
+}

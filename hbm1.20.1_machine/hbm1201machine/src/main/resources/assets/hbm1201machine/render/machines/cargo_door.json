@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:cargo_door",
+  "backend": "BER",
+  "model": "hbm1201machine:models/machines/cargo_door.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/legacy_cargo_door",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [],
+  "animated_groups": [
+    {
+      "group": "DoorBot",
+      "axis": "Y",
+      "mode": "PROGRESS",
+      "state": "progress",
+      "distance": 0
+    },
+    {
+      "group": "DoorTop",
+      "axis": "Y",
+      "mode": "PROGRESS",
+      "state": "progress",
+      "distance": 0
+    },
+    {
+      "group": "Frame",
+      "axis": "Y",
+      "mode": "PROGRESS",
+      "state": "progress",
+      "distance": 0
+    }
+  ],
+  "item_pose": "static"
+}

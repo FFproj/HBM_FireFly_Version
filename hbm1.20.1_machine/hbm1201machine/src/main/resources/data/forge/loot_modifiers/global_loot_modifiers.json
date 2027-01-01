@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "entries": [
+    "hbm1201machine:launch_code_piece",
+    "hbm1201machine:launch_key",
+    "hbm1201machine:bobblehead",
+    "hbm1201machine:egg_glyphid",
+    "hbm1201machine:heart_piece",
+    "hbm1201machine:morning_glory",
+    "hbm1201machine:coin_maskman",
+    "hbm1201machine:coin_worm"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "硅",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_silicon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "生产集成电路以及任何比模拟电路更复杂的电子设备的重要材料。在电弧炉中用含二氧化硅的材料（如普通沙子、下界石英、玻璃纤维、燧石或石棉）制得。主要以晶圆（即坯料）形式使用，用电路板锻模压印后再合成各类微芯片。由于需要电弧炉，硅通常在获得$(l:materials/polymer)聚合物$()后可用，而这需要$(l:fluids/crude_oil)石油$()处理。"
+    }
+  ]
+}

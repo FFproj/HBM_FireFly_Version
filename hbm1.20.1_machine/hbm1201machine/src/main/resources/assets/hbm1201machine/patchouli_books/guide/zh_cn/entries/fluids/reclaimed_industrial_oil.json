@@ -1,0 +1,12 @@
+{
+  "name": "再生油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在$(l:machines/chemplant)化工厂$()中加工$(l:fluids/industrial_oil)工业油$()可获得再生油。可作为$(l:fluids/petroil)汽油$()的原料，或作为$(l:fluids/type_fuels)燃料$()用于补充发电。"
+    }
+  ]
+}

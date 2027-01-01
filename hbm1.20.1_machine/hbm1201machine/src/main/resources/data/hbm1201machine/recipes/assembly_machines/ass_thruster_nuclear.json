@@ -1,0 +1,35 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/dura_steel"
+      },
+      "count": 32
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/boron"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/lead"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:pipe_steel"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:thruster_nuclear",
+    "count": 1
+  },
+  "duration": 600,
+  "power": 100
+}

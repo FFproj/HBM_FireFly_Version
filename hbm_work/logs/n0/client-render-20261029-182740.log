@@ -1,0 +1,1058 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :buildSrc:compileJava UP-TO-DATE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+
+> Configure project :
+Java: 17.0.20.1, JVM: 17.0.20.1+1-LTS (Microsoft), Arch: amd64
+
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :downloadMcpConfig
+> Task :extractSrg UP-TO-DATE
+> Task :createSrgToMcp UP-TO-DATE
+> Task :downloadMCMeta UP-TO-DATE
+> Task :downloadAssets UP-TO-DATE
+> Task :extractNatives UP-TO-DATE
+> Task :makeSrcDirs
+> Task :prepareRuns
+> Task :prepareRunClient
+> Task :prepareRunClientCompile UP-TO-DATE
+
+> Task :runClient
+[0.303s][info][jfr,startup] Started recording 1. No limit specified, using maxsize=250MB as default.
+[0.303s][info][jfr,startup] 
+[0.303s][info][jfr,startup] Use jcmd 11924 JFR.dump name=1 to copy recording data to file.
+2026-10-29 18:27:58,062 main WARN Advanced terminal features are not available in this environment
+[18:27:58] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeclientuserdev, --version, MOD_DEV, --assetIndex, 5, --assetsDir, C:\Users\Administrator\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.3.10, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412]
+[18:27:58] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.20.1 by Microsoft; OS Windows 11 arch amd64 version 10.0
+[18:27:58] [main/DEBUG] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Found launch services [fmlclientdev,forgeclient,minecraft,forgegametestserverdev,fmlserveruserdev,fmlclient,fmldatauserdev,forgeserverdev,forgeserveruserdev,forgeclientdev,forgeclientuserdev,forgeserver,forgedatadev,fmlserver,fmlclientuserdev,fmlserverdev,forgedatauserdev,testharness,forgegametestserveruserdev]
+[18:27:58] [main/DEBUG] [cp.mo.mo.NameMappingServiceHandler/MODLAUNCHER]: Found naming services : [srgtomcp]
+[18:27:58] [main/DEBUG] [cp.mo.mo.LaunchPluginHandler/MODLAUNCHER]: Found launch plugins: [mixin,eventbus,slf4jfixer,object_holder_definalize,runtime_enum_extender,capability_token_subclass,accesstransformer,runtimedistcleaner]
+[18:27:58] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Discovering transformation services
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path GAMEDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path MODSDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\mods
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path CONFIGDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path FMLCONFIG is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config\fml.toml
+[18:27:58] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Found additional transformation services from discovery services: 
+[18:27:58] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[18:27:58] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
+[18:27:58] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
+[18:27:58] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Found transformer services : [mixin,fml]
+[18:27:58] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Transformation services loading
+[18:27:58] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Loading service mixin
+[18:27:58] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Loaded service mixin
+[18:27:58] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Loading service fml
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.LauncherVersion/CORE]: Found FMLLauncher version 1.0
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML 1.0 loading
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML found ModLauncher version : 10.0.9+10.0.9+main.dcd20f30
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML found AccessTransformer version : 8.0.4+66+master.c09db6d7
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML found EventBus version : 6.0.5+6.0.5+master.eb8e549b
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Found Runtime Dist Cleaner
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML found CoreMod version : 5.1.6
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Found ForgeSPI package implementation version 7.0.1+7.0.1+master.d2b38bf6
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Found ForgeSPI package specification 5
+[18:27:58] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Loaded service fml
+[18:27:58] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Configuring option handling for services
+[18:27:58] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Transformation services initializing
+[18:27:58] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformation service mixin
+[18:27:58] [main/DEBUG] [mixin/]: MixinService [ModLauncher] was successfully booted in cpw.mods.cl.ModuleClassLoader@420a85c4
+[18:27:58] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/Administrator/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
+[18:27:58] [main/DEBUG] [mixin/]: Initialising Mixin Platform Manager
+[18:27:58] [main/DEBUG] [mixin/]: Adding mixin platform agents for container ModLauncher Root Container(ModLauncher:4f56a0a2)
+[18:27:58] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for ModLauncher Root Container(ModLauncher:4f56a0a2)
+[18:27:58] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container ModLauncher Root Container(ModLauncher:4f56a0a2)
+[18:27:58] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for ModLauncher Root Container(ModLauncher:4f56a0a2)
+[18:27:58] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container ModLauncher Root Container(ModLauncher:4f56a0a2)
+[18:27:58] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformation service mixin
+[18:27:58] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformation service fml
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Setting up basic FML game directories
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path GAMEDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path MODSDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\mods
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path CONFIGDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path FMLCONFIG is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config\fml.toml
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Loading configuration
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Preparing ModFile
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Preparing launch handler
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Using forgeclientuserdev as launch service
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Received command line version data  : VersionInfo[forgeVersion=47.3.10, mcVersion=1.20.1, mcpVersion=20230612.114412, forgeGroup=net.minecraftforge]
+[18:27:58] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformation service fml
+[18:27:58] [main/DEBUG] [cp.mo.mo.NameMappingServiceHandler/MODLAUNCHER]: Current naming domain is 'mcp'
+[18:27:58] [main/DEBUG] [cp.mo.mo.NameMappingServiceHandler/MODLAUNCHER]: Identified name mapping providers {srg=srgtomcp:1234}
+[18:27:58] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Transformation services begin scanning
+[18:27:58] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Beginning scan trigger - transformation service mixin
+[18:27:58] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: End scan trigger - transformation service mixin
+[18:27:58] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Beginning scan trigger - transformation service fml
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Initiating mod scan
+[18:27:58] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: NVIDIA GeForce RTX 3060/PCIe/SSE2 GL version 4.6.0 NVIDIA 617.42, NVIDIA Corporation
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.mo.ModListHandler/CORE]: Found mod coordinates from lists: []
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.mo.ModDiscoverer/CORE]: Found Mod Locators : (mods folder:null),(maven libs:null),(exploded directory:null),(minecraft:null),(userdev classpath:null)
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.mo.ModDiscoverer/CORE]: Found Dependency Locators : (JarInJar:null)
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.ta.CommonLaunchHandler/CORE]: Got mod coordinates hbm1201machine%%C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\resources\main;hbm1201machine%%C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\classes\java\main from env
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.ta.CommonLaunchHandler/CORE]: Found supplied mod coordinates [{hbm1201machine=[C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\resources\main, C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\classes\java\main]}]
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar with {minecraft} mods - versions {1.20.1}
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.3.10\7a15037366722893d76a3d0b2e9d1fd13a63a22d\javafmllanguage-1.20.1-47.3.10.jar
+[18:27:58] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.3.10\7a15037366722893d76a3d0b2e9d1fd13a63a22d\javafmllanguage-1.20.1-47.3.10.jar is missing mods.toml file
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.3.10\e67d9b3451d64ccc812cbbd33c066bd3ebbf2167\lowcodelanguage-1.20.1-47.3.10.jar
+[18:27:58] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.3.10\e67d9b3451d64ccc812cbbd33c066bd3ebbf2167\lowcodelanguage-1.20.1-47.3.10.jar is missing mods.toml file
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.3.10\2023f9726a509c5ba5a925cac934944066093de8\mclanguage-1.20.1-47.3.10.jar
+[18:27:58] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.3.10\2023f9726a509c5ba5a925cac934944066093de8\mclanguage-1.20.1-47.3.10.jar is missing mods.toml file
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.3.10\523aa0cd9a773b2b56268d8689b2fb5c1f072941\fmlcore-1.20.1-47.3.10.jar
+[18:27:58] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.3.10\523aa0cd9a773b2b56268d8689b2fb5c1f072941\fmlcore-1.20.1-47.3.10.jar is missing mods.toml file
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\resources\main
+[18:27:58] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file main with {hbm1201machine,devmonitor} mods - versions {0.1.0,1.0.0}
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file  with {forge} mods - versions {47.3.10}
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file hbm1201core-0.1.0_mapped_official_1.20.1.jar with {hbm1201core} mods - versions {0.1.0}
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201resource\0.1.0_mapped_official_1.20.1\hbm1201resource-0.1.0_mapped_official_1.20.1.jar
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file hbm1201resource-0.1.0_mapped_official_1.20.1.jar with {hbm1201resource} mods - versions {0.1.0}
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file hbm1201core-0.1.0_mapped_official_1.20.1.jar with {hbm1201core} mods - versions {0.1.0}
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201resource\0.1.0_mapped_official_1.20.1\hbm1201resource-0.1.0_mapped_official_1.20.1.jar
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file hbm1201resource-0.1.0_mapped_official_1.20.1.jar with {hbm1201resource} mods - versions {0.1.0}
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.UniqueModListBuilder/]: Found 2 mods for first modid hbm1201core, selecting most recent based on version data
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.UniqueModListBuilder/]: Selected file hbm1201core-0.1.0_mapped_official_1.20.1.jar for modid hbm1201core with version 0.1.0
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.UniqueModListBuilder/]: Found 2 mods for first modid hbm1201resource, selecting most recent based on version data
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.UniqueModListBuilder/]: Selected file hbm1201resource-0.1.0_mapped_official_1.20.1.jar for modid hbm1201resource with version 0.1.0
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from hbm1201core-0.1.0_mapped_official_1.20.1.jar, it does not contain dependency information.
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar, it does not contain dependency information.
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from main, it does not contain dependency information.
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from , it does not contain dependency information.
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from hbm1201resource-0.1.0_mapped_official_1.20.1.jar, it does not contain dependency information.
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from mclanguage-1.20.1-47.3.10.jar, it does not contain dependency information.
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from javafmllanguage-1.20.1-47.3.10.jar, it does not contain dependency information.
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from fmlcore-1.20.1-47.3.10.jar, it does not contain dependency information.
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from lowcodelanguage-1.20.1-47.3.10.jar, it does not contain dependency information.
+[18:27:59] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar with {minecraft} mods - versions {1.20.1}
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Loading mod file C:\Users\Administrator\.gradle\caches\forge_gradle\minecraft_user_repo\net\minecraftforge\forge\1.20.1-47.3.10_mapped_official_1.20.1\forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar with languages [LanguageSpec[languageName=minecraft, acceptedVersions=1]]
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file hbm1201core-0.1.0_mapped_official_1.20.1.jar with {hbm1201core} mods - versions {0.1.0}
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Loading mod file C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=[47,)]]
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\resources\main
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file main with {hbm1201machine,devmonitor} mods - versions {0.1.0,1.0.0}
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Loading mod file C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\resources\main with languages [LanguageSpec[languageName=javafml, acceptedVersions=[47,)]]
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file  with {forge} mods - versions {47.3.10}
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Loading mod file / with languages [LanguageSpec[languageName=javafml, acceptedVersions=[24,]]]
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Found coremod field_to_method with Javascript path coremods/field_to_method.js
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Found coremod field_to_instanceof with Javascript path coremods/field_to_instanceof.js
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Found coremod add_bouncer_method with Javascript path coremods/add_bouncer_method.js
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Found coremod method_redirector with Javascript path coremods/method_redirector.js
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Found coremod coremods/field_to_method.js
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Found coremod coremods/field_to_instanceof.js
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Found coremod coremods/add_bouncer_method.js
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Found coremod coremods/method_redirector.js
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201resource\0.1.0_mapped_official_1.20.1\hbm1201resource-0.1.0_mapped_official_1.20.1.jar
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file hbm1201resource-0.1.0_mapped_official_1.20.1.jar with {hbm1201resource} mods - versions {0.1.0}
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Loading mod file C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201resource\0.1.0_mapped_official_1.20.1\hbm1201resource-0.1.0_mapped_official_1.20.1.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=[47,)]]
+[18:27:59] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: End scan trigger - transformation service fml
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.LanguageLoadingProvider/CORE]: Found 3 language providers
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.LanguageLoadingProvider/CORE]: Found language provider minecraft, version 1.0
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.LanguageLoadingProvider/CORE]: Found language provider lowcodefml, version 47
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.LanguageLoadingProvider/CORE]: Found language provider javafml, version 47
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.ModSorter/]: Configured system mods: [minecraft, forge]
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.ModSorter/]: Found system mod: minecraft
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.ModSorter/]: Found system mod: forge
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.ModSorter/LOADING]: Found 10 mod requirements (10 mandatory, 0 optional)
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.ModSorter/LOADING]: Found 0 mod requirements missing (0 mandatory, 0 optional)
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.MCPNamingService/CORE]: Loaded 33222 method mappings from methods.csv
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.MCPNamingService/CORE]: Loaded 31003 field mappings from fields.csv
+[18:27:59] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Transformation services loading transformers
+[18:27:59] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformers for transformation service mixin
+[18:27:59] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformers for transformation service mixin
+[18:27:59] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformers for transformation service fml
+[18:27:59] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Loading coremod transformers
+[18:27:59] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: Loading CoreMod from coremods/field_to_method.js
+[18:27:59] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[18:27:59] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: Loading CoreMod from coremods/field_to_instanceof.js
+[18:27:59] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[18:27:59] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: Loading CoreMod from coremods/add_bouncer_method.js
+[18:28:00] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[18:28:00] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: Loading CoreMod from coremods/method_redirector.js
+[18:28:00] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6fa2448b to Target : CLASS {Lnet/minecraft/world/level/biome/Biome;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@667dcaad to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/Structure;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@22d7fd41 to Target : CLASS {Lnet/minecraft/world/effect/MobEffectInstance;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@2c748a15 to Target : CLASS {Lnet/minecraft/world/level/block/LiquidBlock;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@19fd43da to Target : CLASS {Lnet/minecraft/world/item/BucketItem;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@115dcaea to Target : CLASS {Lnet/minecraft/world/level/block/StairBlock;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@cfd1075 to Target : CLASS {Lnet/minecraft/world/level/block/FlowerPotBlock;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@45117dd to Target : CLASS {Lnet/minecraft/world/item/ItemStack;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@7741771e to Target : CLASS {Lnet/minecraft/network/play/client/CClientSettingsPacket;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/entity/monster/Spider;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/entity/animal/frog/Tadpole;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/level/NaturalSpawner;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/server/commands/RaidCommand;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/entity/npc/CatSpawner;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/entity/npc/Villager;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/entity/monster/ZombieVillager;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/WoodlandMansionPieces$WoodlandMansionPiece;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/entity/EntityType;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/SwampHutPiece;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/entity/ai/village/VillageSiege;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/OceanMonumentPieces$OceanMonumentPiece;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/server/commands/SummonCommand;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/level/levelgen/PatrolSpawner;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/level/levelgen/PhantomSpawner;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/entity/monster/Zombie;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/entity/raid/Raid;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/OceanRuinPieces$OceanRuinPiece;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/entity/monster/Evoker$EvokerSummonSpellGoal;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/entity/animal/horse/SkeletonTrapGoal;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@834e986 to Target : CLASS {Lnet/minecraft/world/entity/monster/Strider;} {} {V}
+[18:28:00] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformers for transformation service fml
+[18:28:01] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:ModLauncher Root Container(ModLauncher:4f56a0a2)]
+[18:28:01] [main/DEBUG] [mixin/]: Processing launch tasks for PlatformAgent[MixinPlatformAgentDefault:ModLauncher Root Container(ModLauncher:4f56a0a2)]
+[18:28:01] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(hbm1201core)
+[18:28:01] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(hbm1201core)
+[18:28:01] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(hbm1201core)
+[18:28:01] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(hbm1201core)
+[18:28:01] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(hbm1201core)
+[18:28:01] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbm1201core)]
+[18:28:01] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(minecraft)
+[18:28:01] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(minecraft)
+[18:28:01] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(minecraft)
+[18:28:01] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(minecraft)
+[18:28:01] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(minecraft)
+[18:28:01] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(minecraft)]
+[18:28:01] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(forge)
+[18:28:01] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(forge)
+[18:28:01] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(forge)
+[18:28:01] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(forge)
+[18:28:01] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(forge)
+[18:28:01] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(forge)]
+[18:28:01] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(hbm1201resource)
+[18:28:01] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(hbm1201resource)
+[18:28:01] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(hbm1201resource)
+[18:28:01] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(hbm1201resource)
+[18:28:01] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(hbm1201resource)
+[18:28:01] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbm1201resource)]
+[18:28:01] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(hbm1201machine)
+[18:28:01] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(hbm1201machine)
+[18:28:01] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(hbm1201machine)
+[18:28:01] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(hbm1201machine)
+[18:28:01] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(hbm1201machine)
+[18:28:01] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbm1201machine)]
+[18:28:01] [main/DEBUG] [mixin/]: inject() running with 6 agents
+[18:28:01] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:ModLauncher Root Container(ModLauncher:4f56a0a2)]
+[18:28:01] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbm1201core)]
+[18:28:01] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(minecraft)]
+[18:28:01] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(forge)]
+[18:28:01] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbm1201resource)]
+[18:28:01] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbm1201machine)]
+[18:28:01] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclientuserdev' with arguments [--version, MOD_DEV, --gameDir, ., --assetsDir, C:\Users\Administrator\.gradle\caches\forge_gradle\assets, --assetIndex, 5]
+[18:28:01] [main/DEBUG] [mixin/]: Error cleaning class output directory: .mixin.out
+[18:28:01] [main/DEBUG] [mixin/]: Preparing mixins for MixinEnvironment[DEFAULT]
+[18:28:01] [main/DEBUG] [io.ne.ut.in.lo.InternalLoggerFactory/]: Using SLF4J as the default logging framework
+[18:28:01] [main/DEBUG] [io.ne.ut.ResourceLeakDetector/]: -Dio.netty.leakDetection.level: simple
+[18:28:01] [main/DEBUG] [io.ne.ut.ResourceLeakDetector/]: -Dio.netty.leakDetection.targetRecords: 4
+[18:28:01] [main/DEBUG] [os.ut.FileUtil/]: No oshi.properties file found from ClassLoader cpw.mods.modlauncher.TransformingClassLoader@3aed69dd
+[18:28:01] [main/DEBUG] [os.ut.FileUtil/]: No oshi.architecture.properties file found from ClassLoader cpw.mods.modlauncher.TransformingClassLoader@3aed69dd
+[18:28:02] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/EntityType
+[18:28:02] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/block/LiquidBlock
+[18:28:02] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/block/StairBlock
+[18:28:02] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/block/FlowerPotBlock
+[18:28:03] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/item/ItemStack
+[18:28:03] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/animal/frog/Tadpole
+[18:28:03] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/item/BucketItem
+[18:28:04] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/Spider
+[18:28:04] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 188 Datafixer optimizations took 149 milliseconds
+[18:28:04] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/Zombie
+[18:28:04] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/ZombieVillager
+[18:28:04] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/Evoker$EvokerSummonSpellGoal
+[18:28:04] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/animal/horse/SkeletonTrapGoal
+[18:28:04] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/Strider
+[18:28:04] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/npc/Villager
+[18:28:04] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/effect/MobEffectInstance
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/Structure
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/structures/OceanRuinPieces$OceanRuinPiece
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/structures/SwampHutPiece
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/structures/OceanMonumentPieces$OceanMonumentPiece
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/structures/WoodlandMansionPieces$WoodlandMansionPiece
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/biome/Biome
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Creating vanilla freeze snapshot
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:fluid Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:mob_effect Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:potion Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:enchantment Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:entity_type Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block_entity_type Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:particle_type Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:menu Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:painting_variant Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:recipe_type Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:recipe_serializer Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:attribute Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:stat_type Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:command_argument_type Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:villager_profession Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:point_of_interest_type Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:memory_module_type Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sensor_type Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:schedule Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:activity Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/carver Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/feature Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:chunk_status Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/block_state_provider_type Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/foliage_placer_type Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/tree_decorator_type Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/biome Sync: VANILLA -> ACTIVE
+[18:28:05] [pool-4-thread-1/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Vanilla freeze snapshot created
+[18:28:05] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/Administrator/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.3.10_mapped_official_1.20.1/forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[18:28:05] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/Administrator/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.3.10_mapped_official_1.20.1/forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[18:28:05] [Render thread/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[18:28:05] [Render thread/INFO] [minecraft/Minecraft]: Setting user: Dev
+[18:28:05] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.1 build 7
+[18:28:05] [Render thread/DEBUG] [ne.mi.co.ForgeI18n/CORE]: Loading I18N data entries: 6430
+[18:28:05] [Render thread/DEBUG] [ne.mi.fm.ModWorkManager/LOADING]: Using 20 threads for parallel mod-loading
+[18:28:05] [Render thread/DEBUG] [ne.mi.fm.ja.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@3aed69dd - got cpw.mods.cl.ModuleClassLoader@2d9f64c9
+[18:28:05] [Render thread/DEBUG] [ne.mi.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for org.ffp.hbm1201core.Hbm1201core
+[18:28:05] [Render thread/DEBUG] [ne.mi.fm.ja.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@3aed69dd - got cpw.mods.cl.ModuleClassLoader@2d9f64c9
+[18:28:05] [Render thread/DEBUG] [ne.mi.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for net.minecraftforge.common.ForgeMod
+[18:28:05] [Render thread/DEBUG] [ne.mi.fm.ja.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@3aed69dd - got cpw.mods.cl.ModuleClassLoader@2d9f64c9
+[18:28:05] [Render thread/DEBUG] [ne.mi.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for org.ffp.hbm1201resource.Hbm1201resource
+[18:28:05] [Render thread/DEBUG] [ne.mi.fm.ja.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@3aed69dd - got cpw.mods.cl.ModuleClassLoader@2d9f64c9
+[18:28:05] [Render thread/DEBUG] [ne.mi.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for org.ffp.hbm1201machine.Hbm1201machine
+[18:28:05] [Render thread/DEBUG] [ne.mi.fm.ja.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@3aed69dd - got cpw.mods.cl.ModuleClassLoader@2d9f64c9
+[18:28:05] [Render thread/DEBUG] [ne.mi.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for devmonitor.DevMonitor
+[18:28:05] [modloading-worker-0/WARN] [de.DevMonitor/]: [devmonitor] 开发监视已启用（dev-only，生产发布前请移除本包）
+[18:28:05] [modloading-worker-0/DEBUG] [ne.mi.ve.fo.ForgeVersion/CORE]: Forge Version package package net.minecraftforge.versions.forge, Forge, version 47.3 from cpw.mods.modlauncher.TransformingClassLoader@3aed69dd
+[18:28:05] [modloading-worker-0/DEBUG] [ne.mi.ve.fo.ForgeVersion/CORE]: Found Forge version 47.3.10
+[18:28:05] [modloading-worker-0/DEBUG] [ne.mi.ve.fo.ForgeVersion/CORE]: Found Forge spec 47.3
+[18:28:05] [modloading-worker-0/DEBUG] [ne.mi.ve.fo.ForgeVersion/CORE]: Found Forge group net.minecraftforge
+[18:28:05] [modloading-worker-0/DEBUG] [ne.mi.ve.mc.MCPVersion/CORE]: MCP Version package package net.minecraftforge.versions.mcp, Minecraft, version 1.20.1 from cpw.mods.modlauncher.TransformingClassLoader@3aed69dd
+[18:28:05] [modloading-worker-0/DEBUG] [ne.mi.ve.mc.MCPVersion/CORE]: Found MC version information 1.20.1
+[18:28:05] [modloading-worker-0/DEBUG] [ne.mi.ve.mc.MCPVersion/CORE]: Found MCP version information 20230612.114412
+[18:28:05] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.3.10, for MC 1.20.1 with MCP 20230612.114412
+[18:28:05] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.3.10 Initialized
+[18:28:05] [modloading-worker-0/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Config file hbm1201core-common.toml for hbm1201core tracking
+[18:28:05] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for devmonitor
+[18:28:05] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for hbm1201core
+[18:28:05] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.common.event.WorldUnloadEvents to FORGE
+[18:28:05] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.common.event.ServerTickEvents to FORGE
+[18:28:05] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.common.event.CommonSetupEvents to MOD
+[18:28:05] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.common.event.CommandEvents to FORGE
+[18:28:05] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.common.config.Config to MOD
+[18:28:05] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.client.CoreClientTickEvents to FORGE
+[18:28:05] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.client.CoreClientSetupEvents to MOD
+[18:28:05] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for hbm1201resource
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201resource.common.event.CommonSetupEvents to MOD
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201resource.client.ClientSetup to MOD
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for hbm1201machine
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201machine.client.ClientSetupEvents to MOD
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201machine.client.render.MachineStatusOverlayRenderer to FORGE
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201machine.client.render.PortOverlayRenderer to FORGE
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201machine.common.event.CommonSetupEvents to MOD
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: -Dio.netty.noUnsafe: false
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: Java version: 17
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201machine.common.event.MachineChunkEvents to FORGE
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: sun.misc.Unsafe.theUnsafe: available
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: sun.misc.Unsafe.copyMemory: available
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: sun.misc.Unsafe.storeFence: available
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: java.nio.Buffer.address: available
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: direct buffer constructor: unavailable
+java.lang.UnsupportedOperationException: Reflective setAccessible(true) disabled
+	at io.netty.util.internal.ReflectionUtil.trySetAccessible(ReflectionUtil.java:31) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.internal.PlatformDependent0$5.run(PlatformDependent0.java:288) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at java.security.AccessController.doPrivileged(AccessController.java:318) ~[?:?] {}
+	at io.netty.util.internal.PlatformDependent0.<clinit>(PlatformDependent0.java:282) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.internal.PlatformDependent.isAndroid(PlatformDependent.java:333) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.internal.PlatformDependent.<clinit>(PlatformDependent.java:88) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.ConstantPool.<init>(ConstantPool.java:34) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.AttributeKey$1.<init>(AttributeKey.java:27) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.AttributeKey.<clinit>(AttributeKey.java:27) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at net.minecraftforge.network.NetworkConstants.<clinit>(NetworkConstants.java:34) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23190%23197!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeMod.<init>(ForgeMod.java:429) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23190%23197!/:?] {re:classloading}
+	at jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?] {}
+	at jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[?:?] {}
+	at jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?] {}
+	at java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500) ~[?:?] {}
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:481) ~[?:?] {}
+	at net.minecraftforge.fml.javafmlmod.FMLModContainer.constructMod(FMLModContainer.java:77) ~[javafmllanguage-1.20.1-47.3.10.jar%23192!/:?] {}
+	at net.minecraftforge.fml.ModContainer.lambda$buildTransitionHandler$4(ModContainer.java:124) ~[fmlcore-1.20.1-47.3.10.jar%23195!/:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796) ~[?:?] {}
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?] {}
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?] {}
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: java.nio.Bits.unaligned: available, true
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201machine.common.event.MachineStatusOverlayEvents to FORGE
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: jdk.internal.misc.Unsafe.allocateUninitializedArray(int): unavailable
+java.lang.IllegalAccessException: class io.netty.util.internal.PlatformDependent0$7 (in module io.netty.common) cannot access class jdk.internal.misc.Unsafe (in module java.base) because module java.base does not export jdk.internal.misc to module io.netty.common
+	at jdk.internal.reflect.Reflection.newIllegalAccessException(Reflection.java:392) ~[?:?] {}
+	at java.lang.reflect.AccessibleObject.checkAccess(AccessibleObject.java:674) ~[?:?] {}
+	at java.lang.reflect.Method.invoke(Method.java:561) ~[?:?] {}
+	at io.netty.util.internal.PlatformDependent0$7.run(PlatformDependent0.java:410) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at java.security.AccessController.doPrivileged(AccessController.java:318) ~[?:?] {}
+	at io.netty.util.internal.PlatformDependent0.<clinit>(PlatformDependent0.java:401) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.internal.PlatformDependent.isAndroid(PlatformDependent.java:333) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.internal.PlatformDependent.<clinit>(PlatformDependent.java:88) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.ConstantPool.<init>(ConstantPool.java:34) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.AttributeKey$1.<init>(AttributeKey.java:27) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.AttributeKey.<clinit>(AttributeKey.java:27) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at net.minecraftforge.network.NetworkConstants.<clinit>(NetworkConstants.java:34) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23190%23197!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeMod.<init>(ForgeMod.java:429) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23190%23197!/:?] {re:classloading}
+	at jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?] {}
+	at jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[?:?] {}
+	at jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?] {}
+	at java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500) ~[?:?] {}
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:481) ~[?:?] {}
+	at net.minecraftforge.fml.javafmlmod.FMLModContainer.constructMod(FMLModContainer.java:77) ~[javafmllanguage-1.20.1-47.3.10.jar%23192!/:?] {}
+	at net.minecraftforge.fml.ModContainer.lambda$buildTransitionHandler$4(ModContainer.java:124) ~[fmlcore-1.20.1-47.3.10.jar%23195!/:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796) ~[?:?] {}
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?] {}
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?] {}
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: java.nio.DirectByteBuffer.<init>(long, int): unavailable
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: sun.misc.Unsafe: available
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: maxDirectMemory: 4250927104 bytes (maybe)
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201machine.common.event.StressCommandEvents to FORGE
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.tmpdir: C:\Users\ADMINI~1\AppData\Local\Temp (java.io.tmpdir)
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.bitMode: 64 (sun.arch.data.model)
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: Platform: Windows
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.maxDirectMemory: -1 bytes
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.uninitializedArrayAllocationThreshold: -1
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.CleanerJava9/]: java.nio.ByteBuffer.cleaner(): available
+[18:28:06] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.noPreferDirect: false
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.co.ForgeMod/FORGEMOD]: Loading Network data for FML net version: FML3
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Config file forge-client.toml for forge tracking
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Config file forge-server.toml for forge tracking
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.ModLoadingContext/]: Attempted to register an empty config for type COMMON on mod forge
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for forge
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing net.minecraftforge.common.ForgeSpawnEggItem$CommonHandler to MOD
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing net.minecraftforge.common.ForgeSpawnEggItem$ColorRegisterHandler to MOD
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing net.minecraftforge.client.model.data.ModelDataManager to FORGE
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing net.minecraftforge.client.ForgeHooksClient$ClientEvents to MOD
+[18:28:06] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing net.minecraftforge.client.ClientForgeMod to MOD
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.ObjectHolderRegistry/REGISTRIES]: Processing ObjectHolder annotations
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.ObjectHolderRegistry/REGISTRIES]: Found 6151 ObjectHolder annotations
+[18:28:06] [Render thread/DEBUG] [ne.mi.co.ca.CapabilityManager/CAPABILITIES]: Attempting to automatically register: Lnet/minecraftforge/energy/IEnergyStorage;
+[18:28:06] [Render thread/DEBUG] [ne.mi.co.ca.CapabilityManager/CAPABILITIES]: Attempting to automatically register: Lnet/minecraftforge/fluids/capability/IFluidHandler;
+[18:28:06] [Render thread/DEBUG] [ne.mi.co.ca.CapabilityManager/CAPABILITIES]: Attempting to automatically register: Lnet/minecraftforge/fluids/capability/IFluidHandlerItem;
+[18:28:06] [Render thread/DEBUG] [ne.mi.co.ca.CapabilityManager/CAPABILITIES]: Attempting to automatically register: Lnet/minecraftforge/items/IItemHandler;
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Unfreezing vanilla registries
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:sound_event
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:sound_event
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:fluid
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:fluid
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:block
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:block
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:attribute
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:attribute
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:mob_effect
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:mob_effect
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:particle_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:particle_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:item
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:item
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:entity_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:entity_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:sensor_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:sensor_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:memory_module_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:memory_module_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:potion
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:potion
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:game_event
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:game_event
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:enchantment
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:enchantment
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:block_entity_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:block_entity_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:painting_variant
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:painting_variant
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:stat_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:stat_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:custom_stat
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:custom_stat
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:chunk_status
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:chunk_status
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:rule_test
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:rule_test
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:rule_block_entity_modifier
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:rule_block_entity_modifier
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:pos_rule_test
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:pos_rule_test
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:menu
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:menu
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:recipe_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:recipe_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:recipe_serializer
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:recipe_serializer
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:position_source_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:position_source_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:command_argument_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:command_argument_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:villager_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:villager_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:villager_profession
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:villager_profession
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:point_of_interest_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:point_of_interest_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:schedule
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:schedule
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:activity
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:activity
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_pool_entry_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_pool_entry_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_function_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_function_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_condition_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_condition_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_number_provider_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_number_provider_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_nbt_provider_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_nbt_provider_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_score_provider_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_score_provider_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:float_provider_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:float_provider_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:int_provider_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:int_provider_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:height_provider_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:height_provider_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:block_predicate_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:block_predicate_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/carver
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/carver
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/feature
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/feature
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_processor
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_processor
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_placement
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_placement
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_piece
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_piece
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/placement_modifier_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/placement_modifier_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/block_state_provider_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/block_state_provider_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/foliage_placer_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/foliage_placer_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/trunk_placer_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/trunk_placer_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/root_placer_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/root_placer_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/tree_decorator_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/tree_decorator_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/feature_size_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/feature_size_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/biome_source
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/biome_source
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/chunk_generator
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/chunk_generator
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/material_condition
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/material_condition
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/material_rule
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/material_rule
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/density_function_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/density_function_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_pool_element
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_pool_element
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:cat_variant
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:cat_variant
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:frog_variant
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:frog_variant
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:banner_pattern
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:banner_pattern
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:instrument
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:instrument
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:decorated_pot_patterns
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:decorated_pot_patterns
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:creative_mode_tab
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:creative_mode_tab
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:biome_modifier_serializers
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:biome_modifier_serializers
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:display_contexts
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:display_contexts
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:entity_data_serializers
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:entity_data_serializers
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:fluid_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:fluid_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:global_loot_modifier_serializers
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:global_loot_modifier_serializers
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:holder_set_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:holder_set_type
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:structure_modifier_serializers
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:structure_modifier_serializers
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/biome
+[18:28:06] [Render thread/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/biome
+[18:28:06] [Render thread/DEBUG] [ne.mi.cl.lo.ClientModLoader/CORE]: Generating PackInfo named mod:hbm1201core for mod file C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar
+[18:28:06] [Render thread/DEBUG] [ne.mi.cl.lo.ClientModLoader/CORE]: Generating PackInfo named mod:forge for mod file /
+[18:28:06] [Render thread/DEBUG] [ne.mi.cl.lo.ClientModLoader/CORE]: Generating PackInfo named mod:hbm1201resource for mod file C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201resource\0.1.0_mapped_official_1.20.1\hbm1201resource-0.1.0_mapped_official_1.20.1.jar
+[18:28:06] [Render thread/DEBUG] [ne.mi.cl.lo.ClientModLoader/CORE]: Generating PackInfo named mod:hbm1201machine for mod file C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\resources\main
+[18:28:07] [Render thread/INFO] [ne.mi.ga.ForgeGameTestHooks/]: Enabled Gametest Namespaces: [hbm1201machine]
+[18:28:07] [Render thread/INFO] [or.ff.hb.Hbm1201machine/]: Registered MachineBerRenderer for machine block entities
+[18:28:07] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources
+[18:28:07] [modloading-worker-0/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Loading configs type CLIENT
+[18:28:07] [modloading-worker-0/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Built TOML config for C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config\forge-client.toml
+[18:28:07] [modloading-worker-0/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Loaded TOML config file C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config\forge-client.toml
+[18:28:07] [modloading-worker-0/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Watching TOML config file C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config\forge-client.toml for changes
+[18:28:07] [modloading-worker-0/DEBUG] [ne.mi.co.ForgeConfig/FORGEMOD]: Loaded forge config file forge-client.toml
+[18:28:07] [modloading-worker-0/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Loading configs type COMMON
+[18:28:07] [modloading-worker-0/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Built TOML config for C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config\hbm1201core-common.toml
+[18:28:07] [modloading-worker-0/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Loaded TOML config file C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config\hbm1201core-common.toml
+[18:28:07] [modloading-worker-0/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Watching TOML config file C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config\hbm1201core-common.toml for changes
+[18:28:07] [Worker-Main-2/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.0.06.hex, loading
+[18:28:07] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[18:28:07] [Render thread/DEBUG] [ne.mi.fm.DeferredWorkQueue/LOADING]: Dispatching synchronous work for work queue COMMON_SETUP: 2 jobs
+[18:28:07] [Worker-Main-4/WARN] [minecraft/SpriteLoader]: Texture hbm1201machine:block/machine_industrial_generator with size 193x168 limits mip level from 4 to 0
+[18:28:07] [Render thread/DEBUG] [ne.mi.fm.DeferredWorkQueue/LOADING]: Synchronous work queue completed in 310.6 ms
+[18:28:07] [Render thread/DEBUG] [ne.mi.fm.DeferredWorkQueue/LOADING]: Dispatching synchronous work for work queue SIDED_SETUP: 2 jobs
+[18:28:07] [Render thread/DEBUG] [ne.mi.fm.DeferredWorkQueue/LOADING]: Synchronous work queue completed in 144.5 ms
+[18:28:08] [Worker-Main-3/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/barrel_tcalloy.obj: static=hbm1201machine:models/machines/static/barrel_tcalloy.obj groups=[Labels]
+[18:28:08] [Worker-Main-14/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/barrel_antimatter.obj: static=hbm1201machine:models/machines/static/barrel_antimatter.obj groups=[Labels]
+[18:28:08] [Worker-Main-6/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/barrel_corroded.obj: static=hbm1201machine:models/machines/static/barrel_corroded.obj groups=[Labels]
+[18:28:08] [Worker-Main-16/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/barrel_plastic.obj: static=hbm1201machine:models/machines/static/barrel_plastic.obj groups=[Labels]
+[18:28:08] [Worker-Main-17/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/barrel_steel.obj: static=hbm1201machine:models/machines/static/barrel_steel.obj groups=[Labels]
+[18:28:08] [Worker-Main-1/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/barrel_iron.obj: static=hbm1201machine:models/machines/static/barrel_iron.obj groups=[Labels]
+[18:28:08] [Worker-Main-8/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/furnace_iron.obj: static=hbm1201machine:models/machines/static/furnace_iron.obj groups=[On, Off]
+[18:28:08] [Worker-Main-14/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/heater_firebox.obj: static=hbm1201machine:models/machines/static/heater_firebox.obj groups=[Door, InnerBurning, InnerEmpty]
+[18:28:08] [Worker-Main-1/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/heater_oven.obj: static=hbm1201machine:models/machines/static/heater_oven.obj groups=[Door, InnerBurning, Inner]
+[18:28:08] [Worker-Main-12/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_arc_furnace.obj: static=hbm1201machine:models/machines/static/machine_arc_furnace.obj groups=[Electrode1Hot, Electrode2Short, Electrode2Hot, Ring1, Ring2, Ring3, Electrode1Short, Cable1, Cable2, Electrode3Hot, Cable3, Lid, ContentsCold, Electrode1, Electrode2, Electrode3, Electrode3Short]
+[18:28:08] [Worker-Main-6/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_bat9000.obj: static=hbm1201machine:models/machines/static/machine_bat9000.obj groups=[Fluid, Labels]
+[18:28:08] [Worker-Main-7/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_chemical_factory.obj: static=hbm1201machine:models/machines/static/machine_chemical_factory.obj groups=[Fan1, Fan2]
+[18:28:08] [Worker-Main-7/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_chemical_plant.obj: static=hbm1201machine:models/machines/static/machine_chemical_plant.obj groups=[Slider, Fluid, Spinner]
+[18:28:08] [Worker-Main-5/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_chungus.obj: static=hbm1201machine:models/machines/static/machine_chungus.obj groups=[Blades]
+[18:28:08] [Worker-Main-5/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_combustion_engine.obj: static=hbm1201machine:models/machines/static/machine_combustion_engine.obj groups=[Hatch]
+[18:28:08] [Worker-Main-5/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_compressor.obj: static=hbm1201machine:models/machines/static/machine_compressor.obj groups=[Fan, Pump]
+[18:28:08] [Worker-Main-4/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_condenser_powered.obj: static=hbm1201machine:models/machines/static/machine_condenser_powered.obj groups=[Fan1, Fan2]
+[18:28:08] [Worker-Main-5/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_diesel.obj: static=hbm1201machine:models/machines/static/machine_diesel.obj groups=[Engine]
+[18:28:08] [Forge Version Check/DEBUG] [ne.mi.fm.VersionChecker/]: [forge] Received version check data:
+{
+  "homepage": "https://files.minecraftforge.net/net/minecraftforge/forge/",
+  "promos": {
+    "1.1-latest": "1.3.4.29",
+    "1.2.3-latest": "1.4.1.64",
+    "1.2.4-latest": "2.0.0.68",
+    "1.2.5-latest": "3.4.9.171",
+    "1.3.2-latest": "4.3.5.318",
+    "1.4.0-latest": "5.0.0.326",
+    "1.4.1-latest": "6.0.0.329",
+    "1.4.2-latest": "6.0.1.355",
+    "1.4.3-latest": "6.2.1.358",
+    "1.4.4-latest": "6.3.0.378",
+    "1.4.5-latest": "6.4.2.448",
+    "1.4.6-latest": "6.5.0.489",
+    "1.4.7-latest": "6.6.2.534",
+    "1.5-latest": "7.7.0.598",
+    "1.5.1-latest": "7.7.2.682",
+    "1.5.2-latest": "7.8.1.738",
+    "1.5.2-recommended": "7.8.1.738",
+    "1.6.1-latest": "8.9.0.775",
+    "1.6.2-latest": "9.10.1.871",
+    "1.6.2-recommended": "9.10.1.871",
+    "1.6.3-latest": "9.11.0.878",
+    "1.6.4-latest": "9.11.1.1345",
+    "1.6.4-recommended": "9.11.1.1345",
+    "1.7.2-latest": "10.12.2.1161",
+    "1.7.2-recommended": "10.12.2.1161",
+    "1.7.10-latest": "10.13.4.1614",
+    "1.7.10-recommended": "10.13.4.1614",
+    "1.8-latest": "11.14.4.1577",
+    "1.8-recommended": "11.14.4.1563",
+    "1.8.8-latest": "11.15.0.1655",
+    "1.8.9-latest": "11.15.1.2318",
+    "1.8.9-recommended": "11.15.1.2318",
+    "1.9-latest": "12.16.1.1938",
+    "1.9-recommended": "12.16.1.1887",
+    "1.9.4-latest": "12.17.0.2317",
+    "1.9.4-recommended": "12.17.0.2317",
+    "1.10-latest": "12.18.0.2000",
+    "1.10.2-latest": "12.18.3.2511",
+    "1.10.2-recommended": "12.18.3.2511",
+    "1.11-latest": "13.19.1.2199",
+    "1.11-recommended": "13.19.1.2189",
+    "1.11.2-latest": "13.20.1.2588",
+    "1.11.2-recommended": "13.20.1.2588",
+    "1.12-latest": "14.21.1.2443",
+    "1.12-recommended": "14.21.1.2387",
+    "1.12.1-latest": "14.22.1.2485",
+    "1.12.1-recommended": "14.22.1.2478",
+    "1.12.2-latest": "14.23.5.2864",
+    "1.12.2-recommended": "14.23.5.2859",
+    "1.13.2-latest": "25.0.223",
+    "1.14.2-latest": "26.0.63",
+    "1.14.3-latest": "27.0.60",
+    "1.14.4-latest": "28.2.30",
+    "1.14.4-recommended": "28.2.26",
+    "1.15-latest": "29.0.4",
+    "1.15.1-latest": "30.0.51",
+    "1.15.2-latest": "31.2.62",
+    "1.15.2-recommended": "31.2.57",
+    "1.16.1-latest": "32.0.108",
+    "1.16.2-latest": "33.0.61",
+    "1.16.3-latest": "34.1.42",
+    "1.16.3-recommended": "34.1.0",
+    "1.16.4-latest": "35.1.37",
+    "1.16.4-recommended": "35.1.4",
+    "1.16.5-latest": "36.2.42",
+    "1.16.5-recommended": "36.2.34",
+    "1.17.1-latest": "37.1.1",
+    "1.17.1-recommended": "37.1.1",
+    "1.18-latest": "38.0.17",
+    "1.18.1-latest": "39.1.2",
+    "1.18.1-recommended": "39.1.0",
+    "1.18.2-recommended": "40.3.0",
+    "1.18.2-latest": "40.3.12",
+    "1.19-latest": "41.1.0",
+    "1.19-recommended": "41.1.0",
+    "1.19.1-latest": "42.0.9",
+    "1.19.2-recommended": "43.5.0",
+    "1.19.2-latest": "43.5.2",
+    "1.19.3-latest": "44.1.23",
+    "1.19.3-recommended": "44.1.0",
+    "1.19.4-recommended": "45.4.0",
+    "1.19.4-latest": "45.4.5",
+    "1.20-latest": "46.0.14",
+    "1.20.1-recommended": "47.4.28",
+    "1.20.1-latest": "47.4.28",
+    "1.20.2-latest": "48.1.0",
+    "1.20.2-recommended": "48.1.0",
+    "1.20.3-latest": "49.0.2",
+    "1.20.4-latest": "49.2.13",
+    "1.20.4-recommended": "49.2.13",
+    "1.20.6-latest": "50.2.14",
+    "1.20.6-recommended": "50.2.14",
+    "1.21-latest": "51.0.33",
+    "1.21.1-latest": "52.1.20",
+    "1.21.1-recommended": "52.1.20",
+    "1.21.3-latest": "53.1.16",
+    "1.21.3-recommended": "53.1.16",
+    "1.21.4-latest": "54.1.22",
+    "1.21.4-recommended": "54.1.22",
+    "1.21.5-latest": "55.1.18",
+    "1.21.5-recommended": "55.1.18",
+    "1.21.6-latest": "56.0.9",
+    "1.21.7-latest": "57.0.3",
+    "1.21.8-latest": "58.1.26",
+    "1.21.8-recommended": "58.1.26",
+    "1.21.9-latest": "59.0.5",
+    "1.21.10-latest": "60.1.18",
+    "1.21.10-recommended": "60.1.18",
+    "1.21.11-latest": "61.2.4",
+    "1.21.11-recommended": "61.2.4",
+    "26.1-latest": "62.0.9",
+    "26.1.1-latest": "63.0.2",
+    "26.1.2-latest": "64.1.5",
+    "26.1.2-recommended": "64.1.5",
+    "26.2-latest": "65.1.5",
+    "26.2-recommended": "65.1.5",
+    "26.3-latest": "66.1.0",
+    "26.3-recommended": "66.1.0"
+  }
+}
+[18:28:08] [Worker-Main-4/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_epress.obj: static=hbm1201machine:models/machines/static/machine_epress.obj groups=[Head]
+[18:28:08] [Worker-Main-4/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_fluidtank.obj: static=hbm1201machine:models/machines/static/machine_fluidtank.obj groups=[Tank, Labels]
+[18:28:08] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.3.10 Target: 47.4.28
+[18:28:08] [Worker-Main-11/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_hephaestus.obj: static=hbm1201machine:models/machines/static/machine_hephaestus.obj groups=[Rotor]
+[18:28:08] [Worker-Main-11/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_industrial_turbine.obj: static=hbm1201machine:models/machines/static/machine_industrial_turbine.obj groups=[Gauge, Flywheel]
+[18:28:08] [Worker-Main-13/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_intake.obj: static=hbm1201machine:models/machines/static/machine_intake.obj groups=[Fan]
+[18:28:08] [Worker-Main-11/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_large_turbine.obj: static=hbm1201machine:models/machines/static/machine_large_turbine.obj groups=[Blades]
+[18:28:08] [Worker-Main-13/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_liquefactor.obj: static=hbm1201machine:models/machines/static/machine_liquefactor.obj groups=[Fluid, Glass]
+[18:28:08] [Worker-Main-13/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_mixer.obj: static=hbm1201machine:models/machines/static/machine_mixer.obj groups=[Mixer, Fluid]
+[18:28:08] [Worker-Main-2/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_orbus.obj: static=hbm1201machine:models/machines/static/machine_orbus.obj groups=[Fluid]
+[18:28:08] [Worker-Main-3/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_press.obj: static=hbm1201machine:models/machines/static/machine_press.obj groups=[Head]
+[18:28:08] [Worker-Main-6/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_solar_boiler.obj: static=hbm1201machine:models/machines/static/machine_solar_boiler.obj groups=[]
+[18:28:08] [Worker-Main-6/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_solidifier.obj: static=hbm1201machine:models/machines/static/machine_solidifier.obj groups=[Fluid, Glass]
+[18:28:08] [Worker-Main-13/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_steam_engine.obj: static=hbm1201machine:models/machines/static/machine_steam_engine.obj groups=[Shaft, Transmission, Flywheel, Piston]
+[18:28:08] [Worker-Main-6/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_stirling.obj: static=hbm1201machine:models/machines/static/machine_stirling.obj groups=[Piston, Cog, CogSmall]
+[18:28:08] [Worker-Main-13/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_stirling_creative.obj: static=hbm1201machine:models/machines/static/machine_stirling_creative.obj groups=[Piston, Cog, CogSmall]
+[18:28:08] [Worker-Main-6/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_stirling_steel.obj: static=hbm1201machine:models/machines/static/machine_stirling_steel.obj groups=[Piston, Cog, CogSmall]
+[18:28:08] [Worker-Main-13/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_turbinegas.obj: static=hbm1201machine:models/machines/static/machine_turbinegas.obj groups=[]
+[18:28:08] [Worker-Main-13/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_turbofan.obj: static=hbm1201machine:models/machines/static/machine_turbofan.obj groups=[Blades]
+[18:28:08] [Worker-Main-2/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/pump_steam.obj: static=hbm1201machine:models/machines/static/pump_steam.obj groups=[Arms, Piston, Rotor]
+[18:28:08] [Worker-Main-6/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/pump_electric.obj: static=hbm1201machine:models/machines/static/pump_electric.obj groups=[Arms, Piston, Rotor]
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_press in 16.3314 ms (static=[Body], groups=[Head])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_turbofan in 19.0181 ms (static=[Body, Afterburner], groups=[Blades])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_industrial_turbine in 8.9612 ms (static=[Turbine], groups=[Flywheel, Gauge])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_arc_furnace in 15.4545 ms (static=[Furnace], groups=[Lid, Ring1, Ring2, Ring3, Electrode1, Electrode2, Electrode3, Electrode1Hot, Electrode2Hot, Electrode3Hot, Electrode1Short, Electrode2Short, Electrode3Short, Cable1, Cable2, Cable3, ContentsCold])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_fluidtank in 9.3776 ms (static=[Frame], groups=[Tank, Labels])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_intake in 2.496 ms (static=[Base], groups=[Fan])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_stirling_steel in 10.2551 ms (static=[Base], groups=[Cog, CogSmall, Piston])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_hephaestus in 9.2516 ms (static=[Main, Core], groups=[Rotor])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_steel in 2.5205 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_plastic in 1.6289 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_industrial_turbine in 3.1536 ms (static=[Turbine], groups=[Flywheel, Gauge])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/furnace_iron in 2.9349 ms (static=[Main], groups=[On, Off])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_solar_boiler in 1.9461 ms (static=[Base], groups=[])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_epress in 2.6904 ms (static=[Body], groups=[Head])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_orbus in 10.0401 ms (static=[Sphere.002], groups=[Fluid])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_condenser_powered in 9.0358 ms (static=[Condenser], groups=[Fan1, Fan2])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_iron in 1.073 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_diesel in 2.8735 ms (static=[Generator], groups=[Engine])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_compressor in 4.5195 ms (static=[Compressor], groups=[Pump, Fan])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/pump_electric in 3.3472 ms (static=[Base], groups=[Rotor, Arms, Piston])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_condenser_powered in 1.8963 ms (static=[Condenser], groups=[Fan1, Fan2])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_turbofan in 8.454 ms (static=[Body, Afterburner], groups=[Blades])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_turbinegas in 22.9243 ms (static=[turbineShit_withCOVER], groups=[])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/pump_steam in 5.5726 ms (static=[Base], groups=[Rotor, Arms, Piston])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_chungus in 9.1118 ms (static=[Body, Lever], groups=[Blades])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_bat9000 in 5.7046 ms (static=[Circle], groups=[Labels, Fluid])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_diesel in 0.6137 ms (static=[Generator], groups=[Engine])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_combustion_engine in 29.6024 ms (static=[Engine, Canister], groups=[Hatch])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_solar_boiler in 0.5426 ms (static=[Base], groups=[])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_steel in 0.1707 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_combustion_engine in 11.89 ms (static=[Engine, Canister], groups=[Hatch])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_mixer in 1.7861 ms (static=[Main], groups=[Mixer, Fluid])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_epress in 0.5227 ms (static=[Body], groups=[Head])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_bat9000 in 1.3684 ms (static=[Circle], groups=[Labels, Fluid])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_hephaestus in 2.7615 ms (static=[Main, Core], groups=[Rotor])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_stirling in 7.0922 ms (static=[Base], groups=[Cog, CogSmall, Piston])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_industrial_turbine in 2.0461 ms (static=[Turbine], groups=[Flywheel, Gauge])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_chemical_plant in 13.8019 ms (static=[Base, Frame], groups=[Slider, Spinner, Fluid])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_press in 0.574 ms (static=[Body], groups=[Head])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_chemical_plant in 6.6575 ms (static=[Base, Frame], groups=[Slider, Spinner, Fluid])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_large_turbine in 3.654 ms (static=[Body], groups=[Blades])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_press in 0.5224 ms (static=[Body], groups=[Head])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_fluidtank in 3.075 ms (static=[Frame], groups=[Tank, Labels])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_corroded in 1.5058 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_condenser_powered in 5.0532 ms (static=[Condenser], groups=[Fan1, Fan2])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_hephaestus in 6.4886 ms (static=[Main, Core], groups=[Rotor])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_plastic in 0.2047 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_liquefactor in 8.4914 ms (static=[Main], groups=[Fluid, Glass])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/heater_firebox in 4.9561 ms (static=[Main], groups=[Door, InnerBurning, InnerEmpty])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_steam_engine in 16.0861 ms (static=[Base], groups=[Flywheel, Shaft, Transmission, Piston])
+[18:28:09] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_epress in 0.2332 ms (static=[Body], groups=[Head])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/furnace_iron in 0.1831 ms (static=[Main], groups=[On, Off])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_chemical_factory in 3.0634 ms (static=[Base, Frame], groups=[Fan1, Fan2])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_chemical_factory in 8.9575 ms (static=[Base, Frame], groups=[Fan1, Fan2])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_orbus in 2.6911 ms (static=[Sphere.002], groups=[Fluid])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_stirling_creative in 8.577 ms (static=[Base], groups=[Cog, CogSmall, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_solidifier in 3.1599 ms (static=[Main], groups=[Fluid, Glass])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_solidifier in 1.4117 ms (static=[Main], groups=[Fluid, Glass])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_liquefactor in 5.2831 ms (static=[Main], groups=[Fluid, Glass])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/pump_electric in 0.7586 ms (static=[Base], groups=[Rotor, Arms, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_antimatter in 1.2315 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_iron in 0.1501 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_turbofan in 5.3721 ms (static=[Body, Afterburner], groups=[Blades])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_antimatter in 0.1937 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_tcalloy in 1.0501 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_tcalloy in 0.12 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_stirling_creative in 3.4478 ms (static=[Base], groups=[Cog, CogSmall, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_orbus in 2.8627 ms (static=[Sphere.002], groups=[Fluid])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_stirling in 2.9937 ms (static=[Base], groups=[Cog, CogSmall, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/heater_oven in 2.9648 ms (static=[Main], groups=[Door, InnerBurning, Inner])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/pump_steam in 1.1888 ms (static=[Base], groups=[Rotor, Arms, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_combustion_engine in 19.185 ms (static=[Engine, Canister], groups=[Hatch])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/heater_oven in 1.1122 ms (static=[Main], groups=[Door, InnerBurning, Inner])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_mixer in 1.2649 ms (static=[Main], groups=[Mixer, Fluid])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_solar_boiler in 0.7233 ms (static=[Base], groups=[])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_large_turbine in 0.8876 ms (static=[Body], groups=[Blades])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_turbinegas in 9.6474 ms (static=[turbineShit_withCOVER], groups=[])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_bat9000 in 1.7333 ms (static=[Circle], groups=[Labels, Fluid])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_large_turbine in 0.2547 ms (static=[Body], groups=[Blades])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_turbofan in 0.988 ms (static=[Body, Afterburner], groups=[Blades])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_plastic in 0.1535 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_intake in 0.0918 ms (static=[Base], groups=[Fan])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_stirling_steel in 0.4935 ms (static=[Base], groups=[Cog, CogSmall, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_stirling_steel in 0.4302 ms (static=[Base], groups=[Cog, CogSmall, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_industrial_turbine in 0.3559 ms (static=[Turbine], groups=[Flywheel, Gauge])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_arc_furnace in 1.0648 ms (static=[Furnace], groups=[Lid, Ring1, Ring2, Ring3, Electrode1, Electrode2, Electrode3, Electrode1Hot, Electrode2Hot, Electrode3Hot, Electrode1Short, Electrode2Short, Electrode3Short, Cable1, Cable2, Cable3, ContentsCold])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_steel in 0.1104 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_chemical_factory in 2.1089 ms (static=[Base, Frame], groups=[Fan1, Fan2])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_plastic in 0.0976 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_solar_boiler in 0.1159 ms (static=[Base], groups=[])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_arc_furnace in 0.832 ms (static=[Furnace], groups=[Lid, Ring1, Ring2, Ring3, Electrode1, Electrode2, Electrode3, Electrode1Hot, Electrode2Hot, Electrode3Hot, Electrode1Short, Electrode2Short, Electrode3Short, Cable1, Cable2, Cable3, ContentsCold])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_chungus in 1.1856 ms (static=[Body, Lever], groups=[Blades])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_condenser_powered in 0.7139 ms (static=[Condenser], groups=[Fan1, Fan2])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_intake in 0.1262 ms (static=[Base], groups=[Fan])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/heater_firebox in 0.3461 ms (static=[Main], groups=[Door, InnerBurning, InnerEmpty])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_liquefactor in 1.0446 ms (static=[Main], groups=[Fluid, Glass])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_tcalloy in 0.1048 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_compressor in 28.0703 ms (static=[Compressor], groups=[Pump, Fan])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_solidifier in 0.4685 ms (static=[Main], groups=[Fluid, Glass])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_antimatter in 0.0808 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_compressor in 0.451 ms (static=[Compressor], groups=[Pump, Fan])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_diesel in 0.1805 ms (static=[Generator], groups=[Engine])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/pump_steam in 0.226 ms (static=[Base], groups=[Rotor, Arms, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_turbinegas in 1.1569 ms (static=[turbineShit_withCOVER], groups=[])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_chungus in 0.4346 ms (static=[Body, Lever], groups=[Blades])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_stirling_creative in 0.4581 ms (static=[Base], groups=[Cog, CogSmall, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_mixer in 0.2659 ms (static=[Main], groups=[Mixer, Fluid])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/pump_steam in 0.2018 ms (static=[Base], groups=[Rotor, Arms, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_combustion_engine in 1.638 ms (static=[Engine, Canister], groups=[Hatch])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/heater_oven in 0.3679 ms (static=[Main], groups=[Door, InnerBurning, Inner])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_mixer in 0.1673 ms (static=[Main], groups=[Mixer, Fluid])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_epress in 0.1095 ms (static=[Body], groups=[Head])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_hephaestus in 0.4529 ms (static=[Main, Core], groups=[Rotor])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_bat9000 in 0.2708 ms (static=[Circle], groups=[Labels, Fluid])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_turbinegas in 1.2498 ms (static=[turbineShit_withCOVER], groups=[])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_press in 0.2875 ms (static=[Body], groups=[Head])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_steam_engine in 1.4211 ms (static=[Base], groups=[Flywheel, Shaft, Transmission, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_chemical_plant in 0.7163 ms (static=[Base, Frame], groups=[Slider, Spinner, Fluid])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_corroded in 0.0737 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_fluidtank in 0.4404 ms (static=[Frame], groups=[Tank, Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_corroded in 0.0566 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_fluidtank in 0.7399 ms (static=[Frame], groups=[Tank, Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_liquefactor in 0.8354 ms (static=[Main], groups=[Fluid, Glass])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/heater_firebox in 0.1751 ms (static=[Main], groups=[Door, InnerBurning, InnerEmpty])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_steam_engine in 1.2476 ms (static=[Base], groups=[Flywheel, Shaft, Transmission, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_stirling_steel in 0.3809 ms (static=[Base], groups=[Cog, CogSmall, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/furnace_iron in 0.0968 ms (static=[Main], groups=[On, Off])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/furnace_iron in 0.2008 ms (static=[Main], groups=[On, Off])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_chemical_factory in 1.0662 ms (static=[Base, Frame], groups=[Fan1, Fan2])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_arc_furnace in 0.9387 ms (static=[Furnace], groups=[Lid, Ring1, Ring2, Ring3, Electrode1, Electrode2, Electrode3, Electrode1Hot, Electrode2Hot, Electrode3Hot, Electrode1Short, Electrode2Short, Electrode3Short, Cable1, Cable2, Cable3, ContentsCold])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_iron in 0.0953 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/pump_electric in 0.1665 ms (static=[Base], groups=[Rotor, Arms, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_stirling_creative in 0.3357 ms (static=[Base], groups=[Cog, CogSmall, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_solidifier in 0.2616 ms (static=[Main], groups=[Fluid, Glass])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_chungus in 0.7495 ms (static=[Body, Lever], groups=[Blades])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_intake in 0.1674 ms (static=[Base], groups=[Fan])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/heater_firebox in 0.2869 ms (static=[Main], groups=[Door, InnerBurning, InnerEmpty])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_diesel in 0.2077 ms (static=[Generator], groups=[Engine])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_iron in 0.0588 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_compressor in 0.3336 ms (static=[Compressor], groups=[Pump, Fan])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/pump_electric in 0.1738 ms (static=[Base], groups=[Rotor, Arms, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_antimatter in 0.0591 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_tcalloy in 0.0654 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_orbus in 0.4845 ms (static=[Sphere.002], groups=[Fluid])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_stirling in 0.2964 ms (static=[Base], groups=[Cog, CogSmall, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/heater_oven in 0.1125 ms (static=[Main], groups=[Door, InnerBurning, Inner])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_stirling in 0.5099 ms (static=[Base], groups=[Cog, CogSmall, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_steel in 0.092 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_steam_engine in 0.9517 ms (static=[Base], groups=[Flywheel, Shaft, Transmission, Piston])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_chemical_plant in 0.6261 ms (static=[Base, Frame], groups=[Slider, Spinner, Fluid])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/machine_large_turbine in 0.1916 ms (static=[Body], groups=[Blades])
+[18:28:10] [Worker-Main-19/DEBUG] [or.ff.hb.Hbm1201core/]: Baked grouped model hbm1201machine:block/barrel_corroded in 0.1134 ms (static=[Connector, Barrel], groups=[Labels])
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Freezing registries
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:fluid Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:mob_effect Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:potion Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:enchantment Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:entity_type Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block_entity_type Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:particle_type Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:menu Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:painting_variant Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:recipe_type Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:recipe_serializer Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:attribute Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:stat_type Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:command_argument_type Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:villager_profession Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:point_of_interest_type Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:memory_module_type Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sensor_type Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:schedule Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:activity Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/carver Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/feature Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:chunk_status Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/block_state_provider_type Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/foliage_placer_type Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/tree_decorator_type Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/biome Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:entity_data_serializers Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:global_loot_modifier_serializers Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:biome_modifier_serializers Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:fluid_type Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:structure_modifier_serializers Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:holder_set_type Sync: FROZEN -> ACTIVE
+[18:28:10] [modloading-worker-0/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:display_contexts Sync: FROZEN -> ACTIVE
+[18:28:11] [modloading-worker-0/DEBUG] [ne.mi.re.GameData/REGISTRIES]: All registries frozen
+[18:28:11] [Render thread/DEBUG] [ne.mi.co.ForgeI18n/CORE]: Loading I18N data entries: 10463
+[18:28:11] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play
+[18:28:11] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[18:28:11] [Render thread/INFO] [mojang/Library]: OpenAL initialized on device OpenAL Soft on 扬声器 (Realtek High Definition Audio)
+[18:28:11] [Render thread/INFO] [minecraft/SoundEngine]: Sound engine started
+[18:28:11] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 4096x2048x4 minecraft:textures/atlas/blocks.png-atlas
+[18:28:11] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[18:28:11] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[18:28:11] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[18:28:11] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[18:28:11] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[18:28:11] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[18:28:11] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[18:28:11] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[18:28:11] [Render thread/WARN] [minecraft/ShaderInstance]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[18:28:11] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x0 minecraft:textures/atlas/particles.png-atlas
+[18:28:11] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x0 minecraft:textures/atlas/paintings.png-atlas
+[18:28:11] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[18:28:11] [Render thread/INFO] [or.ff.hb.cl.re.de.RenderDescriptorReloadListener/]: Loaded 38 machine render descriptors
+[18:28:12] [Realms Notification Availability checker #1/INFO] [mojang/RealmsClient]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: 0
+[18:28:15] [devmonitor-profiler-report/DEBUG] [de.DevMonitor/]: ==========================================
+[devmonitor] 模组方法采样 Top-20（近 10s，采样 153 次；heap used=650MB / max=4054MB；GC 次数=42 累计耗时=285ms）
+   43.1%      66  org.lwjgl.system.JNI.invokeV
+   27.5%      42  org.ffp.hbm1201core.client.machine.StaticMachineLoader.read
+    7.8%      12  net.minecraftforge.resource.PathPackResources.lambda$listResources$0
+    3.9%       6  org.lwjgl.stb.STBImage.nstbi_load_from_memory
+    2.6%       4  org.ffp.hbm1201core.client.machine.StaticMachineGeometry.bakePreSplit
+    2.0%       3  org.ffp.hbm1201machine.common.event.CommonSetupEvents.lambda$onCommonSetup$6
+    1.3%       2  org.lwjgl.opengl.GL11C.nglGetIntegerv
+    0.7%       1  org.lwjgl.opengl.GL20C.nglGetUniformLocation
+    0.7%       1  org.ffp.hbm1201machine.common.init.ModBlocks.registerSlicedParts
+    0.7%       1  org.ffp.hbm1201machine.common.event.CommonSetupEvents.onCommonSetup
+    0.7%       1  org.ffp.hbm1201core.client.machine.StaticMachineGeometry.bake
+    0.7%       1  org.lwjgl.system.JNI.invokePP
+    0.7%       1  org.ffp.hbm1201machine.client.ClientSetupEvents.lambda$onClientSetup$2
+    0.7%       1  org.ffp.hbm1201resource.common.event.CommonSetupEvents.onCommonSetup
+    0.7%       1  net.minecraftforge.accesstransformer.parser.AccessTransformerList.containsClassTarget
+    0.7%       1  org.ffp.hbm1201core.api.render.RenderDescriptorParser.parseEnum
+    0.7%       1  org.lwjgl.system.JNI.invokeD
+    0.7%       1  net.minecraftforge.internal.BrandingControl.lambda$forEachLine$0
+    0.7%       1  org.ffp.hbm1201core.Hbm1201core.<init>
+    0.7%       1  org.ffp.hbm1201core.client.machine.StaticMachineGeometry.bakeGrouped
+==========================================
+
+> Task :runClient FAILED
+The message received from the daemon indicates that the daemon has disappeared.
+Build request sent: Build{id=729f3f7e-873d-4799-b4af-1a816ef6c8d2, currentDir=C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine}
+Attempting to read last messages from the daemon log...
+Daemon pid: 24236
+  log file: C:\Users\Administrator\.gradle\daemon\8.8\daemon-24236.out.log
+----- Last  20 lines from daemon log file - daemon-24236.out.log -----
+   27.5%      42  org.ffp.hbm1201core.client.machine.StaticMachineLoader.read
+    7.8%      12  net.minecraftforge.resource.PathPackResources.lambda$listResources$0
+    3.9%       6  org.lwjgl.stb.STBImage.nstbi_load_from_memory
+    2.6%       4  org.ffp.hbm1201core.client.machine.StaticMachineGeometry.bakePreSplit
+    2.0%       3  org.ffp.hbm1201machine.common.event.CommonSetupEvents.lambda$onCommonSetup$6
+    1.3%       2  org.lwjgl.opengl.GL11C.nglGetIntegerv
+    0.7%       1  org.lwjgl.opengl.GL20C.nglGetUniformLocation
+    0.7%       1  org.ffp.hbm1201machine.common.init.ModBlocks.registerSlicedParts
+    0.7%       1  org.ffp.hbm1201machine.common.event.CommonSetupEvents.onCommonSetup
+    0.7%       1  org.ffp.hbm1201core.client.machine.StaticMachineGeometry.bake
+    0.7%       1  org.lwjgl.system.JNI.invokePP
+    0.7%       1  org.ffp.hbm1201machine.client.ClientSetupEvents.lambda$onClientSetup$2
+    0.7%       1  org.ffp.hbm1201resource.common.event.CommonSetupEvents.onCommonSetup
+    0.7%       1  net.minecraftforge.accesstransformer.parser.AccessTransformerList.containsClassTarget
+    0.7%       1  org.ffp.hbm1201core.api.render.RenderDescriptorParser.parseEnum
+    0.7%       1  org.lwjgl.system.JNI.invokeD
+    0.7%       1  net.minecraftforge.internal.BrandingControl.lambda$forEachLine$0
+    0.7%       1  org.ffp.hbm1201core.Hbm1201core.<init>
+    0.7%       1  org.ffp.hbm1201core.client.machine.StaticMachineGeometry.bakeGrouped
+==========================================
+----- End of the daemon log -----
+
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Gradle build daemon disappeared unexpectedly (it may have been killed or may have crashed)
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.

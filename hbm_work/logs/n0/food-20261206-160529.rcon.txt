@@ -1,0 +1,10 @@
+[food] hbm1201resource:lemon nutrition=3 saturation=0.5 alwaysEat=false effects=0
+
+[food] hbm1201resource:fooditem nutrition=2 saturation=5.0 alwaysEat=false effects=0
+
+[food] hbm1201resource:mucho_mango nutrition=10 saturation=0.6 alwaysEat=true effects=1
+
+[food] hbm1201resource:static_sandwich nutrition=6 saturation=1.0 alwaysEat=false effects=0
+
+Stopping the server
+

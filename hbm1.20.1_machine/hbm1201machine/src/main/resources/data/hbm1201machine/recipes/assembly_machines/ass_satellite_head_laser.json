@@ -1,0 +1,53 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:shell_steel"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_copper"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_polymer"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_controller_advanced"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_capacitor_board"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:crystal_diamond"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:glass_quartz"
+      },
+      "count": 8
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:sat_head_laser",
+    "count": 1
+  },
+  "duration": 600,
+  "power": 100
+}

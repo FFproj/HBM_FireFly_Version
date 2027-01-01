@@ -1,0 +1,12 @@
+{
+  "name": "高十六烷值裂化柴油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "混合$(l:fluids/reformate)重整油$()与$(l:fluids/cracked_diesel)裂化柴油$()可制得高十六烷值裂化柴油。用作可燃$(l:fluids/type_fuels)燃料$()。也可加氢处理得到$(l:fluids/high_cetane_diesel)高十六烷值柴油$()。"
+    }
+  ]
+}

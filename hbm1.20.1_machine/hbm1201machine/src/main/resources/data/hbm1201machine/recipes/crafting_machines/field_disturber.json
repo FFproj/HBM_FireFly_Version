@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ICI",
+    "CAC",
+    "ICI"
+  ],
+  "key": {
+    "I": {
+      "item": "hbm1201resource:ingot_starmetal"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_bismoid"
+    },
+    "A": {
+      "item": "hbm1201resource:gem_alexandrite"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:field_disturber"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_armor_ajr"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_saturn"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:part_mechanism_saturnite"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:motor_desh"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_kevlar"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:parts_legendary_tier2"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201nuclear:rpa_plate",
+    "count": 1
+  },
+  "duration": 3600,
+  "power": 25000
+}

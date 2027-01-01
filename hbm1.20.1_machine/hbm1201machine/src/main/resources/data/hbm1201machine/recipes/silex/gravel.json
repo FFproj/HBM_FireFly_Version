@@ -1,0 +1,31 @@
+{
+  "type": "hbm1201machine:silex",
+  "input": {
+    "item": "minecraft:gravel"
+  },
+  "fluid_produced": 1000,
+  "fluid_consumed": 250,
+  "laser": "VISIBLE",
+  "outputs": [
+    {
+      "item": "minecraft:flint",
+      "count": 1,
+      "weight": 80
+    },
+    {
+      "item": "hbm1201resource:powder_boron",
+      "count": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm1201resource:powder_lithium",
+      "count": 1,
+      "weight": 10
+    },
+    {
+      "item": "hbm1201resource:fluorite",
+      "count": 1,
+      "weight": 5
+    }
+  ]
+}

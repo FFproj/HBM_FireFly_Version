@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ASA",
+    " S ",
+    "PSP"
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:plates/titanium"
+    },
+    "S": {
+      "item": "hbm1201resource:struct_scaffold"
+    },
+    "P": {
+      "tag": "forge:plates/steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:mp_stability_10_cruise"
+  }
+}

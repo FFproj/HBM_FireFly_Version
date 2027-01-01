@@ -1,0 +1,6 @@
+{
+  "type": "hbm1201machine:combination",
+  "input": { "item": "hbm1201resource:briquette_coal" },
+  "output": { "item": "hbm1201resource:coke_coal", "count": 1 },
+  "fluid": { "fluid": "hbm1201resource:coalcreosote", "amount": 150 }
+}

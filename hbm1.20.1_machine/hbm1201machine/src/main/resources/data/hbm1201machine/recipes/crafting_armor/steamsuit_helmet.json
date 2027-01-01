@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DCD",
+    "CXC",
+    " F "
+  ],
+  "key": {
+    "D": {
+      "item": "hbm1201resource:ingot_desh"
+    },
+    "C": {
+      "item": "hbm1201resource:plate_copper"
+    },
+    "X": {
+      "item": "hbm1201nuclear:steel_helmet"
+    },
+    "F": {
+      "item": "hbm1201nuclear:gas_mask_filter"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:steamsuit_helmet"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Orbital Precision Laser",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The orbital precision laser is a low-power weapon that harvests sunlight to charge up a small laser beam. The beam only takes five seconds to charge up, and deals marginally more block damage than TNT. The direct hit damage for struck entities is however much higher. When combined with the targeting data of a $(l:advanced/sat_radarsat)radar satellite$(), it can potentially also shoot down missiles."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "* '$(e)fire$()' will fire the laser at the current target position, assuming the laser has finished charging. If the satellite has been supplied with entity target data, it will use the position of that entitiy instead, assuming it its within 1,000 blocks of the target position. After one shot, the entity targeting data is used up and the satellite's target position will be used again.$(br)* '$(e)canfire$()' will write either 'TRUE' or 'FALSE' to RX depending on whether the cooldown has elapsed and the laser is ready to fire.$(br)* '$(e)setentitytarget $(e)<id>$()' supplies an entity ID for precise targeting, which is used up after one shot. The ID can be obtained from a radar satellite."
+    }
+  ]
+}

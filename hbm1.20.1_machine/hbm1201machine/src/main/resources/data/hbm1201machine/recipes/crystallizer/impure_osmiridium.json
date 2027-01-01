@@ -1,0 +1,15 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "item": "hbm1201resource:powder_impure_osmiridium"
+  },
+  "fluid": {
+    "id": "schrabidic",
+    "amount": 1000
+  },
+  "result": {
+    "item": "hbm1201resource:crystal_osmiridium",
+    "count": 1
+  },
+  "duration": 600
+}

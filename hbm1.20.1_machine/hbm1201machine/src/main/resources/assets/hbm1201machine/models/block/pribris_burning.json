@@ -1,0 +1,12 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/pribris.obj",
+  "mtl_override": "hbm1201machine:models/machines/pribris_burning.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": {
+    "particle": "hbm1201machine:block/pribris_burning"
+  },
+  "render_type": "cutout"
+}

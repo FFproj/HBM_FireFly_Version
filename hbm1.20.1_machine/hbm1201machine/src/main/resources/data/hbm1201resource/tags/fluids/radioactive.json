@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:tritium",
+    "hbm1201resource:uf6",
+    "hbm1201resource:puf6",
+    "hbm1201resource:sas3",
+    "hbm1201resource:schrabidic",
+    "hbm1201resource:watz",
+    "hbm1201resource:wastefluid",
+    "hbm1201resource:wastegas"
+  ]
+}

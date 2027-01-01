@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "hbm1201resource:ore_titanium"
+  },
+  "result": "hbm1201resource:ingot_titanium",
+  "experience": 3,
+  "cookingtime": 200
+}

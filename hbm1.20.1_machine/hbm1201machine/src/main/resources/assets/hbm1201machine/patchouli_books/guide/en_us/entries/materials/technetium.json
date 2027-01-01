@@ -1,0 +1,12 @@
+{
+  "name": "Technetium",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_technetium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Synthetic metal, reprocessed from ZIRNOX or PWR fuel early on. May also be extracted from some RBMK fuels or bedrock ore with high-performance solvent.$(br2)Primarily used for $(l:materials/technetium_steel)technetium steel$().$(br2)Moderately radioactive."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "key": {
+    "S": {
+      "item": "hbm1201machine:steel_beam"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:steel_grate",
+    "count": 4
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:compressor",
+  "inputFluid": "hbm1201resource:petroleum",
+  "inputAmount": 2000,
+  "inputPressure": 1,
+  "outputFluid": "hbm1201resource:lpg",
+  "outputAmount": 1000,
+  "outputPressure": 0,
+  "duration": 20
+}

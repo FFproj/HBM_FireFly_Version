@@ -1,0 +1,12 @@
+{
+  "name": "热的脱硫原油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对$(l:fluids/desulfurized_crude_oil)脱硫原油$()进行$(l:machines/boiler)加热$()可制得热的脱硫原油。经$(l:machines/refinery)精炼$()可产出：$(br)$(l:fluids/heavy_oil)重油$()$(br)$(l:fluids/desulfurized_naphtha)脱硫石脑油$()$(br)$(l:fluids/desulfurized_light_oil)脱硫轻油$()$(br)$(l:fluids/unsaturated_hydrocarbons)不饱和烃$()$(br)石蜡"
+    }
+  ]
+}

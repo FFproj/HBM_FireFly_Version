@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MWM",
+    "WBW",
+    "MWM"
+  ],
+  "key": {
+    "M": {
+      "item": "hbm1201resource:bottle_mercury"
+    },
+    "W": {
+      "item": "hbm1201resource:nuclear_waste"
+    },
+    "B": {
+      "item": "hbm1201nuclear:bathwater"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:bathwater_mk2"
+  }
+}

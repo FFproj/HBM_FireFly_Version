@@ -1,0 +1,332 @@
+Compiled from "TileEntityFoundryTank.java"
+public class com.hbm.tileentity.machine.TileEntityFoundryTank extends com.hbm.tileentity.machine.TileEntityFoundryBase {
+  public int nextUpdate;
+
+  public com.hbm.tileentity.machine.TileEntityFoundryTank();
+    Code:
+       0: aload_0
+       1: invokespecial #18                 // Method com/hbm/tileentity/machine/TileEntityFoundryBase."<init>":()V
+       4: return
+
+  public void func_145845_h();
+    Code:
+       0: aload_0
+       1: getfield      #25                 // Field field_145850_b:Lnet/minecraft/world/World;
+       4: getfield      #31                 // Field net/minecraft/world/World.field_72995_K:Z
+       7: ifne          673
+      10: aload_0
+      11: getfield      #35                 // Field type:Lcom/hbm/inventory/material/NTMMaterial;
+      14: ifnonnull     29
+      17: aload_0
+      18: getfield      #38                 // Field amount:I
+      21: ifeq          29
+      24: aload_0
+      25: iconst_0
+      26: putfield      #38                 // Field amount:I
+      29: aload_0
+      30: dup
+      31: getfield      #40                 // Field nextUpdate:I
+      34: iconst_1
+      35: isub
+      36: putfield      #40                 // Field nextUpdate:I
+      39: aload_0
+      40: getfield      #40                 // Field nextUpdate:I
+      43: ifgt          673
+      46: aload_0
+      47: getfield      #38                 // Field amount:I
+      50: ifle          673
+      53: aload_0
+      54: getfield      #35                 // Field type:Lcom/hbm/inventory/material/NTMMaterial;
+      57: ifnull        673
+      60: iconst_0
+      61: istore_1
+      62: aload_0
+      63: aload_0
+      64: getfield      #25                 // Field field_145850_b:Lnet/minecraft/world/World;
+      67: getfield      #44                 // Field net/minecraft/world/World.field_73012_v:Ljava/util/Random;
+      70: bipush        6
+      72: invokevirtual #50                 // Method java/util/Random.nextInt:(I)I
+      75: iconst_5
+      76: iadd
+      77: putfield      #40                 // Field nextUpdate:I
+      80: aload_0
+      81: getfield      #25                 // Field field_145850_b:Lnet/minecraft/world/World;
+      84: aload_0
+      85: getfield      #53                 // Field field_145851_c:I
+      88: aload_0
+      89: getfield      #56                 // Field field_145848_d:I
+      92: iconst_1
+      93: isub
+      94: aload_0
+      95: getfield      #59                 // Field field_145849_e:I
+      98: invokevirtual #63                 // Method net/minecraft/world/World.func_147438_o:(III)Lnet/minecraft/tileentity/TileEntity;
+     101: astore_2
+     102: aload_2
+     103: instanceof    #2                  // class com/hbm/tileentity/machine/TileEntityFoundryTank
+     106: ifeq          193
+     109: aload_2
+     110: checkcast     #2                  // class com/hbm/tileentity/machine/TileEntityFoundryTank
+     113: astore_3
+     114: aload_3
+     115: getfield      #35                 // Field type:Lcom/hbm/inventory/material/NTMMaterial;
+     118: ifnull        132
+     121: aload_3
+     122: getfield      #35                 // Field type:Lcom/hbm/inventory/material/NTMMaterial;
+     125: aload_0
+     126: getfield      #35                 // Field type:Lcom/hbm/inventory/material/NTMMaterial;
+     129: if_acmpne     193
+     132: aload_3
+     133: getfield      #38                 // Field amount:I
+     136: aload_3
+     137: invokevirtual #69                 // Method getCapacity:()I
+     140: if_icmpge     193
+     143: aload_3
+     144: aload_0
+     145: getfield      #35                 // Field type:Lcom/hbm/inventory/material/NTMMaterial;
+     148: putfield      #35                 // Field type:Lcom/hbm/inventory/material/NTMMaterial;
+     151: aload_0
+     152: getfield      #38                 // Field amount:I
+     155: aload_3
+     156: invokevirtual #69                 // Method getCapacity:()I
+     159: aload_3
+     160: getfield      #38                 // Field amount:I
+     163: isub
+     164: invokestatic  #75                 // Method java/lang/Math.min:(II)I
+     167: istore        4
+     169: aload_0
+     170: dup
+     171: getfield      #38                 // Field amount:I
+     174: iload         4
+     176: isub
+     177: putfield      #38                 // Field amount:I
+     180: aload_3
+     181: dup
+     182: getfield      #38                 // Field amount:I
+     185: iload         4
+     187: iadd
+     188: putfield      #38                 // Field amount:I
+     191: iconst_1
+     192: istore_1
+     193: new           #7                  // class com/hbm/tileentity/machine/TileEntityFoundryTank$1
+     196: dup
+     197: aload_0
+     198: invokespecial #78                 // Method com/hbm/tileentity/machine/TileEntityFoundryTank$1."<init>":(Lcom/hbm/tileentity/machine/TileEntityFoundryTank;)V
+     201: astore_3
+     202: aload_3
+     203: invokestatic  #84                 // Method java/util/Collections.shuffle:(Ljava/util/List;)V
+     206: iload_1
+     207: ifne          456
+     210: aload_3
+     211: invokeinterface #90,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     216: astore        4
+     218: aload         4
+     220: invokeinterface #96,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+     225: ifeq          456
+     228: aload         4
+     230: invokeinterface #100,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     235: checkcast     #102                // class java/lang/Integer
+     238: astore        5
+     240: aload         5
+     242: invokevirtual #105                // Method java/lang/Integer.intValue:()I
+     245: invokestatic  #111                // Method net/minecraftforge/common/util/ForgeDirection.getOrientation:(I)Lnet/minecraftforge/common/util/ForgeDirection;
+     248: astore        6
+     250: aload_0
+     251: getfield      #25                 // Field field_145850_b:Lnet/minecraft/world/World;
+     254: aload_0
+     255: getfield      #53                 // Field field_145851_c:I
+     258: aload         6
+     260: getfield      #114                // Field net/minecraftforge/common/util/ForgeDirection.offsetX:I
+     263: iadd
+     264: aload_0
+     265: getfield      #56                 // Field field_145848_d:I
+     268: aload_0
+     269: getfield      #59                 // Field field_145849_e:I
+     272: aload         6
+     274: getfield      #117                // Field net/minecraftforge/common/util/ForgeDirection.offsetZ:I
+     277: iadd
+     278: invokevirtual #121                // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     281: astore        7
+     283: aload         7
+     285: instanceof    #123                // class api/hbm/block/ICrucibleAcceptor
+     288: ifeq          453
+     291: aload         7
+     293: getstatic     #129                // Field com/hbm/blocks/ModBlocks.foundry_channel:Lnet/minecraft/block/Block;
+     296: if_acmpeq     453
+     299: aload         7
+     301: checkcast     #123                // class api/hbm/block/ICrucibleAcceptor
+     304: astore        8
+     306: aload         8
+     308: aload_0
+     309: getfield      #25                 // Field field_145850_b:Lnet/minecraft/world/World;
+     312: aload_0
+     313: getfield      #53                 // Field field_145851_c:I
+     316: aload         6
+     318: getfield      #114                // Field net/minecraftforge/common/util/ForgeDirection.offsetX:I
+     321: iadd
+     322: aload_0
+     323: getfield      #56                 // Field field_145848_d:I
+     326: aload_0
+     327: getfield      #59                 // Field field_145849_e:I
+     330: aload         6
+     332: getfield      #117                // Field net/minecraftforge/common/util/ForgeDirection.offsetZ:I
+     335: iadd
+     336: aload         6
+     338: invokevirtual #133                // Method net/minecraftforge/common/util/ForgeDirection.getOpposite:()Lnet/minecraftforge/common/util/ForgeDirection;
+     341: new           #9                  // class com/hbm/inventory/material/Mats$MaterialStack
+     344: dup
+     345: aload_0
+     346: getfield      #35                 // Field type:Lcom/hbm/inventory/material/NTMMaterial;
+     349: aload_0
+     350: getfield      #38                 // Field amount:I
+     353: invokespecial #136                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     356: invokeinterface #140,  7          // InterfaceMethod api/hbm/block/ICrucibleAcceptor.canAcceptPartialFlow:(Lnet/minecraft/world/World;IIILnet/minecraftforge/common/util/ForgeDirection;Lcom/hbm/inventory/material/Mats$MaterialStack;)Z
+     361: ifeq          453
+     364: aload         8
+     366: aload_0
+     367: getfield      #25                 // Field field_145850_b:Lnet/minecraft/world/World;
+     370: aload_0
+     371: getfield      #53                 // Field field_145851_c:I
+     374: aload         6
+     376: getfield      #114                // Field net/minecraftforge/common/util/ForgeDirection.offsetX:I
+     379: iadd
+     380: aload_0
+     381: getfield      #56                 // Field field_145848_d:I
+     384: aload_0
+     385: getfield      #59                 // Field field_145849_e:I
+     388: aload         6
+     390: getfield      #117                // Field net/minecraftforge/common/util/ForgeDirection.offsetZ:I
+     393: iadd
+     394: aload         6
+     396: invokevirtual #133                // Method net/minecraftforge/common/util/ForgeDirection.getOpposite:()Lnet/minecraftforge/common/util/ForgeDirection;
+     399: new           #9                  // class com/hbm/inventory/material/Mats$MaterialStack
+     402: dup
+     403: aload_0
+     404: getfield      #35                 // Field type:Lcom/hbm/inventory/material/NTMMaterial;
+     407: aload_0
+     408: getfield      #38                 // Field amount:I
+     411: invokespecial #136                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     414: invokeinterface #144,  7          // InterfaceMethod api/hbm/block/ICrucibleAcceptor.flow:(Lnet/minecraft/world/World;IIILnet/minecraftforge/common/util/ForgeDirection;Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/material/Mats$MaterialStack;
+     419: astore        9
+     421: aload         9
+     423: ifnonnull     439
+     426: aload_0
+     427: aconst_null
+     428: putfield      #35                 // Field type:Lcom/hbm/inventory/material/NTMMaterial;
+     431: aload_0
+     432: iconst_0
+     433: putfield      #38                 // Field amount:I
+     436: goto          448
+     439: aload_0
+     440: aload         9
+     442: getfield      #147                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+     445: putfield      #38                 // Field amount:I
+     448: iconst_1
+     449: istore_1
+     450: goto          456
+     453: goto          218
+     456: iload_1
+     457: ifne          673
+     460: aload_3
+     461: invokeinterface #90,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     466: astore        4
+     468: aload         4
+     470: invokeinterface #96,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+     475: ifeq          673
+     478: aload         4
+     480: invokeinterface #100,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     485: checkcast     #102                // class java/lang/Integer
+     488: astore        5
+     490: aload         5
+     492: invokevirtual #105                // Method java/lang/Integer.intValue:()I
+     495: invokestatic  #111                // Method net/minecraftforge/common/util/ForgeDirection.getOrientation:(I)Lnet/minecraftforge/common/util/ForgeDirection;
+     498: astore        6
+     500: aload_0
+     501: getfield      #25                 // Field field_145850_b:Lnet/minecraft/world/World;
+     504: aload_0
+     505: getfield      #53                 // Field field_145851_c:I
+     508: aload         6
+     510: getfield      #114                // Field net/minecraftforge/common/util/ForgeDirection.offsetX:I
+     513: iadd
+     514: aload_0
+     515: getfield      #56                 // Field field_145848_d:I
+     518: aload_0
+     519: getfield      #59                 // Field field_145849_e:I
+     522: aload         6
+     524: getfield      #117                // Field net/minecraftforge/common/util/ForgeDirection.offsetZ:I
+     527: iadd
+     528: invokevirtual #63                 // Method net/minecraft/world/World.func_147438_o:(III)Lnet/minecraft/tileentity/TileEntity;
+     531: astore        7
+     533: aload         7
+     535: instanceof    #2                  // class com/hbm/tileentity/machine/TileEntityFoundryTank
+     538: ifeq          670
+     541: aload         7
+     543: checkcast     #2                  // class com/hbm/tileentity/machine/TileEntityFoundryTank
+     546: astore        8
+     548: aload         8
+     550: getfield      #35                 // Field type:Lcom/hbm/inventory/material/NTMMaterial;
+     553: ifnull        576
+     556: aload         8
+     558: getfield      #35                 // Field type:Lcom/hbm/inventory/material/NTMMaterial;
+     561: aload_0
+     562: getfield      #35                 // Field type:Lcom/hbm/inventory/material/NTMMaterial;
+     565: if_acmpeq     576
+     568: aload         8
+     570: getfield      #38                 // Field amount:I
+     573: ifne          670
+     576: aload         8
+     578: aload_0
+     579: getfield      #35                 // Field type:Lcom/hbm/inventory/material/NTMMaterial;
+     582: putfield      #35                 // Field type:Lcom/hbm/inventory/material/NTMMaterial;
+     585: aload_0
+     586: getfield      #25                 // Field field_145850_b:Lnet/minecraft/world/World;
+     589: getfield      #44                 // Field net/minecraft/world/World.field_73012_v:Ljava/util/Random;
+     592: iconst_5
+     593: invokevirtual #50                 // Method java/util/Random.nextInt:(I)I
+     596: ifne          624
+     599: aload_0
+     600: getfield      #38                 // Field amount:I
+     603: istore        9
+     605: aload_0
+     606: aload         8
+     608: getfield      #38                 // Field amount:I
+     611: putfield      #38                 // Field amount:I
+     614: aload         8
+     616: iload         9
+     618: putfield      #38                 // Field amount:I
+     621: goto          670
+     624: aload_0
+     625: getfield      #38                 // Field amount:I
+     628: aload         8
+     630: getfield      #38                 // Field amount:I
+     633: isub
+     634: istore        9
+     636: iload         9
+     638: ifle          670
+     641: iload         9
+     643: iconst_2
+     644: idiv
+     645: istore        9
+     647: aload_0
+     648: dup
+     649: getfield      #38                 // Field amount:I
+     652: iload         9
+     654: isub
+     655: putfield      #38                 // Field amount:I
+     658: aload         8
+     660: dup
+     661: getfield      #38                 // Field amount:I
+     664: iload         9
+     666: iadd
+     667: putfield      #38                 // Field amount:I
+     670: goto          468
+     673: aload_0
+     674: invokespecial #149                // Method com/hbm/tileentity/machine/TileEntityFoundryBase.func_145845_h:()V
+     677: return
+
+  public int getCapacity();
+    Code:
+       0: getstatic     #174                // Field com/hbm/inventory/material/MaterialShapes.BLOCK:Lcom/hbm/inventory/material/MaterialShapes;
+       3: iconst_4
+       4: invokevirtual #177                // Method com/hbm/inventory/material/MaterialShapes.q:(I)I
+       7: ireturn
+}

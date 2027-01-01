@@ -1,0 +1,13 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "machine": "machine_fraction_tower",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201machine:block/machine_fraction_tower"
+  },
+  "ambientocclusion": false,
+  "render_type": "cutout",
+  "mode": "slice",
+  "namespace": "hbm1201machine"
+}

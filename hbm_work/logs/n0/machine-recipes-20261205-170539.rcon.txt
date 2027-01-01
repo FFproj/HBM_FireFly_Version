@@ -1,0 +1,44 @@
+recipe=hbm1201machine:cable_mv result=hbm1201machine:cable_mv count=3
+
+recipe=hbm1201machine:cable_hv result=hbm1201machine:cable_hv count=3
+
+recipe=hbm1201machine:cable_ev result=hbm1201machine:cable_ev count=3
+
+recipe=hbm1201machine:flow_control_pump result=hbm1201machine:flow_control_pump count=1
+
+recipe=hbm1201machine:pole_satellite_receiver result=hbm1201machine:pole_satellite_receiver count=1
+
+recipe=hbm1201machine:rail_narrow result=hbm1201machine:rail_narrow count=64
+
+recipe=hbm1201machine:rail_booster result=hbm1201machine:rail_booster count=6
+
+recipe=hbm1201machine:item_pipe result=hbm1201machine:item_pipe count=8
+
+recipe=hbm1201machine:item_endpoint result=hbm1201machine:item_endpoint count=1
+
+recipe=hbm1201machine:conveyor result=hbm1201machine:conveyor count=8
+
+recipe=hbm1201machine:crusher result=hbm1201machine:crusher count=1
+
+recipe=hbm1201machine:assembly_pwr_fuel result=hbm1201machine:pwr_fuel count=4
+
+recipe=hbm1201machine:assembly_pwr_control result=hbm1201machine:pwr_control count=4
+
+recipe=hbm1201machine:assembly_pwr_channel result=hbm1201machine:pwr_channel count=4
+
+recipe=hbm1201machine:assembly_pwr_heatex result=hbm1201machine:pwr_heatex count=4
+
+recipe=hbm1201machine:assembly_pwr_heatsink result=hbm1201machine:pwr_heatsink count=4
+
+recipe=hbm1201machine:assembly_pwr_reflector result=hbm1201machine:pwr_reflector count=4
+
+recipe=hbm1201machine:assembly_pwr_reflector_alt result=hbm1201machine:pwr_reflector count=4
+
+recipe=hbm1201machine:assembly_pwr_casing result=hbm1201machine:pwr_casing count=4
+
+recipe=hbm1201machine:assembly_pwr_controller result=hbm1201machine:pwr_controller count=1
+
+recipe=hbm1201machine:assembly_pwr_port result=hbm1201machine:pwr_port count=4
+
+recipe=hbm1201machine:assembly_pwr_neutron_source result=hbm1201machine:pwr_neutron_source count=1
+

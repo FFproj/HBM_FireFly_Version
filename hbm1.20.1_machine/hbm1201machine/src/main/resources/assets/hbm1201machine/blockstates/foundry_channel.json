@@ -1,0 +1,260 @@
+{
+  "variants": {
+    "facing=north,north=false,east=false,south=false,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_0",
+      "y": 180
+    },
+    "facing=east,north=false,east=false,south=false,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_0",
+      "y": 270
+    },
+    "facing=south,north=false,east=false,south=false,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_0",
+      "y": 0
+    },
+    "facing=west,north=false,east=false,south=false,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_0",
+      "y": 90
+    },
+    "facing=north,north=true,east=false,south=false,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_1",
+      "y": 180
+    },
+    "facing=east,north=true,east=false,south=false,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_1",
+      "y": 270
+    },
+    "facing=south,north=true,east=false,south=false,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_1",
+      "y": 0
+    },
+    "facing=west,north=true,east=false,south=false,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_1",
+      "y": 90
+    },
+    "facing=north,north=false,east=true,south=false,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_2",
+      "y": 180
+    },
+    "facing=east,north=false,east=true,south=false,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_2",
+      "y": 270
+    },
+    "facing=south,north=false,east=true,south=false,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_2",
+      "y": 0
+    },
+    "facing=west,north=false,east=true,south=false,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_2",
+      "y": 90
+    },
+    "facing=north,north=true,east=true,south=false,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_3",
+      "y": 180
+    },
+    "facing=east,north=true,east=true,south=false,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_3",
+      "y": 270
+    },
+    "facing=south,north=true,east=true,south=false,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_3",
+      "y": 0
+    },
+    "facing=west,north=true,east=true,south=false,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_3",
+      "y": 90
+    },
+    "facing=north,north=false,east=false,south=true,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_4",
+      "y": 180
+    },
+    "facing=east,north=false,east=false,south=true,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_4",
+      "y": 270
+    },
+    "facing=south,north=false,east=false,south=true,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_4",
+      "y": 0
+    },
+    "facing=west,north=false,east=false,south=true,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_4",
+      "y": 90
+    },
+    "facing=north,north=true,east=false,south=true,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_5",
+      "y": 180
+    },
+    "facing=east,north=true,east=false,south=true,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_5",
+      "y": 270
+    },
+    "facing=south,north=true,east=false,south=true,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_5",
+      "y": 0
+    },
+    "facing=west,north=true,east=false,south=true,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_5",
+      "y": 90
+    },
+    "facing=north,north=false,east=true,south=true,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_6",
+      "y": 180
+    },
+    "facing=east,north=false,east=true,south=true,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_6",
+      "y": 270
+    },
+    "facing=south,north=false,east=true,south=true,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_6",
+      "y": 0
+    },
+    "facing=west,north=false,east=true,south=true,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_6",
+      "y": 90
+    },
+    "facing=north,north=true,east=true,south=true,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_7",
+      "y": 180
+    },
+    "facing=east,north=true,east=true,south=true,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_7",
+      "y": 270
+    },
+    "facing=south,north=true,east=true,south=true,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_7",
+      "y": 0
+    },
+    "facing=west,north=true,east=true,south=true,west=false": {
+      "model": "hbm1201machine:block/foundry_channel_7",
+      "y": 90
+    },
+    "facing=north,north=false,east=false,south=false,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_8",
+      "y": 180
+    },
+    "facing=east,north=false,east=false,south=false,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_8",
+      "y": 270
+    },
+    "facing=south,north=false,east=false,south=false,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_8",
+      "y": 0
+    },
+    "facing=west,north=false,east=false,south=false,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_8",
+      "y": 90
+    },
+    "facing=north,north=true,east=false,south=false,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_9",
+      "y": 180
+    },
+    "facing=east,north=true,east=false,south=false,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_9",
+      "y": 270
+    },
+    "facing=south,north=true,east=false,south=false,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_9",
+      "y": 0
+    },
+    "facing=west,north=true,east=false,south=false,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_9",
+      "y": 90
+    },
+    "facing=north,north=false,east=true,south=false,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_10",
+      "y": 180
+    },
+    "facing=east,north=false,east=true,south=false,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_10",
+      "y": 270
+    },
+    "facing=south,north=false,east=true,south=false,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_10",
+      "y": 0
+    },
+    "facing=west,north=false,east=true,south=false,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_10",
+      "y": 90
+    },
+    "facing=north,north=true,east=true,south=false,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_11",
+      "y": 180
+    },
+    "facing=east,north=true,east=true,south=false,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_11",
+      "y": 270
+    },
+    "facing=south,north=true,east=true,south=false,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_11",
+      "y": 0
+    },
+    "facing=west,north=true,east=true,south=false,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_11",
+      "y": 90
+    },
+    "facing=north,north=false,east=false,south=true,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_12",
+      "y": 180
+    },
+    "facing=east,north=false,east=false,south=true,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_12",
+      "y": 270
+    },
+    "facing=south,north=false,east=false,south=true,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_12",
+      "y": 0
+    },
+    "facing=west,north=false,east=false,south=true,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_12",
+      "y": 90
+    },
+    "facing=north,north=true,east=false,south=true,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_13",
+      "y": 180
+    },
+    "facing=east,north=true,east=false,south=true,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_13",
+      "y": 270
+    },
+    "facing=south,north=true,east=false,south=true,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_13",
+      "y": 0
+    },
+    "facing=west,north=true,east=false,south=true,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_13",
+      "y": 90
+    },
+    "facing=north,north=false,east=true,south=true,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_14",
+      "y": 180
+    },
+    "facing=east,north=false,east=true,south=true,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_14",
+      "y": 270
+    },
+    "facing=south,north=false,east=true,south=true,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_14",
+      "y": 0
+    },
+    "facing=west,north=false,east=true,south=true,west=true": {
+      "model": "hbm1201machine:block/foundry_channel_14",
+      "y": 90
+    },
+    "facing=north,north=true,east=true,south=true,west=true": {
+      "model": "hbm1201machine:block/foundry_channel",
+      "y": 180
+    },
+    "facing=east,north=true,east=true,south=true,west=true": {
+      "model": "hbm1201machine:block/foundry_channel",
+      "y": 270
+    },
+    "facing=south,north=true,east=true,south=true,west=true": {
+      "model": "hbm1201machine:block/foundry_channel",
+      "y": 0
+    },
+    "facing=west,north=true,east=true,south=true,west=true": {
+      "model": "hbm1201machine:block/foundry_channel",
+      "y": 90
+    }
+  }
+}

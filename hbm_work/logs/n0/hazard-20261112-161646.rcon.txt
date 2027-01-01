@@ -1,0 +1,6 @@
+[hazard] PASS checks=7
+
+[radiation] PASS checks=12
+
+[explosion] PASS checks=3 fallout=100.0
+

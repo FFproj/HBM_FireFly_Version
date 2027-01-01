@@ -1,0 +1,12 @@
+{
+  "name": "硼",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_boron",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "可从$(l:materials/rareearth)稀土矿石$()中提取，也可从煤灰中少量获得；此外也可通过$(l:machines/acidizer)矿物酸化机$()酸化$(l:materials/borax)硼砂$()获取。能够阻挡中子，因此主要用于制造核反应堆的 外壳和控制棒。"
+    }
+  ]
+}

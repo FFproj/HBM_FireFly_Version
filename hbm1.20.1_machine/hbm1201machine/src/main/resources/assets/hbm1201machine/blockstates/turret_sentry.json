@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hbm1201machine:block/turret_sentry" },
+    "facing=east": { "model": "hbm1201machine:block/turret_sentry" },
+    "facing=south": { "model": "hbm1201machine:block/turret_sentry" },
+    "facing=west": { "model": "hbm1201machine:block/turret_sentry" }
+  }
+}

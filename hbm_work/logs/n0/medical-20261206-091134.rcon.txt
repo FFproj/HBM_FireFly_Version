@@ -1,0 +1,12 @@
+[medical] hbm1201resource:syringe_metal_stimpak kind=STIMPAK
+
+[medical] hbm1201resource:syringe_metal_medx kind=MEDX
+
+[medical] hbm1201resource:syringe_taint kind=TAINT
+
+[medical] hbm1201resource:med_bag kind=MED_BAG
+
+[medical] hbm1201resource:syringe_empty is not a medical item
+
+Stopping the server
+

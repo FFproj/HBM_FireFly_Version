@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "hbm1201machine:block/teleporter_side",
+    "top": "hbm1201machine:block/teleporter_top",
+    "bottom": "hbm1201machine:block/teleporter_bottom",
+    "particle": "hbm1201machine:block/teleporter_side"
+  }
+}

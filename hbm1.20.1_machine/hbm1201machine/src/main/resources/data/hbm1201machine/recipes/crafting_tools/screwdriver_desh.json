@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  I",
+    " I ",
+    "S  "
+  ],
+  "key": {
+    "S": {
+      "item": "hbm1201resource:ingot_pc"
+    },
+    "I": {
+      "tag": "forge:ingots/desh"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:screwdriver_desh"
+  }
+}

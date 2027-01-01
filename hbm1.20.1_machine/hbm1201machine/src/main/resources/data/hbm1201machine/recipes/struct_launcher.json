@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "SDS",
+    "CCC"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "S": {
+      "item": "hbm1201machine:steel_scaffold_steel"
+    },
+    "D": {
+      "item": "hbm1201resource:pipe_steel"
+    },
+    "C": {
+      "item": "hbm1201resource:concrete"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:struct_launcher",
+    "count": 8
+  }
+}

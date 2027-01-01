@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:silex",
+  "input": { "tag": "c:ingots/plutonium" },
+  "fluid_produced": 900,
+  "fluid_consumed": 100,
+  "laser": "VISIBLE",
+  "outputs": [
+    { "item": "hbm1201resource:nugget_pu238", "count": 1, "weight": 3 },
+    { "item": "hbm1201resource:nugget_pu239", "count": 1, "weight": 4 },
+    { "item": "hbm1201resource:nugget_pu240", "count": 1, "weight": 2 }
+  ]
+}

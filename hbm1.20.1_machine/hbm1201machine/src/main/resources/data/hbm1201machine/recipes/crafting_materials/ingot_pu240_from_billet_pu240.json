@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:billet_pu240"
+    },
+    {
+      "item": "hbm1201resource:billet_pu240"
+    },
+    {
+      "item": "hbm1201resource:billet_pu240"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:ingot_pu240",
+    "count": 2
+  }
+}

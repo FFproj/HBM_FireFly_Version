@@ -1,0 +1,12 @@
+{
+  "name": "Plutonium-240",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_pu240",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Non-fissile isotope found in $(l:materials/plutonium)plutonium$() and $(l:materials/plutonium-rg)reactor-grade plutonium$(). Only useful when manually making reactor-grade plutonium from $(l:materials/plutonium-239)plutonium-239$() or inspecialized zirconium fast breeder rods for making $(l:materials/plutonium-241)plutonium-241$() in the RBMK."
+    }
+  ]
+}

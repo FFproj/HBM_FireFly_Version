@@ -1,0 +1,12 @@
+{
+  "name": "锝钢",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_tcalloy",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "由$(l:materials/steel)钢$()和$(l:materials/technetium)锝$()制成的合金。耐腐蚀，用于更坚固的流体储罐和许多高级机器。由于锝是合成元素，需在拥有 ZIRNOX 或 PWR 之后获得。$(br2)与$(l:materials/cadmium_steel)镉钢$()完全互换。"
+    }
+  ]
+}

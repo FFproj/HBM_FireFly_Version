@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WIW",
+    "PCP",
+    "WIW"
+  ],
+  "key": {
+    "W": {
+      "item": "hbm1201resource:wire_copper"
+    },
+    "I": {
+      "item": "hbm1201resource:ingot_polymer"
+    },
+    "P": {
+      "item": "hbm1201resource:plate_polymer"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_basic"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:upgrade_template"
+  }
+}

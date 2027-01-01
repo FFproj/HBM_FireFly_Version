@@ -1,0 +1,12 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 1] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+4, -60, 4 has the following block data: {inventory: {Size: 19, Items: [{Slot: 0, id: "minecraft:iron_ingot", Count: 3b}, {Slot: 18, id: "minecraft:gold_ingot", Count: 1b}]}}
+
+Summoned new entity.hbm1201machine.soyuz_capsule_entity
+
+8, -60, 8 has the following block data: {Size: 19, Items: [{Slot: 18, id: "hbm1201machine:missile_soyuz", Count: 1b, tag: {CustomModelData: 0, skin: 0}}]}
+

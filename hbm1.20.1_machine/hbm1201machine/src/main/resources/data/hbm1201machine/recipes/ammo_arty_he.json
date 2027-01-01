@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "hbm1201machine:ammo_arty_classic" },
+    { "item": "minecraft:tnt" }
+  ],
+  "result": { "item": "hbm1201machine:ammo_arty_he", "count": 1 }
+}

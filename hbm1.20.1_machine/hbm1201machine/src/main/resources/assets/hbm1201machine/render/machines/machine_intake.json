@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_intake",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_intake.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_intake",
+      "render_type": "cutout",
+      "cull": false
+    }
+  },
+  "static_groups": [
+    "Base"
+  ],
+  "animated_groups": [
+    {
+      "group": "Fan",
+      "pivot": [0.0, 0.8, 0.0],
+      "axis": "Y",
+      "mode": "continuous",
+      "state": "working",
+      "speed": 6.0
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_intake.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

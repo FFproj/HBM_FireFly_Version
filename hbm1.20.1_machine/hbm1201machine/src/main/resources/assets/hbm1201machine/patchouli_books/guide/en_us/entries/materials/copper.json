@@ -1,0 +1,16 @@
+{
+  "name": "Copper",
+  "category": "hbm1201machine:materials",
+  "icon": "minecraft:copper_ingot",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Common resource. In its raw form, mostly used as a structural material, and in things that handle high temperatures (as a heat conductor). Strongly used in various alloyed forms.$(br2)$(l:materials/mingrade)Minecraft grade copper$() is an alloy made from redstone that is used in almost all electrical things.$(br2)$(l:materials/gunmetal)Gunmetal$() is a vital component of many guns, as well as casings for ammunition.$(br2)$(l:materials/bismuth_bronze)Bismuth bronze$() and $(l:materials/arsenic_bronze)arsenic bronze$() are post-RBMK materials used in many late-game machines."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:materials/bscco)BSCCO$() is a $(l:materials/bismuth)bismuth$()-derived super conductor needed for high-tier quantum circuits and $(l:advanced/pa_particleaccelerator)particle accelerator$() coils."
+    }
+  ]
+}

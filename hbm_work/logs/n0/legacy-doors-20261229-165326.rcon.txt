@@ -1,0 +1,106 @@
+Marked [-3, -2] chunks in minecraft:overworld from [-3, -2] to [22, 2] to be force loaded
+
+Changed the block at -24, -60, 8
+
+Test passed
+
+Test passed
+
+Changed the block at 0, -60, 8
+
+Test passed
+
+Test passed
+
+Changed the block at 24, -60, 8
+
+Test passed
+
+Test passed
+
+Changed the block at 48, -60, 8
+
+Test passed
+
+Test passed
+
+Changed the block at 72, -60, 8
+
+Test passed
+
+Test passed
+
+Changed the block at 96, -60, 8
+
+Test passed
+
+Test passed
+
+Changed the block at 120, -60, 8
+
+Test passed
+
+Test passed
+
+Changed the block at 144, -60, 8
+
+Test passed
+
+Test passed
+
+Changed the block at 168, -60, 8
+
+Test passed
+
+Test passed
+
+Changed the block at 192, -60, 8
+
+Test passed
+
+Test passed
+
+Changed the block at 216, -60, 8
+
+Test passed
+
+Test passed
+
+Changed the block at 240, -60, 8
+
+Test passed
+
+Test passed
+
+Changed the block at 264, -60, 8
+
+Test passed
+
+Test passed
+
+Changed the block at 8, -60, 30
+
+Test passed
+
+Test passed
+
+Changed the block at 8, -60, 30
+
+Test passed
+
+Test passed
+
+Changed the block at 40, -60, 8
+
+Changed the block at 39, -60, 8
+
+Test passed
+
+[shape] 40, -59, 8 block.hbm1201machine.legacy_door_part shape=[] collision=[]
+
+Changed the block at 39, -60, 8
+
+Test passed
+
+Stopping the server
+

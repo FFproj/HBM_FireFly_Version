@@ -1,0 +1,12 @@
+{
+  "name": "水力压裂塔",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_fracking_tower",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "与$(l:machines/derrick)钻油塔$()和$(l:machines/pumpjack)石油钻机$()相比，使用水力压裂塔从$(l:oil/oil)油田$()中钻取$(l:fluids/crude_oil)原油$()是最快且效率最高的方式，然而并不建议如此使用水力压裂塔；水力压裂塔的主要 优势是能够开采基岩油田。从基岩油田中采油虽然较缓慢，但基岩油田永不 枯竭。$(br2)工作时需要压裂液以及大量能量，即使开采普通油田也是如此。$(br2)注意：可能会略微改变地貌。$(br2)另见：$(br)$(l:oil/oil1)基础炼油$()$(br)$(l:oil/oil2)高级炼油$()$(br)$(l:oil/oil3)真空炼油$()"
+    }
+  ]
+}

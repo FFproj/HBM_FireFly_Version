@@ -1,0 +1,533 @@
+Compiled from "TileEntityFoundrySlagtap.java"
+public class com.hbm.tileentity.machine.TileEntityFoundrySlagtap extends com.hbm.tileentity.machine.TileEntityFoundryOutlet implements api.hbm.block.ICrucibleAcceptor {
+  public com.hbm.tileentity.machine.TileEntityFoundrySlagtap();
+    Code:
+       0: aload_0
+       1: invokespecial #31                 // Method com/hbm/tileentity/machine/TileEntityFoundryOutlet."<init>":()V
+       4: return
+
+  public boolean canAcceptPartialFlow(net.minecraft.world.World, int, int, int, net.minecraftforge.common.util.ForgeDirection, com.hbm.inventory.material.Mats$MaterialStack);
+    Code:
+       0: aload_0
+       1: getfield      #39                 // Field filter:Lcom/hbm/inventory/material/NTMMaterial;
+       4: ifnull        34
+       7: aload_0
+       8: getfield      #39                 // Field filter:Lcom/hbm/inventory/material/NTMMaterial;
+      11: aload         6
+      13: getfield      #42                 // Field com/hbm/inventory/material/Mats$MaterialStack.material:Lcom/hbm/inventory/material/NTMMaterial;
+      16: if_acmpeq     23
+      19: iconst_1
+      20: goto          24
+      23: iconst_0
+      24: aload_0
+      25: getfield      #46                 // Field invertFilter:Z
+      28: ixor
+      29: ifeq          34
+      32: iconst_0
+      33: ireturn
+      34: aload_0
+      35: invokevirtual #50                 // Method isClosed:()Z
+      38: ifeq          43
+      41: iconst_0
+      42: ireturn
+      43: aload         5
+      45: aload_0
+      46: invokevirtual #54                 // Method func_145832_p:()I
+      49: invokestatic  #60                 // Method net/minecraftforge/common/util/ForgeDirection.getOrientation:(I)Lnet/minecraftforge/common/util/ForgeDirection;
+      52: invokevirtual #64                 // Method net/minecraftforge/common/util/ForgeDirection.getOpposite:()Lnet/minecraftforge/common/util/ForgeDirection;
+      55: if_acmpeq     60
+      58: iconst_0
+      59: ireturn
+      60: iload_2
+      61: i2d
+      62: ldc2_w        #65                 // double 0.5d
+      65: dadd
+      66: iload_3
+      67: i2d
+      68: ldc2_w        #67                 // double 0.125d
+      71: dsub
+      72: iload         4
+      74: i2d
+      75: ldc2_w        #65                 // double 0.5d
+      78: dadd
+      79: invokestatic  #74                 // Method net/minecraft/util/Vec3.func_72443_a:(DDD)Lnet/minecraft/util/Vec3;
+      82: astore        7
+      84: iload_2
+      85: i2d
+      86: ldc2_w        #65                 // double 0.5d
+      89: dadd
+      90: iload_3
+      91: i2d
+      92: ldc2_w        #67                 // double 0.125d
+      95: dadd
+      96: ldc2_w        #75                 // double 15.0d
+      99: dsub
+     100: iload         4
+     102: i2d
+     103: ldc2_w        #65                 // double 0.5d
+     106: dadd
+     107: invokestatic  #74                 // Method net/minecraft/util/Vec3.func_72443_a:(DDD)Lnet/minecraft/util/Vec3;
+     110: astore        8
+     112: aload_1
+     113: aload         7
+     115: aload         8
+     117: iconst_1
+     118: iconst_1
+     119: iconst_1
+     120: invokevirtual #82                 // Method net/minecraft/world/World.func_147447_a:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;ZZZ)Lnet/minecraft/util/MovingObjectPosition;
+     123: astore        9
+     125: aload         9
+     127: ifnull        147
+     130: aload         9
+     132: getfield      #86                 // Field net/minecraft/util/MovingObjectPosition.field_72313_a:Lnet/minecraft/util/MovingObjectPosition$MovingObjectType;
+     135: aload         9
+     137: getfield      #86                 // Field net/minecraft/util/MovingObjectPosition.field_72313_a:Lnet/minecraft/util/MovingObjectPosition$MovingObjectType;
+     140: pop
+     141: getstatic     #89                 // Field net/minecraft/util/MovingObjectPosition$MovingObjectType.BLOCK:Lnet/minecraft/util/MovingObjectPosition$MovingObjectType;
+     144: if_acmpeq     149
+     147: iconst_0
+     148: ireturn
+     149: iconst_1
+     150: ireturn
+
+  public com.hbm.inventory.material.Mats$MaterialStack flow(net.minecraft.world.World, int, int, int, net.minecraftforge.common.util.ForgeDirection, com.hbm.inventory.material.Mats$MaterialStack);
+    Code:
+       0: aload         6
+       2: ifnull        21
+       5: aload         6
+       7: getfield      #42                 // Field com/hbm/inventory/material/Mats$MaterialStack.material:Lcom/hbm/inventory/material/NTMMaterial;
+      10: ifnull        21
+      13: aload         6
+      15: getfield      #109                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+      18: ifgt          23
+      21: aconst_null
+      22: areturn
+      23: iload_2
+      24: i2d
+      25: ldc2_w        #65                 // double 0.5d
+      28: dadd
+      29: iload_3
+      30: i2d
+      31: ldc2_w        #67                 // double 0.125d
+      34: dsub
+      35: iload         4
+      37: i2d
+      38: ldc2_w        #65                 // double 0.5d
+      41: dadd
+      42: invokestatic  #74                 // Method net/minecraft/util/Vec3.func_72443_a:(DDD)Lnet/minecraft/util/Vec3;
+      45: astore        7
+      47: iload_2
+      48: i2d
+      49: ldc2_w        #65                 // double 0.5d
+      52: dadd
+      53: iload_3
+      54: i2d
+      55: ldc2_w        #67                 // double 0.125d
+      58: dadd
+      59: ldc2_w        #75                 // double 15.0d
+      62: dsub
+      63: iload         4
+      65: i2d
+      66: ldc2_w        #65                 // double 0.5d
+      69: dadd
+      70: invokestatic  #74                 // Method net/minecraft/util/Vec3.func_72443_a:(DDD)Lnet/minecraft/util/Vec3;
+      73: astore        8
+      75: aload_1
+      76: aload         7
+      78: aload         8
+      80: iconst_1
+      81: iconst_1
+      82: iconst_1
+      83: invokevirtual #82                 // Method net/minecraft/world/World.func_147447_a:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;ZZZ)Lnet/minecraft/util/MovingObjectPosition;
+      86: astore        9
+      88: aload         9
+      90: ifnull        110
+      93: aload         9
+      95: getfield      #86                 // Field net/minecraft/util/MovingObjectPosition.field_72313_a:Lnet/minecraft/util/MovingObjectPosition$MovingObjectType;
+      98: aload         9
+     100: getfield      #86                 // Field net/minecraft/util/MovingObjectPosition.field_72313_a:Lnet/minecraft/util/MovingObjectPosition$MovingObjectType;
+     103: pop
+     104: getstatic     #89                 // Field net/minecraft/util/MovingObjectPosition$MovingObjectType.BLOCK:Lnet/minecraft/util/MovingObjectPosition$MovingObjectType;
+     107: if_acmpeq     112
+     110: aconst_null
+     111: areturn
+     112: aload_1
+     113: aload         9
+     115: getfield      #112                // Field net/minecraft/util/MovingObjectPosition.field_72311_b:I
+     118: aload         9
+     120: getfield      #115                // Field net/minecraft/util/MovingObjectPosition.field_72312_c:I
+     123: aload         9
+     125: getfield      #118                // Field net/minecraft/util/MovingObjectPosition.field_72309_d:I
+     128: invokevirtual #122                // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     131: astore        10
+     133: aload_1
+     134: aload         9
+     136: getfield      #112                // Field net/minecraft/util/MovingObjectPosition.field_72311_b:I
+     139: aload         9
+     141: getfield      #115                // Field net/minecraft/util/MovingObjectPosition.field_72312_c:I
+     144: iconst_1
+     145: iadd
+     146: aload         9
+     148: getfield      #118                // Field net/minecraft/util/MovingObjectPosition.field_72309_d:I
+     151: invokevirtual #122                // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     154: astore        11
+     156: iconst_0
+     157: istore        12
+     159: aload         10
+     161: getstatic     #128                // Field com/hbm/blocks/ModBlocks.slag:Lnet/minecraft/block/Block;
+     164: if_acmpne     312
+     167: aload_1
+     168: aload         9
+     170: getfield      #112                // Field net/minecraft/util/MovingObjectPosition.field_72311_b:I
+     173: aload         9
+     175: getfield      #115                // Field net/minecraft/util/MovingObjectPosition.field_72312_c:I
+     178: aload         9
+     180: getfield      #118                // Field net/minecraft/util/MovingObjectPosition.field_72309_d:I
+     183: invokestatic  #134                // Method com/hbm/util/Compat.getTileStandard:(Lnet/minecraft/world/World;III)Lnet/minecraft/tileentity/TileEntity;
+     186: checkcast     #14                 // class com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag
+     189: astore        13
+     191: aload         13
+     193: getfield      #137                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.mat:Lcom/hbm/inventory/material/NTMMaterial;
+     196: aload         6
+     198: getfield      #42                 // Field com/hbm/inventory/material/Mats$MaterialStack.material:Lcom/hbm/inventory/material/NTMMaterial;
+     201: if_acmpne     309
+     204: aload         13
+     206: pop
+     207: getstatic     #140                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.maxAmount:I
+     210: aload         13
+     212: getfield      #141                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     215: isub
+     216: aload         6
+     218: getfield      #109                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+     221: invokestatic  #147                // Method java/lang/Math.min:(II)I
+     224: istore        14
+     226: aload         13
+     228: dup
+     229: getfield      #141                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     232: iload         14
+     234: iadd
+     235: putfield      #141                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     238: aload         6
+     240: dup
+     241: getfield      #109                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+     244: iload         14
+     246: isub
+     247: putfield      #109                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+     250: iload         12
+     252: ifne          260
+     255: iload         14
+     257: ifle          264
+     260: iconst_1
+     261: goto          265
+     264: iconst_0
+     265: istore        12
+     267: aload_1
+     268: aload         9
+     270: getfield      #112                // Field net/minecraft/util/MovingObjectPosition.field_72311_b:I
+     273: aload         9
+     275: getfield      #115                // Field net/minecraft/util/MovingObjectPosition.field_72312_c:I
+     278: aload         9
+     280: getfield      #118                // Field net/minecraft/util/MovingObjectPosition.field_72309_d:I
+     283: invokevirtual #153                // Method net/minecraft/world/World.func_147471_g:(III)V
+     286: aload_1
+     287: aload         9
+     289: getfield      #112                // Field net/minecraft/util/MovingObjectPosition.field_72311_b:I
+     292: aload         9
+     294: getfield      #115                // Field net/minecraft/util/MovingObjectPosition.field_72312_c:I
+     297: aload         9
+     299: getfield      #118                // Field net/minecraft/util/MovingObjectPosition.field_72309_d:I
+     302: getstatic     #128                // Field com/hbm/blocks/ModBlocks.slag:Lnet/minecraft/block/Block;
+     305: iconst_1
+     306: invokevirtual #157                // Method net/minecraft/world/World.func_147464_a:(IIILnet/minecraft/block/Block;I)V
+     309: goto          492
+     312: aload         10
+     314: aload_1
+     315: aload         9
+     317: getfield      #112                // Field net/minecraft/util/MovingObjectPosition.field_72311_b:I
+     320: aload         9
+     322: getfield      #115                // Field net/minecraft/util/MovingObjectPosition.field_72312_c:I
+     325: aload         9
+     327: getfield      #118                // Field net/minecraft/util/MovingObjectPosition.field_72309_d:I
+     330: invokevirtual #161                // Method net/minecraft/block/Block.isReplaceable:(Lnet/minecraft/world/IBlockAccess;III)Z
+     333: ifeq          492
+     336: aload_1
+     337: aload         9
+     339: getfield      #112                // Field net/minecraft/util/MovingObjectPosition.field_72311_b:I
+     342: aload         9
+     344: getfield      #115                // Field net/minecraft/util/MovingObjectPosition.field_72312_c:I
+     347: aload         9
+     349: getfield      #118                // Field net/minecraft/util/MovingObjectPosition.field_72309_d:I
+     352: getstatic     #128                // Field com/hbm/blocks/ModBlocks.slag:Lnet/minecraft/block/Block;
+     355: invokevirtual #165                // Method net/minecraft/world/World.func_147449_b:(IIILnet/minecraft/block/Block;)Z
+     358: pop
+     359: aload_1
+     360: aload         9
+     362: getfield      #112                // Field net/minecraft/util/MovingObjectPosition.field_72311_b:I
+     365: aload         9
+     367: getfield      #115                // Field net/minecraft/util/MovingObjectPosition.field_72312_c:I
+     370: aload         9
+     372: getfield      #118                // Field net/minecraft/util/MovingObjectPosition.field_72309_d:I
+     375: invokestatic  #134                // Method com/hbm/util/Compat.getTileStandard:(Lnet/minecraft/world/World;III)Lnet/minecraft/tileentity/TileEntity;
+     378: checkcast     #14                 // class com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag
+     381: astore        13
+     383: aload         13
+     385: aload         6
+     387: getfield      #42                 // Field com/hbm/inventory/material/Mats$MaterialStack.material:Lcom/hbm/inventory/material/NTMMaterial;
+     390: putfield      #137                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.mat:Lcom/hbm/inventory/material/NTMMaterial;
+     393: aload         13
+     395: pop
+     396: getstatic     #140                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.maxAmount:I
+     399: aload         6
+     401: getfield      #109                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+     404: invokestatic  #147                // Method java/lang/Math.min:(II)I
+     407: istore        14
+     409: aload         13
+     411: dup
+     412: getfield      #141                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     415: iload         14
+     417: iadd
+     418: putfield      #141                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     421: aload         6
+     423: dup
+     424: getfield      #109                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+     427: iload         14
+     429: isub
+     430: putfield      #109                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+     433: iload         12
+     435: ifne          443
+     438: iload         14
+     440: ifle          447
+     443: iconst_1
+     444: goto          448
+     447: iconst_0
+     448: istore        12
+     450: aload_1
+     451: aload         9
+     453: getfield      #112                // Field net/minecraft/util/MovingObjectPosition.field_72311_b:I
+     456: aload         9
+     458: getfield      #115                // Field net/minecraft/util/MovingObjectPosition.field_72312_c:I
+     461: aload         9
+     463: getfield      #118                // Field net/minecraft/util/MovingObjectPosition.field_72309_d:I
+     466: invokevirtual #153                // Method net/minecraft/world/World.func_147471_g:(III)V
+     469: aload_1
+     470: aload         9
+     472: getfield      #112                // Field net/minecraft/util/MovingObjectPosition.field_72311_b:I
+     475: aload         9
+     477: getfield      #115                // Field net/minecraft/util/MovingObjectPosition.field_72312_c:I
+     480: aload         9
+     482: getfield      #118                // Field net/minecraft/util/MovingObjectPosition.field_72309_d:I
+     485: getstatic     #128                // Field com/hbm/blocks/ModBlocks.slag:Lnet/minecraft/block/Block;
+     488: iconst_1
+     489: invokevirtual #157                // Method net/minecraft/world/World.func_147464_a:(IIILnet/minecraft/block/Block;I)V
+     492: aload         6
+     494: getfield      #109                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+     497: ifle          690
+     500: aload         11
+     502: aload_1
+     503: aload         9
+     505: getfield      #112                // Field net/minecraft/util/MovingObjectPosition.field_72311_b:I
+     508: aload         9
+     510: getfield      #115                // Field net/minecraft/util/MovingObjectPosition.field_72312_c:I
+     513: iconst_1
+     514: iadd
+     515: aload         9
+     517: getfield      #118                // Field net/minecraft/util/MovingObjectPosition.field_72309_d:I
+     520: invokevirtual #161                // Method net/minecraft/block/Block.isReplaceable:(Lnet/minecraft/world/IBlockAccess;III)Z
+     523: ifeq          690
+     526: aload_1
+     527: aload         9
+     529: getfield      #112                // Field net/minecraft/util/MovingObjectPosition.field_72311_b:I
+     532: aload         9
+     534: getfield      #115                // Field net/minecraft/util/MovingObjectPosition.field_72312_c:I
+     537: iconst_1
+     538: iadd
+     539: aload         9
+     541: getfield      #118                // Field net/minecraft/util/MovingObjectPosition.field_72309_d:I
+     544: getstatic     #128                // Field com/hbm/blocks/ModBlocks.slag:Lnet/minecraft/block/Block;
+     547: invokevirtual #165                // Method net/minecraft/world/World.func_147449_b:(IIILnet/minecraft/block/Block;)Z
+     550: pop
+     551: aload_1
+     552: aload         9
+     554: getfield      #112                // Field net/minecraft/util/MovingObjectPosition.field_72311_b:I
+     557: aload         9
+     559: getfield      #115                // Field net/minecraft/util/MovingObjectPosition.field_72312_c:I
+     562: iconst_1
+     563: iadd
+     564: aload         9
+     566: getfield      #118                // Field net/minecraft/util/MovingObjectPosition.field_72309_d:I
+     569: invokestatic  #134                // Method com/hbm/util/Compat.getTileStandard:(Lnet/minecraft/world/World;III)Lnet/minecraft/tileentity/TileEntity;
+     572: checkcast     #14                 // class com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag
+     575: astore        13
+     577: aload         13
+     579: aload         6
+     581: getfield      #42                 // Field com/hbm/inventory/material/Mats$MaterialStack.material:Lcom/hbm/inventory/material/NTMMaterial;
+     584: putfield      #137                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.mat:Lcom/hbm/inventory/material/NTMMaterial;
+     587: aload         13
+     589: pop
+     590: getstatic     #140                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.maxAmount:I
+     593: aload         6
+     595: getfield      #109                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+     598: invokestatic  #147                // Method java/lang/Math.min:(II)I
+     601: istore        14
+     603: aload         13
+     605: dup
+     606: getfield      #141                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     609: iload         14
+     611: iadd
+     612: putfield      #141                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     615: aload         6
+     617: dup
+     618: getfield      #109                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+     621: iload         14
+     623: isub
+     624: putfield      #109                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+     627: iload         12
+     629: ifne          637
+     632: iload         14
+     634: ifle          641
+     637: iconst_1
+     638: goto          642
+     641: iconst_0
+     642: istore        12
+     644: aload_1
+     645: aload         9
+     647: getfield      #112                // Field net/minecraft/util/MovingObjectPosition.field_72311_b:I
+     650: aload         9
+     652: getfield      #115                // Field net/minecraft/util/MovingObjectPosition.field_72312_c:I
+     655: iconst_1
+     656: iadd
+     657: aload         9
+     659: getfield      #118                // Field net/minecraft/util/MovingObjectPosition.field_72309_d:I
+     662: invokevirtual #153                // Method net/minecraft/world/World.func_147471_g:(III)V
+     665: aload_1
+     666: aload         9
+     668: getfield      #112                // Field net/minecraft/util/MovingObjectPosition.field_72311_b:I
+     671: aload         9
+     673: getfield      #115                // Field net/minecraft/util/MovingObjectPosition.field_72312_c:I
+     676: iconst_1
+     677: iadd
+     678: aload         9
+     680: getfield      #118                // Field net/minecraft/util/MovingObjectPosition.field_72309_d:I
+     683: getstatic     #128                // Field com/hbm/blocks/ModBlocks.slag:Lnet/minecraft/block/Block;
+     686: iconst_1
+     687: invokevirtual #157                // Method net/minecraft/world/World.func_147464_a:(IIILnet/minecraft/block/Block;I)V
+     690: iload         12
+     692: ifeq          900
+     695: aload         5
+     697: invokevirtual #64                 // Method net/minecraftforge/common/util/ForgeDirection.getOpposite:()Lnet/minecraftforge/common/util/ForgeDirection;
+     700: astore        13
+     702: aload         9
+     704: getfield      #115                // Field net/minecraft/util/MovingObjectPosition.field_72312_c:I
+     707: i2d
+     708: dstore        14
+     710: new           #167                // class net/minecraft/nbt/NBTTagCompound
+     713: dup
+     714: invokespecial #168                // Method net/minecraft/nbt/NBTTagCompound."<init>":()V
+     717: astore        16
+     719: aload         16
+     721: ldc           #170                // String type
+     723: ldc           #172                // String foundry
+     725: invokevirtual #176                // Method net/minecraft/nbt/NBTTagCompound.func_74778_a:(Ljava/lang/String;Ljava/lang/String;)V
+     728: aload         16
+     730: ldc           #178                // String color
+     732: aload         6
+     734: getfield      #42                 // Field com/hbm/inventory/material/Mats$MaterialStack.material:Lcom/hbm/inventory/material/NTMMaterial;
+     737: getfield      #183                // Field com/hbm/inventory/material/NTMMaterial.moltenColor:I
+     740: invokevirtual #187                // Method net/minecraft/nbt/NBTTagCompound.func_74768_a:(Ljava/lang/String;I)V
+     743: aload         16
+     745: ldc           #189                // String dir
+     747: aload         13
+     749: invokevirtual #192                // Method net/minecraftforge/common/util/ForgeDirection.ordinal:()I
+     752: i2b
+     753: invokevirtual #196                // Method net/minecraft/nbt/NBTTagCompound.func_74774_a:(Ljava/lang/String;B)V
+     756: aload         16
+     758: ldc           #198                // String off
+     760: ldc           #199                // float 0.375f
+     762: invokevirtual #203                // Method net/minecraft/nbt/NBTTagCompound.func_74776_a:(Ljava/lang/String;F)V
+     765: aload         16
+     767: ldc           #205                // String base
+     769: fconst_0
+     770: invokevirtual #203                // Method net/minecraft/nbt/NBTTagCompound.func_74776_a:(Ljava/lang/String;F)V
+     773: aload         16
+     775: ldc           #207                // String len
+     777: fconst_1
+     778: aload_0
+     779: getfield      #210                // Field field_145848_d:I
+     782: i2f
+     783: dload         14
+     785: invokestatic  #214                // Method java/lang/Math.ceil:(D)D
+     788: d2f
+     789: fsub
+     790: invokestatic  #218                // Method java/lang/Math.max:(FF)F
+     793: invokevirtual #203                // Method net/minecraft/nbt/NBTTagCompound.func_74776_a:(Ljava/lang/String;F)V
+     796: new           #220                // class com/hbm/packet/toclient/AuxParticlePacketNT
+     799: dup
+     800: aload         16
+     802: aload_0
+     803: getfield      #223                // Field field_145851_c:I
+     806: i2d
+     807: ldc2_w        #65                 // double 0.5d
+     810: dadd
+     811: aload         13
+     813: getfield      #226                // Field net/minecraftforge/common/util/ForgeDirection.offsetX:I
+     816: i2d
+     817: ldc2_w        #67                 // double 0.125d
+     820: dmul
+     821: dsub
+     822: aload_0
+     823: getfield      #210                // Field field_145848_d:I
+     826: i2d
+     827: ldc2_w        #67                 // double 0.125d
+     830: dadd
+     831: aload_0
+     832: getfield      #229                // Field field_145849_e:I
+     835: i2d
+     836: ldc2_w        #65                 // double 0.5d
+     839: dadd
+     840: aload         13
+     842: getfield      #232                // Field net/minecraftforge/common/util/ForgeDirection.offsetZ:I
+     845: i2d
+     846: ldc2_w        #67                 // double 0.125d
+     849: dmul
+     850: dsub
+     851: invokespecial #235                // Method com/hbm/packet/toclient/AuxParticlePacketNT."<init>":(Lnet/minecraft/nbt/NBTTagCompound;DDD)V
+     854: new           #19                 // class cpw/mods/fml/common/network/NetworkRegistry$TargetPoint
+     857: dup
+     858: aload_0
+     859: getfield      #238                // Field field_145850_b:Lnet/minecraft/world/World;
+     862: getfield      #242                // Field net/minecraft/world/World.field_73011_w:Lnet/minecraft/world/WorldProvider;
+     865: getfield      #247                // Field net/minecraft/world/WorldProvider.field_76574_g:I
+     868: aload_0
+     869: getfield      #223                // Field field_145851_c:I
+     872: i2d
+     873: ldc2_w        #65                 // double 0.5d
+     876: dadd
+     877: aload_0
+     878: getfield      #210                // Field field_145848_d:I
+     881: i2d
+     882: aload_0
+     883: getfield      #229                // Field field_145849_e:I
+     886: i2d
+     887: ldc2_w        #65                 // double 0.5d
+     890: dadd
+     891: ldc2_w        #248                // double 50.0d
+     894: invokespecial #252                // Method cpw/mods/fml/common/network/NetworkRegistry$TargetPoint."<init>":(IDDDD)V
+     897: invokestatic  #258                // Method com/hbm/handler/threading/PacketThreading.createAllAroundThreadedPacket:(Lcpw/mods/fml/common/network/simpleimpl/IMessage;Lcpw/mods/fml/common/network/NetworkRegistry$TargetPoint;)V
+     900: aload         6
+     902: getfield      #109                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+     905: ifgt          911
+     908: aconst_null
+     909: astore        6
+     911: aload         6
+     913: areturn
+
+  public boolean canAcceptPartialPour(net.minecraft.world.World, int, int, int, double, double, double, net.minecraftforge.common.util.ForgeDirection, com.hbm.inventory.material.Mats$MaterialStack);
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public com.hbm.inventory.material.Mats$MaterialStack pour(net.minecraft.world.World, int, int, int, double, double, double, net.minecraftforge.common.util.ForgeDirection, com.hbm.inventory.material.Mats$MaterialStack);
+    Code:
+       0: aload         12
+       2: areturn
+}

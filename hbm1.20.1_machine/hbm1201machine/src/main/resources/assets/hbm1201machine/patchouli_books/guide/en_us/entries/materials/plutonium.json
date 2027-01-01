@@ -1,0 +1,12 @@
+{
+  "name": "Plutonium",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_plutonium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Rare form of impure plutonium, composed of plutonium-238, 239 and 240. Plutonium in ore form is disabled by default. May be processed in a gas centrifuge in hexafluoride form, or used for certain cyclotron recipes.$(br2)Moderately radioactive.$(br2)See also:$(br)$(l:materials/plutonium-238)Plutonium-238$()$(br)$(l:materials/plutonium-239)Plutonium-239$()$(br)$(l:materials/plutonium-240)Plutonium-240$()$(br)$(l:materials/plutonium-241)Plutonium-241$()"
+    }
+  ]
+}

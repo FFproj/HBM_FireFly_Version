@@ -1,0 +1,12 @@
+{
+  "name": "钻油塔",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_well",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "钻取$(l:fluids/crude_oil)原油$()的最廉价方式，当放置在$(l:oil/oil)油田$()上方并供电时，便会缓慢向下钻探并抽取原油和天然气。是$(l:machines/pumpjack)石油钻机$()的弱化版。$(br2)GUI中标识为绿色时表示机器正在钻探或抽取原油，为红色时表示机器卡住、 内部储罐已满或者缺少电力。标识为打叉的原油液滴时表示钻油塔的钻头已到 达最大深度，但此处没有可供钻取的原油。$(br2)另见：$(br)$(l:oil/oil1)基础炼油$()。"
+    }
+  ]
+}

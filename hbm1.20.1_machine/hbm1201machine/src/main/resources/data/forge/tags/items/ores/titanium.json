@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:ore_titanium",
+    "hbm1201resource:ore_titanium_deepslate"
+  ]
+}

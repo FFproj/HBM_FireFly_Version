@@ -1,0 +1,17 @@
+Marked [0, 2] chunks in minecraft:overworld from [0, 2] to [0, 3] to be force loaded
+
+Changed the block at 4, 50, 4
+
+Changed the block at 4, 46, 4
+
+Modified block data of 4, 50, 4
+
+Test passed
+
+4, 50, 4 has the following block data: {beam: 0b, targetZ: 4, targetY: 4, targetX: 4, progress: 0.0d, inventory: {Size: 30, Items: [{Slot: 9, id: "minecraft:cobblestone", Count: 1b}]}, lastTargetX: 4, oil_p: 0s, lastTargetZ: 4, on: 1b, lastTargetY: 4}
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

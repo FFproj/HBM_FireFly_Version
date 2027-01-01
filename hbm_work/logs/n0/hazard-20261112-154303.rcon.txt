@@ -1,0 +1,4 @@
+[hazard] PASS checks=7
+
+[radiation] PASS checks=12
+

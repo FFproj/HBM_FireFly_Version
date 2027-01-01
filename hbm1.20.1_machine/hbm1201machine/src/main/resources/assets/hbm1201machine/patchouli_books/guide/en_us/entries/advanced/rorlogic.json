@@ -1,0 +1,16 @@
+{
+  "name": "Redstone-over-Radio Logic Receiver",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:radio_torch_logic",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Advanced $(l:advanced/redstoneoverradio)redstone over radio$() receiving device, reads a radio signal and tries to interpret it as a redstone signal using the supplied rules. Can compare numbers as well as text (\"Strings\"), and will evaluate the signal in ascending or descending order, depending on how it is configured. The first condition that matches will determine the resulting redstone signal strength. If no condition matches, the resulting redstone output is 0."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Most commonly used along with the $(l:advanced/rorcounter)item counter$(), since it's capable of comparing quantities of items that surpass the limitations of regular redstone signals with exact precision."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_primary_first_crystal"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:fragment_redstone",
+      "count": 9
+    },
+    {
+      "item": "hbm1201resource:fragment_redstone",
+      "count": 9
+    },
+    {
+      "item": "hbm1201resource:fragment_cinnabar",
+      "count": 4
+    },
+    {
+      "item": "hbm1201resource:bedrock_ore_crumbs_crystal",
+      "count": 1
+    }
+  ]
+}

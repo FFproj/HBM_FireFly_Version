@@ -1,0 +1,18 @@
+{
+  "type": "hbm1201machine:pyrooven",
+  "input_item": {
+    "ingredient": {
+      "item": "hbm1201resource:biomass"
+    },
+    "count": 4
+  },
+  "output_fluid": {
+    "fluid": "hbm1201resource:syngas",
+    "amount": 1000
+  },
+  "output_item": {
+    "item": "minecraft:charcoal",
+    "count": 1
+  },
+  "duration": 100
+}

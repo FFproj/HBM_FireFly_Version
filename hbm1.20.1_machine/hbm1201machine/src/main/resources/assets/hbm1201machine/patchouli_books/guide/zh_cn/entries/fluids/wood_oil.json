@@ -1,0 +1,12 @@
+{
+  "name": "木油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在$(l:machines/comboven)组合炉$()中处理原木、树苗或锯末压块可获得木油作为副产物。可经$(l:machines/crackingtower)裂化$()或辐解生产额外的$(l:fluids/heating_oil)燃油$()和$(l:fluids/aromatic_hydrocarbons)芳香烃$()。也可与$(l:fluids/fish_oil)鱼油$()或$(l:fluids/sunflower_seed_oil)葵花籽油$()混合生产$(l:fluids/biofuel)生物燃料$()。"
+    }
+  ]
+}

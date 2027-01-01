@@ -1,0 +1,12 @@
+{
+  "name": "高速钢",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_dura_steel",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:materials/steel)钢$()、钨、$(l:materials/cobalt)钴$()的合金，在坩埚中制成。制造出的高速钢为熔融状态， 在使用前需要将其铸造成锭或板的形式。"
+    }
+  ]
+}

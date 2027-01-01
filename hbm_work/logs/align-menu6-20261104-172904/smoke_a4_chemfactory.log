@@ -1,0 +1,12 @@
+  PASS no server exceptions
+  PASS recipes parsed
+  PASS module 1 hydrogen
+  PASS module 2 oxygen
+  WARN module 3 output not observed
+  PASS module 4 coltan cleaning
+  PASS coolant produced spent steam
+  PASS factory working state
+  FAIL chemical-factory menu probe: [gui] custom menu ChemicalFactoryMenu data=74:126,59,0,0,0,15,29,0,-1,500,75,0,-1,0,-1,0,-1,0,-1,0,0,0,23,29,0,-1,500,77,0,-1,0,-1,0,-1,0,-1,0,100,0,13,29,500,187,0,-1,500,201,0,-1,0,-1,0,-1,0,0,0,7,29,0,-1,500,2,0,-1,0,-1,0,-1,0,-1,0,2,4000,95
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/a4-chemfactory-20261104-172904.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/a4-chemfactory-20261104-172904.rcon.txt
+[a4-chemfactory] FAIL=1

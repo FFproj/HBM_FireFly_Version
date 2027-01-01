@@ -1,0 +1,12 @@
+{
+  "name": "Anvils & Presses",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201nuclear:anvil_iron",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The quintessentials to beginning your industrial revitalization is an $(l)anvil$() and a $(l)burner press$(). The anvil will allow you to manually craft together early machinery such as the Assembler, whilst the burner press will let you make plates, wires, and circuits that you cannot hammer together with an anvil."
+    }
+  ]
+}

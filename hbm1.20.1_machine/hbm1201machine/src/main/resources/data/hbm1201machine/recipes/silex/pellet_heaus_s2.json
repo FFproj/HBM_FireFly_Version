@@ -1,0 +1,32 @@
+{
+  "type": "hbm1201machine:silex",
+  "input": {
+    "item": "hbm1201machine:rbmk_pellet_heaus"
+  },
+  "pellet_stage": 2,
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser": "VISIBLE",
+  "outputs": [
+    {
+      "item": "hbm1201resource:nugget_australium_greater",
+      "count": 1,
+      "weight": 50
+    },
+    {
+      "item": "hbm1201resource:nugget_au198",
+      "count": 1,
+      "weight": 25
+    },
+    {
+      "item": "minecraft:gold_nugget",
+      "count": 1,
+      "weight": 15
+    },
+    {
+      "item": "hbm1201resource:nugget_pb209",
+      "count": 1,
+      "weight": 10
+    }
+  ]
+}

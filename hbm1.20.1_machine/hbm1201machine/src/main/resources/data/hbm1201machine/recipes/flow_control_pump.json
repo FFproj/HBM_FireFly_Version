@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "SMS",
+    " G "
+  ],
+  "key": {
+    "G": { "tag": "forge:ingots/graphite" },
+    "S": { "tag": "forge:plates/steel" },
+    "M": { "item": "hbm1201resource:motor" }
+  },
+  "result": { "item": "hbm1201machine:flow_control_pump" }
+}

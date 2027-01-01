@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S S",
+    "S S",
+    "S S"
+  ],
+  "key": {
+    "S": { "tag": "forge:ingots/steel" }
+  },
+  "result": { "item": "hbm1201machine:rail_narrow", "count": 64 }
+}

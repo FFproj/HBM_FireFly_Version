@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SII",
+    "SCA",
+    "SPP"
+  ],
+  "key": {
+    "S": { "tag": "forge:ingots/starmetal" },
+    "I": { "tag": "forge:ingots/steel" },
+    "C": { "item": "hbm1201machine:sat_chip" },
+    "A": { "item": "hbm1201resource:circuit_advanced" },
+    "P": { "tag": "forge:plates/polymer" }
+  },
+  "result": {
+    "item": "hbm1201machine:sat_coord"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "脱硫裂化油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "用$(l:machines/compressor)加压$()液氢对$(l:fluids/cracked_oil)裂化油$()进行加氢处理可制得脱硫裂化油。经$(l:machines/boiler)加热$()后可$(l:machines/refinery)精炼$()出以下产品：$(br)$(l:fluids/desulfurized_naphtha)脱硫石脑油$()$(br)$(l:fluids/desulfurized_light_oil)脱硫轻油$()$(br)$(l:fluids/aromatic_hydrocarbons)芳香烃$()$(br)$(l:fluids/unsaturated_hydrocarbons)不饱和烃$()$(br)石蜡"
+    }
+  ]
+}

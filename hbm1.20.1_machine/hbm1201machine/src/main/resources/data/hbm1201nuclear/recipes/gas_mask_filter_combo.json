@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZCZ",
+    "CFC",
+    "ZCZ"
+  ],
+  "key": {
+    "Z": {
+      "item": "hbm1201resource:ingot_zirconium"
+    },
+    "C": {
+      "item": "hbm1201resource:catalyst_clay"
+    },
+    "F": {
+      "item": "hbm1201nuclear:gas_mask_filter"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:gas_mask_filter_combo",
+    "count": 1
+  }
+}

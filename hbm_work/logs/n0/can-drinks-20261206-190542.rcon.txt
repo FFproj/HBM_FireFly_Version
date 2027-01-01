@@ -1,0 +1,10 @@
+[food] hbm1201resource:can_smart nutrition=0 saturation=0.0 alwaysEat=true effects=0 can=SMART
+
+[food] hbm1201resource:can_luna nutrition=0 saturation=0.0 alwaysEat=true effects=0 can=LUNA
+
+[food] hbm1201resource:can_breen nutrition=0 saturation=0.0 alwaysEat=true effects=0 can=BREEN
+
+[food] hbm1201resource:can_empty is not food
+
+Stopping the server
+

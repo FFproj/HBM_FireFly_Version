@@ -1,0 +1,12 @@
+{
+  "name": "储灰槽",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_ashpit",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "储灰槽可放置在特定机器下方以收集灰烬。$(l:machines/firebox)燃烧室$()和$(l:machines/heatingoven)加热炉$()会根据使用的燃料产生不同种类的灰烬；两种烟囱会产生飞尘；特别地，工业烟囱会同时产生少量细烟灰，而细烟灰是制作$(l:materials/cft)富勒烯$()的原材料。"
+    }
+  ]
+}

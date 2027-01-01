@@ -1,0 +1,32 @@
+{
+  "type": "hbm1201machine:silex",
+  "input": {
+    "item": "hbm1201machine:rbmk_pellet_les"
+  },
+  "pellet_stage": 7,
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser": "VISIBLE",
+  "outputs": [
+    {
+      "item": "hbm1201resource:nugget_les",
+      "count": 1,
+      "weight": 50
+    },
+    {
+      "item": "hbm1201machine:nuclear_waste_long_tiny",
+      "count": 1,
+      "weight": 13
+    },
+    {
+      "item": "hbm1201machine:nuclear_waste_short_tiny",
+      "count": 1,
+      "weight": 17
+    },
+    {
+      "item": "hbm1201resource:powder_coal_tiny",
+      "count": 1,
+      "weight": 20
+    }
+  ]
+}

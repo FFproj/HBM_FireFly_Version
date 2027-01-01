@@ -1,0 +1,53 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [0, 0] to be force loaded
+
+[survey_probe] PASS oil=false bedrockOil=false coltan=false depth=false schist=false aussie=false markers=0 markerOk=true itemClass=true packetOk=true
+
+No blocks were filled
+
+Successfully filled 256 block(s)
+
+Successfully filled 256 block(s)
+
+Successfully filled 256 block(s)
+
+Placed "hbm1201resource:ore_bedrock_oil" at 8, -64, 8
+
+Placed "hbm1201resource:ore_bedrock_oil" at 24, -64, 8
+
+Placed "hbm1201resource:ore_bedrock_oil" at 40, -64, 8
+
+Placed "hbm1201resource:ore_bedrock_oil" at 56, -64, 8
+
+Placed "hbm1201resource:ore_bedrock_oil" at 72, -64, 8
+
+Placed "hbm1201resource:ore_bedrock_oil" at 88, -64, 8
+
+Changed the block at 3, 39, 8
+
+Changed the block at 13, 39, 8
+
+Changed the block at 8, 39, 3
+
+Changed the block at 8, 39, 13
+
+Changed the block at -2, 39, 8
+
+[survey_probe] PASS oil=true bedrockOil=true coltan=true depth=true schist=true aussie=true markers=7 markerOk=true itemClass=true packetOk=true
+
+Successfully filled 100 block(s)
+
+Successfully filled 11 block(s)
+
+Successfully filled 32 block(s)
+
+Successfully filled 32 block(s)
+
+Successfully filled 37 block(s)
+
+Successfully filled 221 block(s)
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

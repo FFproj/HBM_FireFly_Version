@@ -1,0 +1,120 @@
+Changed the block at 4, -60, 4
+
+Changed the block at 5, -60, 4
+
+Changed the block at 6, -60, 4
+
+Changed the block at 7, -60, 4
+
+Changed the block at 8, -60, 4
+
+Changed the block at 9, -60, 4
+
+Changed the block at 10, -60, 4
+
+Changed the block at 11, -60, 4
+
+Changed the block at 4, -60, 5
+
+Changed the block at 5, -60, 5
+
+Changed the block at 6, -60, 5
+
+Changed the block at 7, -60, 5
+
+Changed the block at 8, -60, 5
+
+Changed the block at 9, -60, 5
+
+Changed the block at 10, -60, 5
+
+Changed the block at 11, -60, 5
+
+Changed the block at 4, -60, 6
+
+Changed the block at 5, -60, 6
+
+Changed the block at 6, -60, 6
+
+Changed the block at 7, -60, 6
+
+Changed the block at 8, -60, 6
+
+Changed the block at 9, -60, 6
+
+Changed the block at 10, -60, 6
+
+Changed the block at 11, -60, 6
+
+Changed the block at 4, -60, 7
+
+Changed the block at 5, -60, 7
+
+Changed the block at 6, -60, 7
+
+Changed the block at 7, -60, 7
+
+Changed the block at 8, -60, 7
+
+Changed the block at 9, -60, 7
+
+Changed the block at 10, -60, 7
+
+Changed the block at 11, -60, 7
+
+Changed the block at 4, -60, 8
+
+Changed the block at 5, -60, 8
+
+Summoned new Radiant Amethyst Shard
+
+Summoned new Waste Amethyst Shard
+
+Summoned new Radiant Lens
+
+Summoned new Resonance Crystal
+
+Summoned new Resonant Sculk Cell
+
+Summoned new Sculk Filter
+
+Summoned new Tobacco Leaf
+
+Summoned new Rope Fiber
+
+Summoned new Mustard Willow Fiber
+
+Summoned new Wildfire Apple
+
+Summoned new Golden Melon Slice
+
+Summoned new Wildfire Melon Slice
+
+Summoned new Schrabidium Melon
+
+Summoned new Schrabidium Melon (Ingot)
+
+Summoned new Schrabidium Melon (Block)
+
+Summoned new SA328 Egg
+
+Summoned new Wildfire Chicken Spawn Egg
+
+Summoned new Wildfire Phantom Spawn Egg
+
+Summoned new SA328 Chicken Spawn Egg
+
+Summoned new SA328 Phantom Spawn Egg
+
+Summoned new Wildfire Chicken
+
+Summoned new Wildfire Phantom
+
+Summoned new SA328 Chicken
+
+Summoned new SA328 Phantom
+
+Killed 24 entities
+
+Stopping the server
+

@@ -1,0 +1,34 @@
+Successfully filled 256 block(s)
+
+Failed to place feature
+
+Failed to place feature
+
+Failed to place feature
+
+Successfully filled 256 block(s)
+
+Failed to place feature
+
+Failed to place feature
+
+Failed to place feature
+
+Successfully filled 256 block(s)
+
+Placed "hbm1201resource:cluster_aluminium" at 108, -61, 8
+
+Failed to place feature
+
+Failed to place feature
+
+Successfully filled 256 block(s)
+
+Failed to place feature
+
+Failed to place feature
+
+Placed "hbm1201resource:cluster_copper" at 132, -61, 8
+
+Stopping the server
+

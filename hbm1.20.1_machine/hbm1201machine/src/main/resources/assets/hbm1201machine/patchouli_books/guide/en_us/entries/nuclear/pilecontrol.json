@@ -1,0 +1,12 @@
+{
+  "name": "Chicago Pile Control Rod",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:pile_rod_uranium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Control rods can be placed on top of the vertically drilled channels of the $(l:nuclear/pile)Chicago Pile$(). Control rods, when inserted, will reduce the reactivity between fuel channels. The control rods can be controlled with a redstone signal, causing it to fully withdraw when a signal is supplied, or via $(l:advanced/rorcontroller)RoR controller$(), which allows more precise settings.$(br2)See also:$(br)* $(l:nuclear/pileloader)Chicago Pile Fuel Loader$()$(br)* $(l:nuclear/pilevent)Chicago Pile Vent$()"
+    }
+  ]
+}

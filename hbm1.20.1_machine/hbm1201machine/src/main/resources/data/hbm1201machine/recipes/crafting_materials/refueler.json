@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SS",
+    "HC",
+    "SS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:plates/titanium"
+    },
+    "H": {
+      "item": "hbm1201resource:part_generic_piston_hydraulic"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_basic"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:refueler"
+  }
+}

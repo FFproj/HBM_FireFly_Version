@@ -1,0 +1,12 @@
+[food] hbm1201resource:canned_beef nutrition=8 saturation=0.75 alwaysEat=false effects=0
+
+[food] hbm1201resource:canned_slime nutrition=15 saturation=5.0 alwaysEat=false effects=0
+
+[food] hbm1201resource:canned_recursion nutrition=1 saturation=1.0 alwaysEat=false effects=0
+
+[food] hbm1201resource:canned_tube nutrition=2 saturation=0.25 alwaysEat=false effects=0
+
+[food] hbm1201resource:can_key is not food
+
+Stopping the server
+

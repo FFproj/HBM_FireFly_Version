@@ -1,0 +1,27 @@
+{
+  "type": "hbm1201machine:silex",
+  "input": {
+    "item": "hbm1201machine:rbmk_pellet_zfb_am_mix"
+  },
+  "pellet_stage": 1,
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser": "VISIBLE",
+  "outputs": [
+    {
+      "item": "hbm1201resource:nugget_pu241",
+      "count": 1,
+      "weight": 80
+    },
+    {
+      "item": "hbm1201resource:nugget_am_mix",
+      "count": 1,
+      "weight": 70
+    },
+    {
+      "item": "hbm1201resource:nugget_zirconium",
+      "count": 1,
+      "weight": 150
+    }
+  ]
+}

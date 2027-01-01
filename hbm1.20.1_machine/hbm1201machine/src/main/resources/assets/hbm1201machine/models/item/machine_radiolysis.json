@@ -1,0 +1,19 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "model": "hbm1201machine:models/machines/items/machine_radiolysis.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_radiolysis.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": { "particle": "hbm1201machine:block/machine_radiolysis" },
+  "render_type": "cutout",
+  "display": {
+    "gui": { "rotation": [20, 45, 0], "translation": [0, -3, 0], "scale": [0.14, 0.14, 0.14] },
+    "ground": { "rotation": [20, 45, 0], "translation": [0, -3, 0], "scale": [0.1, 0.1, 0.1] },
+    "fixed": { "rotation": [0, 45, 0], "translation": [0, -3, 0], "scale": [0.14, 0.14, 0.14] },
+    "thirdperson_righthand": { "rotation": [75, 45, 0], "translation": [0, -3, 0], "scale": [0.1, 0.1, 0.1] },
+    "thirdperson_lefthand": { "rotation": [75, 45, 0], "translation": [0, -3, 0], "scale": [0.1, 0.1, 0.1] },
+    "firstperson_righthand": { "rotation": [0, 45, 0], "translation": [0, -3, 0], "scale": [0.14, 0.14, 0.14] },
+    "firstperson_lefthand": { "rotation": [0, 45, 0], "translation": [0, -3, 0], "scale": [0.14, 0.14, 0.14] }
+  }
+}

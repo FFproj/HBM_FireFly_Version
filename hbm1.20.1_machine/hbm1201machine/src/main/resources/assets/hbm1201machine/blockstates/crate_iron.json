@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hbm1201machine:block/crate_iron" },
+    "facing=east":  { "model": "hbm1201machine:block/crate_iron" },
+    "facing=south": { "model": "hbm1201machine:block/crate_iron" },
+    "facing=west":  { "model": "hbm1201machine:block/crate_iron" }
+  }
+}

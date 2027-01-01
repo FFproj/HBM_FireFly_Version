@@ -1,0 +1,12 @@
+{
+  "name": "喷气燃料",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "混合$(l:fluids/reformate)重整油$()与$(l:fluids/kerosene)煤油$()可主要获得喷气燃料。主要用作可燃$(l:fluids/type_fuels)燃料$()来补充发电。也可对$(l:fluids/desulfurized_light_oil)脱硫轻油$()进行$(l:machines/fractioning)分馏$()获得。"
+    }
+  ]
+}

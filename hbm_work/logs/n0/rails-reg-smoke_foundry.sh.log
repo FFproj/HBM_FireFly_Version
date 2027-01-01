@@ -1,0 +1,13 @@
+  PASS GUI texture present: processing/gui_crucible.png
+  PASS GUI texture present: processing/gui_strand_caster.png
+  PASS crucible melted iron into waste stack
+  PASS crucible consumed heat
+  PASS crucible poured through the channel into the tank
+  PASS strand caster cast iron ingots
+  PASS strand caster produced steam
+  PASS outlet fed the basin
+  PASS slag tap created a slag pool
+  PASS slag pool holds material
+  debug slag_channel=24, -60, 3 has the following block data: {amount: 0}
+  debug slag_target=Test failed
+===== foundry smoke: 0 failure(s) =====

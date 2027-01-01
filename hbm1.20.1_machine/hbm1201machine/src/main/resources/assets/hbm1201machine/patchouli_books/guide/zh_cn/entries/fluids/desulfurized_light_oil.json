@@ -1,0 +1,12 @@
+{
+  "name": "脱硫轻油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对热的脱硫$(l:fluids/desulfurized_cracked_oil)裂化油$()或$(l:fluids/desulfurized_hot_crude_oil)脱硫原油$()进行$(l:machines/refinery)精炼$()可获得脱硫轻油。可经$(l:machines/fractioning)分馏$()生产$(l:fluids/high_cetane_diesel)高十六烷值柴油$()和$(l:fluids/kerosene)煤油$()。"
+    }
+  ]
+}

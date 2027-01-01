@@ -1,0 +1,21 @@
+id	file	pattern	result
+ENERGY-cycle	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/blockentity/EnergyBlockEntity.java	EnergyPriority cyclePriority	PASS
+ENERGY-getter	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/blockentity/EnergyBlockEntity.java	energyPriority\(	PASS
+ENERGY-nbt-save	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/blockentity/EnergyBlockEntity.java	energyPriority	PASS
+ENERGY-nbt-load	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/blockentity/EnergyBlockEntity.java	EnergyPriority.values\(	PASS
+FLUID-cycle	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/HbmFluidTank.java	FluidPriority cyclePriority	PASS
+ANALYZER-sneak	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/item/NetworkAnalyzerItem.java	isShiftKeyDown	PASS
+ANALYZER-tank	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/item/NetworkAnalyzerItem.java	FluidTankBehavior	PASS
+ANALYZER-energy	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/item/NetworkAnalyzerItem.java	EnergyBlockEntity	PASS
+ANALYZER-endpoint	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/item/NetworkAnalyzerItem.java	cyclePriority\(1\)	PASS
+ANALYZER-master	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/item/NetworkAnalyzerItem.java	getMasterPos	PASS
+ANALYZER-tooltip	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/item/NetworkAnalyzerItem.java	cycle energy/tank/endpoint priority	PASS
+SIZE-EnergyBlockEntity	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/blockentity/EnergyBlockEntity.java	lines=129	PASS
+SIZE-HbmFluidTank	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/HbmFluidTank.java	lines=239	PASS
+SIZE-NetworkAnalyzerItem	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/item/NetworkAnalyzerItem.java	lines=161	PASS
+LOG-n3f-core-compile.log	hbm_work/logs/n0/n3f-core-compile.log	BUILD SUCCESSFUL	PASS
+LOG-n3f-core-publish.log	hbm_work/logs/n0/n3f-core-publish.log	BUILD SUCCESSFUL	PASS
+LOG-n3f-machine-publish.log	hbm_work/logs/n0/n3f-machine-publish.log	BUILD SUCCESSFUL	PASS
+LOG-n3f-nuclear-compile.log	hbm_work/logs/n0/n3f-nuclear-compile.log	BUILD SUCCESSFUL	PASS
+LOG-n3f-client-smoke.log	hbm_work/logs/n0/n3f-client-smoke.log	BUILD SUCCESSFUL	PASS
+LOG-server-smoke	hbm_work/logs/n0/n3f-server-smoke.log	Done (startup)	PASS

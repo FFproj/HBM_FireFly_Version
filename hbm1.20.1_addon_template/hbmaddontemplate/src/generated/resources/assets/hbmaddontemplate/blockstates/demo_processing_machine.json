@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "hbmaddontemplate:block/demo_processing_machine",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "hbmaddontemplate:block/demo_processing_machine",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "hbmaddontemplate:block/demo_processing_machine",
+      "y": 0
+    },
+    "facing=west": {
+      "model": "hbmaddontemplate:block/demo_processing_machine",
+      "y": 90
+    }
+  }
+}

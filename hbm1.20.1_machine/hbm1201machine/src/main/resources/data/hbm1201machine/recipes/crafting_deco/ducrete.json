@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DD",
+    "DD"
+  ],
+  "key": {
+    "D": {
+      "item": "hbm1201machine:ducrete_smooth"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:ducrete",
+    "count": 4
+  }
+}

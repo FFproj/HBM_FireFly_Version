@@ -1,0 +1,580 @@
+{
+  "variants": {
+    "skin=0,north=false,east=false,south=false,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_0"
+    },
+    "skin=1,north=false,east=false,south=false,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_0"
+    },
+    "skin=2,north=false,east=false,south=false,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_0"
+    },
+    "skin=0,north=true,east=false,south=false,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_1"
+    },
+    "skin=1,north=true,east=false,south=false,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_1"
+    },
+    "skin=2,north=true,east=false,south=false,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_1"
+    },
+    "skin=0,north=false,east=false,south=true,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_2"
+    },
+    "skin=1,north=false,east=false,south=true,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_2"
+    },
+    "skin=2,north=false,east=false,south=true,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_2"
+    },
+    "skin=0,north=true,east=false,south=true,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_3"
+    },
+    "skin=1,north=true,east=false,south=true,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_3"
+    },
+    "skin=2,north=true,east=false,south=true,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_3"
+    },
+    "skin=0,north=false,east=false,south=false,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_4"
+    },
+    "skin=1,north=false,east=false,south=false,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_4"
+    },
+    "skin=2,north=false,east=false,south=false,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_4"
+    },
+    "skin=0,north=true,east=false,south=false,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_5"
+    },
+    "skin=1,north=true,east=false,south=false,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_5"
+    },
+    "skin=2,north=true,east=false,south=false,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_5"
+    },
+    "skin=0,north=false,east=false,south=true,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_6"
+    },
+    "skin=1,north=false,east=false,south=true,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_6"
+    },
+    "skin=2,north=false,east=false,south=true,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_6"
+    },
+    "skin=0,north=true,east=false,south=true,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_7"
+    },
+    "skin=1,north=true,east=false,south=true,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_7"
+    },
+    "skin=2,north=true,east=false,south=true,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_7"
+    },
+    "skin=0,north=false,east=false,south=false,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_8"
+    },
+    "skin=1,north=false,east=false,south=false,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_8"
+    },
+    "skin=2,north=false,east=false,south=false,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_8"
+    },
+    "skin=0,north=true,east=false,south=false,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_9"
+    },
+    "skin=1,north=true,east=false,south=false,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_9"
+    },
+    "skin=2,north=true,east=false,south=false,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_9"
+    },
+    "skin=0,north=false,east=false,south=true,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_10"
+    },
+    "skin=1,north=false,east=false,south=true,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_10"
+    },
+    "skin=2,north=false,east=false,south=true,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_10"
+    },
+    "skin=0,north=true,east=false,south=true,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_11"
+    },
+    "skin=1,north=true,east=false,south=true,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_11"
+    },
+    "skin=2,north=true,east=false,south=true,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_11"
+    },
+    "skin=0,north=false,east=false,south=false,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_12"
+    },
+    "skin=1,north=false,east=false,south=false,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_12"
+    },
+    "skin=2,north=false,east=false,south=false,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_12"
+    },
+    "skin=0,north=true,east=false,south=false,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_13"
+    },
+    "skin=1,north=true,east=false,south=false,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_13"
+    },
+    "skin=2,north=true,east=false,south=false,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_13"
+    },
+    "skin=0,north=false,east=false,south=true,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_14"
+    },
+    "skin=1,north=false,east=false,south=true,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_14"
+    },
+    "skin=2,north=false,east=false,south=true,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_14"
+    },
+    "skin=0,north=true,east=false,south=true,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_15"
+    },
+    "skin=1,north=true,east=false,south=true,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_15"
+    },
+    "skin=2,north=true,east=false,south=true,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_15"
+    },
+    "skin=0,north=false,east=false,south=false,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_16"
+    },
+    "skin=1,north=false,east=false,south=false,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_16"
+    },
+    "skin=2,north=false,east=false,south=false,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_16"
+    },
+    "skin=0,north=true,east=false,south=false,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_17"
+    },
+    "skin=1,north=true,east=false,south=false,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_17"
+    },
+    "skin=2,north=true,east=false,south=false,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_17"
+    },
+    "skin=0,north=false,east=false,south=true,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_18"
+    },
+    "skin=1,north=false,east=false,south=true,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_18"
+    },
+    "skin=2,north=false,east=false,south=true,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_18"
+    },
+    "skin=0,north=true,east=false,south=true,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_19"
+    },
+    "skin=1,north=true,east=false,south=true,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_19"
+    },
+    "skin=2,north=true,east=false,south=true,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_19"
+    },
+    "skin=0,north=false,east=false,south=false,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_20"
+    },
+    "skin=1,north=false,east=false,south=false,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_20"
+    },
+    "skin=2,north=false,east=false,south=false,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_20"
+    },
+    "skin=0,north=true,east=false,south=false,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_21"
+    },
+    "skin=1,north=true,east=false,south=false,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_21"
+    },
+    "skin=2,north=true,east=false,south=false,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_21"
+    },
+    "skin=0,north=false,east=false,south=true,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_22"
+    },
+    "skin=1,north=false,east=false,south=true,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_22"
+    },
+    "skin=2,north=false,east=false,south=true,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_22"
+    },
+    "skin=0,north=true,east=false,south=true,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_23"
+    },
+    "skin=1,north=true,east=false,south=true,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_23"
+    },
+    "skin=2,north=true,east=false,south=true,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_23"
+    },
+    "skin=0,north=false,east=false,south=false,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_24"
+    },
+    "skin=1,north=false,east=false,south=false,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_24"
+    },
+    "skin=2,north=false,east=false,south=false,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_24"
+    },
+    "skin=0,north=true,east=false,south=false,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_25"
+    },
+    "skin=1,north=true,east=false,south=false,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_25"
+    },
+    "skin=2,north=true,east=false,south=false,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_25"
+    },
+    "skin=0,north=false,east=false,south=true,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_26"
+    },
+    "skin=1,north=false,east=false,south=true,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_26"
+    },
+    "skin=2,north=false,east=false,south=true,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_26"
+    },
+    "skin=0,north=true,east=false,south=true,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_27"
+    },
+    "skin=1,north=true,east=false,south=true,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_27"
+    },
+    "skin=2,north=true,east=false,south=true,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_27"
+    },
+    "skin=0,north=false,east=false,south=false,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_28"
+    },
+    "skin=1,north=false,east=false,south=false,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_28"
+    },
+    "skin=2,north=false,east=false,south=false,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_28"
+    },
+    "skin=0,north=true,east=false,south=false,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_29"
+    },
+    "skin=1,north=true,east=false,south=false,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_29"
+    },
+    "skin=2,north=true,east=false,south=false,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_29"
+    },
+    "skin=0,north=false,east=false,south=true,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_30"
+    },
+    "skin=1,north=false,east=false,south=true,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_30"
+    },
+    "skin=2,north=false,east=false,south=true,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_30"
+    },
+    "skin=0,north=true,east=false,south=true,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_31"
+    },
+    "skin=1,north=true,east=false,south=true,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_31"
+    },
+    "skin=2,north=true,east=false,south=true,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_31"
+    },
+    "skin=0,north=false,east=true,south=false,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_32"
+    },
+    "skin=1,north=false,east=true,south=false,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_32"
+    },
+    "skin=2,north=false,east=true,south=false,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_32"
+    },
+    "skin=0,north=true,east=true,south=false,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_33"
+    },
+    "skin=1,north=true,east=true,south=false,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_33"
+    },
+    "skin=2,north=true,east=true,south=false,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_33"
+    },
+    "skin=0,north=false,east=true,south=true,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_34"
+    },
+    "skin=1,north=false,east=true,south=true,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_34"
+    },
+    "skin=2,north=false,east=true,south=true,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_34"
+    },
+    "skin=0,north=true,east=true,south=true,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_35"
+    },
+    "skin=1,north=true,east=true,south=true,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_35"
+    },
+    "skin=2,north=true,east=true,south=true,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_35"
+    },
+    "skin=0,north=false,east=true,south=false,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_36"
+    },
+    "skin=1,north=false,east=true,south=false,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_36"
+    },
+    "skin=2,north=false,east=true,south=false,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_36"
+    },
+    "skin=0,north=true,east=true,south=false,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_37"
+    },
+    "skin=1,north=true,east=true,south=false,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_37"
+    },
+    "skin=2,north=true,east=true,south=false,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_37"
+    },
+    "skin=0,north=false,east=true,south=true,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_38"
+    },
+    "skin=1,north=false,east=true,south=true,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_38"
+    },
+    "skin=2,north=false,east=true,south=true,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_38"
+    },
+    "skin=0,north=true,east=true,south=true,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_39"
+    },
+    "skin=1,north=true,east=true,south=true,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_39"
+    },
+    "skin=2,north=true,east=true,south=true,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_39"
+    },
+    "skin=0,north=false,east=true,south=false,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_40"
+    },
+    "skin=1,north=false,east=true,south=false,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_40"
+    },
+    "skin=2,north=false,east=true,south=false,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_40"
+    },
+    "skin=0,north=true,east=true,south=false,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_41"
+    },
+    "skin=1,north=true,east=true,south=false,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_41"
+    },
+    "skin=2,north=true,east=true,south=false,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_41"
+    },
+    "skin=0,north=false,east=true,south=true,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_42"
+    },
+    "skin=1,north=false,east=true,south=true,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_42"
+    },
+    "skin=2,north=false,east=true,south=true,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_42"
+    },
+    "skin=0,north=true,east=true,south=true,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_43"
+    },
+    "skin=1,north=true,east=true,south=true,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_43"
+    },
+    "skin=2,north=true,east=true,south=true,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_43"
+    },
+    "skin=0,north=false,east=true,south=false,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_44"
+    },
+    "skin=1,north=false,east=true,south=false,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_44"
+    },
+    "skin=2,north=false,east=true,south=false,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_44"
+    },
+    "skin=0,north=true,east=true,south=false,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_45"
+    },
+    "skin=1,north=true,east=true,south=false,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_45"
+    },
+    "skin=2,north=true,east=true,south=false,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_45"
+    },
+    "skin=0,north=false,east=true,south=true,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_46"
+    },
+    "skin=1,north=false,east=true,south=true,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_46"
+    },
+    "skin=2,north=false,east=true,south=true,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_46"
+    },
+    "skin=0,north=true,east=true,south=true,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_47"
+    },
+    "skin=1,north=true,east=true,south=true,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_47"
+    },
+    "skin=2,north=true,east=true,south=true,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_47"
+    },
+    "skin=0,north=false,east=true,south=false,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_48"
+    },
+    "skin=1,north=false,east=true,south=false,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_48"
+    },
+    "skin=2,north=false,east=true,south=false,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_48"
+    },
+    "skin=0,north=true,east=true,south=false,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_49"
+    },
+    "skin=1,north=true,east=true,south=false,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_49"
+    },
+    "skin=2,north=true,east=true,south=false,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_49"
+    },
+    "skin=0,north=false,east=true,south=true,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_50"
+    },
+    "skin=1,north=false,east=true,south=true,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_50"
+    },
+    "skin=2,north=false,east=true,south=true,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_50"
+    },
+    "skin=0,north=true,east=true,south=true,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_51"
+    },
+    "skin=1,north=true,east=true,south=true,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_51"
+    },
+    "skin=2,north=true,east=true,south=true,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_51"
+    },
+    "skin=0,north=false,east=true,south=false,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_52"
+    },
+    "skin=1,north=false,east=true,south=false,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_52"
+    },
+    "skin=2,north=false,east=true,south=false,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_52"
+    },
+    "skin=0,north=true,east=true,south=false,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_53"
+    },
+    "skin=1,north=true,east=true,south=false,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_53"
+    },
+    "skin=2,north=true,east=true,south=false,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_53"
+    },
+    "skin=0,north=false,east=true,south=true,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_54"
+    },
+    "skin=1,north=false,east=true,south=true,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_54"
+    },
+    "skin=2,north=false,east=true,south=true,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_54"
+    },
+    "skin=0,north=true,east=true,south=true,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_55"
+    },
+    "skin=1,north=true,east=true,south=true,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_55"
+    },
+    "skin=2,north=true,east=true,south=true,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_55"
+    },
+    "skin=0,north=false,east=true,south=false,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_56"
+    },
+    "skin=1,north=false,east=true,south=false,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_56"
+    },
+    "skin=2,north=false,east=true,south=false,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_56"
+    },
+    "skin=0,north=true,east=true,south=false,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_57"
+    },
+    "skin=1,north=true,east=true,south=false,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_57"
+    },
+    "skin=2,north=true,east=true,south=false,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_57"
+    },
+    "skin=0,north=false,east=true,south=true,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_58"
+    },
+    "skin=1,north=false,east=true,south=true,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_58"
+    },
+    "skin=2,north=false,east=true,south=true,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_58"
+    },
+    "skin=0,north=true,east=true,south=true,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_59"
+    },
+    "skin=1,north=true,east=true,south=true,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_59"
+    },
+    "skin=2,north=true,east=true,south=true,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_59"
+    },
+    "skin=0,north=false,east=true,south=false,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_60"
+    },
+    "skin=1,north=false,east=true,south=false,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_60"
+    },
+    "skin=2,north=false,east=true,south=false,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_60"
+    },
+    "skin=0,north=true,east=true,south=false,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_61"
+    },
+    "skin=1,north=true,east=true,south=false,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_61"
+    },
+    "skin=2,north=true,east=true,south=false,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_61"
+    },
+    "skin=0,north=false,east=true,south=true,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_62"
+    },
+    "skin=1,north=false,east=true,south=true,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_62"
+    },
+    "skin=2,north=false,east=true,south=true,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_62"
+    },
+    "skin=0,north=true,east=true,south=true,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_63"
+    },
+    "skin=1,north=true,east=true,south=true,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_silver_63"
+    },
+    "skin=2,north=true,east=true,south=true,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/fluid_pipe_colored_63"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Solvent",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Solvent is obtained by combining any $(l:fluids/naphtha)naphtha$() variant and $(l:fluids/aromatic_hydrocarbons)aromatic hydrocarbons$(). It has multiple uses including bedrock ore processing and advanced circuit production."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/snow_height2",
+  "textures": {
+    "texture": "hbm1201machine:block/sand_boron_layer",
+    "particle": "hbm1201machine:block/sand_boron_layer"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Reformate Gas",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Reformate gas can be obtained by a variety of methods after setting up $(l:oil/oil3)vacuum oil processing$(). Its primary uses include the production of $(l:fluids/high_performance_solvent)high-performance solvent$() and $(l:machines/arc_welder)welding$() cast combine steel plates."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:breeder",
+  "input": {
+    "item": "hbm1201machine:rod_quad_u235"
+  },
+  "flux": 900,
+  "output": {
+    "item": "hbm1201machine:rod_quad_np237",
+    "count": 1
+  }
+}

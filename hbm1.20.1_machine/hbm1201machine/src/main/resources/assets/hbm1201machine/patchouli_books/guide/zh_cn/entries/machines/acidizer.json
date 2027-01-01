@@ -1,0 +1,12 @@
+{
+  "name": "矿物酸化机",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_crystallizer",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "将矿物酸化为晶体的处理机器，$(l:machines/centrifuge)离心$()这些晶体可以实现矿物增产。也在基岩矿石处理中大量使用。"
+    }
+  ]
+}

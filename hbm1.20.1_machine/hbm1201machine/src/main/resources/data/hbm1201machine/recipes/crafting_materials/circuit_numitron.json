@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G",
+    "W",
+    "I"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "W": {
+      "item": "hbm1201resource:coil_tungsten"
+    },
+    "I": {
+      "tag": "forge:plates/copper"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:circuit_numitron",
+    "count": 3
+  }
+}

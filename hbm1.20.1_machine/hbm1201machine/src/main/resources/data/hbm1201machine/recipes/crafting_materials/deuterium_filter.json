@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TST",
+    "SCS",
+    "TST"
+  ],
+  "key": {
+    "T": {
+      "item": "hbm1201resource:ingot_tcalloy"
+    },
+    "S": {
+      "item": "hbm1201resource:powder_sulfur"
+    },
+    "C": {
+      "item": "hbm1201resource:catalyst_clay"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:deuterium_filter",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TP",
+    "TP",
+    "TT"
+  ],
+  "key": {
+    "T": {
+      "item": "hbm1201resource:ingot_titanium"
+    },
+    "P": {
+      "item": "hbm1201resource:plate_titanium"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:blade_titanium",
+    "count": 2
+  }
+}

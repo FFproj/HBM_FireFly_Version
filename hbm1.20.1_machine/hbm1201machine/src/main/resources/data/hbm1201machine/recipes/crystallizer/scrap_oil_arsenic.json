@@ -1,0 +1,17 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "item": "hbm1201resource:scrap_oil",
+    "count": 16
+  },
+  "fluid": {
+    "id": "radiosolvent",
+    "amount": 100
+  },
+  "result": {
+    "item": "hbm1201resource:nugget_arsenic",
+    "count": 1
+  },
+  "duration": 100,
+  "productivity": 0.3
+}

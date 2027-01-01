@@ -1,0 +1,14 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 1] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+Test failed
+
+Test passed, count: 1
+
+Teleported entity.hbm1201machine.soyuz to 4.500000, 598.000000, 4.500000
+
+321 - hbm1201machine:miner
+

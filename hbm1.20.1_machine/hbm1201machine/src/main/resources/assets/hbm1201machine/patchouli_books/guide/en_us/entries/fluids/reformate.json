@@ -1,0 +1,12 @@
+{
+  "name": "Reformate",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Reformate can be obtained by vacuum refining $(l:machines/compressor)pressurized$() $(l:fluids/crude_oil)crude oil$(). It has a diverse selection of uses including the production of $(l:fluids/reformate_gas)reformate gas$() through $(l:machines/crackingtower)cracking$() or radiolysis. Another notable use is the production of $(l:fluids/btx)BTX$() through $(l:machines/fractioning)fractioning$(). Additionally, it is a key ingredient in both $(l:fluids/high_cetane_diesel)high-cetane diesel$() and $(l:fluids/high_cetane_cracked_diesel)high-cetane cracked diesel$()."
+    }
+  ]
+}

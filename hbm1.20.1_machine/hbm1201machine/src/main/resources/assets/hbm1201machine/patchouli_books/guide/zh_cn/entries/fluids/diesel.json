@@ -1,0 +1,12 @@
+{
+  "name": "柴油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对$(l:fluids/light_oil)轻油$()或$(l:fluids/naphtha)石脑油$()进行$(l:machines/fractioning)分馏$()可获得柴油。主要作为可燃$(l:fluids/type_fuels)燃料$()，也可经$(l:machines/crackingtower)裂化$()获取额外的$(l:fluids/kerosene)煤油$()和$(l:fluids/petroleum_gas)石油气$()。"
+    }
+  ]
+}

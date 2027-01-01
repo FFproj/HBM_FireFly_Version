@@ -1,0 +1,178 @@
+Compiled from "AnvilSmithingMold.java"
+public class com.hbm.inventory.recipes.anvil.AnvilSmithingMold extends com.hbm.inventory.recipes.anvil.AnvilSmithingRecipe {
+  com.hbm.inventory.RecipesCommon$OreDictStack matchesPrefix;
+
+  net.minecraft.item.ItemStack[] matchesStack;
+
+  public com.hbm.inventory.recipes.anvil.AnvilSmithingMold(int, com.hbm.inventory.RecipesCommon$AStack, java.lang.Object);
+    Code:
+       0: aload_0
+       1: iconst_1
+       2: new           #24                 // class net/minecraft/item/ItemStack
+       5: dup
+       6: getstatic     #30                 // Field com/hbm/items/ModItems.mold:Lnet/minecraft/item/Item;
+       9: iconst_1
+      10: iload_1
+      11: invokespecial #33                 // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;II)V
+      14: aload_2
+      15: new           #15                 // class com/hbm/inventory/RecipesCommon$ComparableStack
+      18: dup
+      19: getstatic     #36                 // Field com/hbm/items/ModItems.mold_base:Lnet/minecraft/item/Item;
+      22: invokespecial #39                 // Method com/hbm/inventory/RecipesCommon$ComparableStack."<init>":(Lnet/minecraft/item/Item;)V
+      25: invokespecial #42                 // Method com/hbm/inventory/recipes/anvil/AnvilSmithingRecipe."<init>":(ILnet/minecraft/item/ItemStack;Lcom/hbm/inventory/RecipesCommon$AStack;Lcom/hbm/inventory/RecipesCommon$AStack;)V
+      28: aload_3
+      29: instanceof    #7                  // class com/hbm/inventory/RecipesCommon$OreDictStack
+      32: ifeq          43
+      35: aload_0
+      36: aload_3
+      37: checkcast     #7                  // class com/hbm/inventory/RecipesCommon$OreDictStack
+      40: putfield      #44                 // Field matchesPrefix:Lcom/hbm/inventory/RecipesCommon$OreDictStack;
+      43: aload_3
+      44: instanceof    #47                 // class "[Lnet/minecraft/item/ItemStack;"
+      47: ifeq          61
+      50: aload_0
+      51: aload_3
+      52: checkcast     #47                 // class "[Lnet/minecraft/item/ItemStack;"
+      55: checkcast     #47                 // class "[Lnet/minecraft/item/ItemStack;"
+      58: putfield      #49                 // Field matchesStack:[Lnet/minecraft/item/ItemStack;
+      61: return
+
+  public boolean matches(net.minecraft.item.ItemStack, net.minecraft.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: aload_0
+       3: getfield      #62                 // Field right:Lcom/hbm/inventory/RecipesCommon$AStack;
+       6: invokevirtual #66                 // Method doesStackMatch:(Lnet/minecraft/item/ItemStack;Lcom/hbm/inventory/RecipesCommon$AStack;)Z
+       9: ifne          14
+      12: iconst_0
+      13: ireturn
+      14: aload_0
+      15: getfield      #44                 // Field matchesPrefix:Lcom/hbm/inventory/RecipesCommon$OreDictStack;
+      18: ifnull        190
+      21: aload_1
+      22: getfield      #69                 // Field net/minecraft/item/ItemStack.field_77994_a:I
+      25: aload_0
+      26: getfield      #44                 // Field matchesPrefix:Lcom/hbm/inventory/RecipesCommon$OreDictStack;
+      29: getfield      #72                 // Field com/hbm/inventory/RecipesCommon$OreDictStack.stacksize:I
+      32: if_icmpne     190
+      35: aload_1
+      36: invokestatic  #78                 // Method com/hbm/util/ItemStackUtil.getOreDictNames:(Lnet/minecraft/item/ItemStack;)Ljava/util/List;
+      39: astore_3
+      40: aload_3
+      41: invokeinterface #84,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      46: astore        4
+      48: aload         4
+      50: invokeinterface #90,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      55: ifeq          190
+      58: aload         4
+      60: invokeinterface #94,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      65: checkcast     #96                 // class java/lang/String
+      68: astore        5
+      70: getstatic     #102                // Field com/hbm/inventory/material/MaterialShapes.allShapes:Ljava/util/List;
+      73: invokeinterface #84,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      78: astore        6
+      80: aload         6
+      82: invokeinterface #90,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      87: ifeq          170
+      90: aload         6
+      92: invokeinterface #94,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      97: checkcast     #98                 // class com/hbm/inventory/material/MaterialShapes
+     100: astore        7
+     102: aload         7
+     104: getfield      #106                // Field com/hbm/inventory/material/MaterialShapes.prefixes:[Ljava/lang/String;
+     107: astore        8
+     109: aload         8
+     111: arraylength
+     112: istore        9
+     114: iconst_0
+     115: istore        10
+     117: iload         10
+     119: iload         9
+     121: if_icmpge     167
+     124: aload         8
+     126: iload         10
+     128: aaload
+     129: astore        11
+     131: aload         11
+     133: invokevirtual #111                // Method java/lang/String.length:()I
+     136: aload_0
+     137: getfield      #44                 // Field matchesPrefix:Lcom/hbm/inventory/RecipesCommon$OreDictStack;
+     140: getfield      #115                // Field com/hbm/inventory/RecipesCommon$OreDictStack.name:Ljava/lang/String;
+     143: invokevirtual #111                // Method java/lang/String.length:()I
+     146: if_icmple     161
+     149: aload         5
+     151: aload         11
+     153: invokevirtual #119                // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+     156: ifeq          161
+     159: iconst_0
+     160: ireturn
+     161: iinc          10, 1
+     164: goto          117
+     167: goto          80
+     170: aload         5
+     172: aload_0
+     173: getfield      #44                 // Field matchesPrefix:Lcom/hbm/inventory/RecipesCommon$OreDictStack;
+     176: getfield      #115                // Field com/hbm/inventory/RecipesCommon$OreDictStack.name:Ljava/lang/String;
+     179: invokevirtual #119                // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+     182: ifeq          187
+     185: iconst_1
+     186: ireturn
+     187: goto          48
+     190: aload_0
+     191: getfield      #49                 // Field matchesStack:[Lnet/minecraft/item/ItemStack;
+     194: ifnull        266
+     197: aload_0
+     198: getfield      #49                 // Field matchesStack:[Lnet/minecraft/item/ItemStack;
+     201: astore_3
+     202: aload_3
+     203: arraylength
+     204: istore        4
+     206: iconst_0
+     207: istore        5
+     209: iload         5
+     211: iload         4
+     213: if_icmpge     266
+     216: aload_3
+     217: iload         5
+     219: aaload
+     220: astore        6
+     222: aload_1
+     223: invokevirtual #123                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+     226: aload         6
+     228: invokevirtual #123                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+     231: if_acmpne     260
+     234: aload_1
+     235: invokevirtual #126                // Method net/minecraft/item/ItemStack.func_77960_j:()I
+     238: aload         6
+     240: invokevirtual #126                // Method net/minecraft/item/ItemStack.func_77960_j:()I
+     243: if_icmpne     260
+     246: aload_1
+     247: getfield      #69                 // Field net/minecraft/item/ItemStack.field_77994_a:I
+     250: aload         6
+     252: getfield      #69                 // Field net/minecraft/item/ItemStack.field_77994_a:I
+     255: if_icmpne     260
+     258: iconst_1
+     259: ireturn
+     260: iinc          5, 1
+     263: goto          209
+     266: iconst_0
+     267: ireturn
+
+  public int matchesInt(net.minecraft.item.ItemStack, net.minecraft.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokevirtual #138                // Method matches:(Lnet/minecraft/item/ItemStack;Lnet/minecraft/item/ItemStack;)Z
+       6: ifeq          13
+       9: iconst_0
+      10: goto          14
+      13: iconst_m1
+      14: ireturn
+
+  public int amountConsumed(int, boolean);
+    Code:
+       0: iload_1
+       1: ireturn
+}

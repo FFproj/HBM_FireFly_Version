@@ -1,0 +1,12 @@
+{
+  "name": "煤油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对$(l:fluids/light_oil)轻油$()变体进行$(l:machines/fractioning)分馏$()、对$(l:fluids/diesel)柴油$()变体进行$(l:machines/crackingtower)裂化$()或辐解均可制得煤油。煤油用途广泛：用于野火等离子体、在 PUREX 中作为乏放射性燃料的溶剂、为大多数喷气背包补充燃料，或作为可燃$(l:fluids/type_fuels)燃料$()。"
+    }
+  ]
+}

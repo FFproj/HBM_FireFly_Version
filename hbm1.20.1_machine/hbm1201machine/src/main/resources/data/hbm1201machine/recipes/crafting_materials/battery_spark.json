@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " W ",
+    "DSD",
+    "DSD"
+  ],
+  "key": {
+    "W": {
+      "tag": "forge:wires/dense_magtung"
+    },
+    "D": {
+      "item": "hbm1201resource:plate_dineutronium"
+    },
+    "S": {
+      "item": "hbm1201resource:powder_spark_mix"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:battery_spark"
+  }
+}

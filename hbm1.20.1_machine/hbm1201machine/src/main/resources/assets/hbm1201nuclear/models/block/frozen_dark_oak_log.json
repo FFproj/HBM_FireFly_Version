@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "hbm1201nuclear:block/frozen_dark_oak_log_top",
+    "side": "hbm1201nuclear:block/frozen_dark_oak_log"
+  }
+}

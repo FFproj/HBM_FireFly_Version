@@ -1,0 +1,12 @@
+{
+  "name": "钚-240",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_pu240",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "存在于$(l:materials/plutonium)钚$()和$(l:materials/plutonium-rg)反应堆级钚$()中的不可裂变同位素。只有手动从$(l:materials/plutonium-239)钚-239$()制取反应堆级钚时有用，或用于专门的锆快中子增殖棒在 RBMK 中生产$(l:materials/plutonium-241)钚-241$()。"
+    }
+  ]
+}

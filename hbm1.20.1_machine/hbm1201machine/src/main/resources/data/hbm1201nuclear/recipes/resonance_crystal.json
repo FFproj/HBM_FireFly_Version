@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201nuclear:radiant_amethyst_shard"
+    },
+    {
+      "item": "hbm1201nuclear:resonant_sculk_cell"
+    }
+  ],
+  "result": {
+    "item": "hbm1201nuclear:resonance_crystal",
+    "count": 1
+  }
+}

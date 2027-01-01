@@ -1,0 +1,12 @@
+{
+  "name": "先进的机械",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201machine:machine_centrifuge",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "有了石油加工后，可以制造$(l)离心机$()提高矿石产量、$(l)矿物酸化器$()结晶矿石以进一步提高产量，以及$(l)SILEX$()和$(l)FEL$()来分离同位素。这些机器耗电更高，可用$(l)柴油发电机$()或$(l)工业发电机$()供电。"
+    }
+  ]
+}

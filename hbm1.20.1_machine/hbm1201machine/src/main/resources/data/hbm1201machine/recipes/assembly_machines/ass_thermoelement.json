@@ -1,0 +1,28 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_steel"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:wire_mingrade"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:powder_quartz"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:thermo_element"
+  },
+  "duration": 60,
+  "power": 100
+}

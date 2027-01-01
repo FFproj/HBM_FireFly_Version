@@ -1,0 +1,12 @@
+{
+  "name": "铀-238",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_u238",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "贫铀，不可裂变（不能直接作为反应堆燃料）。主要是浓缩$(l:materials/uranium)铀$()的副产物。用于$(l:materials/ferrouranium)铀铁合金$()、贫铀弹药以及某些低浓缩燃料。含铀-238 的燃料在后处理时通常能生成有用的$(l:materials/plutonium-239)钚-239$()。$(br2)轻微放射性。"
+    }
+  ]
+}

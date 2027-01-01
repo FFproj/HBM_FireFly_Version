@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 100,
+  "power": 500,
+  "item_inputs": [
+    {
+      "item": "minecraft:glass_pane",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:petroleum",
+      "amount": 1000
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201resource:part_generic_glass_polarized",
+      "count": 16
+    }
+  ],
+  "fluid_outputs": []
+}

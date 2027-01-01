@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPC",
+    "PBP",
+    "IXI"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:plate_armor_ajr"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_basic"
+    },
+    "B": {
+      "item": "hbm1201nuclear:titanium_helmet"
+    },
+    "I": {
+      "item": "hbm1201resource:ingot_polymer"
+    },
+    "X": {
+      "item": "hbm1201nuclear:gas_mask_m65"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:ajr_helmet"
+  }
+}

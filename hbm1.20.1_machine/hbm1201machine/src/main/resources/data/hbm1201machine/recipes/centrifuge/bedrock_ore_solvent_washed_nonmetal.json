@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_solvent_washed_nonmetal"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:fragment_phosphorus",
+      "count": 5
+    },
+    {
+      "item": "hbm1201resource:fragment_fluorite",
+      "count": 6
+    },
+    {
+      "item": "hbm1201resource:fragment_sulfur",
+      "count": 6
+    },
+    {
+      "item": "hbm1201resource:bedrock_ore_crumbs_nonmetal",
+      "count": 1
+    }
+  ]
+}

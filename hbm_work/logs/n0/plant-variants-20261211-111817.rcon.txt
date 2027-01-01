@@ -1,0 +1,24 @@
+Changed the block at 4, -60, 4
+
+Changed the block at 5, -60, 4
+
+Changed the block at 6, -60, 4
+
+Changed the block at 7, -60, 4
+
+Changed the block at 4, -60, 4
+
+Changed the block at 5, -60, 4
+
+Changed the block at 6, -60, 4
+
+Changed the block at 6, -59, 4
+
+Changed the block at 7, -60, 4
+
+Changed the block at 7, -59, 4
+
+Changed the block at 7, -58, 4
+
+Stopping the server
+

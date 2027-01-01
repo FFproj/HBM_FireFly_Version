@@ -1,0 +1,15 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "namespace": "hbm1201nuclear",
+  "model": "hbm1201nuclear:models/anvils/anvil_murky.obj",
+  "mtl_override": "hbm1201nuclear:models/anvils/anvil_murky.mtl",
+  "automatic_culling": false,
+  "ambientocclusion": false,
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201nuclear:block/anvil_murky"
+  },
+  "render_type": "cutout",
+  "mode": "whole"
+}

@@ -1,0 +1,32 @@
+{
+  "type": "hbm1201machine:silex",
+  "input": {
+    "item": "hbm1201machine:rbmk_pellet_ueu"
+  },
+  "pellet_stage": 2,
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser": "IR",
+  "outputs": [
+    {
+      "item": "hbm1201resource:nugget_uranium",
+      "count": 1,
+      "weight": 64
+    },
+    {
+      "item": "hbm1201resource:nugget_pu_mix",
+      "count": 1,
+      "weight": 16
+    },
+    {
+      "item": "hbm1201machine:nuclear_waste_long_tiny",
+      "count": 1,
+      "weight": 8
+    },
+    {
+      "item": "hbm1201machine:nuclear_waste_short_tiny",
+      "count": 1,
+      "weight": 12
+    }
+  ]
+}

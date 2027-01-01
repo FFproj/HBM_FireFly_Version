@@ -1,0 +1,14 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "model": "hbm1201machine:models/machines/barrel_plastic.obj",
+  "mtl_override": "hbm1201machine:models/machines/barrel_plastic.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201machine:block/barrel_plastic"
+  },
+  "ambientocclusion": false,
+  "mode": "whole",
+  "machine": "barrel_plastic",
+  "namespace": "hbm1201machine"
+}

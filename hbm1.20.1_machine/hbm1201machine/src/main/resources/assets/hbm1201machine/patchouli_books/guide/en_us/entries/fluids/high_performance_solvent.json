@@ -1,0 +1,12 @@
+{
+  "name": "High-Performance Solvent",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Obtained from either combining $(l:fluids/reformate_gas)reformate gas$() with $(l:fluids/chlorine_gas)chlorine gas$() or by breeding chlorinated petroleum wax. Both methods of producing high-performance solvent require a RBMK to produce due to the prerequisite of $(l:materials/bismuth)bismuth$() for $(l:fluids/reformate_gas)reformate gas$() or the use of the irradiation channel. High-Performance Solvent is primarily used for advanced bedrock ore processing or the production of fullerene solution for crystalline fullerite."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:solidification",
+  "input": {
+    "fluid": "hbm1201resource:salient",
+    "amount": 1280
+  },
+  "output": {
+    "item": "hbm1201resource:bio_wafer",
+    "count": 8
+  }
+}

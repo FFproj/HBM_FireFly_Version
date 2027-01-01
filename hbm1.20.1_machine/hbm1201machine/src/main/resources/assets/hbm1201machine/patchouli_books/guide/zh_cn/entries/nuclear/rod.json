@@ -1,0 +1,12 @@
+{
+  "name": "RBMK燃料通道",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_rod",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "RBMK燃料通道中可以放置燃料棒，从而引发反应，因此其是RBMK 中最重要的部件。由燃料产生的中子通量会向四个坐标轴方向发射，最大传播 距离为5格。$(br2)慢化燃料通道与普通燃料通道大体一致，但其会将输入的快中子全部转化为慢 中子，类似$(l:nuclear/moderator)石墨慢化剂$()，不过其不会影响发射的中子。$(br2)ReaSim燃料通道是另一种具有不同中子传播机制的燃料通道。"
+    }
+  ]
+}

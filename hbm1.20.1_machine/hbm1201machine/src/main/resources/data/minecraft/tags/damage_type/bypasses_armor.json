@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201machine:enervation",
+    "hbm1201machine:broadcast",
+    "hbm1201machine:taint",
+    "hbm1201machine:electricity"
+  ]
+}

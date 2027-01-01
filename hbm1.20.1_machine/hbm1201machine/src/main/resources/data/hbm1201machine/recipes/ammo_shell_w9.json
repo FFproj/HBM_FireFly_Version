@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "hbm1201machine:ammo_shell_stock" },
+    { "item": "hbm1201resource:ingot_pu239" },
+    { "item": "hbm1201resource:ingot_pu239" }
+  ],
+  "result": { "item": "hbm1201machine:ammo_shell_w9", "count": 1 }
+}

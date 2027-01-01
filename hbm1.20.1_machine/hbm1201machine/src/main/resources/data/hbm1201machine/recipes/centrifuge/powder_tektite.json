@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:powder_tektite"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:powder_meteorite_tiny",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:powder_paleogenite_tiny",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:powder_meteorite_tiny",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:dust",
+      "count": 6
+    }
+  ]
+}

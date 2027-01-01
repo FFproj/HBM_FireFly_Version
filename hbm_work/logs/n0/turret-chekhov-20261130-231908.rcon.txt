@@ -1,0 +1,18 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [2, 2] to be force loaded
+
+The difficulty has been set to Easy
+
+Set the time to 18000
+
+Set the weather to clear
+
+Changed the block at 0, -59, 0
+
+Modified block data of 0, -59, 0
+
+Summoned new Zombie
+
+0, -59, 0 has the following block data: 10000
+
+0, -59, 0 has the following block data: {Size: 1, Items: [{Slot: 0, id: "hbm1201machine:ammo_bmg50", Count: 64b}]}
+

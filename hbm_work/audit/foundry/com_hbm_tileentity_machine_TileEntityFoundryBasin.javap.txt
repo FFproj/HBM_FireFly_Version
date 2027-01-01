@@ -1,0 +1,94 @@
+Compiled from "TileEntityFoundryBasin.java"
+public class com.hbm.tileentity.machine.TileEntityFoundryBasin extends com.hbm.tileentity.machine.TileEntityFoundryCastingBase implements com.hbm.tileentity.machine.IRenderFoundry {
+  public com.hbm.tileentity.machine.TileEntityFoundryBasin();
+    Code:
+       0: aload_0
+       1: iconst_2
+       2: invokespecial #17                 // Method com/hbm/tileentity/machine/TileEntityFoundryCastingBase."<init>":(I)V
+       5: return
+
+  public void func_145845_h();
+    Code:
+       0: aload_0
+       1: invokespecial #22                 // Method com/hbm/tileentity/machine/TileEntityFoundryCastingBase.func_145845_h:()V
+       4: return
+
+  public int getMoldSize();
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public boolean canAcceptPartialFlow(net.minecraft.world.World, int, int, int, net.minecraftforge.common.util.ForgeDirection, com.hbm.inventory.material.Mats$MaterialStack);
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public com.hbm.inventory.material.Mats$MaterialStack flow(net.minecraft.world.World, int, int, int, net.minecraftforge.common.util.ForgeDirection, com.hbm.inventory.material.Mats$MaterialStack);
+    Code:
+       0: aload         6
+       2: areturn
+
+  public boolean shouldRender();
+    Code:
+       0: aload_0
+       1: getfield      #44                 // Field type:Lcom/hbm/inventory/material/NTMMaterial;
+       4: ifnull        18
+       7: aload_0
+       8: getfield      #47                 // Field amount:I
+      11: ifle          18
+      14: iconst_1
+      15: goto          19
+      18: iconst_0
+      19: ireturn
+
+  public double getLevel();
+    Code:
+       0: ldc2_w        #50                 // double 0.125d
+       3: aload_0
+       4: getfield      #47                 // Field amount:I
+       7: i2d
+       8: ldc2_w        #52                 // double 0.75d
+      11: dmul
+      12: aload_0
+      13: invokevirtual #56                 // Method getCapacity:()I
+      16: i2d
+      17: ddiv
+      18: dadd
+      19: dreturn
+
+  public com.hbm.inventory.material.NTMMaterial getMat();
+    Code:
+       0: aload_0
+       1: getfield      #44                 // Field type:Lcom/hbm/inventory/material/NTMMaterial;
+       4: areturn
+
+  public double minX();
+    Code:
+       0: ldc2_w        #50                 // double 0.125d
+       3: dreturn
+
+  public double maxX();
+    Code:
+       0: ldc2_w        #61                 // double 0.875d
+       3: dreturn
+
+  public double minZ();
+    Code:
+       0: ldc2_w        #50                 // double 0.125d
+       3: dreturn
+
+  public double maxZ();
+    Code:
+       0: ldc2_w        #61                 // double 0.875d
+       3: dreturn
+
+  public double moldHeight();
+    Code:
+       0: ldc2_w        #66                 // double 0.13d
+       3: dreturn
+
+  public double outHeight();
+    Code:
+       0: ldc2_w        #61                 // double 0.875d
+       3: dreturn
+}

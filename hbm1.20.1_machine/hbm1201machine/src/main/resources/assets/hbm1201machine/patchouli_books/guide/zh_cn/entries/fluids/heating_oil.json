@@ -1,0 +1,12 @@
+{
+  "name": "燃油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对$(l:fluids/naphtha)石脑油$()或$(l:fluids/industrial_oil)工业油$()进行$(l:machines/fractioning)分馏$()可首次获得燃油。主要作为$(l:fluids/engine_lubricant)润滑油$()的原料，或作为前期$(l:fluids/type_fuels)燃料$()来源。"
+    }
+  ]
+}

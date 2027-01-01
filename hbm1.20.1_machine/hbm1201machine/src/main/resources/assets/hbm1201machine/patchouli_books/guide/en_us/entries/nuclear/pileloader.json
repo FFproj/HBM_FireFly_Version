@@ -1,0 +1,16 @@
+{
+  "name": "Chicago Pile Fuel Loader",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:pile_rod_uranium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The fuel loader is required to load $(l:nuclear/pile)Chicago Pile$() fuel rods into the Pile's fuel channels. Right-clicking with a fuel rod will insert that rod into the loader, and right-clicking again will load it into the Pile manually. Fuel can also be supplied using hoppers or conveyors, and the loading action can be triggered by supplying a redstone signal to the loader's back side (where the light grey circle is)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Additionally, the loader can relay information about the connected channel to the $(l:advanced/rorreader)RoR reader$(), like the type (metadata) and depletion of the backmost loaded fuel rod or the channel's current temperature.$(br2)See also:$(br)* $(l:nuclear/pilevent)Chicago Pile Vent$()$(br)* $(l:nuclear/pilecontrol)Chicago Pile Control Rod$()"
+    }
+  ]
+}

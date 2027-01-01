@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:plate_steel",
+    "hbm1201resource:steel_plate"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:press",
+  "stamp": "FLAT",
+  "ingredient": {
+    "item": "minecraft:jungle_log"
+  },
+  "result": {
+    "item": "hbm1201resource:ball_resin",
+    "count": 1
+  }
+}

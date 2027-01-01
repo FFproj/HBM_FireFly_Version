@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "IGI",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:ingots/u238"
+    },
+    "G": {
+      "tag": "forge:ingots/graphite"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:watz_pellet_du"
+  }
+}

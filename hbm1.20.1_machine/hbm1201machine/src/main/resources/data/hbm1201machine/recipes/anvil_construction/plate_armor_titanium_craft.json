@@ -1,0 +1,31 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 2,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_titanium"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_steel"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:bolt_steel"
+      },
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201resource:plate_armor_titanium",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

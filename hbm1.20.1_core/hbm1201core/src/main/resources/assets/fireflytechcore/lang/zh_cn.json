@@ -1,0 +1,12 @@
+{
+  "block.fireflytechcore.machine_part": "机器结构块",
+  "fireflytechcore.status.idle": "空闲",
+  "fireflytechcore.status.working": "运行中",
+  "fireflytechcore.status.paused": "已暂停",
+  "fireflytechcore.status.no_energy": "缺少能量",
+  "fireflytechcore.status.no_input": "缺少输入",
+  "fireflytechcore.status.no_output_space": "输出已满",
+  "fireflytechcore.status.no_fluid": "缺少流体",
+  "fireflytechcore.status.error": "错误",
+  "trait.fireflytechcore.radioactive": "放射性"
+}

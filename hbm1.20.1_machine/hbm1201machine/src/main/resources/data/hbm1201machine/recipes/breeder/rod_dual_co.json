@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:breeder",
+  "input": {
+    "item": "hbm1201machine:rod_dual_co"
+  },
+  "flux": 200,
+  "output": {
+    "item": "hbm1201machine:rod_dual_co60",
+    "count": 1
+  }
+}

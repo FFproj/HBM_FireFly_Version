@@ -1,0 +1,16 @@
+[s1] phase 1
+HARD before: formed: 0b
+[s1] phase 2
+clear obstruction: Changed the block at 1000, 150, 999
+HARD after: 1000, 150, 1000 has the following block data: {x: 1000, y: 150, z: 1000, id: "hbm1201machine:machine", behavior: {side_down: "BOTH", side_west: "BOTH", side_north: "BOTH", side_up: "BOTH", inventory: {Size: 14, Items: []}, t2_type: "hbm1201resource:oxygen", side_east: "BOTH", t0_type: "minecraft:water", t0_p: 0s, progress: 0, t2_p: 0s, side_south: "BOTH", t1_p: 0s, t1_type: "hbm1201resource:hydrogen"}, formed: 1b, energy: 0L, energyPriority: 2b}
+HARD part: 1000, 150, 999 has the following block data: {masterZ: 1000, offsetX: 0, offsetZ: 1, offsetY: 0, x: 1000, y: 150, z: 999, id: "hbm1201machine:sliced_machine_part", masterX: 1000, masterY: 150}
+[s1] checks
+  PASS  soft block replaced + formed
+  PASS  soft cell became a part
+  PASS  hard block -> formed=false
+  PASS  partial shell removed with master
+  PASS  obstruction cleared -> machine completes
+  PASS  retried cell became a part
+  PASS  no tick exceptions
+[s1] logs: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/s1-formation-1-20261025-192754.log /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/s1-formation-2-20261025-192754.log
+[s1] PASS

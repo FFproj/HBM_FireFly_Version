@@ -1,0 +1,12 @@
+{
+  "name": "RF Cavity",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:pa_rfc",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Active component of the $(l:advanced/pa_particleaccelerator)particle accelerator$(). Accelerates particles by 100 points of momentum each pass, but also adds 100 points of defocus. Particles exceeding 1000 points of defocus will crash, so refocussing using $(l:advanced/pa_quadrupole)quadrupole magnets$() is necessary.$(br2)This component requires cooling through cold perfluoromethyl. The returned room temperature fluid can be cooled again using $(l:machines/compressor)compressors$().$(br2)This component is one-way only, make sure the particle follows the red arrows!"
+    }
+  ]
+}

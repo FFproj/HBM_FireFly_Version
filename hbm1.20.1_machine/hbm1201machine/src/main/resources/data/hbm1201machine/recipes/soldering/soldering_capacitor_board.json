@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:soldering",
+  "toppings": [
+    { "ingredient": { "item": "hbm1201resource:circuit_capacitor_tantalium" }, "count": 3 }
+  ],
+  "pcb": [
+    { "ingredient": { "item": "hbm1201resource:circuit_pcb" }, "count": 1 }
+  ],
+  "solder": [
+    { "ingredient": { "tag": "forge:wires/lead" }, "count": 3 }
+  ],
+  "fluid": { "fluid": "hbm1201resource:peroxide", "amount": 250 },
+  "result": { "item": "hbm1201resource:circuit_capacitor_board" },
+  "duration": 200,
+  "consumption": 300
+}

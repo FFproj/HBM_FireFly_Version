@@ -1,0 +1,26 @@
+id	file	pattern	result
+API-registry	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/machine/MachineBehaviors.java	public final class MachineBehaviors	PASS
+API-registry-register	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/machine/MachineBehaviors.java	public static void register	PASS
+API-simple-def	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/machine/SimpleMachineDefinition.java	record SimpleMachineDefinition	PASS
+API-doc	docs/API.md	API_VERSION	PASS
+API-template	docs/ADDON_TEMPLATE.md	AbstractMachineBlockEntity	PASS
+MACHINE-registers-behaviors	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/CommonSetupEvents.java	MachineBehaviors.register	PASS
+MACHINE-be-type-ctor	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/MachineBlockEntity.java	BlockEntityType<\? extends MachineBlockEntity>	PASS
+INTERNAL-nodegraph	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/NodeGraph.java	@ApiStatus.Internal	PASS
+INTERNAL-networkregistry	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/NetworkRegistry.java	@ApiStatus.Internal	PASS
+INTERNAL-node	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/Node.java	@ApiStatus.Internal	PASS
+INTERNAL-energy	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/EnergyNetwork.java	@ApiStatus.Internal	PASS
+INTERNAL-fluid	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidNetwork.java	@ApiStatus.Internal	PASS
+INTERNAL-capability	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/CapabilityLookup.java	@ApiStatus.Internal	PASS
+INTERNAL-energybe	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/blockentity/EnergyBlockEntity.java	@ApiStatus.Internal	PASS
+INTERNAL-config	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/config/Config.java	@ApiStatus.Internal	PASS
+SIZE-MachineBehaviors	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/machine/MachineBehaviors.java	lines=58	PASS
+SIZE-SimpleMachineDefinition	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/machine/SimpleMachineDefinition.java	lines=13	PASS
+SIZE-CommonSetupEvents	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/CommonSetupEvents.java	lines=36	PASS
+SIZE-MachineBlockEntity	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/MachineBlockEntity.java	lines=134	PASS
+LOG-n6a-core-publish.log	hbm_work/logs/n0/n6a-core-publish.log	BUILD SUCCESSFUL	PASS
+LOG-n6a-machine-compile.log	hbm_work/logs/n0/n6a-machine-compile.log	BUILD SUCCESSFUL	PASS
+LOG-n6a-machine-publish.log	hbm_work/logs/n0/n6a-machine-publish.log	BUILD SUCCESSFUL	PASS
+LOG-n6a-nuclear-compile.log	hbm_work/logs/n0/n6a-nuclear-compile.log	BUILD SUCCESSFUL	PASS
+LOG-n6a-client-smoke.log	hbm_work/logs/n0/n6a-client-smoke.log	BUILD SUCCESSFUL	PASS
+LOG-server-smoke	hbm_work/logs/n0/n6a-server-smoke.log	Done (startup)	PASS

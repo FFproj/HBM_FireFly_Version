@@ -1,0 +1,43 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 100,
+  "power": 100000,
+  "item_inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:wires/dense_bscco"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:pellet_charged"
+      },
+      "count": 32
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_cft"
+      },
+      "count": 16
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:perfluoromethyl_cold",
+      "amount": 8000
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201resource:battery_quantum",
+      "count": 1
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "fluid": "hbm1201resource:perfluoromethyl",
+      "amount": 8000
+    }
+  ]
+}

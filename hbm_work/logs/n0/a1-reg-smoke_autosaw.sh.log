@@ -1,0 +1,6 @@
+  PASS dry autosaw stays off
+  PASS fueled autosaw runs
+  PASS trunk base felled
+  PASS trunk top felled
+  PASS arm swept (yaw advanced)
+===== autosaw smoke: 0 failure(s) =====

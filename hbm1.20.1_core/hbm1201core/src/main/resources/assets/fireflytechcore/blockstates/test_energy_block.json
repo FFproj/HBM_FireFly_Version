@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "fireflytechcore:block/test_energy_block" }
+  }
+}

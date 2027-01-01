@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:anvil_smithing",
+  "tier": 1,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_beryllium"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:deco_beryllium",
+    "count": 4
+  }
+}

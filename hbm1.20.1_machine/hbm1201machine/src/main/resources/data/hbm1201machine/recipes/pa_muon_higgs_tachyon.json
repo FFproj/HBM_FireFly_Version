@@ -1,0 +1,6 @@
+{
+  "type": "hbm1201machine:particle_accelerator",
+  "inputs": [ { "item": "hbm1201machine:particle_muon" }, { "item": "hbm1201machine:particle_higgs" } ],
+  "momentum": 5000,
+  "outputs": [ { "item": "hbm1201machine:particle_tachyon" } ]
+}

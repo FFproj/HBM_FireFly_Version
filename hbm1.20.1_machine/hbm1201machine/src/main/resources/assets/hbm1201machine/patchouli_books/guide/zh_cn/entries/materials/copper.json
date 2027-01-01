@@ -1,0 +1,12 @@
+{
+  "name": "铜",
+  "category": "hbm1201machine:materials",
+  "icon": "minecraft:copper_ingot",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "常见资源。纯铜主要用作结构材料，或在能够承受高温的设备中使用（作热导体）； 铜的多种合金用途极广。$(br2)$(l:materials/mingrade)紫铜$()是红石和铜的合金，几乎所有电力设备都使用紫铜。$(br2)高级合金是前期强力的装备材料，其性能优于钻石。$(br2)$(l:materials/gunmetal)炮铜$()是制作多种枪炮必不可少的材料，同时也用于制造弹壳。$(br2)$(l:materials/bismuth_bronze)铋青铜$()和$(l:materials/arsenic_bronze)砷青铜$()是 RBMK 后的材料，用于制作多种后期机器。$(br2)$(l:materials/bscco)BSCCO$()是一种由铋衍生的超导体，高等级的量子电路和$(l:advanced/pa_particleaccelerator)粒子加速器$()线圈都需要BSCCO超导体制作。"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hbm1201machine:block/machine_intake", "y": 180 },
+    "facing=east":  { "model": "hbm1201machine:block/machine_intake", "y": 270 },
+    "facing=south": { "model": "hbm1201machine:block/machine_intake", "y": 0 },
+    "facing=west":  { "model": "hbm1201machine:block/machine_intake", "y": 90 }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 250,
+  "power": 500,
+  "item_inputs": [
+    {
+      "item": "hbm1201resource:billet_uranium",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:powder_sulfur",
+      "count": 2
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:peroxide",
+      "amount": 500
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201resource:powder_yellowcake",
+      "count": 1
+    }
+  ],
+  "fluid_outputs": []
+}

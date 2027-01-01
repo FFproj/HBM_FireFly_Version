@@ -1,0 +1,65 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:missile_generic"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:missile_strong"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:orange_dye"
+      },
+      "count": 5
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:canister_full"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/fiberglass"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_basic"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_semtex"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:glass_pane"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/steel"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:missile_shuttle",
+    "count": 1
+  },
+  "duration": 200,
+  "power": 100
+}

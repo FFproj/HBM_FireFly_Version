@@ -1,0 +1,12 @@
+{
+  "name": "Sunflower Seed Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sunflower seed oil can be obtained by liquifying or mixing sunflowers. It is primarily used in the production of $(l:fluids/biofuel)biofuel$() or $(l:fluids/engine_lubricant)engine lubricant$() through mixing."
+    }
+  ]
+}

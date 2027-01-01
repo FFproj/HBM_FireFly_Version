@@ -1,0 +1,12 @@
+{
+  "name": "光束线",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:pa_beamline",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:advanced/pa_particleaccelerator)粒子加速器$()的无源组件。无需冷却或供电，只用于让粒子通过。主要用于装饰，或满足更高级$(l:advanced/pa_coil)线圈等级$()所需的边长要求。$(br2)该组件是单向的，请确保粒子沿红色箭头方向前进！"
+    }
+  ]
+}

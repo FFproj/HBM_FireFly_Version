@@ -1,0 +1,16 @@
+{
+  "name": "Transport Drone Waypoint",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201resource:drone_waypoint",
+  "sortnum": 106,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A transport drone waypoint is a torch-shaped marker mounted on any solid face. It has no collision box. Right-click to raise its stand-off height by one block, or sneak-right-click to lower it; the range is 1 to 15 blocks (default 5). The action bar shows the current distance."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The stand-off height is saved with the block. The transport drone network and waypoint links are not ported yet, so this block is currently a configuration marker only."
+    }
+  ]
+}

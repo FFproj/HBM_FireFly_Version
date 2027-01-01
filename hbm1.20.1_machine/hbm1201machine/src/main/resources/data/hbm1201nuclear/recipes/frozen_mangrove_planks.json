@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201nuclear:frozen_mangrove_log"
+    }
+  ],
+  "result": {
+    "item": "hbm1201nuclear:frozen_mangrove_planks",
+    "count": 4
+  }
+}

@@ -1,0 +1,28 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :clean
+> Task :generatePomFileForMavenJavaPublication
+
+> Task :compileJava
+C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_core\hbm1201core\src\main\java\org\ffp\hbm1201core\Hbm1201core.java:30: 警告: [removal] FMLJavaModLoadingContext 中的 get() 已过时, 且标记为待删除
+        IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
+                                                        ^
+C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_core\hbm1201core\src\main\java\org\ffp\hbm1201core\Hbm1201core.java:38: 警告: [removal] ModLoadingContext 中的 get() 已过时, 且标记为待删除
+        ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+                         ^
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+2 个警告
+
+> Task :processResources
+> Task :classes
+> Task :jar
+> Task :downloadMcpConfig
+> Task :extractSrg
+> Task :createMcpToSrg
+> Task :reobfJar
+> Task :publishMavenJavaPublicationToHbmLocalRepository
+> Task :publish
+
+BUILD SUCCESSFUL in 28s
+10 actionable tasks: 10 executed

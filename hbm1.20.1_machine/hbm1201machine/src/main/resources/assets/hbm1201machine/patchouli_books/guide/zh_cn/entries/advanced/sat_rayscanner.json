@@ -1,0 +1,20 @@
+{
+  "name": "窄带辐射扫描卫星",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "窄带扫描卫星可以在小范围内高精度探测某些高能事件。$(l:advanced/sat_detector)宽带探测器$()只能粗略估计少量事件发生的位置，而窄带扫描卫星能探测更多类型的辐射并精确定位。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "可探测的辐射类型包括：$(br)* 来自核反应堆的 '$(6)NEUTRON_EMISSION$()'（中子辐射）$(br)* 来自聚变反应堆和粒子加速器的 '$(6)HIGH_ENERGY_PARTICLES$()'（高能粒子）$(br)* 来自地面雷达的 '$(6)RADAR_WAVES$()'（雷达波）$(br)* 来自 TX 处于激活状态的卫星地面站的 '$(6)RADIO_WAVES$()'（无线电波）$(br2)与宽带探测器一样，这些辐射具有时效性：某些事件只发生一次或在固定间隔发生，因此建议在一段时间内反复扫描。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "* '$(e)survey$()' 以目标位置为中心、半径 250m 执行扫描，结果保存在内部列表。$(br)* '$(e)count$()' 将扫描结果数量写入 RX。$(br)* '$(e)getinfo $(e)<index>$()' 将指定条目的辐射类型写入 RX。$(br)* '$(e)getposition $(e)<index>$()' 将指定事件的 X/Z 位置写入 RX，坐标用分号分隔。"
+    }
+  ]
+}

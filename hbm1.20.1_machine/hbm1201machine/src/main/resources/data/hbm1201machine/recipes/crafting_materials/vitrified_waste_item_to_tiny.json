@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201machine:nuclear_waste_vitrified"
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:nuclear_waste_vitrified_tiny",
+    "count": 9
+  }
+}

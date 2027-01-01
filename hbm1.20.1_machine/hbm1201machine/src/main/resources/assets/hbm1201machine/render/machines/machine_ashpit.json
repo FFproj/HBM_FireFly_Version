@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_ashpit",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_ashpit.obj",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_ashpit",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Main"
+  ],
+  "animated_groups": [
+    {
+      "group": "Door",
+      "axis": "X",
+      "mode": "custom",
+      "controller": "hbm1201machine:oven_door",
+      "distance": -0.75
+    },
+    {
+      "group": "InnerBurning",
+      "mode": "conditional",
+      "visible_if": "working"
+    },
+    {
+      "group": "Inner",
+      "mode": "conditional",
+      "visible_if": "!working"
+    }
+  ],
+  "passes": [
+    {
+      "group": "InnerBurning",
+      "blend": "cutout",
+      "lighting": "fullbright",
+      "cull": false,
+      "emissive": true
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_ashpit.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

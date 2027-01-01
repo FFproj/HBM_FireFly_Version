@@ -1,0 +1,28 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_tcalloy"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_polymer"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_controller"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:sat_dock"
+  },
+  "duration": 100,
+  "power": 5000
+}

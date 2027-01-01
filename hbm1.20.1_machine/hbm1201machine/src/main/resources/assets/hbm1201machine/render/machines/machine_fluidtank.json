@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_fluidtank",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_fluidtank.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_fluidtank",
+      "render_type": "cutout",
+      "cull": true
+    },
+    "tank": {
+      "texture": "hbm1201machine:block/machine_fluidtank_tank",
+      "render_type": "cutout",
+      "cull": false
+    }
+  },
+  "static_groups": [
+    "Frame"
+  ],
+  "animated_groups": [
+    {
+      "group": "Tank",
+      "mode": "CUSTOM",
+      "controller": "hbm1201machine:fluid_tank_surface"
+    },
+    {
+      "group": "Labels",
+      "mode": "CUSTOM",
+      "controller": "hbm1201machine:fluid_hazard_labels"
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_fluidtank.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

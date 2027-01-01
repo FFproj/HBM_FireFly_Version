@@ -1,0 +1,16 @@
+Compiled from "SatelliteMapper.java"
+public class com.hbm.saveddata.satellites.SatelliteMapper extends com.hbm.saveddata.satellites.Satellite {
+  public com.hbm.saveddata.satellites.SatelliteMapper();
+    Code:
+       0: aload_0
+       1: invokespecial #15                 // Method com/hbm/saveddata/satellites/Satellite."<init>":()V
+       4: aload_0
+       5: getfield      #19                 // Field ifaceAcs:Ljava/util/List;
+       8: getstatic     #23                 // Field com/hbm/saveddata/satellites/Satellite$InterfaceActions.HAS_MAP:Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;
+      11: invokeinterface #29,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      16: pop
+      17: aload_0
+      18: getstatic     #33                 // Field com/hbm/saveddata/satellites/Satellite$Interfaces.SAT_PANEL:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+      21: putfield      #36                 // Field satIface:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+      24: return
+}

@@ -1,0 +1,85 @@
+Compiled from "RenderSoyuzCapsule.java"
+public class com.hbm.render.entity.rocket.RenderSoyuzCapsule extends net.minecraft.client.renderer.entity.Render {
+  public com.hbm.render.entity.rocket.RenderSoyuzCapsule();
+    Code:
+       0: aload_0
+       1: invokespecial #9                  // Method net/minecraft/client/renderer/entity/Render."<init>":()V
+       4: return
+
+  public void func_76986_a(net.minecraft.entity.Entity, double, double, double, float, float);
+    Code:
+       0: invokestatic  #18                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+       3: dload_2
+       4: dload         4
+       6: dload         6
+       8: invokestatic  #22                 // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+      11: aload_1
+      12: getfield      #28                 // Field net/minecraft/entity/Entity.field_70170_p:Lnet/minecraft/world/World;
+      15: invokevirtual #34                 // Method net/minecraft/world/World.func_82737_E:()J
+      18: l2d
+      19: dstore        10
+      21: dload         10
+      23: ldc2_w        #35                 // double 0.05d
+      26: dmul
+      27: invokestatic  #42                 // Method java/lang/Math.sin:(D)D
+      30: ldc2_w        #43                 // double 5.0d
+      33: dmul
+      34: dstore        12
+      36: dload         10
+      38: ldc2_w        #35                 // double 0.05d
+      41: dmul
+      42: ldc2_w        #45                 // double 1.5707963267948966d
+      45: dadd
+      46: invokestatic  #42                 // Method java/lang/Math.sin:(D)D
+      49: ldc2_w        #43                 // double 5.0d
+      52: dmul
+      53: dstore        14
+      55: bipush        7
+      57: istore        16
+      59: dconst_0
+      60: iload         16
+      62: i2d
+      63: dconst_0
+      64: invokestatic  #22                 // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+      67: dload         12
+      69: dconst_0
+      70: dconst_0
+      71: dconst_1
+      72: invokestatic  #50                 // Method org/lwjgl/opengl/GL11.glRotated:(DDDD)V
+      75: dload         14
+      77: dconst_1
+      78: dconst_0
+      79: dconst_0
+      80: invokestatic  #50                 // Method org/lwjgl/opengl/GL11.glRotated:(DDDD)V
+      83: dconst_0
+      84: iload         16
+      86: ineg
+      87: i2d
+      88: dconst_0
+      89: invokestatic  #22                 // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+      92: sipush        2884
+      95: invokestatic  #54                 // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+      98: sipush        7425
+     101: invokestatic  #57                 // Method org/lwjgl/opengl/GL11.glShadeModel:(I)V
+     104: aload_0
+     105: getstatic     #63                 // Field com/hbm/main/ResourceManager.soyuz_lander_tex:Lnet/minecraft/util/ResourceLocation;
+     108: invokevirtual #67                 // Method func_110776_a:(Lnet/minecraft/util/ResourceLocation;)V
+     111: getstatic     #71                 // Field com/hbm/main/ResourceManager.soyuz_lander:Lnet/minecraftforge/client/model/IModelCustom;
+     114: ldc           #73                 // String Capsule
+     116: invokeinterface #79,  2           // InterfaceMethod net/minecraftforge/client/model/IModelCustom.renderPart:(Ljava/lang/String;)V
+     121: aload_0
+     122: getstatic     #82                 // Field com/hbm/main/ResourceManager.soyuz_chute_tex:Lnet/minecraft/util/ResourceLocation;
+     125: invokevirtual #67                 // Method func_110776_a:(Lnet/minecraft/util/ResourceLocation;)V
+     128: getstatic     #71                 // Field com/hbm/main/ResourceManager.soyuz_lander:Lnet/minecraftforge/client/model/IModelCustom;
+     131: ldc           #84                 // String Chute
+     133: invokeinterface #79,  2           // InterfaceMethod net/minecraftforge/client/model/IModelCustom.renderPart:(Ljava/lang/String;)V
+     138: sipush        7424
+     141: invokestatic  #57                 // Method org/lwjgl/opengl/GL11.glShadeModel:(I)V
+     144: invokestatic  #87                 // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     147: return
+
+  protected net.minecraft.util.ResourceLocation func_110775_a(net.minecraft.entity.Entity);
+    Code:
+       0: getstatic     #63                 // Field com/hbm/main/ResourceManager.soyuz_lander_tex:Lnet/minecraft/util/ResourceLocation;
+       3: areturn
+}

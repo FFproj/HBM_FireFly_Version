@@ -1,0 +1,120 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [4, 4] to be force loaded
+
+Changed the block at 8, 60, 8
+
+Changed the block at 16, 40, 8
+
+Changed the block at 44, 60, 8
+
+Changed the block at 40, 60, 40
+
+Changed the block at 12, 60, 8
+
+[radar] linker slot 8 -> 12, 60, 8
+
+Modified block data of 8, 60, 8
+
+Modified block data of 16, 40, 8
+
+Modified block data of 44, 60, 8
+
+Modified block data of 40, 60, 40
+
+[radar] powered=true range=1000 entries=0 redstone=0 jammed=false
+
+[radar] powered=false range=1000 entries=0 redstone=0 jammed=false
+
+[radar] target entries=1 redstone=15
+
+[radar] target entries=1 redstone=6
+
+[radar] powered=true range=3000 entries=0 redstone=0 jammed=false
+
+8, 60, 8 has the following block data: 13500L
+
+16, 40, 8 has the following block data: 50000L
+
+12, 60, 8 has the following block data: {refX: 8, refZ: 8, refY: 60, range: 1000, linked: 1b}
+
+Changed the block at 24, 60, 8
+
+Modified block data of 24, 60, 8
+
+[radar] spawned blip id=1 at 40,160,32
+
+[radar] entries=1 Tier 1 Missile@40,792,32#1,lvl=1,rs=0
+
+[radar] powered=true range=1000 entries=1 redstone=0 jammed=false
+
+Modified block data of 24, 60, 8
+
+[radar] powered=true range=1000 entries=1 redstone=2 jammed=false
+
+Modified block data of 24, 60, 8
+
+Killed Missile
+
+Modified block data of 24, 60, 8
+
+[radar] spawned blip id=2 at 40,160,32
+
+[radar] entries=0
+
+Killed Missile
+
+Modified block data of 24, 60, 8
+
+[radar] spawned blip id=3 at 40,160,32
+
+[radar] entries=1 Anti-Ballistic Missile@40,208,32#3,lvl=10,rs=0
+
+Modified block data of 24, 60, 8
+
+[radar] entries=0
+
+Modified block data of 24, 60, 8
+
+Killed Missile
+
+Changed the block at 8, 60, 24
+
+Modified block data of 8, 60, 24
+
+Modified block data of 8, 60, 24
+
+[radar] linker slot 0 -> 8, 60, 24
+
+Modified block data of 24, 60, 8
+
+[radar] spawned blip id=4 at 40,160,32
+
+8, 60, 24 has the following block data: {Size: 8, Items: [{Slot: 0, id: "hbm1201machine:missile_test", Count: 1b}]}
+
+[radar] fired=true slot=0 entity=4 target=40,1152,32
+
+Test passed, count: 1
+
+Killed 2 entities
+
+Modified block data of 8, 60, 24
+
+Modified block data of 24, 60, 8
+
+[radar] linker slot 1 -> 7, 60, 24
+
+[radar] spawned blip id=6 at 40,160,32
+
+[radar] fired=true slot=1 entity=6 target=40,1105,32
+
+Killed 2 entities
+
+Modified block data of 8, 60, 24
+
+Modified block data of 8, 60, 24
+
+Modified block data of 24, 60, 8
+
+[radar] spawned blip id=8 at 40,160,32
+
+[radar] abms=9,y=97,tracking=8  count=1
+

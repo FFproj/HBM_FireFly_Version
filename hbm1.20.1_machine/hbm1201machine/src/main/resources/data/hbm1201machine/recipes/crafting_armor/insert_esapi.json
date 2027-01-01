@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PKP",
+    "DSD",
+    "PKP"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:ingot_pc"
+    },
+    "K": {
+      "item": "hbm1201nuclear:insert_sapi"
+    },
+    "D": {
+      "item": "hbm1201resource:ducttape"
+    },
+    "S": {
+      "tag": "forge:plates/weaponsteel"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:insert_esapi"
+  }
+}

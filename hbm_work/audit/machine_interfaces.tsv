@@ -1,0 +1,15 @@
+machine	role	behavior	energy	item	item_side_aware	fluid	fluid_mode	menu	ports	gaps
+heater_electric	CONSUMER	HeaterElectricBehavior	IEnergyStorage + EnergyNet	none	n/a	none	n/a	yes	1 (0,0,2)	无物品/流体（机器不需要）；能量 capability 侧向不区分
+pump_electric	CONSUMER	PumpElectricBehavior	IEnergyStorage + EnergyNet	1 battery slot	no	water OUTPUT 1,000 mB/t	OUTPUT	yes	4 sides	电池槽任何方向可抽；无输入物品；流体侧向不区分（靠端口/管道连接）
+machine_fluidtank	PASSIVE	FluidTankBehavior	none	none	n/a	256,000 mB BOTH, all fluids	BOTH	yes	4 corners	无物品接口（老版也无）；流体侧向由端口/管道决定
+machine_stirling	SOURCE	StirlingBehavior	IEnergyStorage + EnergyNet	none	n/a	none	n/a	no	4 sides (old table)	无物品/流体/菜单（老版无）；热输入来自下方 IHeatSource
+machine_stirling_steel	SOURCE	StirlingBehavior	IEnergyStorage + EnergyNet	none	n/a	none	n/a	no	4 sides (old table)	同上
+machine_stirling_creative	STORAGE	CreativeSourceBehavior	IEnergyStorage + EnergyNet	none	n/a	none	n/a	no	4 sides (old table)	测试源；无 UI
+furnace_iron	PASSIVE	FurnaceIronBehavior	none (solid fuel)	5 slots	no	none	n/a	yes	no explicit table	任何方向可插/抽输入、燃料、升级、输出；输出槽可被管道抽，输入/燃料也可被抽
+furnace_steel	PASSIVE	FurnaceSteelBehavior	none (heat)	6 slots	no	none	n/a	yes	no explicit table	3 输入/3 输出任何方向可插/抽；无 side guard
+heater_firebox	PASSIVE	HeaterFireboxBehavior	none (solid fuel)	2 fuel slots	no	none	n/a	yes	8 sides (old table)	燃料槽任何方向可插/抽
+machine_arc_furnace	CONSUMER	ArcFurnaceBehavior	IEnergyStorage + EnergyNet	30 slots	no	none (solid first)	n/a	yes	old table 140 cells? (footprint)	输入/输出/电极/电池/升级任何方向可插/抽；输出槽可被抽，输入也可被抽；无液体接口
+machine_wood_burner	SOURCE	WoodBurnerBehavior	IEnergyStorage + EnergyNet	6 slots	no	none (liquid mode deferred)	n/a	yes	1 (0,0,-1)	燃料/灰/电池任何方向可插/抽；无液体接口
+generator (prototype)	SOURCE	GeneratorBlockEntity	IEnergyStorage + EnergyNet	none	n/a	none	n/a	no		手右键塞燃料，无 IItemHandler/自动化；无 GUI
+electric_furnace (prototype)	CONSUMER	ElectricFurnaceBlockEntity	IEnergyStorage + EnergyNet	none	n/a	none	n/a	no		手右键塞物品，无 IItemHandler/自动化；无 GUI；输出掉地上
+crusher (prototype)	CONSUMER	CrusherBlockEntity	IEnergyStorage + EnergyNet	none	n/a	none	n/a	no		手右键塞物品，无 IItemHandler/自动化；无 GUI；输出掉地上

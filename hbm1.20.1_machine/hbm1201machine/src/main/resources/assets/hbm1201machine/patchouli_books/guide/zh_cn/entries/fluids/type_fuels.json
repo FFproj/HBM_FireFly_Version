@@ -1,0 +1,24 @@
+{
+  "name": "燃料",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "游戏中有多种燃料，各有不同特性。每种燃料都有 $(e)[易燃]$() 和 $(6)[可燃]$() 数值。$(br2)$(e)[易燃]$() 数值对应在$(l:machines/oilburner)流体燃烧器$()或火炬塔中燃烧该燃料能获得多少热量。$(br2)$(6)[可燃]$() 数值对应点燃该流体能获得多少功率，可通过$(l:machines/dieselgen)柴油发电机$()、$(l:machines/ice)工业内燃机$()或联合循环燃气轮机实现。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每种燃料还对应一个燃烧燃料等级。燃料等级决定哪套活塞效率最高。共有五个燃料等级和四套不同效率的活塞组件；对每种燃料使用最优活塞组件，即可在$(l:machines/ice)工业内燃机$()中用燃料发电。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(2)[ $(2)燃料 $(2)]$(br)天然气$(br)$(l:fluids/diesel)柴油$()$(br)$(l:fluids/cracked_diesel)裂化柴油$()$(br)$(l:fluids/high_cetane_diesel)高十六烷值柴油$()$(br)$(l:fluids/high_cetane_cracked_diesel)高十六烷值裂化柴油$()$(br)$(l:fluids/kerosene)煤油$()$(br)$(l:fluids/jet_fuel)喷气燃料$()$(br)$(l:fluids/heating_oil)燃油$()$(br)$(l:fluids/heavy_heating_oil)重质燃油$()$(br)$(l:fluids/gasoline)含铅汽油基油$()$(br)$(l:fluids/leaded_gasoline)含铅汽油$()$(br)$(l:fluids/reclaimed_industrial_oil)再生油$()$(br)$(l:fluids/petroil)汽油$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:fluids/leaded_petroil)含铅石油$()$(br)$(l:fluids/lpg)液化石油气$()$(br)合成气$(br)$(l:fluids/oxyhydrogen)氢氧混合气$()$(br)$(l:fluids/coal_gasoline)煤汽油$()$(br)$(l:fluids/leaded_coal_gasoline)含铅煤汽油$()$(br)$(l:fluids/biofuel)生物燃料$()$(br)$(l:fluids/nitan100_octane_super_fuel)NITAN© 100号辛烷超级燃料$()$(br)BF 火箭燃料"
+    }
+  ]
+}

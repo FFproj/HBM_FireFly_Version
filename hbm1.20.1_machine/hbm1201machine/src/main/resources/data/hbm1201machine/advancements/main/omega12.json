@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "hbm1201machine:particle_digamma"
+    },
+    "title": {
+      "translate": "advancements.hbm1201machine.main.omega12.title"
+    },
+    "description": {
+      "translate": "advancements.hbm1201machine.main.omega12.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "hbm1201machine:particle_digamma"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_item"
+    ]
+  ],
+  "parent": "hbm1201machine:main/root"
+}

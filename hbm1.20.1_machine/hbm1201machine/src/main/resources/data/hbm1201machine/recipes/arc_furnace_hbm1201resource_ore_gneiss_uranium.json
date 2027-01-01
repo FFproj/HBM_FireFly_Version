@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:arc_furnace",
+  "ingredient": {
+    "item": "hbm1201resource:ore_gneiss_uranium"
+  },
+  "result": {
+    "item": "hbm1201resource:ingot_uranium",
+    "count": 1
+  },
+  "energy": 1000,
+  "processingTime": 400
+}

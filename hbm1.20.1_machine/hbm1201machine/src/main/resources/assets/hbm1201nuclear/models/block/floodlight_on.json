@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "hbm1201nuclear:block/floodlight_casing",
+    "side": "hbm1201nuclear:block/floodlight_casing",
+    "front": "hbm1201machine:block/flood_lamp"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCP",
+    "PBP",
+    "PSP"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:plate_armor_dnt"
+    },
+    "C": {
+      "item": "hbm1201nuclear:demon_core_closed"
+    },
+    "B": {
+      "item": "hbm1201nuclear:bj_boots"
+    },
+    "S": {
+      "item": "hbm1201resource:ingot_chainsteel"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:dns_boots"
+  }
+}

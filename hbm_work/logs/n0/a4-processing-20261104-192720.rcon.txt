@@ -1,0 +1,29 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [0, 0] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+[renderstate] hbm1201machine:machine_liquefactor @ 4, -60, 4 working=true progress=44/60 lid=0.00 speed=0 aux=[] display=-
+
+4, -60, 4 has the following block data: {FluidName: "hbm1201resource:coaloil", Amount: 500}
+
+4, -60, 4 has the following block data: "hbm1201resource:coaloil"
+
+Changed the block at 9, -60, 4
+
+Modified block data of 9, -60, 4
+
+[renderstate] hbm1201machine:machine_solidifier @ 9, -60, 4 working=false progress=0/60 lid=0.00 speed=0 aux=[] display=-
+
+9, -60, 4 has the following block data: {Size: 5, Items: [{Slot: 0, id: "minecraft:ice", Count: 1b}, {Slot: 1, id: "hbm1201resource:battery_lithium", Count: 1b, tag: {Energy: 179885000L}}]}
+
+[gui] custom menu LiquefactorMenu data=10:34464,1,1000,0,123,0,0,60,250,0
+
+[gui] custom menu SolidifierMenu data=10:34464,1,0,0,-1,0,0,60,250,0
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

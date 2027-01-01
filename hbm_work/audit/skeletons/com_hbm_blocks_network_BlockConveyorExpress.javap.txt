@@ -1,0 +1,32 @@
+Compiled from "BlockConveyorExpress.java"
+public class com.hbm.blocks.network.BlockConveyorExpress extends com.hbm.blocks.network.BlockConveyorBendable {
+  public com.hbm.blocks.network.BlockConveyorExpress();
+    Code:
+       0: aload_0
+       1: invokespecial #9                  // Method com/hbm/blocks/network/BlockConveyorBendable."<init>":()V
+       4: return
+
+  public net.minecraft.util.Vec3 getTravelLocation(net.minecraft.world.World, int, int, int, net.minecraft.util.Vec3, double);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: iload_3
+       4: iload         4
+       6: aload         5
+       8: dload         6
+      10: ldc2_w        #14                 // double 3.0d
+      13: dmul
+      14: invokespecial #17                 // Method com/hbm/blocks/network/BlockConveyorBendable.getTravelLocation:(Lnet/minecraft/world/World;IIILnet/minecraft/util/Vec3;D)Lnet/minecraft/util/Vec3;
+      17: areturn
+
+  public net.minecraft.item.Item func_149650_a(int, java.util.Random, int);
+    Code:
+       0: getstatic     #35                 // Field com/hbm/items/ModItems.conveyor_wand:Lnet/minecraft/item/Item;
+       3: areturn
+
+  public int func_149692_a(int);
+    Code:
+       0: iconst_1
+       1: ireturn
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "hbm1201resource:nugget_australium_greater"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:billet_australium_greater",
+    "count": 1
+  }
+}

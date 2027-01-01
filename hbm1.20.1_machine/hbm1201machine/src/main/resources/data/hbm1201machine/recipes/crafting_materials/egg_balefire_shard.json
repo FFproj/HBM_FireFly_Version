@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "hbm1201resource:powder_balefire"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:egg_balefire_shard"
+  }
+}

@@ -1,0 +1,175 @@
+Compiled from "GUISatDock.java"
+public class com.hbm.inventory.gui.GUISatDock extends com.hbm.inventory.gui.GuiInfoContainer {
+  public static final net.minecraft.util.ResourceLocation texture;
+
+  private final com.hbm.tileentity.machine.TileEntityMachineSatDock tileSatelliteDock;
+
+  public com.hbm.inventory.gui.GUISatDock(net.minecraft.entity.player.InventoryPlayer, com.hbm.tileentity.machine.TileEntityMachineSatDock);
+    Code:
+       0: aload_0
+       1: new           #13                 // class com/hbm/inventory/container/ContainerSatDock
+       4: dup
+       5: aload_1
+       6: aload_2
+       7: invokespecial #15                 // Method com/hbm/inventory/container/ContainerSatDock."<init>":(Lnet/minecraft/entity/player/InventoryPlayer;Lcom/hbm/tileentity/machine/TileEntityMachineSatDock;)V
+      10: invokespecial #18                 // Method com/hbm/inventory/gui/GuiInfoContainer."<init>":(Lnet/minecraft/inventory/Container;)V
+      13: aload_0
+      14: aload_2
+      15: putfield      #20                 // Field tileSatelliteDock:Lcom/hbm/tileentity/machine/TileEntityMachineSatDock;
+      18: aload_0
+      19: sipush        176
+      22: putfield      #24                 // Field field_146999_f:I
+      25: aload_0
+      26: sipush        168
+      29: putfield      #27                 // Field field_147000_g:I
+      32: return
+
+  public void func_73863_a(int, int, float);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: iload_2
+       3: fload_3
+       4: invokespecial #36                 // Method com/hbm/inventory/gui/GuiInfoContainer.func_73863_a:(IIF)V
+       7: iconst_3
+       8: anewarray     #38                 // class java/lang/String
+      11: dup
+      12: iconst_0
+      13: ldc           #40                 // String Requires linked miner sat chip.
+      15: aastore
+      16: dup
+      17: iconst_1
+      18: ldc           #42                 // String Cargo ship will land periodically to
+      20: aastore
+      21: dup
+      22: iconst_2
+      23: ldc           #44                 // String deliver resources.
+      25: aastore
+      26: astore        4
+      28: aload_0
+      29: iload_1
+      30: iload_2
+      31: aload_0
+      32: getfield      #47                 // Field field_147003_i:I
+      35: bipush        16
+      37: isub
+      38: aload_0
+      39: getfield      #50                 // Field field_147009_r:I
+      42: bipush        36
+      44: iadd
+      45: bipush        16
+      47: bipush        16
+      49: aload_0
+      50: getfield      #47                 // Field field_147003_i:I
+      53: bipush        8
+      55: isub
+      56: aload_0
+      57: getfield      #50                 // Field field_147009_r:I
+      60: bipush        36
+      62: iadd
+      63: bipush        16
+      65: iadd
+      66: aload         4
+      68: invokevirtual #54                 // Method drawCustomInfoStat:(IIIIIIII[Ljava/lang/String;)V
+      71: return
+
+  protected void func_146979_b(int, int);
+    Code:
+       0: aload_0
+       1: getfield      #20                 // Field tileSatelliteDock:Lcom/hbm/tileentity/machine/TileEntityMachineSatDock;
+       4: invokevirtual #68                 // Method com/hbm/tileentity/machine/TileEntityMachineSatDock.func_145818_k_:()Z
+       7: ifeq          20
+      10: aload_0
+      11: getfield      #20                 // Field tileSatelliteDock:Lcom/hbm/tileentity/machine/TileEntityMachineSatDock;
+      14: invokevirtual #72                 // Method com/hbm/tileentity/machine/TileEntityMachineSatDock.func_145825_b:()Ljava/lang/String;
+      17: goto          34
+      20: aload_0
+      21: getfield      #20                 // Field tileSatelliteDock:Lcom/hbm/tileentity/machine/TileEntityMachineSatDock;
+      24: invokevirtual #72                 // Method com/hbm/tileentity/machine/TileEntityMachineSatDock.func_145825_b:()Ljava/lang/String;
+      27: iconst_0
+      28: anewarray     #74                 // class java/lang/Object
+      31: invokestatic  #80                 // Method net/minecraft/client/resources/I18n.func_135052_a:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      34: astore_3
+      35: aload_0
+      36: getfield      #84                 // Field field_146289_q:Lnet/minecraft/client/gui/FontRenderer;
+      39: aload_3
+      40: aload_0
+      41: getfield      #24                 // Field field_146999_f:I
+      44: iconst_2
+      45: idiv
+      46: aload_0
+      47: getfield      #84                 // Field field_146289_q:Lnet/minecraft/client/gui/FontRenderer;
+      50: aload_3
+      51: invokevirtual #90                 // Method net/minecraft/client/gui/FontRenderer.func_78256_a:(Ljava/lang/String;)I
+      54: iconst_2
+      55: idiv
+      56: isub
+      57: bipush        6
+      59: ldc           #91                 // int 4210752
+      61: invokevirtual #95                 // Method net/minecraft/client/gui/FontRenderer.func_78276_b:(Ljava/lang/String;III)I
+      64: pop
+      65: aload_0
+      66: getfield      #84                 // Field field_146289_q:Lnet/minecraft/client/gui/FontRenderer;
+      69: ldc           #97                 // String container.inventory
+      71: iconst_0
+      72: anewarray     #74                 // class java/lang/Object
+      75: invokestatic  #80                 // Method net/minecraft/client/resources/I18n.func_135052_a:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      78: bipush        8
+      80: aload_0
+      81: getfield      #27                 // Field field_147000_g:I
+      84: bipush        96
+      86: isub
+      87: iconst_2
+      88: iadd
+      89: ldc           #91                 // int 4210752
+      91: invokevirtual #95                 // Method net/minecraft/client/gui/FontRenderer.func_78276_b:(Ljava/lang/String;III)I
+      94: pop
+      95: return
+
+  protected void func_146976_a(float, int, int);
+    Code:
+       0: fconst_1
+       1: fconst_1
+       2: fconst_1
+       3: fconst_1
+       4: invokestatic  #109                // Method org/lwjgl/opengl/GL11.glColor4f:(FFFF)V
+       7: invokestatic  #115                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      10: invokevirtual #119                // Method net/minecraft/client/Minecraft.func_110434_K:()Lnet/minecraft/client/renderer/texture/TextureManager;
+      13: getstatic     #121                // Field texture:Lnet/minecraft/util/ResourceLocation;
+      16: invokevirtual #127                // Method net/minecraft/client/renderer/texture/TextureManager.func_110577_a:(Lnet/minecraft/util/ResourceLocation;)V
+      19: aload_0
+      20: aload_0
+      21: getfield      #47                 // Field field_147003_i:I
+      24: aload_0
+      25: getfield      #50                 // Field field_147009_r:I
+      28: iconst_0
+      29: iconst_0
+      30: aload_0
+      31: getfield      #24                 // Field field_146999_f:I
+      34: aload_0
+      35: getfield      #27                 // Field field_147000_g:I
+      38: invokevirtual #131                // Method func_73729_b:(IIIIII)V
+      41: aload_0
+      42: aload_0
+      43: getfield      #47                 // Field field_147003_i:I
+      46: bipush        16
+      48: isub
+      49: aload_0
+      50: getfield      #50                 // Field field_147009_r:I
+      53: bipush        36
+      55: iadd
+      56: bipush        16
+      58: bipush        16
+      60: iconst_2
+      61: invokevirtual #135                // Method drawInfoPanel:(IIIII)V
+      64: return
+
+  static {};
+    Code:
+       0: new           #142                // class net/minecraft/util/ResourceLocation
+       3: dup
+       4: ldc           #144                // String hbm:textures/gui/gui_dock.png
+       6: invokespecial #147                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+       9: putstatic     #121                // Field texture:Lnet/minecraft/util/ResourceLocation;
+      12: return
+}

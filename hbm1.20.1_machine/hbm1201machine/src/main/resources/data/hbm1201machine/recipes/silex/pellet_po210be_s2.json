@@ -1,0 +1,32 @@
+{
+  "type": "hbm1201machine:silex",
+  "input": {
+    "item": "hbm1201machine:rbmk_pellet_po210be"
+  },
+  "pellet_stage": 2,
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser": "IR",
+  "outputs": [
+    {
+      "item": "hbm1201resource:nugget_polonium",
+      "count": 1,
+      "weight": 25
+    },
+    {
+      "item": "hbm1201resource:nugget_beryllium",
+      "count": 1,
+      "weight": 25
+    },
+    {
+      "item": "hbm1201resource:nugget_lead",
+      "count": 1,
+      "weight": 25
+    },
+    {
+      "item": "hbm1201resource:powder_coal_tiny",
+      "count": 1,
+      "weight": 25
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201machine:rbmk_fuel_empty"
+    },
+    {
+      "item": "hbm1201resource:billet_balefire_gold"
+    },
+    {
+      "item": "hbm1201resource:billet_balefire_gold"
+    },
+    {
+      "item": "hbm1201resource:billet_balefire_gold"
+    },
+    {
+      "item": "hbm1201resource:billet_balefire_gold"
+    },
+    {
+      "item": "hbm1201resource:billet_balefire_gold"
+    },
+    {
+      "item": "hbm1201resource:billet_balefire_gold"
+    },
+    {
+      "item": "hbm1201resource:billet_balefire_gold"
+    },
+    {
+      "item": "hbm1201resource:billet_balefire_gold"
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:rbmk_fuel_balefire_gold",
+    "count": 1
+  }
+}

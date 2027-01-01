@@ -1,0 +1,49 @@
+================ git ================
+f7eb0cd8 docs(satellite): S0 javap baseline + asset inventory
+## foundry-refactor
+ M hbm1.20.1_core/hbm1201core/src/main/java/org/ffp/hbm1201core/common/event/CommandEvents.java
+?? hbm1.20.1_core/hbm1201core/src/main/java/org/ffp/hbm1201core/api/satellite/
+?? hbm1.20.1_core/hbm1201core/src/main/java/org/ffp/hbm1201core/common/satellite/
+?? hbm_work/gen/smoke_satellite_core.sh
+================ dev_status ================
+== git
+branch: foundry-refactor
+head:   f7eb0cd8
+ M hbm1.20.1_core/hbm1201core/src/main/java/org/ffp/hbm1201core/common/event/CommandEvents.java
+?? hbm1.20.1_core/hbm1201core/src/main/java/org/ffp/hbm1201core/api/satellite/
+?? hbm1.20.1_core/hbm1201core/src/main/java/org/ffp/hbm1201core/common/satellite/
+?? hbm_work/gen/smoke_satellite_core.sh
+?? hbmold/
+
+== coverage
+registry=129 implemented=122 skeleton=7
+
+================ dev_gate ================
+
+[dev-gate] PASS
+================ api alignment ================
+[api-align] CHECK PASS
+================ resource paths ================
+resource paths: checked=190 FAIL=0
+report: hbm_work\audit\resource_paths.tsv
+================ smokes ================
+----- smoke_foundry_core
+===== foundry core smoke: 0 failure(s) =====
+----- smoke_foundry
+===== foundry smoke: 0 failure(s) =====
+----- smoke_foundry_recipes
+===== foundry recipe smoke: 0 failure(s) =====
+----- smoke_foundry_golden
+===== foundry golden smoke: 0 failure(s) =====
+----- smoke_forcefield
+===== forcefield smoke: 0 failure(s) =====
+----- smoke_radar_api
+===== radar-api smoke: 0 failure(s) =====
+----- smoke_radar
+===== radar smoke: 0 failure(s) =====
+----- smoke_teleporter
+===== teleporter smoke: 0 failure(s) =====
+----- smoke_client_render
+[client-render] PASS
+================ summary ================
+ALL PASS

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MCM",
+    "MKM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "hbm1201resource:ingot_meteorite_forged"
+    },
+    "C": {
+      "item": "hbm1201resource:coin_maskman"
+    },
+    "K": {
+      "item": "hbm1201machine:key"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:mech_key"
+  }
+}

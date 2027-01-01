@@ -1,0 +1,47 @@
+Compiled from "RenderMinerRocket.java"
+public class com.hbm.render.entity.rocket.RenderMinerRocket extends net.minecraft.client.renderer.entity.Render {
+  public com.hbm.render.entity.rocket.RenderMinerRocket();
+    Code:
+       0: aload_0
+       1: invokespecial #9                  // Method net/minecraft/client/renderer/entity/Render."<init>":()V
+       4: return
+
+  public void func_76986_a(net.minecraft.entity.Entity, double, double, double, float, float);
+    Code:
+       0: invokestatic  #18                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+       3: dload_2
+       4: d2f
+       5: dload         4
+       7: d2f
+       8: dload         6
+      10: d2f
+      11: invokestatic  #22                 // Method org/lwjgl/opengl/GL11.glTranslatef:(FFF)V
+      14: sipush        2884
+      17: invokestatic  #26                 // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+      20: aload_1
+      21: instanceof    #28                 // class com/hbm/entity/missile/EntityMinerRocket
+      24: ifeq          37
+      27: aload_0
+      28: getstatic     #34                 // Field com/hbm/main/ResourceManager.minerRocket_tex:Lnet/minecraft/util/ResourceLocation;
+      31: invokevirtual #38                 // Method func_110776_a:(Lnet/minecraft/util/ResourceLocation;)V
+      34: goto          52
+      37: aload_0
+      38: getstatic     #41                 // Field com/hbm/main/ResourceManager.bobmazon_tex:Lnet/minecraft/util/ResourceLocation;
+      41: invokevirtual #38                 // Method func_110776_a:(Lnet/minecraft/util/ResourceLocation;)V
+      44: ldc           #42                 // float 180.0f
+      46: fconst_1
+      47: fconst_0
+      48: fconst_0
+      49: invokestatic  #46                 // Method org/lwjgl/opengl/GL11.glRotatef:(FFFF)V
+      52: getstatic     #50                 // Field com/hbm/main/ResourceManager.minerRocket:Lnet/minecraftforge/client/model/IModelCustom;
+      55: invokeinterface #55,  1           // InterfaceMethod net/minecraftforge/client/model/IModelCustom.renderAll:()V
+      60: sipush        2884
+      63: invokestatic  #58                 // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+      66: invokestatic  #61                 // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+      69: return
+
+  protected net.minecraft.util.ResourceLocation func_110775_a(net.minecraft.entity.Entity);
+    Code:
+       0: getstatic     #34                 // Field com/hbm/main/ResourceManager.minerRocket_tex:Lnet/minecraft/util/ResourceLocation;
+       3: areturn
+}

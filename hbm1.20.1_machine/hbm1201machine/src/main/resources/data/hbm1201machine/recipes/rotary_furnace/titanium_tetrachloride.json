@@ -1,0 +1,19 @@
+{
+  "type": "hbm1201machine:rotary_furnace",
+  "inputs": [
+    {
+      "item": "hbm1201resource:powder_flux"
+    }
+  ],
+  "fluid": {
+    "id": "titanium_tetrachloride",
+    "amount": 1000
+  },
+  "output": {
+    "material": "titanium",
+    "shape": "ingot",
+    "count": 4
+  },
+  "duration": 40,
+  "steam": 100
+}

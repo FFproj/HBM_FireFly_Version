@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hbm1201machine:block/field_disturber" },
+    "facing=east":  { "model": "hbm1201machine:block/field_disturber" },
+    "facing=south": { "model": "hbm1201machine:block/field_disturber" },
+    "facing=west":  { "model": "hbm1201machine:block/field_disturber" }
+  }
+}

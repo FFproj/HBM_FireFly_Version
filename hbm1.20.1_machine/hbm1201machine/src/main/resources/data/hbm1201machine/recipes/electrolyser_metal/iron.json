@@ -1,0 +1,19 @@
+{
+  "type": "hbm1201machine:electrolyser_metal",
+  "input": "hbm1201resource:crystal_iron",
+  "output1": [
+    "iron",
+    432
+  ],
+  "output2": [
+    "titanium",
+    144
+  ],
+  "byproducts": [
+    {
+      "item": "hbm1201resource:powder_lithium_tiny",
+      "count": 3
+    }
+  ],
+  "duration": 600
+}

@@ -1,0 +1,12 @@
+{
+  "name": "RBMK反应堆石墨慢化剂",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_moderator",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "石墨慢化剂会将所有通过的中子转化为慢中子。大多数RBMK燃料 在受到慢中子轰击时更容易裂变，这意味着大多数RBMK设计都需要在 $(l:nuclear/rod)燃料通道$()之间放置专门的慢化剂，或是直接使用慢化燃料通道。"
+    }
+  ]
+}

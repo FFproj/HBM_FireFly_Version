@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north,part=east": { "model": "hbm1201machine:block/turret_part" },
+    "facing=north,part=south": { "model": "hbm1201machine:block/turret_part" },
+    "facing=north,part=southeast": { "model": "hbm1201machine:block/turret_part" },
+    "facing=east,part=east": { "model": "hbm1201machine:block/turret_part" },
+    "facing=east,part=south": { "model": "hbm1201machine:block/turret_part" },
+    "facing=east,part=southeast": { "model": "hbm1201machine:block/turret_part" },
+    "facing=south,part=east": { "model": "hbm1201machine:block/turret_part" },
+    "facing=south,part=south": { "model": "hbm1201machine:block/turret_part" },
+    "facing=south,part=southeast": { "model": "hbm1201machine:block/turret_part" },
+    "facing=west,part=east": { "model": "hbm1201machine:block/turret_part" },
+    "facing=west,part=south": { "model": "hbm1201machine:block/turret_part" },
+    "facing=west,part=southeast": { "model": "hbm1201machine:block/turret_part" }
+  }
+}

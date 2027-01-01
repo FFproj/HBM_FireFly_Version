@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/steel"
+    },
+    {
+      "item": "hbm1201nuclear:egg_balefire_shard"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:balefire_and_steel",
+    "count": 1
+  }
+}

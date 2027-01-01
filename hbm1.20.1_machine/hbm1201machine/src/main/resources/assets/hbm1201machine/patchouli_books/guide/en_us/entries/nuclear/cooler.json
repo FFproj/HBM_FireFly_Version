@@ -1,0 +1,12 @@
+{
+  "name": "RBMK Cooler",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_cooler",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The cooler is an optional component that can be used to cool an RBMK, however unlike the $(l:nuclear/boiler)steam channel$(), the cooler does not allow the heat to be extracted and used. The RBMK cooler uses up cold perfluoromethyl and outputs regular PFM at a constant rate of 50mB/t, and rapidly cools down all RBMK components in a 5x5 area by 200°C/t."
+    }
+  ]
+}

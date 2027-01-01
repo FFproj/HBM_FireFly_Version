@@ -1,0 +1,12 @@
+{
+  "name": "Solid Fuel",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201machine:solid_fuel",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Oil in a solid, conveniently cuboid form. Burns twice as long as coal and way hotter. Commonly made in a solidifier or $(l:machines/pyrooven)pyrolysis oven$(). Used in solid rocket propellant."
+    }
+  ]
+}

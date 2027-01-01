@@ -1,0 +1,15 @@
+  PASS  no server exceptions
+  PASS  craft produced an output item
+  PASS  energy was paid
+  PASS  processing state is persisted
+  PASS  output-blocked reports NO_OUTPUT_SPACE
+  PASS  missing input reports NO_INPUT
+  PASS  redstone reports PAUSED
+  PASS  removing redstone resumes
+  PASS  empty buffer reports NO_ENERGY
+  PASS  adding energy resumes
+  PASS  tag upgrades speed the craft up (<=3s)
+  PASS  auto-output moved the product into the chest
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/p2c/processing-behavior-20261104-120132.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/p2c/processing-behavior-20261104-120132.rcon.txt
+[processing-behavior] PASS

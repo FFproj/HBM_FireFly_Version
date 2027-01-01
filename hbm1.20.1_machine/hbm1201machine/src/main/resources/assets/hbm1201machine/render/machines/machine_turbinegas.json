@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_turbinegas",
+  "backend": "STATIC",
+  "model": "hbm1201machine:models/machines/machine_turbinegas.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_turbinegas",
+      "render_type": "cutout",
+      "cull": false
+    }
+  },
+  "static_groups": [
+    "turbineShit_withCOVER"
+  ],
+  "animated_groups": [],
+  "item_model": "hbm1201machine:models/item/machine_turbinegas.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

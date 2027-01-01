@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "hbm1201machine:block/brick_base",
+    "down": "hbm1201machine:block/brick_base",
+    "up": "hbm1201machine:block/brick_base",
+    "north": "hbm1201machine:block/brick_red",
+    "south": "hbm1201machine:block/brick_base",
+    "west": "hbm1201machine:block/brick_base",
+    "east": "hbm1201machine:block/brick_base"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "hbm1201machine:refinery",
+  "input": "hbm1201resource:hotoil",
+  "inputAmount": 100,
+  "energy": 5,
+  "outputs": [
+    { "fluid": "hbm1201resource:heavyoil", "amount": 50 },
+    { "fluid": "hbm1201resource:naphtha", "amount": 25 },
+    { "fluid": "hbm1201resource:lightoil", "amount": 15 },
+    { "fluid": "hbm1201resource:petroleum", "amount": 10 }
+  ],
+  "solid": { "item": "hbm1201resource:sulfur", "count": 1 }
+}

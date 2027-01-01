@@ -1,0 +1,24 @@
+{
+  "name": "卫星地面站",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:machine_satlink",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "卫星地面站是高级的$(l:advanced/redstoneoverradio)无线红石$()组件，可让传统无线红石组件与$(l:advanced/sat_satellite)卫星$()间接连接。它不直接收发无线红石信号，而是需要外部的$(l:advanced/rorcontroller)接收器$()或$(l:advanced/rorreader)发射器$()与无线红石系统对接。$(br2)地面站一次只能连接一颗卫星。可以通过在地面站上使用配置好的卫星 ID 芯片，或通过无线红石命令来设置频率。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "地面站最重要的两个无线红石功能是 RX 和 TX。$(br2)RX 是从卫星转发出来的可读值，其内容取决于卫星，通常是在响应命令时设置。例如在$(l:advanced/sat_orbitallaser)轨道精确激光$()上，命令 'canfire' 会根据激光是否准备好开火，将 RX 设为 'TRUE' 或 'FALSE'。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "TX 是允许命令从地面站转发到卫星的功能，用于控制卫星或请求数据。例如无线红石命令 'tx!settarget 200 300' 会把命令 'settarget 200 300' 转发给已连接的卫星。注意卫星命令不使用无线红石命令那样明显的参数分隔方式，因为卫星命令本质上只是无线红石的一个大参数。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "配合 AUTOCAL 使用时，地面站会非常强大，因为它能自动瞄准卫星、处理数据等。例如，$(l:advanced/sat_radarsat)雷达卫星$()可以扫描空域中的飞行导弹，将数据转发给 AUTOCAL，再由 AUTOCAL 向精确激光发送信号以拦截导弹。"
+    }
+  ]
+}

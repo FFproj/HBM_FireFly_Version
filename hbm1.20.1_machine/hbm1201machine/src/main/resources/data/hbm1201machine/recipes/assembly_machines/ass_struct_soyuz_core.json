@@ -1,0 +1,41 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_welded_steel"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:upgrade_speed_3"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:upgrade_power_3"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_controller"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:battery_lithium"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:struct_soyuz_core",
+    "count": 1
+  },
+  "duration": 1200,
+  "power": 100
+}

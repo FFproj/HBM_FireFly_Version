@@ -1,0 +1,31 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 3,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201nuclear:man_core"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/beryllium"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:screwdriver"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201nuclear:demon_core_open",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

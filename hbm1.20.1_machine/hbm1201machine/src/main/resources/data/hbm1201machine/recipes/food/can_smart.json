@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:can_empty"
+    },
+    {
+      "item": "minecraft:potion"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "hbm1201resource:niter"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:can_smart",
+    "count": 1
+  }
+}

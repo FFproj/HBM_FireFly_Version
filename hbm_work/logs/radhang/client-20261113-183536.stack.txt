@@ -1,0 +1,790 @@
+[5s] samples=0 last=
+#### t=5s pid=21012
+#### t=5s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=21156.25ms elapsed=27.01s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=5s pid=25576
+[10s] samples=0 last=
+#### t=10s pid=21012
+#### t=10s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=26906.25ms elapsed=32.92s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=10s pid=25576
+[15s] samples=0 last=
+#### t=15s pid=21012
+#### t=15s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=32750.00ms elapsed=38.85s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.hasNext(com.google.common@31.1-jre/Iterators.java:140)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=15s pid=25576
+[20s] samples=0 last=
+#### t=20s pid=21012
+#### t=20s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=38546.88ms elapsed=44.78s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.hasNext(com.google.common@31.1-jre/Iterators.java:140)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=20s pid=25576
+[25s] samples=0 last=
+#### t=25s pid=21012
+#### t=25s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=44328.12ms elapsed=50.70s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.hasNext(com.google.common@31.1-jre/Iterators.java:140)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=25s pid=25576
+[30s] samples=0 last=
+#### t=30s pid=21012
+#### t=30s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=50234.38ms elapsed=56.66s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:171)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=30s pid=25576
+[35s] samples=0 last=
+#### t=35s pid=21012
+#### t=35s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=56093.75ms elapsed=62.58s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=35s pid=25576
+[40s] samples=0 last=
+#### t=40s pid=21012
+#### t=40s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=61906.25ms elapsed=68.48s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=40s pid=25576
+[45s] samples=0 last=
+#### t=45s pid=21012
+#### t=45s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=67968.75ms elapsed=74.58s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=45s pid=25576
+[50s] samples=0 last=
+#### t=50s pid=21012
+#### t=50s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=73859.38ms elapsed=80.52s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.hasNext(com.google.common@31.1-jre/Iterators.java:140)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=50s pid=25576
+[55s] samples=0 last=
+#### t=55s pid=21012
+#### t=55s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=79578.12ms elapsed=86.40s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.hasNext(com.google.common@31.1-jre/Iterators.java:140)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=55s pid=25576
+[60s] samples=0 last=
+#### t=60s pid=21012
+#### t=60s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=85359.38ms elapsed=92.32s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=60s pid=25576
+[65s] samples=0 last=
+#### t=65s pid=21012
+#### t=65s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=91234.38ms elapsed=98.26s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=65s pid=25576
+[70s] samples=0 last=
+#### t=70s pid=21012
+#### t=70s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=97000.00ms elapsed=104.21s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=70s pid=25576
+[75s] samples=0 last=
+#### t=75s pid=21012
+#### t=75s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=102890.62ms elapsed=110.25s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=75s pid=25576
+[80s] samples=0 last=
+#### t=80s pid=21012
+#### t=80s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=108734.38ms elapsed=116.17s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=80s pid=25576
+[85s] samples=0 last=
+#### t=85s pid=21012
+#### t=85s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=114578.12ms elapsed=122.07s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=85s pid=25576
+[90s] samples=0 last=
+#### t=90s pid=21012
+#### t=90s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=120390.62ms elapsed=127.97s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:171)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=90s pid=25576
+[95s] samples=0 last=
+#### t=95s pid=21012
+#### t=95s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=126203.12ms elapsed=133.89s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=95s pid=25576
+[100s] samples=0 last=
+#### t=100s pid=21012
+#### t=100s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=132031.25ms elapsed=139.84s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=100s pid=25576
+[105s] samples=0 last=
+#### t=105s pid=21012
+#### t=105s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=137906.25ms elapsed=145.75s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.hasNext(com.google.common@31.1-jre/Iterators.java:140)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=105s pid=25576
+[110s] samples=0 last=
+#### t=110s pid=21012
+#### t=110s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=143734.38ms elapsed=151.67s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.hasNext(com.google.common@31.1-jre/Iterators.java:140)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=110s pid=25576
+[115s] samples=0 last=
+#### t=115s pid=21012
+#### t=115s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=149718.75ms elapsed=157.74s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.hasNext(com.google.common@31.1-jre/Iterators.java:140)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=115s pid=25576
+[120s] samples=0 last=
+#### t=120s pid=21012
+#### t=120s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=155609.38ms elapsed=163.69s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.hasNext(com.google.common@31.1-jre/Iterators.java:140)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=120s pid=25576
+[125s] samples=0 last=
+#### t=125s pid=21012
+#### t=125s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=161734.38ms elapsed=169.94s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=125s pid=25576
+[130s] samples=0 last=
+#### t=130s pid=21012
+#### t=130s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=167593.75ms elapsed=175.94s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=130s pid=25576
+[135s] samples=0 last=
+#### t=135s pid=21012
+#### t=135s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=173453.12ms elapsed=181.90s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=135s pid=25576
+[140s] samples=0 last=
+#### t=140s pid=21012
+#### t=140s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=179250.00ms elapsed=187.83s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=140s pid=25576
+[145s] samples=0 last=
+#### t=145s pid=21012
+#### t=145s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=185078.12ms elapsed=193.73s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=145s pid=25576
+[150s] samples=0 last=
+#### t=150s pid=21012
+#### t=150s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=191328.12ms elapsed=200.01s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=150s pid=25576
+[155s] samples=0 last=
+#### t=155s pid=21012
+#### t=155s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=197187.50ms elapsed=205.91s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.hasNext(com.google.common@31.1-jre/Iterators.java:140)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=155s pid=25576
+[160s] samples=0 last=
+#### t=160s pid=21012
+#### t=160s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=203000.00ms elapsed=211.82s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=160s pid=25576
+[165s] samples=0 last=
+#### t=165s pid=21012
+#### t=165s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=208812.50ms elapsed=217.75s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=165s pid=25576
+[170s] samples=0 last=
+#### t=170s pid=21012
+#### t=170s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=214703.12ms elapsed=223.67s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.hasNext(com.google.common@31.1-jre/Iterators.java:140)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=170s pid=25576
+[175s] samples=0 last=
+#### t=175s pid=21012
+#### t=175s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=220875.00ms elapsed=229.95s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=175s pid=25576
+[180s] samples=0 last=
+#### t=180s pid=21012
+#### t=180s pid=17176
+"Server thread" #83 prio=8 os_prio=1 cpu=226687.50ms elapsed=235.87s tid=0x0000017411654650 nid=0x42cc runnable  [0x00000042ee4fe000]
+   java.lang.Thread.State: RUNNABLE
+	at com.google.common.collect.Iterators$1.next(com.google.common@31.1-jre/Iterators.java:146)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.applyHazards(hbm1201machine@0.1.0/ServerTickEvents.java:165)
+	at org.ffp.hbm1201nuclear.common.event.ServerTickEvents.onServerTick(hbm1201machine@0.1.0/ServerTickEvents.java:80)
+	at org.ffp.hbm1201nuclear.common.event.__ServerTickEvents_onServerTick_ServerTickEvent.invoke(hbm1201machine@0.1.0/.dynamic)
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(net.minecraftforge.eventbus/ASMEventHandler.java:73)
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4838/0x00000173c9bbd5e8.invoke(net.minecraftforge.eventbus/Unknown Source)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:315)
+	at net.minecraftforge.eventbus.EventBus.post(net.minecraftforge.eventbus/EventBus.java:296)
+	at net.minecraftforge.event.ForgeEventFactory.onPostServerTick(forge@47.3.10/ForgeEventFactory.java:950)
+	at net.minecraft.server.MinecraftServer.tickServer(minecraft@1.20.1/MinecraftServer.java:835)
+	at net.minecraft.client.server.IntegratedServer.tickServer(minecraft@1.20.1/IntegratedServer.java:89)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:661)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9204/0x00000173ca118470.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+#### t=180s pid=25576

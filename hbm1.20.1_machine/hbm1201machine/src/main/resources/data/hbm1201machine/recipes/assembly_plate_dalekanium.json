@@ -1,0 +1,17 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:block_meteor"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:plate_dalekanium",
+    "count": 1
+  },
+  "duration": 200,
+  "power": 100
+}

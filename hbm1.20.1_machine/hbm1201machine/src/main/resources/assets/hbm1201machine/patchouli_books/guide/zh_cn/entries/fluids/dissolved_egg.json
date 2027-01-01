@@ -1,0 +1,12 @@
+{
+  "name": "蛋溶解液",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "将$(l:fluids/high_performance_solvent)高性能溶剂$()与鸡蛋混合可获得蛋溶解液。经$(l:machines/fractioning)分馏$()用于生产$(l:fluids/cholesterol_solution)胆固醇溶液$()，同时会回收一部分输入的$(l:fluids/high_performance_solvent)高性能溶剂$()。"
+    }
+  ]
+}

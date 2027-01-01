@@ -1,0 +1,22 @@
+id	file	pattern	result
+BEGIN-TICK	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidNet.java	INSTANCE\.beginTick\(\)	PASS
+HANDLER-CACHE	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidNetwork.java	handlerCache	PASS
+GATHER-ONCE	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidNetwork.java	gatherMembers	PASS
+PRESSURE-SKIP	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidNetwork.java	pressureMask & \(1 << pressure\)	PASS
+PRESSURE-API	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/HbmFluidStorage.java	int pressureMask\(\)	PASS
+COMPRESSOR-MASK	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/CompressorBehavior.java	public int pressureMask\(\)	PASS
+VACUUM-MASK	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/VacuumDistillBehavior.java	public int pressureMask\(\)	PASS
+ISPORT-CACHE	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/SlicedMachinePartBlockEntity.java	portCacheValid	PASS
+ISPORT-ONCE	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/capability/PartCapabilityProvider.java	boolean port = part\.isPort\(\)	PASS
+PLACE-MASTER	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/MachineBlock.java	instanceof BlockItem\) return InteractionResult\.PASS	PASS
+PLACE-PART	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/SlicedMachinePartBlock.java	instanceof BlockItem\) return InteractionResult\.PASS	PASS
+STRESS-CMD	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/StressCommandEvents.java	literal\("stress"\)	PASS
+STRESS-METRIC	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidNetwork.java	metricCapabilityLookups	PASS
+STRESS-DRIVER	hbm_work/gen/stress_test.sh	capabilityLookupsPerTick	PASS
+LOG-perf-client	hbm_work/logs/n0/perf-client3.log	no Can.t keep up / VerifyError	PASS
+DEVMONITOR	hbm1.20.1_machine/hbm1201machine/run/devmonitor-profile.json	exceptions=0,findings=0	PASS
+STRESS-BASELINE	hbm_work/audit/stress-20261024-215059.json	tick<=40/60 lookups<=3000 views<=30000 settle<=25	PASS
+LOG-perf-core-publish.log	hbm_work/logs/n0/perf-core-publish.log	BUILD SUCCESSFUL	PASS
+LOG-perf-machine-compile.log	hbm_work/logs/n0/perf-machine-compile.log	BUILD SUCCESSFUL	PASS
+LOG-perf-machine-compile2.log	hbm_work/logs/n0/perf-machine-compile2.log	BUILD SUCCESSFUL	PASS
+LOG-perf-machine-publish.log	hbm_work/logs/n0/perf-machine-publish.log	BUILD SUCCESSFUL	PASS

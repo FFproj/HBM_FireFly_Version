@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  P",
+    " B ",
+    "B  "
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:ingot_rubber"
+    },
+    "B": {
+      "item": "hbm1201machine:glass_boron"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:pipette_boron"
+  }
+}

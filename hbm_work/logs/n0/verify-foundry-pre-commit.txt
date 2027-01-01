@@ -1,0 +1,50 @@
+================ git ================
+76ce1db1 docs: foundry refactor plan + handoff card 57
+## main
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/network/RecipeCatalogClientHandler.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/FoundryMoltenController.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/screen/CrucibleScreen.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/screen/StrandCasterScreen.java
+================ dev_status ================
+== git
+branch: main
+head:   76ce1db1
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/network/RecipeCatalogClientHandler.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/FoundryMoltenController.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/screen/CrucibleScreen.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/screen/StrandCasterScreen.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/CommonSetupEvents.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/MachineProbeCommandEvents.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachineShapes.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/ManualSliceManifests.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/SliceMultiblock.java
+================ dev_gate ================
+
+[dev-gate] PASS
+================ api alignment ================
+[api-align] CHECK PASS
+================ resource paths ================
+resource paths: checked=186 FAIL=0
+report: hbm_work\audit\resource_paths.tsv
+================ smokes ================
+----- smoke_foundry_core
+===== foundry core smoke: 0 failure(s) =====
+----- smoke_foundry
+===== foundry smoke: 0 failure(s) =====
+----- smoke_foundry_recipes
+===== foundry recipe smoke: 0 failure(s) =====
+----- smoke_foundry_golden
+> Task :buildSrc:jar UP-TO-DATE
+  !! smoke_foundry_golden reported a failure
+----- smoke_forcefield
+===== forcefield smoke: 0 failure(s) =====
+----- smoke_radar_api
+===== radar-api smoke: 0 failure(s) =====
+----- smoke_radar
+===== radar smoke: 0 failure(s) =====
+----- smoke_teleporter
+===== teleporter smoke: 0 failure(s) =====
+----- smoke_client_render
+[client-render] PASS
+================ summary ================
+1 smoke(s) failed

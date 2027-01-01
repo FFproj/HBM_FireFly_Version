@@ -1,0 +1,12 @@
+{
+  "name": "铋青铜",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_bismuth_bronze",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "由$(l:materials/bismuth)铋$()在坩埚中制成的衍生合金，因此只有建成 RBMK 后才能获得。$(br2)与$(l:materials/arsenic_bronze)砷青铜$()完全互换。"
+    }
+  ]
+}

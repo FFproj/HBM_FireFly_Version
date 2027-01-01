@@ -1,0 +1,37 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 3,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_rubber"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_copper"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_steel"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:pipe_steel"
+      },
+      "count": 3
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201machine:heater_heatex",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

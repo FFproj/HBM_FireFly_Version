@@ -1,0 +1,29 @@
+{
+  "type": "hbm1201machine:crucible",
+  "name": "crucible.bscco",
+  "frequency": 3,
+  "input": [
+    [
+      "bismuth",
+      16
+    ],
+    [
+      "strontium",
+      16
+    ],
+    [
+      "calcium",
+      16
+    ],
+    [
+      "copper",
+      24
+    ]
+  ],
+  "output": [
+    [
+      "bscco",
+      72
+    ]
+  ]
+}

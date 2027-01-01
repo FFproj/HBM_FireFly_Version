@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CIC",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "C": {
+      "item": "hbm1201resource:ingot_copper"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:dwarven_pickaxe"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Redstone-over-Radio Keypad",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:rbmk_key_pad",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Interactive $(l:advanced/redstoneoverradio)redstone over radio$() transmitting device, needs to be configured with a scredriver first. Up to four buttons can be enabled using the red buttons, each button can transmit one value over its own RoR channel. This is useful for [RoR controllers|Redstone-over-Radio Controller], allowing things like RBMK settings to be adjusted with the push of a button."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The color setting accepts hexadecimal values, i.e. up to six characters with groups of two representing red, green and blue color components respectively. As a rule of thumb: FF is full color, 80 is half color and 00 is no color. FF8000 (full red, half green and no blue) is therefore orange.$(br2)The polling setting on the keypad turns the button into a locking one, the button remains pressed, sending the RoR signal each tick, until it is unpressed. State change buttons only send the command once when initially pressed."
+    }
+  ]
+}

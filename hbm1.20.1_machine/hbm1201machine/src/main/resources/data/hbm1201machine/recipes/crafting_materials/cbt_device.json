@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:bolts/steel"
+    },
+    {
+      "item": "hbm1201resource:wrench"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:cbt_device"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:wire_copper",
+    "hbm1201resource:copper_wire"
+  ]
+}

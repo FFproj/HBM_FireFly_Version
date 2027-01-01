@@ -1,0 +1,16 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [4, 4] to be force loaded
+
+Changed the block at 8, 60, 8
+
+Modified block data of 8, 60, 8
+
+[machine] radiorec behavior=RadioRecBehavior energy=0/0 signal=0 status=Channel 2012-08-06 — ON (7 notes)
+
+8, 60, 8 has the following block data: "2012-08-06"
+
+8, 60, 8 has the following block data: 1b
+
+[gui] custom menu RadioRecMenu data=0:
+
+Modified block data of 8, 60, 8
+

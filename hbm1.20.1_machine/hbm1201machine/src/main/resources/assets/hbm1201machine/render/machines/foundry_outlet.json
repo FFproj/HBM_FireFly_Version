@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:foundry_outlet",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/foundry_outlet.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "foundry_outlet_top": {
+      "texture": "hbm1201machine:block/foundry_outlet_top",
+      "render_type": "cutout",
+      "cull": false
+    },
+    "foundry_outlet_bottom": {
+      "texture": "hbm1201machine:block/foundry_outlet_bottom",
+      "render_type": "cutout",
+      "cull": false
+    },
+    "foundry_outlet_side": {
+      "texture": "hbm1201machine:block/foundry_outlet_side",
+      "render_type": "cutout",
+      "cull": false
+    },
+    "foundry_outlet_inner": {
+      "texture": "hbm1201machine:block/foundry_outlet_inner",
+      "render_type": "cutout",
+      "cull": false
+    },
+    "foundry_outlet_front": {
+      "texture": "hbm1201machine:block/foundry_outlet_front",
+      "render_type": "cutout",
+      "cull": false
+    },
+    "foundry_outlet_filter": {
+      "texture": "hbm1201machine:block/foundry_outlet_filter",
+      "render_type": "cutout",
+      "cull": false
+    },
+    "foundry_outlet_lock": {
+      "texture": "hbm1201machine:block/foundry_outlet_lock",
+      "render_type": "cutout",
+      "cull": false
+    }
+  },
+  "static_groups": [
+    "Main"
+  ],
+  "animated_groups": [
+    {
+      "group": "Filter",
+      "mode": "CONDITIONAL",
+      "visible_if": "aux0==1"
+    },
+    {
+      "group": "Lock",
+      "mode": "CONDITIONAL",
+      "visible_if": "aux1==1"
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/foundry_outlet.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

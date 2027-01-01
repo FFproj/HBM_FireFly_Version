@@ -1,0 +1,9 @@
+  PASS no server exceptions
+  PASS afterburner output (>=500k FE)
+  PASS afterburner upgrade in slot
+  PASS kerosene consumed at 2 mB/t
+  PASS working state
+  PASS turbofan menu uses MenuDataBuilder (tank=23826, afterburner=1)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/a5-turbofan-20261104-181913.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/a5-turbofan-20261104-181913.rcon.txt
+[a5-turbofan] PASS

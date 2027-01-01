@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " M ",
+    "MDM",
+    " M "
+  ],
+  "key": {
+    "M": {
+      "item": "hbm1201resource:fragment_meteorite"
+    },
+    "D": {
+      "item": "hbm1201resource:gem_volcanic"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:meteor_charm",
+    "count": 1
+  }
+}

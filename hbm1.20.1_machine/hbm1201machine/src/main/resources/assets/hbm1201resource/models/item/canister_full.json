@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hbm1201resource:item/canister_empty",
+    "layer1": "hbm1201resource:item/canister_overlay"
+  }
+}

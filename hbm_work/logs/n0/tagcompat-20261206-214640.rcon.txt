@@ -1,0 +1,26 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 1] to be force loaded
+
+Changed the block at 0, -60, 0
+
+Modified block data of 0, -60, 0
+
+Changed the block at 5, -60, 0
+
+Modified block data of 5, -60, 0
+
+Changed the block at 0, -60, 5
+
+Modified block data of 0, -60, 5
+
+Changed the block at 1, -60, 5
+
+Modified block data of 1, -60, 5
+
+Changed the block at 2, -60, 5
+
+Modified block data of 2, -60, 5
+
+Changed the block at 3, -60, 5
+
+Modified block data of 3, -60, 5
+

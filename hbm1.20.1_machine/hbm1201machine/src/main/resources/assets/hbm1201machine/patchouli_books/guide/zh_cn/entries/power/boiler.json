@@ -1,0 +1,12 @@
+{
+  "name": "聚变反应堆锅炉",
+  "category": "hbm1201machine:power",
+  "icon": "hbm1201machine:fusion_boiler",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "从$(l:power/fusionreactor)聚变反应堆$()中提取能量的最简单组件，利用$(l:power/torus)环形容器$()中产生的能量（单位为TU/t） 将水加热为超浓密蒸汽。加热每mB水消耗的热量与普通锅炉相同，均为200TU， 但聚变反应堆锅炉能够直接产生高级蒸汽，因此较普通锅炉效率更高。$(br2)由于会消耗等离子体的能量，聚变反应堆锅炉会受到端口分配规则的影响， 即在同一反应堆上连接多个锅炉（或$(l:power/mhdt)磁流体涡轮$()）会降低单个锅炉得到的能量， 但从反应堆容器中提取的总能量会增加。"
+    }
+  ]
+}

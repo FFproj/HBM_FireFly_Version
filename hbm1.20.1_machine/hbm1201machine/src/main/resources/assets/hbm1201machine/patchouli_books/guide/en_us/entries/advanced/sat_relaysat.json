@@ -1,0 +1,12 @@
+{
+  "name": "RoR Relay Satellite",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The relay satellite allows $(l:advanced/redstoneoverradio)redstone-over-radio$() signals to be sent to different dimensions. It only acts as a transmitter, it cannot receive signals from other dimensions.$(br2)* '$(e)relay $(e)<dimension> $(e)<channel> $(e)<signal>$()' will create a signal in the selected dimension using the supplied channel and signal contents. The dimension ID is numeric, the overworld uses ID 0, the nether -1 and the end 1."
+    }
+  ]
+}

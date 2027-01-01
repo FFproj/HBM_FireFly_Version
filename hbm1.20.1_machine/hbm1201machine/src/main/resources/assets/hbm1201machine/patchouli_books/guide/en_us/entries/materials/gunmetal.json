@@ -1,0 +1,12 @@
+{
+  "name": "Gunmetal",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_gunmetal",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Alloy of $(l:materials/aluminium)aluminium$() and $(l:materials/copper)copper$(). Can be made in an anvil, or more efficiently in a $(l:machines/rotaryfurnace)rotary furnace$(). Used mainly for weapon parts, as well as casings for most ammunition."
+    }
+  ]
+}

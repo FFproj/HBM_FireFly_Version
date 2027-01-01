@@ -1,0 +1,82 @@
+check	machine	expected	actual	result
+PORT-CELL	heater_firebox	-1,0,-1	present	PASS
+PORT-CELL	heater_firebox	0,0,-1	present	PASS
+PORT-CELL	heater_firebox	1,0,-1	present	PASS
+PORT-CELL	heater_firebox	1,0,0	present	PASS
+PORT-CELL	heater_firebox	1,0,1	present	PASS
+PORT-CELL	heater_firebox	0,0,1	present	PASS
+PORT-CELL	heater_firebox	-1,0,1	present	PASS
+PORT-CELL	heater_firebox	-1,0,0	present	PASS
+PORT-DIR	heater_firebox	-1,0,-1=WEST+NORTH	present	PASS
+PORT-DIR	heater_firebox	0,0,-1=NORTH	present	PASS
+PORT-DIR	heater_firebox	1,0,-1=EAST+NORTH	present	PASS
+PORT-DIR	heater_firebox	1,0,0=EAST	present	PASS
+PORT-DIR	heater_firebox	1,0,1=EAST+SOUTH	present	PASS
+PORT-DIR	heater_firebox	0,0,1=SOUTH	present	PASS
+PORT-DIR	heater_firebox	-1,0,1=WEST+SOUTH	present	PASS
+PORT-DIR	heater_firebox	-1,0,0=WEST	present	PASS
+PORT-CELL	pump_electric	0,0,-1	present	PASS
+PORT-CELL	pump_electric	1,0,0	present	PASS
+PORT-CELL	pump_electric	0,0,1	present	PASS
+PORT-CELL	pump_electric	-1,0,0	present	PASS
+PORT-DIR	pump_electric	0,0,-1=NORTH	present	PASS
+PORT-DIR	pump_electric	1,0,0=EAST	present	PASS
+PORT-DIR	pump_electric	0,0,1=SOUTH	present	PASS
+PORT-DIR	pump_electric	-1,0,0=WEST	present	PASS
+PORT-CELL	machine_fluidtank	-1,0,-1	present	PASS
+PORT-CELL	machine_fluidtank	1,0,-1	present	PASS
+PORT-CELL	machine_fluidtank	1,0,1	present	PASS
+PORT-CELL	machine_fluidtank	-1,0,1	present	PASS
+PORT-DIR	machine_fluidtank	-1,0,-1=WEST+NORTH	present	PASS
+PORT-DIR	machine_fluidtank	1,0,-1=EAST+NORTH	present	PASS
+PORT-DIR	machine_fluidtank	1,0,1=EAST+SOUTH	present	PASS
+PORT-DIR	machine_fluidtank	-1,0,1=WEST+SOUTH	present	PASS
+PORT-CELL	machine_wood_burner	0,0,-1	present	PASS
+PORT-CELL	machine_wood_burner	1,0,-1	present	PASS
+PORT-DIR	machine_wood_burner	0,0,-1=NORTH	present	PASS
+PORT-DIR	machine_wood_burner	1,0,-1=NORTH	present	PASS
+PORT-CELL	machine_arc_furnace	1,0,2	present	PASS
+PORT-CELL	machine_arc_furnace	-1,0,2	present	PASS
+PORT-CELL	machine_arc_furnace	2,0,1	present	PASS
+PORT-CELL	machine_arc_furnace	2,0,-1	present	PASS
+PORT-CELL	machine_arc_furnace	-2,0,1	present	PASS
+PORT-CELL	machine_arc_furnace	-2,0,-1	present	PASS
+PORT-DIR	machine_arc_furnace	1,0,2=SOUTH	present	PASS
+PORT-DIR	machine_arc_furnace	-1,0,2=SOUTH	present	PASS
+PORT-DIR	machine_arc_furnace	2,0,1=EAST	present	PASS
+PORT-DIR	machine_arc_furnace	2,0,-1=EAST	present	PASS
+PORT-DIR	machine_arc_furnace	-2,0,1=WEST	present	PASS
+PORT-DIR	machine_arc_furnace	-2,0,-1=WEST	present	PASS
+PORT-NONE	furnace_iron	old had no network ports	no MachinePorts entry	PASS
+PORT-NONE	furnace_steel	old had no network ports	no MachinePorts entry	PASS
+ITEM-SLOTS	furnace_iron	insertAllSides(INPUT, FUEL_A, FUEL_B)	present	PASS
+ITEM-SLOTS	furnace_iron	extractAllSides(OUTPUT)	present	PASS
+ITEM-NO-ACCESS	furnace_iron	UPGRADE	not exposed	PASS
+ITEM-SLOTS	furnace_steel	insertAllSides(0, 1, 2)	present	PASS
+ITEM-SLOTS	furnace_steel	extractAllSides(3, 4, 5)	present	PASS
+ITEM-SLOTS	heater_firebox	insertAllSides(0, 1)	present	PASS
+ITEM-NO-ACCESS	heater_firebox	extractAllSides	not exposed	PASS
+ITEM-SLOTS	machine_wood_burner	insertAllSides(FUEL)	present	PASS
+ITEM-SLOTS	machine_wood_burner	extractAllSides(ASH_OUT)	present	PASS
+ITEM-NO-ACCESS	machine_wood_burner	BATTERY	not exposed	PASS
+ITEM-SLOTS	machine_arc_furnace	insertRange(side, INPUT_START	present	PASS
+ITEM-SLOTS	machine_arc_furnace	extractRange(side, OUTPUT_START	present	PASS
+ITEM-NO-ACCESS	machine_arc_furnace	BATTERY	not exposed	PASS
+ITEM-NO-ACCESS	machine_arc_furnace	UPGRADE	not exposed	PASS
+SHELL-ITEM-SLICED	*	item gate uses MachineProxyInventory	gated	PASS
+SHELL-ITEM-GENERIC	*	item capability on generic parts	delegated	PASS
+PROXY-ALL-CELLS	furnace_iron	inventory proxy on all dummy cells	listed	PASS
+PROXY-ALL-CELLS	furnace_steel	inventory proxy on all dummy cells	listed	PASS
+PROXY-ALL-CELLS	heater_firebox	inventory proxy on all dummy cells	listed	PASS
+PROXY-ALL-CELLS	machine_wood_burner	inventory proxy on all dummy cells	listed	PASS
+PROXY-PORT-ONLY	machine_arc_furnace	inventory proxy only on port cells	not listed	PASS
+PROXY-PORT-ONLY	machine_fluidtank	inventory proxy only on port cells	not listed	PASS
+PROXY-PORT-ONLY	pump_electric	inventory proxy only on port cells	not listed	PASS
+LOG	interface2-core-compile.log	BUILD SUCCESSFUL	BUILD SUCCESSFUL	PASS
+LOG	interface2-core-publish.log	BUILD SUCCESSFUL	BUILD SUCCESSFUL	PASS
+LOG	interface2-machine-compile.log	BUILD SUCCESSFUL	BUILD SUCCESSFUL	PASS
+LOG	interface2-machine-publish.log	BUILD SUCCESSFUL	BUILD SUCCESSFUL	PASS
+LOG	interface2-nuclear-compile.log	BUILD SUCCESSFUL	BUILD SUCCESSFUL	PASS
+LOG	interface2-client-smoke.log	BUILD SUCCESSFUL	BUILD SUCCESSFUL	PASS
+LOG	interface2-server-smoke.log	Done (startup)	Done	PASS
+ASSETS	interface2-client-smoke.log	resource_missing=0	resource_missing=0	PASS

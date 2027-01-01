@@ -1,0 +1,12 @@
+{
+  "name": "RBMK燃料棒存储棒",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_storage",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "燃料棒存储棒一般与$(l:nuclear/crane)RBMK起重机$()共同使用，通常用于提供插入$(l:nuclear/rod)燃料通道$()的新燃料棒。 燃料棒存储棒可以存储多个燃料棒并形成队列，其中第一个燃料棒是可以被起 重机取出的燃料棒。被插入燃料棒存储棒的燃料棒会被放在队列最后。"
+    }
+  ]
+}

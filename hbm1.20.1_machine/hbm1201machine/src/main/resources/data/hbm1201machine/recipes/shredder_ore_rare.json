@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:shredder",
+  "ingredient": {
+    "item": "hbm1201resource:ore_rare"
+  },
+  "result": {
+    "item": "hbm1201resource:powder_desh_mix",
+    "count": 1
+  }
+}

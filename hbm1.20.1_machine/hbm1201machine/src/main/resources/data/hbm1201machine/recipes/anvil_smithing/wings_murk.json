@@ -1,0 +1,22 @@
+{
+  "type": "hbm1201machine:anvil_smithing",
+  "tier": 1916169,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201nuclear:wings_limp"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:particle_tachyon"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201nuclear:wings_murk",
+    "count": 1
+  }
+}

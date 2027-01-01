@@ -1,0 +1,13 @@
+id	file	pattern	result
+DATA	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/item/LegacyItemData.java	LegacyItemInfo	PASS
+CLASS	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/item/LegacyItem.java	class LegacyItem	PASS
+REGISTER	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/init/ModItems.java	LEGACY_MATERIAL_ITEMS	PASS
+CREATIVE	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/init/ModCreativeTabs.java	LEGACY_MATERIAL_ITEMS	PASS
+ASSET-models	hbm1.20.1_resource/hbm1201resource/src/main/resources/assets/hbm1201resource/models/item	count=739	PASS
+ASSET-textures	hbm1.20.1_resource/hbm1201resource/src/main/resources/assets/hbm1201resource/textures/item	count=471	PASS
+LOG-m1-resource-compile.log	hbm_work/logs/n0/m1-resource-compile.log	BUILD SUCCESSFUL	PASS
+LOG-m1-resource-publish.log	hbm_work/logs/n0/m1-resource-publish.log	BUILD SUCCESSFUL	PASS
+LOG-m1-machine-publish.log	hbm_work/logs/n0/m1-machine-publish.log	BUILD SUCCESSFUL	PASS
+LOG-m1-nuclear-compile.log	hbm_work/logs/n0/m1-nuclear-compile.log	BUILD SUCCESSFUL	PASS
+LOG-m1-client-smoke.log	hbm_work/logs/n0/m1-client-smoke.log	BUILD SUCCESSFUL	PASS
+LOG-server-smoke	hbm_work/logs/n0/m1-server-smoke.log	Done (startup)	PASS

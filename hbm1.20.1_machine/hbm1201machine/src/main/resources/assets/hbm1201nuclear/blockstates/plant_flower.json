@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "variant=0": {
+      "model": "hbm1201nuclear:block/plant_flower_0"
+    },
+    "variant=1": {
+      "model": "hbm1201nuclear:block/plant_flower_1"
+    },
+    "variant=2": {
+      "model": "hbm1201nuclear:block/plant_flower_2"
+    },
+    "variant=3": {
+      "model": "hbm1201nuclear:block/plant_flower_3"
+    },
+    "variant=4": {
+      "model": "hbm1201nuclear:block/plant_flower_4"
+    },
+    "variant=5": {
+      "model": "hbm1201nuclear:block/plant_flower_5"
+    }
+  }
+}

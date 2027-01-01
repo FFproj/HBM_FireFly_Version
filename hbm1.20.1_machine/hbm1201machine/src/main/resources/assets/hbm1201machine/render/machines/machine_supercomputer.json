@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_supercomputer",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/supercomputer.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/supercomputer",
+      "render_type": "cutout",
+      "cull": true
+    },
+    "scan": {
+      "texture": "hbm1201machine:block/supercomputer_scan",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Computer"
+  ],
+  "animated_groups": [
+    {
+      "group": "Lights",
+      "mode": "conditional",
+      "visible_if": "always"
+    }
+  ],
+  "passes": [
+    {
+      "group": "Lights",
+      "blend": "cutout",
+      "lighting": "fullbright",
+      "cull": false,
+      "emissive": true,
+      "order": 10,
+      "color_state": "aux0"
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_supercomputer.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

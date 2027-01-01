@@ -1,0 +1,20 @@
+{
+  "name": "高级炼油",
+  "category": "hbm1201machine:oil",
+  "icon": "hbm1201machine:machine_catalytic_cracker",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "高级炼油（“二期石油工程”）包括将$(l:fluids/crude_oil)原油$()在$(l:machines/crackingtower)催化裂化塔$()中裂化为$(l:fluids/cracked_oil)裂化油$()，并在$(l:machines/refinery)炼油厂$()中精炼。$(br2)建设这个工程需要：$(br)$(l:machines/boiler)锅炉$()$(br)$(l:machines/heatsource)外部热源$()$(br)$(l:machines/condenser)蒸汽冷凝器$()$(br)$(l:machines/refinery)炼油厂$()$(br)$(l:machines/crackingtower)催化裂化塔$()$(br)$(l:machines/fractioning)分馏塔$()$(br2)首先将原油来源连接至催化裂化塔，同时用锅炉生产蒸汽并供给至催化裂化塔； 之后将产生的低压蒸汽导至冷凝器，并将水导回锅炉（形成封闭的蒸汽循环）。 此外，催化裂化塔也会产生裂化油和可直接利用的石油气。接下来在锅炉中 加热裂化油，并将其导入炼油厂。其中两种产物可在分馏塔中进一步分离。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "上述过程会产生以下流体：$(br)$(l:fluids/heating_oil)燃油$()（用作燃料）$(br)$(l:fluids/cracked_diesel)裂化柴油$()（$(l:fluids/diesel)柴油$()的低能量版本）$(br)$(l:fluids/kerosene)煤油$()（高能燃料）$(br)$(l:fluids/petroleum_gas)石油气$()（用于制作塑料）$(br)$(l:fluids/aromatic_hydrocarbons)芳香烃$()（用于塑料和炸药）$(br)$(l:fluids/unsaturated_hydrocarbons)不饱和烃$()（用于制作塑料，作燃料时热量输出非常高）$(br2)这些资源解锁了以下新材料的制造：$(br)$(l:materials/rubber)橡胶$()，使用不饱和烃和$(l:materials/sulfur)硫$()制作；$(br)$(l:materials/bakelite)电木$()，可作为$(l:materials/polymer)聚合物$() 的廉价替代品；$(br)TNT，使用芳香烃制作；$(br)C-4炸药，使用不饱和烃制作。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:machines/coker)焦化装置$()（“2.5期工程”）可以将多种石油产品转化为$(l:materials/coke)石油焦炭$()和一些副产物，这些副产物通常可处理为裂化油的产物。"
+    }
+  ]
+}

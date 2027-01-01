@@ -1,0 +1,12 @@
+{
+  "name": "Coal Tar Creosote",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Coal tar creosote can be made by coking any form of coal or lignite in a $(l:machines/comboven)combination oven$(). It is primarily $(l:machines/fractioning)fractioned$() for $(l:fluids/coal_oil)coal oil$() and $(l:fluids/bitumen)bitumen$()."
+    }
+  ]
+}

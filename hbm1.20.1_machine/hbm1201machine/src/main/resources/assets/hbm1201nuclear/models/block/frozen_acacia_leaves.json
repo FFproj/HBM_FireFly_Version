@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "hbm1201nuclear:block/frozen_acacia_leaves"
+  }
+}

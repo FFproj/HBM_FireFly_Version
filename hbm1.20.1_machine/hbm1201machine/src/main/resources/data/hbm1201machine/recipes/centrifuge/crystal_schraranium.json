@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:crystal_schraranium"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:nugget_schrabidium",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:nugget_schrabidium",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:nugget_uranium",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:nugget_neptunium",
+      "count": 2
+    }
+  ]
+}

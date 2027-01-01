@@ -1,0 +1,12 @@
+{
+  "name": "Centrifuge",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_centrifuge",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Separates items, can be used as a more efficient way of ore processing. Initially mainly used for gathering $(l:fluids/mercury)mercury$() from redstone ore, required for making $(l:materials/desh)desh$()."
+    }
+  ]
+}

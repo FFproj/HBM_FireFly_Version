@@ -1,0 +1,27 @@
+  PASS  no server exceptions
+  PASS  port cell WEST/FLUID click applied
+  PASS  port faceSettings stores OUT
+  PASS  port OUT blocks the steam
+  PASS  port RESET applied
+  PASS  port RESET clears faceSettings
+  PASS  port RESET resumes steam delivery
+  PASS  spent steam leaves through the EAST port
+  PASS  unsupported face/capability is rejected
+  PASS  rejected click writes no faceSettings
+  PASS  energy SOUTH/ENERGY click applied
+  PASS  energy faceSettings stores NONE
+  PASS  energy NONE disconnects the cable
+  PASS  energy RESET reconnects the cable
+  PASS  barrel EAST/FLUID click applied
+  PASS  barrel faceSettings stores OUT
+  PASS  barrel OUT keeps the pipe connected
+  PASS  barrel ALL NONE disconnects EAST
+  PASS  barrel ALL NONE disconnects SOUTH
+  PASS  barrel ALL BOTH reconnects EAST
+  PASS  barrel ALL BOTH reconnects SOUTH
+  PASS  barrel RESET clears faceSettings
+  PASS  /data merge NONE disconnects the pipe
+  PASS  /data merge removal reconnects the pipe
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n2/face-config-20261107-202651.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n2/face-config-20261107-202651.rcon.txt
+[face-config] PASS

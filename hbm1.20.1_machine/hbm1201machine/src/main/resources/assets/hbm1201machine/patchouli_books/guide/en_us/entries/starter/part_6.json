@@ -1,0 +1,16 @@
+{
+  "name": "Early Machinery",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201machine:machine_blast_furnace",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The first machines to build are the $(l)Blast Furnace$() and the $(l)Assembly Machine$(). The blast furnace produces $(l)Steel$() and $(l)Minecraft Grade Copper$() from iron/copper materials and coal or coke; these metals go into machine casings, wiring and circuits."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(l)Assembly Machine$() builds almost every other machine in this guide; build it early. It needs power: early options include the $(l)Combustion Generator$() or the $(l)Solar Boiler$(). Both produce FE that you feed into machines with $(l)Cables$(); keep an eye on fuel and water/steam supply."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_cast_steel"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_tungsten"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:machine_transformer"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:arc_electrode_graphite"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:machine_arc_welder"
+  },
+  "duration": 200,
+  "power": 100
+}

@@ -1,0 +1,33 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "minecraft:glass"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:powder_phosphorus"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "forge:dusts/aluminium"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:lamp_tritium_blue_off",
+    "count": 1
+  },
+  "duration": 100,
+  "power": 100,
+  "fluid_input": {
+    "fluid": "hbm1201resource:tritium",
+    "amount": 1000
+  }
+}

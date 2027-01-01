@@ -1,0 +1,46 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:battery_lithium"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:wire_dense_neodymium"
+      },
+      "count": 32
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_cast_steel"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_pc"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_rubber"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_basic"
+      },
+      "count": 16
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:machine_cyclotron"
+  },
+  "duration": 600,
+  "power": 100
+}

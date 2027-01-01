@@ -1,0 +1,12 @@
+{
+  "name": "Chlorine Gas",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Early methods of getting chlorine gas include using glowstone or sodalite obtained from lapis ore in the $(l:machines/comboven)combination oven$(). Alternatively, it can be made with an electrolysis machine or gradually over time with the chlorine pinwheel. It has many uses including bedrock ore processing and producing $(l:fluids/high_performance_solvent)high-performance solvent$(). One of its primary uses is the production of PVC, or hard plastic through phosgene.$(br2)See also:$(br)$(l:oil/oil3)Vacuum Oil Processing$()"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:seg_15"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:pipe_dura"
+      },
+      "count": 10
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/saturnite"
+      },
+      "count": 24
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:mp_thruster_15_balefire_large",
+    "count": 1
+  },
+  "duration": 200,
+  "power": 100
+}

@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:powder_uranium",
+    "hbm1201resource:dust_uranium"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_steel"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_polymer"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:motor"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:bolt_dura"
+      },
+      "count": 32
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:black_dye"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:qe_containment",
+    "count": 1
+  },
+  "duration": 400,
+  "power": 100
+}

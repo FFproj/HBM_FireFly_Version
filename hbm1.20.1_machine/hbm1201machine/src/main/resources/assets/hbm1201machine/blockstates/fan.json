@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "hbm1201machine:block/fan_down"
+    },
+    "facing=up": {
+      "model": "hbm1201machine:block/fan_up"
+    },
+    "facing=north": {
+      "model": "hbm1201machine:block/fan_north"
+    },
+    "facing=south": {
+      "model": "hbm1201machine:block/fan_south"
+    },
+    "facing=west": {
+      "model": "hbm1201machine:block/fan_west"
+    },
+    "facing=east": {
+      "model": "hbm1201machine:block/fan_east"
+    }
+  }
+}

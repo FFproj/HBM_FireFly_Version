@@ -1,0 +1,12 @@
+{
+  "name": "焦化油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对各种油进行$(l:machines/coker)焦化$()可获得焦化油。可用于生产额外的$(l:fluids/cracked_oil)裂化油$()和$(l:fluids/heating_oil)燃油$()。"
+    }
+  ]
+}

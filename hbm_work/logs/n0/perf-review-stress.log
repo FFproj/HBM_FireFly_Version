@@ -1,0 +1,17 @@
+[stress] note: skipInstrument dev runs are unsupported (devmonitor FML metadata); using instrumented classes
+[stress] building core + machine (instrumented dev) ...
+[stress] starting dedicated server (log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/stress-20261025-215107.log)
+[stress] build 20 boilers
+[stress] built 20 machine_boiler at -48, 119, 144 spacing=8
+
+[stress] measure 400 ticks
+[stress] measuring 400 ticks
+
+[stress] report: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/audit/stress-20261025-215107.json
+[stress] machines=20 ticks=400
+[stress] tickAvgMs                        33.353  (max 40)  PASS
+[stress] tickP95Ms                        40.166  (max 60)  PASS
+[stress] capabilityLookupsPerTick         60.000  (max 3000)  PASS
+[stress] pressureViewsPerTick           9300.000  (max 30000)  PASS
+[stress] settleAvgMsPerTick               29.200  (max 25)  FAIL
+[stress] FAIL

@@ -1,0 +1,12 @@
+Changed the block at 4, -59, 4
+
+[mush] grown at 4, -59, 4
+
+Test failed
+
+Test passed
+
+Test passed
+
+Stopping the server
+

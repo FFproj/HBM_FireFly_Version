@@ -1,0 +1,40 @@
+{
+  "name": "Chicago Pile",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:block_graphite",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Chicago Pile is a low-tech low-power reactor used for breeding nuclear material, mainly turning $(l:materials/uranium)uranium$() into $(l:materials/plutonium-239)plutonium-239$(). Due to its simplicity, operating it either requires manual intervention or some form of external operation with $(l:advanced/redstoneoverradio)Redstone over Radio$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The pile is constructed out of a box of Chicago Pile graphite bricks at least 5x5x5 blocks in size, and at most 15x15x15 blocks. The box does not need to be a perfect cube, so shapes like 5x7x9 are valid, so long as the box is filled. Using a hand drill, the pile is assembled, with the drilled block acting as the core."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "To prepare the Chicago Pile for use, channels need to be drilled, again with a hand drill. The function of the channel depends on the orientation relative to the core. Using the hand drill again on the input side of an existing channel will close the channel again. Channels cannot intersect one another."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Fuel channels are channels that follow the core's orientation, i.e. either the input or output side is on the same face as the core's panel. Fuel channels can be loaded with Chicago Pile fuel rods using a $(l:nuclear/pileloader)fuel loader$(). The amount of fuel that fits into any given channel depends on its length, with one block of channel being able to hold one fuel rod."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ventilation channels are channels which are perpendicular to the core's orientation and therefore also to the fuel channels. Ventilation channels cool down fuel channels which touch (but not intersect) them if compressed air is supplied at a pressure of 1 PU via a $(l:nuclear/pilevent)vent$(). Passive cooling in the Chicago Pile is quite low, so while technically optional, vents are basically mandatory for every Pile in practice."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Channels drilled from the top are for $(l:nuclear/pilecontrol)control rods$(). Control rods are used to reduce the interactiion between fuel channels in larger Pile setups, although smaller setups are usually fine without control rods. Still, throttling the reactor can be useful when cycling fuel, Тем не менее, регулирование потока в реакторе может быть полезно при циклической смене топлива. since the window for extracting pure plutonium-239 is quite small."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "<>br>If the Pile is disassembled, channels can be drilled again without having to remove all the attachments like fuel loaders and vents, simply shift-click the attachment with the hand drill and a channel will be drilled into the Pile behind it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "See also:$(br)* $(l:nuclear/pileop)Chicago Pile Operation$()"
+    }
+  ]
+}

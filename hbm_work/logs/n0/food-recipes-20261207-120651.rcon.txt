@@ -1,0 +1,44 @@
+recipe=hbm1201machine:food/can_empty result=hbm1201resource:can_empty count=1
+
+recipe=hbm1201machine:food/bottle_empty result=hbm1201resource:bottle_empty count=6
+
+recipe=hbm1201machine:food/bottle2_empty result=hbm1201resource:bottle2_empty count=6
+
+recipe=hbm1201machine:food/quesadilla result=hbm1201resource:quesadilla count=3
+
+recipe=hbm1201machine:food/syringe_empty result=hbm1201resource:syringe_empty count=6
+
+recipe=hbm1201machine:food/syringe_metal_empty result=hbm1201resource:syringe_metal_empty count=6
+
+recipe=hbm1201machine:food/syringe_metal_stimpak result=hbm1201resource:syringe_metal_stimpak count=1
+
+recipe=hbm1201machine:food/syringe_metal_medx result=hbm1201resource:syringe_metal_medx count=1
+
+recipe=hbm1201machine:food/syringe_metal_psycho result=hbm1201resource:syringe_metal_psycho count=1
+
+recipe=hbm1201machine:food/syringe_metal_super result=hbm1201resource:syringe_metal_super count=1
+
+recipe=hbm1201machine:food/med_bag result=hbm1201resource:med_bag count=1
+
+recipe=hbm1201machine:food/can_smart result=hbm1201resource:can_smart count=1
+
+recipe=hbm1201machine:food/can_mrsugar result=hbm1201resource:can_mrsugar count=1
+
+recipe=hbm1201machine:food/can_overcharge result=hbm1201resource:can_overcharge count=1
+
+recipe=hbm1201machine:food/bottle_nuka result=hbm1201resource:bottle_nuka count=1
+
+recipe=hbm1201machine:food/bottle_cherry result=hbm1201resource:bottle_cherry count=1
+
+recipe=hbm1201machine:food/bottle_quantum result=hbm1201resource:bottle_quantum count=1
+
+recipe=hbm1201machine:food/bottle_sparkle result=hbm1201resource:bottle_sparkle count=1
+
+recipe=hbm1201machine:food/bottle_rad result=hbm1201resource:bottle_rad count=1
+
+recipe=hbm1201machine:food/bottle2_korl result=hbm1201resource:bottle2_korl count=1
+
+recipe=hbm1201machine:food/bottle2_fritz result=hbm1201resource:bottle2_fritz count=1
+
+Stopping the server
+

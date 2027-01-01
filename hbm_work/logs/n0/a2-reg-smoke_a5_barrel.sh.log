@@ -1,0 +1,9 @@
+  PASS no server exceptions
+  PASS bucket -> tank
+  PASS empty bucket moved to output
+  PASS mode persisted
+  PASS pipe attaches to empty generic tank
+  PASS barrel menu uses MenuDataBuilder (amount=1000, mode=0)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/a5-barrel-20261107-203317.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/a5-barrel-20261107-203317.rcon.txt
+[a5-barrel] PASS

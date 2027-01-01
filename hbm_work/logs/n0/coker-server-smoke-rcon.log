@@ -1,0 +1,8 @@
+Changed the block at 20, 150, 20
+
+20, 150, 20 has the following block data: {x: 20, y: 150, z: 20, id: "hbm1201machine:machine", behavior: {heat: 0, side_down: "BOTH", side_west: "BOTH", side_north: "BOTH", side_up: "BOTH", inventory: {Size: 2, Items: []}, side_east: "BOTH", t0_type: "hbm1201resource:heavyoil", t0_p: 0s, progress: 0, side_south: "BOTH", t1_p: 0s, t1_type: "hbm1201resource:oil_coker"}, formed: 1b}
+
+Modified block data of 20, 150, 20
+
+20, 150, 20 has the following block data: {x: 20, y: 150, z: 20, id: "hbm1201machine:machine", behavior: {heat: 81792, side_down: "BOTH", side_west: "BOTH", side_north: "BOTH", side_up: "BOTH", inventory: {Size: 2, Items: []}, side_east: "BOTH", t0_type: "hbm1201resource:heavyoil", t0_p: 0s, progress: 0, side_south: "BOTH", t1_p: 0s, t1_type: "hbm1201resource:oil_coker"}, formed: 1b}
+

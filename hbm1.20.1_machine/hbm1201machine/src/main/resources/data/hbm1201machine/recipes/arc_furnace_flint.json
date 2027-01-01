@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:arc_furnace",
+  "ingredient": {
+    "item": "minecraft:flint"
+  },
+  "result": {
+    "item": "hbm1201resource:nugget_silicon",
+    "count": 4
+  },
+  "energy": 1000,
+  "processingTime": 400
+}

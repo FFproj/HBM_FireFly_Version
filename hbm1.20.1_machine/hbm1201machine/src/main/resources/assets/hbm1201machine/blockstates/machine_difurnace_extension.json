@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hbm1201machine:block/machine_difurnace_extension" },
+    "facing=east":  { "model": "hbm1201machine:block/machine_difurnace_extension" },
+    "facing=south": { "model": "hbm1201machine:block/machine_difurnace_extension" },
+    "facing=west":  { "model": "hbm1201machine:block/machine_difurnace_extension" }
+  }
+}

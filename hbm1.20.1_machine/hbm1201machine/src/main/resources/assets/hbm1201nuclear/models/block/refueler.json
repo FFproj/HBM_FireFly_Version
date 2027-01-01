@@ -1,0 +1,16 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "machine": "refueler",
+  "namespace": "hbm1201nuclear",
+  "model": "hbm1201nuclear:models/machines/refueler.obj",
+  "mtl_override": "hbm1201nuclear:models/machines/refueler.mtl",
+  "automatic_culling": false,
+  "ambientocclusion": false,
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201nuclear:block/refueler"
+  },
+  "render_type": "cutout",
+  "mode": "whole"
+}

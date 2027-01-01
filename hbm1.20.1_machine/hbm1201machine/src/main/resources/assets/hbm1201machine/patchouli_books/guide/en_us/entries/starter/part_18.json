@@ -1,0 +1,12 @@
+{
+  "name": "About the Author",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201machine:guide_book",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "vær is just a guy who has been trapped in the grey void featured in the Talking Heads' $(o)Once In A Lifetime$() for too long. He once found a studio door, but to his dismay found out it was a cardboard cut-out."
+    }
+  ]
+}

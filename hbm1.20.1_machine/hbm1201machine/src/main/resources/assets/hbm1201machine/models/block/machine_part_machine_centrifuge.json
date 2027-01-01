@@ -1,0 +1,11 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "machine": "machine_centrifuge",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": { "particle": "hbm1201machine:block/machine_centrifuge" },
+  "render_type": "cutout",
+  "ambientocclusion": false,
+  "mode": "slice",
+  "namespace": "hbm1201machine"
+}

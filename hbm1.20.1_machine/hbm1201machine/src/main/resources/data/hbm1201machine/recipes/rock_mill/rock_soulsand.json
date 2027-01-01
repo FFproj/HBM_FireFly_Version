@@ -1,0 +1,17 @@
+{
+  "type": "hbm1201machine:rock_mill",
+  "duration": 100,
+  "power": 25,
+  "item_inputs": [
+    { "item": "minecraft:soul_sand", "count": 1 }
+  ],
+  "fluid_input": { "fluid": "minecraft:water", "amount": 250 },
+  "chance_outputs": [
+    { "item": "minecraft:sand", "count": 1, "weight": 50 },
+    { "item": "hbm1201resource:powder_fire", "count": 1, "weight": 25 },
+    { "item": "hbm1201resource:powder_uranium", "count": 1, "weight": 15 },
+    { "item": "minecraft:blaze_powder", "count": 1, "weight": 5 },
+    { "item": "minecraft:nether_wart", "count": 1, "weight": 5 }
+  ],
+  "fluid_output": { "fluid": "minecraft:lava", "amount": 100 }
+}

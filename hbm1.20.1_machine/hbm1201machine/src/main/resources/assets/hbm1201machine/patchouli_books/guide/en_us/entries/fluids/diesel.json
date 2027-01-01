@@ -1,0 +1,12 @@
+{
+  "name": "Diesel",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Diesel can be obtained by $(l:machines/fractioning)fractioning$() $(l:fluids/light_oil)light oil$() or $(l:fluids/naphtha)naphtha$(). It is primarily used as a combustible $(l:fluids/type_fuels)fuel$() source, however it may also be $(l:machines/crackingtower)cracked$() for additional $(l:fluids/kerosene)kerosene$() and $(l:fluids/petroleum_gas)petroleum gas$()."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hbm1201machine:block/deco_crt_blinking", "y": 180 },
+    "facing=east":  { "model": "hbm1201machine:block/deco_crt_blinking", "y": 270 },
+    "facing=south": { "model": "hbm1201machine:block/deco_crt_blinking", "y": 0 },
+    "facing=west":  { "model": "hbm1201machine:block/deco_crt_blinking", "y": 90 }
+  }
+}

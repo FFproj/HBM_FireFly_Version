@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RDM",
+    " PB",
+    " P "
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:ingot_polymer"
+    },
+    "D": {
+      "item": "hbm1201resource:ingot_dura_steel"
+    },
+    "R": {
+      "item": "hbm1201resource:bolt_dura"
+    },
+    "M": {
+      "item": "hbm1201resource:motor"
+    },
+    "B": {
+      "item": "hbm1201resource:battery_lead"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:elec_pickaxe"
+  }
+}

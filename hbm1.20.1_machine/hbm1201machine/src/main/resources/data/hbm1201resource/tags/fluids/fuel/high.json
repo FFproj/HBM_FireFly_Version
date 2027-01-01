@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:deuterium",
+    "hbm1201resource:tritium",
+    "hbm1201resource:diesel",
+    "hbm1201resource:lpg",
+    "hbm1201resource:biofuel",
+    "hbm1201resource:nitan",
+    "hbm1201resource:hydrogen",
+    "hbm1201resource:balefire",
+    "hbm1201resource:gasoline",
+    "hbm1201resource:ethanol",
+    "hbm1201resource:diesel_crack",
+    "hbm1201resource:gasoline_leaded",
+    "hbm1201resource:reformate",
+    "hbm1201resource:xylene",
+    "hbm1201resource:diesel_reform",
+    "hbm1201resource:diesel_crack_reform"
+  ]
+}

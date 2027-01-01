@@ -1,0 +1,12 @@
+{
+  "name": "芝加哥反应堆控制棒",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:pile_rod_uranium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "控制棒可放在$(l:nuclear/pile)芝加哥反应堆$()垂直钻出的通道顶部。插入控制棒后会降低燃料通道之间的反应性。控制棒可通过红石信号控制：有信号时会完全抽出；也可通过$(l:advanced/rorcontroller)无线红石控制器$()进行更精细的设置。$(br2)另见：$(br)* $(l:nuclear/pileloader)芝加哥反应堆燃料装填器$()$(br)* $(l:nuclear/pilevent)芝加哥反应堆通风口$()"
+    }
+  ]
+}

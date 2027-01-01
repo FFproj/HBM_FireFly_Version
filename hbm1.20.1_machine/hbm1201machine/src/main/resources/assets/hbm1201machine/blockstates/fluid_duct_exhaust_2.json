@@ -1,0 +1,57 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "hbm1201machine:block/boxduct_exhaust_2_core"
+      }
+    },
+    {
+      "when": {
+        "north": "true"
+      },
+      "apply": {
+        "model": "hbm1201machine:block/boxduct_exhaust_2_north"
+      }
+    },
+    {
+      "when": {
+        "east": "true"
+      },
+      "apply": {
+        "model": "hbm1201machine:block/boxduct_exhaust_2_east"
+      }
+    },
+    {
+      "when": {
+        "south": "true"
+      },
+      "apply": {
+        "model": "hbm1201machine:block/boxduct_exhaust_2_south"
+      }
+    },
+    {
+      "when": {
+        "west": "true"
+      },
+      "apply": {
+        "model": "hbm1201machine:block/boxduct_exhaust_2_west"
+      }
+    },
+    {
+      "when": {
+        "up": "true"
+      },
+      "apply": {
+        "model": "hbm1201machine:block/boxduct_exhaust_2_up"
+      }
+    },
+    {
+      "when": {
+        "down": "true"
+      },
+      "apply": {
+        "model": "hbm1201machine:block/boxduct_exhaust_2_down"
+      }
+    }
+  ]
+}

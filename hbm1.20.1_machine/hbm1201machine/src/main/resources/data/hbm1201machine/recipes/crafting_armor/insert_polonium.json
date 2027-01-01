@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DPD",
+    "PSP",
+    "DPD"
+  ],
+  "key": {
+    "D": {
+      "item": "hbm1201resource:ducttape"
+    },
+    "P": {
+      "tag": "forge:plates/iron"
+    },
+    "S": {
+      "tag": "forge:storage_blocks/polonium"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:insert_polonium"
+  }
+}

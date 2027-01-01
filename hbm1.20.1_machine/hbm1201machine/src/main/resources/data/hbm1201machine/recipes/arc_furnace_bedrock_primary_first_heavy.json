@@ -1,0 +1,18 @@
+{
+  "type": "hbm1201machine:arc_furnace",
+  "ingredient": {
+    "item": "hbm1201resource:bedrock_ore_primary_first_heavy"
+  },
+  "molten_outputs": [
+    {
+      "material": "tungsten",
+      "amount": 360
+    },
+    {
+      "material": "lead",
+      "amount": 144
+    }
+  ],
+  "energy": 1000,
+  "processingTime": 400
+}

@@ -1,0 +1,5 @@
+{
+  "type": "hbm1201machine:combination",
+  "input": { "tag": "forge:dusts/sodium" },
+  "fluid": { "fluid": "hbm1201resource:sodium", "amount": 100 }
+}

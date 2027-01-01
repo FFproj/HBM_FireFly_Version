@@ -1,0 +1,6 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded
+
+[soyuz] structure built at BlockPos{x=4, y=-60, z=4}
+
+4, -56, 4 has the following block data: {oxygen_p: 0s, kerosene_p: 0s, inventory: {Size: 27, Items: []}}
+

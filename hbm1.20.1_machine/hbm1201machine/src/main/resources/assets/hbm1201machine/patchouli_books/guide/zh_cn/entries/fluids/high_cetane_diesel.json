@@ -1,0 +1,12 @@
+{
+  "name": "高十六烷值柴油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "混合$(l:fluids/reformate)重整油$()与$(l:fluids/diesel)柴油$()可首次获得高十六烷值柴油。用作可燃$(l:fluids/type_fuels)燃料$()。也可对$(l:fluids/desulfurized_naphtha)脱硫石脑油$()或$(l:fluids/desulfurized_light_oil)脱硫轻油$()进行$(l:machines/fractioning)分馏$()获得。"
+    }
+  ]
+}

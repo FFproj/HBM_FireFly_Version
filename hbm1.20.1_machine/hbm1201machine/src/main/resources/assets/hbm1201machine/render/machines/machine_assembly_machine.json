@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_assembly_machine",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_assembly_machine.obj",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_assembly_machine",
+      "render_type": "cutout",
+      "cull": false
+    }
+  },
+  "static_groups": [
+    "Base",
+    "Frame"
+  ],
+  "animated_groups": [
+    {
+      "group": "Ring",
+      "pivot": [0.5, 1.5, 0.5],
+      "axis": "Y",
+      "mode": "continuous",
+      "state": "working",
+      "speed": 8.0
+    },
+    {
+      "group": "Ring2",
+      "pivot": [0.5, 1.5, 0.5],
+      "axis": "Y",
+      "mode": "continuous",
+      "state": "working",
+      "speed": 8.0
+    },
+    {
+      "group": "ArmLower1",
+      "parent": "Ring",
+      "pivot": [-0.4375, 1.625, 0.5],
+      "axis": "Z",
+      "mode": "oscillate_rot",
+      "state": "working",
+      "speed": 0.08,
+      "distance": 25.0
+    },
+    {
+      "group": "ArmUpper1",
+      "parent": "ArmLower1",
+      "pivot": [-0.4375, 2.375, 0.5],
+      "axis": "Z",
+      "mode": "oscillate_rot",
+      "state": "working",
+      "speed": 0.11,
+      "distance": 20.0
+    },
+    {
+      "group": "Head1",
+      "parent": "ArmUpper1",
+      "pivot": [0.0625, 2.375, 0.5],
+      "axis": "Z",
+      "mode": "oscillate_rot",
+      "state": "working",
+      "speed": 0.15,
+      "distance": 15.0
+    },
+    {
+      "group": "Spike1",
+      "parent": "Head1",
+      "axis": "Y",
+      "mode": "oscillate",
+      "state": "working",
+      "speed": 0.2,
+      "distance": 0.25
+    },
+    {
+      "group": "ArmLower2",
+      "parent": "Ring",
+      "pivot": [1.4375, 1.625, 0.5],
+      "axis": "Z",
+      "mode": "oscillate_rot",
+      "state": "working",
+      "speed": 0.08,
+      "distance": -25.0
+    },
+    {
+      "group": "ArmUpper2",
+      "parent": "ArmLower2",
+      "pivot": [1.4375, 2.375, 0.5],
+      "axis": "Z",
+      "mode": "oscillate_rot",
+      "state": "working",
+      "speed": 0.11,
+      "distance": -20.0
+    },
+    {
+      "group": "Head2",
+      "parent": "ArmUpper2",
+      "pivot": [0.9375, 2.375, 0.5],
+      "axis": "Z",
+      "mode": "oscillate_rot",
+      "state": "working",
+      "speed": 0.15,
+      "distance": -15.0
+    },
+    {
+      "group": "Spike2",
+      "parent": "Head2",
+      "axis": "Y",
+      "mode": "oscillate",
+      "state": "working",
+      "speed": 0.2,
+      "distance": 0.25
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_assembly_machine.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

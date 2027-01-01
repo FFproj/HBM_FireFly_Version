@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PHP",
+    "PUP",
+    "DTD"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:centrifuge_element"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    },
+    "U": {
+      "item": "hbm1201resource:upgrade_shredder"
+    },
+    "D": {
+      "item": "hbm1201resource:ingot_polymer"
+    },
+    "T": {
+      "item": "hbm1201machine:machine_transformer"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:upgrade_centrifuge"
+  }
+}

@@ -1,0 +1,562 @@
+Compiled from "GUIScreenSatCoord.java"
+public class com.hbm.inventory.gui.GUIScreenSatCoord extends net.minecraft.client.gui.GuiScreen {
+  protected static final net.minecraft.util.ResourceLocation texture;
+
+  protected int xSize;
+
+  protected int ySize;
+
+  protected int guiLeft;
+
+  protected int guiTop;
+
+  private final net.minecraft.entity.player.EntityPlayer player;
+
+  private net.minecraft.client.gui.GuiTextField xField;
+
+  private net.minecraft.client.gui.GuiTextField yField;
+
+  private net.minecraft.client.gui.GuiTextField zField;
+
+  public com.hbm.inventory.gui.GUIScreenSatCoord(net.minecraft.entity.player.EntityPlayer);
+    Code:
+       0: aload_0
+       1: invokespecial #31                 // Method net/minecraft/client/gui/GuiScreen."<init>":()V
+       4: aload_0
+       5: sipush        176
+       8: putfield      #33                 // Field xSize:I
+      11: aload_0
+      12: bipush        126
+      14: putfield      #35                 // Field ySize:I
+      17: aload_0
+      18: aload_1
+      19: putfield      #37                 // Field player:Lnet/minecraft/entity/player/EntityPlayer;
+      22: return
+
+  public void func_73866_w_();
+    Code:
+       0: aload_0
+       1: invokespecial #42                 // Method net/minecraft/client/gui/GuiScreen.func_73866_w_:()V
+       4: aload_0
+       5: aload_0
+       6: getfield      #45                 // Field field_146294_l:I
+       9: aload_0
+      10: getfield      #33                 // Field xSize:I
+      13: isub
+      14: iconst_2
+      15: idiv
+      16: putfield      #47                 // Field guiLeft:I
+      19: aload_0
+      20: aload_0
+      21: getfield      #50                 // Field field_146295_m:I
+      24: aload_0
+      25: getfield      #35                 // Field ySize:I
+      28: isub
+      29: iconst_2
+      30: idiv
+      31: putfield      #52                 // Field guiTop:I
+      34: iconst_1
+      35: invokestatic  #58                 // Method org/lwjgl/input/Keyboard.enableRepeatEvents:(Z)V
+      38: aload_0
+      39: new           #60                 // class net/minecraft/client/gui/GuiTextField
+      42: dup
+      43: aload_0
+      44: getfield      #64                 // Field field_146289_q:Lnet/minecraft/client/gui/FontRenderer;
+      47: aload_0
+      48: getfield      #47                 // Field guiLeft:I
+      51: bipush        66
+      53: iadd
+      54: aload_0
+      55: getfield      #52                 // Field guiTop:I
+      58: bipush        21
+      60: iadd
+      61: bipush        48
+      63: bipush        12
+      65: invokespecial #67                 // Method net/minecraft/client/gui/GuiTextField."<init>":(Lnet/minecraft/client/gui/FontRenderer;IIII)V
+      68: putfield      #69                 // Field xField:Lnet/minecraft/client/gui/GuiTextField;
+      71: aload_0
+      72: getfield      #69                 // Field xField:Lnet/minecraft/client/gui/GuiTextField;
+      75: iconst_m1
+      76: invokevirtual #73                 // Method net/minecraft/client/gui/GuiTextField.func_146193_g:(I)V
+      79: aload_0
+      80: getfield      #69                 // Field xField:Lnet/minecraft/client/gui/GuiTextField;
+      83: iconst_m1
+      84: invokevirtual #76                 // Method net/minecraft/client/gui/GuiTextField.func_146204_h:(I)V
+      87: aload_0
+      88: getfield      #69                 // Field xField:Lnet/minecraft/client/gui/GuiTextField;
+      91: iconst_0
+      92: invokevirtual #79                 // Method net/minecraft/client/gui/GuiTextField.func_146185_a:(Z)V
+      95: aload_0
+      96: getfield      #69                 // Field xField:Lnet/minecraft/client/gui/GuiTextField;
+      99: bipush        7
+     101: invokevirtual #82                 // Method net/minecraft/client/gui/GuiTextField.func_146203_f:(I)V
+     104: aload_0
+     105: new           #60                 // class net/minecraft/client/gui/GuiTextField
+     108: dup
+     109: aload_0
+     110: getfield      #64                 // Field field_146289_q:Lnet/minecraft/client/gui/FontRenderer;
+     113: aload_0
+     114: getfield      #47                 // Field guiLeft:I
+     117: bipush        66
+     119: iadd
+     120: aload_0
+     121: getfield      #52                 // Field guiTop:I
+     124: bipush        56
+     126: iadd
+     127: bipush        48
+     129: bipush        12
+     131: invokespecial #67                 // Method net/minecraft/client/gui/GuiTextField."<init>":(Lnet/minecraft/client/gui/FontRenderer;IIII)V
+     134: putfield      #84                 // Field yField:Lnet/minecraft/client/gui/GuiTextField;
+     137: aload_0
+     138: getfield      #84                 // Field yField:Lnet/minecraft/client/gui/GuiTextField;
+     141: iconst_m1
+     142: invokevirtual #73                 // Method net/minecraft/client/gui/GuiTextField.func_146193_g:(I)V
+     145: aload_0
+     146: getfield      #84                 // Field yField:Lnet/minecraft/client/gui/GuiTextField;
+     149: iconst_m1
+     150: invokevirtual #76                 // Method net/minecraft/client/gui/GuiTextField.func_146204_h:(I)V
+     153: aload_0
+     154: getfield      #84                 // Field yField:Lnet/minecraft/client/gui/GuiTextField;
+     157: iconst_0
+     158: invokevirtual #79                 // Method net/minecraft/client/gui/GuiTextField.func_146185_a:(Z)V
+     161: aload_0
+     162: getfield      #84                 // Field yField:Lnet/minecraft/client/gui/GuiTextField;
+     165: bipush        7
+     167: invokevirtual #82                 // Method net/minecraft/client/gui/GuiTextField.func_146203_f:(I)V
+     170: aload_0
+     171: new           #60                 // class net/minecraft/client/gui/GuiTextField
+     174: dup
+     175: aload_0
+     176: getfield      #64                 // Field field_146289_q:Lnet/minecraft/client/gui/FontRenderer;
+     179: aload_0
+     180: getfield      #47                 // Field guiLeft:I
+     183: bipush        66
+     185: iadd
+     186: aload_0
+     187: getfield      #52                 // Field guiTop:I
+     190: bipush        92
+     192: iadd
+     193: bipush        48
+     195: bipush        12
+     197: invokespecial #67                 // Method net/minecraft/client/gui/GuiTextField."<init>":(Lnet/minecraft/client/gui/FontRenderer;IIII)V
+     200: putfield      #86                 // Field zField:Lnet/minecraft/client/gui/GuiTextField;
+     203: aload_0
+     204: getfield      #86                 // Field zField:Lnet/minecraft/client/gui/GuiTextField;
+     207: iconst_m1
+     208: invokevirtual #73                 // Method net/minecraft/client/gui/GuiTextField.func_146193_g:(I)V
+     211: aload_0
+     212: getfield      #86                 // Field zField:Lnet/minecraft/client/gui/GuiTextField;
+     215: iconst_m1
+     216: invokevirtual #76                 // Method net/minecraft/client/gui/GuiTextField.func_146204_h:(I)V
+     219: aload_0
+     220: getfield      #86                 // Field zField:Lnet/minecraft/client/gui/GuiTextField;
+     223: iconst_0
+     224: invokevirtual #79                 // Method net/minecraft/client/gui/GuiTextField.func_146185_a:(Z)V
+     227: aload_0
+     228: getfield      #86                 // Field zField:Lnet/minecraft/client/gui/GuiTextField;
+     231: bipush        7
+     233: invokevirtual #82                 // Method net/minecraft/client/gui/GuiTextField.func_146203_f:(I)V
+     236: return
+
+  protected void func_73864_a(int, int, int);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: iload_2
+       3: iload_3
+       4: invokespecial #90                 // Method net/minecraft/client/gui/GuiScreen.func_73864_a:(III)V
+       7: getstatic     #96                 // Field com/hbm/items/tool/ItemSatInterface.currentSat:Lcom/hbm/saveddata/satellites/Satellite;
+      10: ifnonnull     14
+      13: return
+      14: aload_0
+      15: getfield      #69                 // Field xField:Lnet/minecraft/client/gui/GuiTextField;
+      18: iload_1
+      19: iload_2
+      20: iload_3
+      21: invokevirtual #99                 // Method net/minecraft/client/gui/GuiTextField.func_146192_a:(III)V
+      24: getstatic     #96                 // Field com/hbm/items/tool/ItemSatInterface.currentSat:Lcom/hbm/saveddata/satellites/Satellite;
+      27: getfield      #103                // Field com/hbm/saveddata/satellites/Satellite.coordAcs:Ljava/util/List;
+      30: getstatic     #107                // Field com/hbm/saveddata/satellites/Satellite$CoordActions.HAS_Y:Lcom/hbm/saveddata/satellites/Satellite$CoordActions;
+      33: invokeinterface #113,  2          // InterfaceMethod java/util/List.contains:(Ljava/lang/Object;)Z
+      38: ifeq          51
+      41: aload_0
+      42: getfield      #84                 // Field yField:Lnet/minecraft/client/gui/GuiTextField;
+      45: iload_1
+      46: iload_2
+      47: iload_3
+      48: invokevirtual #99                 // Method net/minecraft/client/gui/GuiTextField.func_146192_a:(III)V
+      51: aload_0
+      52: getfield      #86                 // Field zField:Lnet/minecraft/client/gui/GuiTextField;
+      55: iload_1
+      56: iload_2
+      57: iload_3
+      58: invokevirtual #99                 // Method net/minecraft/client/gui/GuiTextField.func_146192_a:(III)V
+      61: iload_1
+      62: aload_0
+      63: getfield      #47                 // Field guiLeft:I
+      66: sipush        133
+      69: iadd
+      70: if_icmplt     347
+      73: iload_1
+      74: aload_0
+      75: getfield      #47                 // Field guiLeft:I
+      78: sipush        133
+      81: iadd
+      82: bipush        18
+      84: iadd
+      85: if_icmpge     347
+      88: iload_2
+      89: aload_0
+      90: getfield      #52                 // Field guiTop:I
+      93: bipush        52
+      95: iadd
+      96: if_icmplt     347
+      99: iload_2
+     100: aload_0
+     101: getfield      #52                 // Field guiTop:I
+     104: bipush        52
+     106: iadd
+     107: bipush        18
+     109: iadd
+     110: if_icmpge     347
+     113: aload_0
+     114: getfield      #37                 // Field player:Lnet/minecraft/entity/player/EntityPlayer;
+     117: ifnull        347
+     120: aload_0
+     121: getfield      #69                 // Field xField:Lnet/minecraft/client/gui/GuiTextField;
+     124: invokevirtual #117                // Method net/minecraft/client/gui/GuiTextField.func_146179_b:()Ljava/lang/String;
+     127: invokestatic  #123                // Method org/apache/commons/lang3/math/NumberUtils.isNumber:(Ljava/lang/String;)Z
+     130: ifeq          347
+     133: aload_0
+     134: getfield      #86                 // Field zField:Lnet/minecraft/client/gui/GuiTextField;
+     137: invokevirtual #117                // Method net/minecraft/client/gui/GuiTextField.func_146179_b:()Ljava/lang/String;
+     140: invokestatic  #123                // Method org/apache/commons/lang3/math/NumberUtils.isNumber:(Ljava/lang/String;)Z
+     143: ifeq          347
+     146: getstatic     #96                 // Field com/hbm/items/tool/ItemSatInterface.currentSat:Lcom/hbm/saveddata/satellites/Satellite;
+     149: getfield      #103                // Field com/hbm/saveddata/satellites/Satellite.coordAcs:Ljava/util/List;
+     152: getstatic     #107                // Field com/hbm/saveddata/satellites/Satellite$CoordActions.HAS_Y:Lcom/hbm/saveddata/satellites/Satellite$CoordActions;
+     155: invokeinterface #113,  2          // InterfaceMethod java/util/List.contains:(Ljava/lang/Object;)Z
+     160: ifeq          268
+     163: aload_0
+     164: getfield      #84                 // Field yField:Lnet/minecraft/client/gui/GuiTextField;
+     167: invokevirtual #117                // Method net/minecraft/client/gui/GuiTextField.func_146179_b:()Ljava/lang/String;
+     170: invokestatic  #123                // Method org/apache/commons/lang3/math/NumberUtils.isNumber:(Ljava/lang/String;)Z
+     173: ifeq          347
+     176: aload_0
+     177: getfield      #127                // Field field_146297_k:Lnet/minecraft/client/Minecraft;
+     180: invokevirtual #133                // Method net/minecraft/client/Minecraft.func_147118_V:()Lnet/minecraft/client/audio/SoundHandler;
+     183: new           #135                // class net/minecraft/util/ResourceLocation
+     186: dup
+     187: ldc           #137                // String hbm:item.techBleep
+     189: invokespecial #140                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     192: fconst_1
+     193: invokestatic  #146                // Method net/minecraft/client/audio/PositionedSoundRecord.func_147674_a:(Lnet/minecraft/util/ResourceLocation;F)Lnet/minecraft/client/audio/PositionedSoundRecord;
+     196: invokevirtual #152                // Method net/minecraft/client/audio/SoundHandler.func_147682_a:(Lnet/minecraft/client/audio/ISound;)V
+     199: getstatic     #158                // Field com/hbm/packet/PacketDispatcher.wrapper:Lcom/hbm/main/NetworkHandler;
+     202: new           #160                // class com/hbm/packet/toserver/SatCoordPacket
+     205: dup
+     206: aload_0
+     207: getfield      #69                 // Field xField:Lnet/minecraft/client/gui/GuiTextField;
+     210: invokevirtual #117                // Method net/minecraft/client/gui/GuiTextField.func_146179_b:()Ljava/lang/String;
+     213: invokestatic  #166                // Method java/lang/Double.parseDouble:(Ljava/lang/String;)D
+     216: d2i
+     217: aload_0
+     218: getfield      #84                 // Field yField:Lnet/minecraft/client/gui/GuiTextField;
+     221: invokevirtual #117                // Method net/minecraft/client/gui/GuiTextField.func_146179_b:()Ljava/lang/String;
+     224: invokestatic  #166                // Method java/lang/Double.parseDouble:(Ljava/lang/String;)D
+     227: d2i
+     228: aload_0
+     229: getfield      #86                 // Field zField:Lnet/minecraft/client/gui/GuiTextField;
+     232: invokevirtual #117                // Method net/minecraft/client/gui/GuiTextField.func_146179_b:()Ljava/lang/String;
+     235: invokestatic  #166                // Method java/lang/Double.parseDouble:(Ljava/lang/String;)D
+     238: d2i
+     239: aload_0
+     240: getfield      #37                 // Field player:Lnet/minecraft/entity/player/EntityPlayer;
+     243: invokevirtual #172                // Method net/minecraft/entity/player/EntityPlayer.func_70694_bm:()Lnet/minecraft/item/ItemStack;
+     246: invokestatic  #178                // InterfaceMethod com/hbm/items/ISatChip.getFreqS:(Lnet/minecraft/item/ItemStack;)I
+     249: invokespecial #181                // Method com/hbm/packet/toserver/SatCoordPacket."<init>":(IIII)V
+     252: invokevirtual #187                // Method com/hbm/main/NetworkHandler.sendToServer:(Lcpw/mods/fml/common/network/simpleimpl/IMessage;)V
+     255: aload_0
+     256: getfield      #127                // Field field_146297_k:Lnet/minecraft/client/Minecraft;
+     259: getfield      #191                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityClientPlayerMP;
+     262: invokevirtual #196                // Method net/minecraft/client/entity/EntityClientPlayerMP.func_71053_j:()V
+     265: goto          347
+     268: aload_0
+     269: getfield      #127                // Field field_146297_k:Lnet/minecraft/client/Minecraft;
+     272: invokevirtual #133                // Method net/minecraft/client/Minecraft.func_147118_V:()Lnet/minecraft/client/audio/SoundHandler;
+     275: new           #135                // class net/minecraft/util/ResourceLocation
+     278: dup
+     279: ldc           #137                // String hbm:item.techBleep
+     281: invokespecial #140                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     284: fconst_1
+     285: invokestatic  #146                // Method net/minecraft/client/audio/PositionedSoundRecord.func_147674_a:(Lnet/minecraft/util/ResourceLocation;F)Lnet/minecraft/client/audio/PositionedSoundRecord;
+     288: invokevirtual #152                // Method net/minecraft/client/audio/SoundHandler.func_147682_a:(Lnet/minecraft/client/audio/ISound;)V
+     291: getstatic     #158                // Field com/hbm/packet/PacketDispatcher.wrapper:Lcom/hbm/main/NetworkHandler;
+     294: new           #160                // class com/hbm/packet/toserver/SatCoordPacket
+     297: dup
+     298: aload_0
+     299: getfield      #69                 // Field xField:Lnet/minecraft/client/gui/GuiTextField;
+     302: invokevirtual #117                // Method net/minecraft/client/gui/GuiTextField.func_146179_b:()Ljava/lang/String;
+     305: invokestatic  #166                // Method java/lang/Double.parseDouble:(Ljava/lang/String;)D
+     308: d2i
+     309: iconst_0
+     310: aload_0
+     311: getfield      #86                 // Field zField:Lnet/minecraft/client/gui/GuiTextField;
+     314: invokevirtual #117                // Method net/minecraft/client/gui/GuiTextField.func_146179_b:()Ljava/lang/String;
+     317: invokestatic  #166                // Method java/lang/Double.parseDouble:(Ljava/lang/String;)D
+     320: d2i
+     321: aload_0
+     322: getfield      #37                 // Field player:Lnet/minecraft/entity/player/EntityPlayer;
+     325: invokevirtual #172                // Method net/minecraft/entity/player/EntityPlayer.func_70694_bm:()Lnet/minecraft/item/ItemStack;
+     328: invokestatic  #178                // InterfaceMethod com/hbm/items/ISatChip.getFreqS:(Lnet/minecraft/item/ItemStack;)I
+     331: invokespecial #181                // Method com/hbm/packet/toserver/SatCoordPacket."<init>":(IIII)V
+     334: invokevirtual #187                // Method com/hbm/main/NetworkHandler.sendToServer:(Lcpw/mods/fml/common/network/simpleimpl/IMessage;)V
+     337: aload_0
+     338: getfield      #127                // Field field_146297_k:Lnet/minecraft/client/Minecraft;
+     341: getfield      #191                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityClientPlayerMP;
+     344: invokevirtual #196                // Method net/minecraft/client/entity/EntityClientPlayerMP.func_71053_j:()V
+     347: return
+
+  public void func_73863_a(int, int, float);
+    Code:
+       0: aload_0
+       1: invokevirtual #204                // Method func_146276_q_:()V
+       4: aload_0
+       5: fload_3
+       6: iload_1
+       7: iload_2
+       8: invokevirtual #208                // Method drawGuiContainerBackgroundLayer:(FII)V
+      11: sipush        2896
+      14: invokestatic  #213                // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+      17: sipush        2896
+      20: invokestatic  #216                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+      23: aload_0
+      24: iload_1
+      25: iload_2
+      26: invokevirtual #220                // Method drawGuiContainerForegroundLayer:(II)V
+      29: sipush        2896
+      32: invokestatic  #213                // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+      35: return
+
+  public boolean func_73868_f();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  protected void drawGuiContainerForegroundLayer(int, int);
+    Code:
+       0: aload_0
+       1: getfield      #69                 // Field xField:Lnet/minecraft/client/gui/GuiTextField;
+       4: invokevirtual #229                // Method net/minecraft/client/gui/GuiTextField.func_146194_f:()V
+       7: getstatic     #96                 // Field com/hbm/items/tool/ItemSatInterface.currentSat:Lcom/hbm/saveddata/satellites/Satellite;
+      10: ifnull        37
+      13: getstatic     #96                 // Field com/hbm/items/tool/ItemSatInterface.currentSat:Lcom/hbm/saveddata/satellites/Satellite;
+      16: getfield      #103                // Field com/hbm/saveddata/satellites/Satellite.coordAcs:Ljava/util/List;
+      19: getstatic     #107                // Field com/hbm/saveddata/satellites/Satellite$CoordActions.HAS_Y:Lcom/hbm/saveddata/satellites/Satellite$CoordActions;
+      22: invokeinterface #113,  2          // InterfaceMethod java/util/List.contains:(Ljava/lang/Object;)Z
+      27: ifeq          37
+      30: aload_0
+      31: getfield      #84                 // Field yField:Lnet/minecraft/client/gui/GuiTextField;
+      34: invokevirtual #229                // Method net/minecraft/client/gui/GuiTextField.func_146194_f:()V
+      37: aload_0
+      38: getfield      #86                 // Field zField:Lnet/minecraft/client/gui/GuiTextField;
+      41: invokevirtual #229                // Method net/minecraft/client/gui/GuiTextField.func_146194_f:()V
+      44: return
+
+  protected void drawGuiContainerBackgroundLayer(float, int, int);
+    Code:
+       0: fconst_1
+       1: fconst_1
+       2: fconst_1
+       3: fconst_1
+       4: invokestatic  #233                // Method org/lwjgl/opengl/GL11.glColor4f:(FFFF)V
+       7: invokestatic  #237                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      10: invokevirtual #241                // Method net/minecraft/client/Minecraft.func_110434_K:()Lnet/minecraft/client/renderer/texture/TextureManager;
+      13: getstatic     #243                // Field texture:Lnet/minecraft/util/ResourceLocation;
+      16: invokevirtual #249                // Method net/minecraft/client/renderer/texture/TextureManager.func_110577_a:(Lnet/minecraft/util/ResourceLocation;)V
+      19: aload_0
+      20: aload_0
+      21: getfield      #47                 // Field guiLeft:I
+      24: aload_0
+      25: getfield      #52                 // Field guiTop:I
+      28: iconst_0
+      29: iconst_0
+      30: aload_0
+      31: getfield      #33                 // Field xSize:I
+      34: aload_0
+      35: getfield      #35                 // Field ySize:I
+      38: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+      41: aload_0
+      42: getfield      #69                 // Field xField:Lnet/minecraft/client/gui/GuiTextField;
+      45: invokevirtual #256                // Method net/minecraft/client/gui/GuiTextField.func_146206_l:()Z
+      48: ifeq          76
+      51: aload_0
+      52: aload_0
+      53: getfield      #47                 // Field guiLeft:I
+      56: bipush        61
+      58: iadd
+      59: aload_0
+      60: getfield      #52                 // Field guiTop:I
+      63: bipush        16
+      65: iadd
+      66: iconst_0
+      67: bipush        126
+      69: bipush        54
+      71: bipush        18
+      73: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+      76: aload_0
+      77: getfield      #84                 // Field yField:Lnet/minecraft/client/gui/GuiTextField;
+      80: invokevirtual #256                // Method net/minecraft/client/gui/GuiTextField.func_146206_l:()Z
+      83: ifeq          111
+      86: aload_0
+      87: aload_0
+      88: getfield      #47                 // Field guiLeft:I
+      91: bipush        61
+      93: iadd
+      94: aload_0
+      95: getfield      #52                 // Field guiTop:I
+      98: bipush        52
+     100: iadd
+     101: iconst_0
+     102: bipush        126
+     104: bipush        54
+     106: bipush        18
+     108: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+     111: aload_0
+     112: getfield      #86                 // Field zField:Lnet/minecraft/client/gui/GuiTextField;
+     115: invokevirtual #256                // Method net/minecraft/client/gui/GuiTextField.func_146206_l:()Z
+     118: ifeq          146
+     121: aload_0
+     122: aload_0
+     123: getfield      #47                 // Field guiLeft:I
+     126: bipush        61
+     128: iadd
+     129: aload_0
+     130: getfield      #52                 // Field guiTop:I
+     133: bipush        88
+     135: iadd
+     136: iconst_0
+     137: bipush        126
+     139: bipush        54
+     141: bipush        18
+     143: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+     146: getstatic     #96                 // Field com/hbm/items/tool/ItemSatInterface.currentSat:Lcom/hbm/saveddata/satellites/Satellite;
+     149: ifnull        259
+     152: getstatic     #96                 // Field com/hbm/items/tool/ItemSatInterface.currentSat:Lcom/hbm/saveddata/satellites/Satellite;
+     155: getfield      #103                // Field com/hbm/saveddata/satellites/Satellite.coordAcs:Ljava/util/List;
+     158: getstatic     #107                // Field com/hbm/saveddata/satellites/Satellite$CoordActions.HAS_Y:Lcom/hbm/saveddata/satellites/Satellite$CoordActions;
+     161: invokeinterface #113,  2          // InterfaceMethod java/util/List.contains:(Ljava/lang/Object;)Z
+     166: ifne          195
+     169: aload_0
+     170: aload_0
+     171: getfield      #47                 // Field guiLeft:I
+     174: bipush        61
+     176: iadd
+     177: aload_0
+     178: getfield      #52                 // Field guiTop:I
+     181: bipush        52
+     183: iadd
+     184: iconst_0
+     185: sipush        144
+     188: bipush        54
+     190: bipush        18
+     192: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+     195: aload_0
+     196: aload_0
+     197: getfield      #47                 // Field guiLeft:I
+     200: bipush        120
+     202: iadd
+     203: aload_0
+     204: getfield      #52                 // Field guiTop:I
+     207: bipush        17
+     209: iadd
+     210: sipush        194
+     213: iconst_0
+     214: bipush        7
+     216: bipush        7
+     218: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+     221: getstatic     #96                 // Field com/hbm/items/tool/ItemSatInterface.currentSat:Lcom/hbm/saveddata/satellites/Satellite;
+     224: getfield      #260                // Field com/hbm/saveddata/satellites/Satellite.satIface:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+     227: getstatic     #263                // Field com/hbm/saveddata/satellites/Satellite$Interfaces.SAT_COORD:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+     230: if_acmpne     259
+     233: aload_0
+     234: aload_0
+     235: getfield      #47                 // Field guiLeft:I
+     238: bipush        120
+     240: iadd
+     241: aload_0
+     242: getfield      #52                 // Field guiTop:I
+     245: bipush        25
+     247: iadd
+     248: sipush        194
+     251: iconst_0
+     252: bipush        7
+     254: bipush        7
+     256: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+     259: return
+
+  protected void func_73869_a(char, int);
+    Code:
+       0: aload_0
+       1: getfield      #69                 // Field xField:Lnet/minecraft/client/gui/GuiTextField;
+       4: iload_1
+       5: iload_2
+       6: invokevirtual #269                // Method net/minecraft/client/gui/GuiTextField.func_146201_a:(CI)Z
+       9: ifeq          15
+      12: goto          74
+      15: getstatic     #96                 // Field com/hbm/items/tool/ItemSatInterface.currentSat:Lcom/hbm/saveddata/satellites/Satellite;
+      18: ifnull        53
+      21: getstatic     #96                 // Field com/hbm/items/tool/ItemSatInterface.currentSat:Lcom/hbm/saveddata/satellites/Satellite;
+      24: getfield      #103                // Field com/hbm/saveddata/satellites/Satellite.coordAcs:Ljava/util/List;
+      27: getstatic     #107                // Field com/hbm/saveddata/satellites/Satellite$CoordActions.HAS_Y:Lcom/hbm/saveddata/satellites/Satellite$CoordActions;
+      30: invokeinterface #113,  2          // InterfaceMethod java/util/List.contains:(Ljava/lang/Object;)Z
+      35: ifeq          53
+      38: aload_0
+      39: getfield      #84                 // Field yField:Lnet/minecraft/client/gui/GuiTextField;
+      42: iload_1
+      43: iload_2
+      44: invokevirtual #269                // Method net/minecraft/client/gui/GuiTextField.func_146201_a:(CI)Z
+      47: ifeq          53
+      50: goto          74
+      53: aload_0
+      54: getfield      #86                 // Field zField:Lnet/minecraft/client/gui/GuiTextField;
+      57: iload_1
+      58: iload_2
+      59: invokevirtual #269                // Method net/minecraft/client/gui/GuiTextField.func_146201_a:(CI)Z
+      62: ifeq          68
+      65: goto          74
+      68: aload_0
+      69: iload_1
+      70: iload_2
+      71: invokespecial #271                // Method net/minecraft/client/gui/GuiScreen.func_73869_a:(CI)V
+      74: iload_2
+      75: iconst_1
+      76: if_icmpeq     96
+      79: iload_2
+      80: aload_0
+      81: getfield      #127                // Field field_146297_k:Lnet/minecraft/client/Minecraft;
+      84: getfield      #275                // Field net/minecraft/client/Minecraft.field_71474_y:Lnet/minecraft/client/settings/GameSettings;
+      87: getfield      #281                // Field net/minecraft/client/settings/GameSettings.field_151445_Q:Lnet/minecraft/client/settings/KeyBinding;
+      90: invokevirtual #287                // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+      93: if_icmpne     106
+      96: aload_0
+      97: getfield      #127                // Field field_146297_k:Lnet/minecraft/client/Minecraft;
+     100: getfield      #191                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityClientPlayerMP;
+     103: invokevirtual #196                // Method net/minecraft/client/entity/EntityClientPlayerMP.func_71053_j:()V
+     106: return
+
+  public void func_146281_b();
+    Code:
+       0: iconst_0
+       1: invokestatic  #58                 // Method org/lwjgl/input/Keyboard.enableRepeatEvents:(Z)V
+       4: return
+
+  static {};
+    Code:
+       0: new           #135                // class net/minecraft/util/ResourceLocation
+       3: dup
+       4: ldc_w         #294                // String hbm:textures/gui/satellites/gui_sat_coord.png
+       7: invokespecial #140                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+      10: putstatic     #243                // Field texture:Lnet/minecraft/util/ResourceLocation;
+      13: return
+}

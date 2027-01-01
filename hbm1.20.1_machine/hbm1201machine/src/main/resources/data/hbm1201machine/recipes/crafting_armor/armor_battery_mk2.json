@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PWP",
+    "PCP",
+    "PWP"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:ingot_pc"
+    },
+    "C": {
+      "item": "hbm1201resource:capacitor_niobium"
+    },
+    "W": {
+      "item": "hbm1201resource:wiring_red_copper"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:armor_battery_mk2"
+  }
+}

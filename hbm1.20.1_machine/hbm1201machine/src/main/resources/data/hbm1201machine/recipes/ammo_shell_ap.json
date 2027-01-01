@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "hbm1201machine:ammo_shell_stock" },
+    { "tag": "forge:ingots/tungsten" }
+  ],
+  "result": { "item": "hbm1201machine:ammo_shell_ap", "count": 2 }
+}

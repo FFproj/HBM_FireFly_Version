@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_diesel",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_diesel.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_diesel",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Generator"
+  ],
+  "animated_groups": [
+    {
+      "group": "Engine",
+      "axis": "X",
+      "mode": "oscillate",
+      "state": "working",
+      "speed": 0.2,
+      "distance": 0.006
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_diesel.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

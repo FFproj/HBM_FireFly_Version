@@ -1,0 +1,21 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:barbed_wire"
+      },
+      "count": 8
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:barbed_wire_acid",
+    "count": 8
+  },
+  "duration": 100,
+  "power": 100,
+  "fluid_input": {
+    "fluid": "hbm1201resource:peroxide",
+    "amount": 1000
+  }
+}

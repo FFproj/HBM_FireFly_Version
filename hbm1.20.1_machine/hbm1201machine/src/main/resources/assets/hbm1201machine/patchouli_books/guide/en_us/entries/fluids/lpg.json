@@ -1,0 +1,12 @@
+{
+  "name": "LPG",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "LPG can be produced by $(l:machines/compressor)compressing$() $(l:fluids/petroleum_gas)petroleum gas$() to '1PU'. It is primarily used as a combustible $(l:fluids/type_fuels)fuel$() source.$(br2)See also:$(br)$(l:oil/oil2)Advanced Oil Processing$()"
+    }
+  ]
+}

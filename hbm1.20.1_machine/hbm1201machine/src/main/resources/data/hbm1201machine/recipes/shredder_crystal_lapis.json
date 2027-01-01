@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:shredder",
+  "ingredient": {
+    "item": "hbm1201resource:crystal_lapis"
+  },
+  "result": {
+    "item": "hbm1201resource:powder_lapis",
+    "count": 8
+  }
+}

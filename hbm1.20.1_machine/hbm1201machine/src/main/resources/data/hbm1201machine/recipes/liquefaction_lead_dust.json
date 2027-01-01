@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:liquefaction",
+  "input": {
+    "item": "hbm1201resource:powder_lead"
+  },
+  "output": {
+    "fluid": "hbm1201resource:lead",
+    "amount": 100
+  }
+}

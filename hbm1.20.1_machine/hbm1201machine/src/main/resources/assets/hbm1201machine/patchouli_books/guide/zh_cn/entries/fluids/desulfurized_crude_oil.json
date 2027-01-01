@@ -1,0 +1,12 @@
+{
+  "name": "脱硫原油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "用$(l:machines/compressor)加压$()液氢对$(l:fluids/crude_oil)原油$()进行加氢处理可制得脱硫原油。可真空精炼出以下产品：$(br)$(l:fluids/vacuum_heavy_oil)减压重油$()$(br)$(l:fluids/vacuum_light_oil)减压轻油$()$(br)$(l:fluids/reformate)重整油$()$(br)$(l:fluids/reformate_gas)重整气$()$(br2)也可经$(l:machines/boiler)加热$()得到$(l:fluids/desulfurized_hot_crude_oil)热的脱硫原油$()。"
+    }
+  ]
+}

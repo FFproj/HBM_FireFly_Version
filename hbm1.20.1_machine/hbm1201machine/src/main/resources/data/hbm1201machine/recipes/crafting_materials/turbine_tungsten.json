@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    "BSB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "hbm1201resource:blade_tungsten"
+    },
+    "S": {
+      "item": "hbm1201resource:ingot_dura_steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:turbine_tungsten",
+    "count": 1
+  }
+}

@@ -1,0 +1,69 @@
+Compiled from "TileEntitySoyuzCapsule.java"
+public class com.hbm.tileentity.machine.storage.TileEntitySoyuzCapsule extends com.hbm.tileentity.TileEntityInventoryBase implements com.hbm.tileentity.IGUIProvider {
+  public com.hbm.tileentity.machine.storage.TileEntitySoyuzCapsule();
+    Code:
+       0: aload_0
+       1: bipush        19
+       3: invokespecial #12                 // Method com/hbm/tileentity/TileEntityInventoryBase."<init>":(I)V
+       6: return
+
+  public java.lang.String getName();
+    Code:
+       0: ldc           #18                 // String container.soyuzCapsule
+       2: areturn
+
+  public net.minecraft.util.AxisAlignedBB getRenderBoundingBox();
+    Code:
+       0: aload_0
+       1: getfield      #28                 // Field field_145851_c:I
+       4: iconst_1
+       5: isub
+       6: i2d
+       7: aload_0
+       8: getfield      #31                 // Field field_145848_d:I
+      11: iconst_1
+      12: isub
+      13: i2d
+      14: aload_0
+      15: getfield      #34                 // Field field_145849_e:I
+      18: iconst_1
+      19: isub
+      20: i2d
+      21: aload_0
+      22: getfield      #28                 // Field field_145851_c:I
+      25: iconst_2
+      26: iadd
+      27: i2d
+      28: aload_0
+      29: getfield      #31                 // Field field_145848_d:I
+      32: iconst_3
+      33: iadd
+      34: i2d
+      35: aload_0
+      36: getfield      #34                 // Field field_145849_e:I
+      39: iconst_2
+      40: iadd
+      41: i2d
+      42: invokestatic  #40                 // Method net/minecraft/util/AxisAlignedBB.func_72330_a:(DDDDDD)Lnet/minecraft/util/AxisAlignedBB;
+      45: areturn
+
+  public net.minecraft.inventory.Container provideContainer(int, net.minecraft.entity.player.EntityPlayer, net.minecraft.world.World, int, int, int);
+    Code:
+       0: new           #44                 // class com/hbm/inventory/container/ContainerSoyuzCapsule
+       3: dup
+       4: aload_2
+       5: getfield      #50                 // Field net/minecraft/entity/player/EntityPlayer.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+       8: aload_0
+       9: invokespecial #53                 // Method com/hbm/inventory/container/ContainerSoyuzCapsule."<init>":(Lnet/minecraft/entity/player/InventoryPlayer;Lcom/hbm/tileentity/machine/storage/TileEntitySoyuzCapsule;)V
+      12: areturn
+
+  public java.lang.Object provideGUI(int, net.minecraft.entity.player.EntityPlayer, net.minecraft.world.World, int, int, int);
+    Code:
+       0: new           #65                 // class com/hbm/inventory/gui/GUISoyuzCapsule
+       3: dup
+       4: aload_2
+       5: getfield      #50                 // Field net/minecraft/entity/player/EntityPlayer.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+       8: aload_0
+       9: invokespecial #66                 // Method com/hbm/inventory/gui/GUISoyuzCapsule."<init>":(Lnet/minecraft/entity/player/InventoryPlayer;Lcom/hbm/tileentity/machine/storage/TileEntitySoyuzCapsule;)V
+      12: areturn
+}

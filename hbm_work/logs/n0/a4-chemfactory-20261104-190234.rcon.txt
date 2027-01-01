@@ -1,0 +1,19 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [0, 0] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+[renderstate] hbm1201machine:machine_chemical_factory @ 4, -60, 4 working=true progress=12/20 lid=0.00 speed=0 aux=[] display=-
+
+4, -60, 4 has the following block data: {out0_p: 0s, out2_p: 0s, lps_p: 0s, out4_p: 0s, out6_p: 0s, out8_p: 0s, water_type: "minecraft:water", out3: {FluidName: "hbm1201resource:oxygen", Amount: 500}, out0: {FluidName: "hbm1201resource:hydrogen", Amount: 500}, in6_p: 0s, in4_p: 0s, in8_p: 0s, out9: {FluidName: "minecraft:water", Amount: 500}, in2_p: 0s, in10_p: 0s, in0_p: 0s, out11_p: 0s, in6: {FluidName: "hbm1201resource:xylene", Amount: 500}, in7_type: "hbm1201resource:phosgene", in7: {FluidName: "hbm1201resource:phosgene", Amount: 500}, out1_p: 0s, out3_p: 0s, out5_p: 0s, out7_p: 0s, inventory: {Size: 32, Items: [{Slot: 1, id: "hbm1201resource:upgrade_speed_3", Count: 1b}, {Slot: 2, id: "hbm1201resource:upgrade_overdrive_3", Count: 1b}, {Slot: 3, id: "hbm1201resource:upgrade_power_3", Count: 1b}, {Slot: 5, id: "minecraft:coal", Count: 1b}, {Slot: 29, id: "hbm1201resource:powder_coltan", Count: 1b}, {Slot: 30, id: "hbm1201resource:powder_niobium_tiny", Count: 1b}, {Slot: 31, id: "hbm1201resource:dust", Count: 1b}]}, out9_p: 0s, out9_type: "minecraft:water", water_p: 0s, in6_type: "hbm1201resource:xylene", in7_p: 0s, in5_p: 0s, in9_p: 0s, progress0: 0.0d, recipe2: "hbm1201machine:chemical_plant/chemplant_hardplastic", in3_p: 0s, progress3: 0.0d, progress2: 0.0d, in1_p: 0s, in11_p: 0s, progress1: 0.0d, auto3: 1b, out10_p: 0s, auto0: 1b, lps_type: "hbm1201resource:spentsteam", lps: {FluidName: "hbm1201resource:spentsteam", Amount: 4000}, auto2: 1b, auto1: 1b, out3_type: "hbm1201resource:oxygen", out0_type: "hbm1201resource:hydrogen"}
+
+4, -60, 4 has the following block data: 3866750L
+
+[gui] custom menu ChemicalFactoryMenu data=74:126,59,0,0,0,15,29,0,-1,500,75,0,-1,0,-1,0,-1,0,-1,0,0,0,23,29,0,-1,500,77,0,-1,0,-1,0,-1,0,-1,0,100,0,13,29,500,187,0,-1,500,201,0,-1,0,-1,0,-1,0,0,0,7,29,0,-1,500,2,0,-1,0,-1,0,-1,0,-1,0,2,4000,95
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

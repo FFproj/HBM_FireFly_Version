@@ -1,0 +1,14 @@
+{
+  "type": "hbm1201machine:electrolysis",
+  "input": "hbm1201resource:calcium_chloride",
+  "inputAmount": 250,
+  "duration": 20,
+  "output1": {
+    "fluid": "hbm1201resource:chlorine",
+    "amount": 125
+  },
+  "output2": {
+    "fluid": "hbm1201resource:calcium_solution",
+    "amount": 125
+  }
+}

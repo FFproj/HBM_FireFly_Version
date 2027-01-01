@@ -1,0 +1,12 @@
+{
+  "name": "无线红石指针表",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:rbmk_gauge",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "装饰性$(l:advanced/redstoneoverradio)无线红石$()接收设备，需要先用螺丝刀配置。可用指针显示数值型无线红石信号。最多用红色按钮启用四个仪表，每个仪表通过自己的无线红石频道接收一个值。使用前需要配置最小值和最大值；若最小值大于最大值，指针会反向偏转。指针最多可超过最大值 50%，进入仪表的红色区域。"
+    }
+  ]
+}

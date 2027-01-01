@@ -1,0 +1,41 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [6, 2] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+Changed the block at 24, -60, 4
+
+Modified block data of 24, -60, 4
+
+Changed the block at 44, -60, 4
+
+Modified block data of 44, -60, 4
+
+Changed the block at 64, -60, 4
+
+Modified block data of 64, -60, 4
+
+4, -60, 4 has the following block data: {Size: 11, Items: [{Slot: 0, id: "hbm1201resource:battery_creative", Count: 1b}, {Slot: 2, id: "hbm1201resource:bedrock_ore", Count: 2b, tag: {Material: "light"}}, {Slot: 3, id: "hbm1201resource:fragment_iron", Count: 2b}, {Slot: 9, id: "hbm1201resource:upgrade_speed_3", Count: 1b}]}
+
+4, -60, 4 has the following block data: {FluidName: "minecraft:water", Amount: 2000}
+
+4, -60, 4 has the following block data: {FluidName: "hbm1201resource:slop", Amount: 2000}
+
+[gui] custom menu OreSlopperMenu data=13:33964,1,2000,0,2000,0,19,0,150,500,1,2,281
+
+24, -60, 4 has the following block data: {Size: 11, Items: [{Slot: 0, id: "hbm1201resource:battery_creative", Count: 1b}, {Slot: 2, id: "hbm1201resource:bedrock_ore", Count: 4b, tag: {Material: "light"}}, {Slot: 9, id: "hbm1201resource:upgrade_speed_3", Count: 1b}]}
+
+44, -60, 4 has the following block data: {Size: 11, Items: [{Slot: 0, id: "hbm1201resource:battery_creative", Count: 1b}, {Slot: 2, id: "hbm1201resource:bedrock_ore", Count: 1b, tag: {Material: "crystal"}}, {Slot: 3, id: "hbm1201resource:fragment_redstone", Count: 1b}, {Slot: 9, id: "hbm1201resource:upgrade_speed_3", Count: 1b}]}
+
+64, -60, 4 has the following block data: {Size: 11, Items: [{Slot: 0, id: "hbm1201resource:battery_creative", Count: 1b}, {Slot: 2, id: "hbm1201resource:bedrock_ore", Count: 3b, tag: {Material: "light"}}, {Slot: 3, id: "hbm1201resource:fragment_iron", Count: 1b}, {Slot: 9, id: "hbm1201resource:upgrade_speed_3", Count: 1b}, {Slot: 10, id: "hbm1201resource:upgrade_effect_3", Count: 1b}]}
+
+64, -60, 4 has the following block data: {iron: 0.30000000000000004d}
+
+[gui] custom menu OreSlopperMenu data=13:33364,1,3000,0,1000,0,107,0,150,1100,1,2,281
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

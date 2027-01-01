@@ -1,0 +1,11 @@
+  PASS no server exceptions
+  PASS recipes parsed
+  PASS coal+water -> hydrogen
+  PASS air -> oxygen
+  PASS xylene+phosgene -> hard plastic
+  PASS coltan cleaning item outputs
+  PASS coltan cleaning fluid output
+  FAIL chemical-plant menu probe: [gui] custom menu ChemicalPlantMenu data=28:60096,14,0,0,-1,500,0,75,0,0,-1,0,0,-1,0,0,-1,0,0,-1,0,0,0,0,0,0,15,29
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/a4-chemplant-20261104-172946.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/a4-chemplant-20261104-172946.rcon.txt
+[a4-chemplant] FAIL=1

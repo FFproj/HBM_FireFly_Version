@@ -1,0 +1,40 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_titanium"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_dura"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:wire_gold"
+      },
+      "count": 32
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:entanglement_kit"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:battery_lithium"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:machine_teleporter"
+  },
+  "duration": 100,
+  "power": 100
+}

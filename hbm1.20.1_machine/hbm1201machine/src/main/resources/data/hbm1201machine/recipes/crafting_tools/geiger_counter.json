@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GPP",
+    "WCS",
+    "WBB"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "P": {
+      "item": "hbm1201resource:ingot_rubber"
+    },
+    "W": {
+      "item": "hbm1201resource:wire_gold"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_basic"
+    },
+    "S": {
+      "item": "hbm1201resource:plate_steel"
+    },
+    "B": {
+      "item": "hbm1201resource:ingot_beryllium"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:geiger_counter"
+  }
+}

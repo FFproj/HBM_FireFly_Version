@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:pyrooven",
+  "input_fluid": {
+    "fluid": "hbm1201resource:gas_coker",
+    "amount": 4000
+  },
+  "output_fluid": {
+    "fluid": "hbm1201resource:reformgas",
+    "amount": 100
+  },
+  "duration": 60
+}

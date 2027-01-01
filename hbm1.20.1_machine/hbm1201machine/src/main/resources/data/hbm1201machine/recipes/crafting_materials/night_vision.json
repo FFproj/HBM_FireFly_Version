@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P P",
+    "GCG"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:ingot_pc"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_basic"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:night_vision"
+  }
+}

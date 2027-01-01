@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BB",
+    "BB"
+  ],
+  "key": {
+    "B": {
+      "item": "hbm1201machine:vinyl_tile_large"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:vinyl_tile_small",
+    "count": 4
+  }
+}

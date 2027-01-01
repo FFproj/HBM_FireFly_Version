@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R R",
+    "P P"
+  ],
+  "key": {
+    "R": {
+      "item": "hbm1201resource:rag"
+    },
+    "P": {
+      "tag": "forge:ingots/rubber"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:robes_boots"
+  }
+}

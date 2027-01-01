@@ -1,0 +1,12 @@
+{
+  "name": "Osmiridic Solution",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Osmiridic solution is a post-gerald fluid that can be made from paleogenite powder and other materials in a $(l:machines/chemplant)chemical plant$(). It may be split with gamma waves in a SILEX to obtain impure osmiridium powder."
+    }
+  ]
+}

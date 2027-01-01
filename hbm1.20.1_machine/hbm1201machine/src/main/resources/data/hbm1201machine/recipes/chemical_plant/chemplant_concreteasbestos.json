@@ -1,0 +1,32 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 100,
+  "power": 100,
+  "item_inputs": [
+    {
+      "item": "hbm1201resource:powder_cement",
+      "count": 4
+    },
+    {
+      "item": "hbm1201resource:ingot_asbestos",
+      "count": 4
+    },
+    {
+      "item": "minecraft:sand",
+      "count": 8
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 2000
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201machine:concrete_asbestos",
+      "count": 16
+    }
+  ],
+  "fluid_outputs": []
+}

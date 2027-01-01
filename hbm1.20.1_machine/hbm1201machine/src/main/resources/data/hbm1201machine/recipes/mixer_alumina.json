@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:mixer",
+  "output": {
+    "fluid": "hbm1201resource:alumina",
+    "amount": 200,
+    "duration": 40
+  },
+  "input1": {
+    "fluid": "hbm1201resource:sodium_aluminate",
+    "amount": 150
+  },
+  "solid": {
+    "tag": "forge:dusts/fluorite"
+  },
+  "solidCount": 3
+}

@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "tag": "forge:raw_materials/plutonium"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:powder_plutonium",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:powder_plutonium",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:nugget_polonium",
+      "count": 3
+    },
+    {
+      "item": "minecraft:gravel",
+      "count": 1
+    }
+  ]
+}

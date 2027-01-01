@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GPG",
+    "PRP",
+    "GPG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gunpowder"
+    },
+    "P": {
+      "tag": "forge:plates/gold"
+    },
+    "R": {
+      "item": "minecraft:music_disc_13"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:defuser_gold"
+  }
+}

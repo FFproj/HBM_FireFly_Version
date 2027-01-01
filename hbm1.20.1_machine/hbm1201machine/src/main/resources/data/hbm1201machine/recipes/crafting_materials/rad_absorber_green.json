@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ICI",
+    "CPC",
+    "ICI"
+  ],
+  "key": {
+    "I": {
+      "item": "hbm1201resource:ingot_pc"
+    },
+    "C": {
+      "item": "hbm1201resource:powder_desh_mix"
+    },
+    "P": {
+      "item": "hbm1201resource:rad_absorber_red"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:rad_absorber_green",
+    "count": 1
+  }
+}

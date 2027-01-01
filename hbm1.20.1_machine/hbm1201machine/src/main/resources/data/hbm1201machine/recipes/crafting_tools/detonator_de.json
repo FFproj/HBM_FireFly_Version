@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "T",
+    "D",
+    "T"
+  ],
+  "key": {
+    "T": {
+      "item": "minecraft:tnt"
+    },
+    "D": {
+      "item": "hbm1201nuclear:detonator_deadman"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:detonator_de"
+  }
+}

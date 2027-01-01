@@ -1,0 +1,22 @@
+[food] hbm1201resource:apple_lead nutrition=5 saturation=0.0 alwaysEat=true effects=0
+
+[food] hbm1201resource:apple_schrabidium_ingot nutrition=20 saturation=100.0 alwaysEat=true effects=0
+
+[food] hbm1201resource:apple_euphemium nutrition=20 saturation=100.0 alwaysEat=true effects=0
+
+recipe=hbm1201machine:food/apple_lead result=hbm1201resource:apple_lead count=1
+
+recipe=hbm1201machine:food/apple_lead_ingot result=hbm1201resource:apple_lead_ingot count=1
+
+recipe=hbm1201machine:food/apple_lead_block result=hbm1201resource:apple_lead_block count=1
+
+recipe=hbm1201machine:food/apple_schrabidium result=hbm1201resource:apple_schrabidium count=1
+
+recipe=hbm1201machine:food/apple_schrabidium_ingot result=hbm1201resource:apple_schrabidium_ingot count=1
+
+recipe=hbm1201machine:food/apple_schrabidium_block result=hbm1201resource:apple_schrabidium_block count=1
+
+recipe=hbm1201machine:food/apple_euphemium result=hbm1201resource:apple_euphemium count=1
+
+Stopping the server
+

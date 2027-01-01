@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:circuit_star_component_chipset"
+    },
+    {
+      "item": "hbm1201resource:circuit_star_component_cpu"
+    },
+    {
+      "item": "hbm1201resource:circuit_star_component_ram"
+    },
+    {
+      "item": "hbm1201resource:circuit_star_component_card"
+    },
+    {
+      "item": "hbm1201resource:circuit_star_piece_board_transistor"
+    },
+    {
+      "item": "hbm1201resource:circuit_star_piece_board_converter"
+    },
+    {
+      "item": "hbm1201resource:circuit_star_piece_board_blank"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:circuit_star",
+    "count": 1
+  }
+}

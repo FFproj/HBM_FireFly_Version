@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "tag": "forge:dusts/borax"
+  },
+  "fluid": {
+    "id": "sulfuric_acid",
+    "amount": 500
+  },
+  "result": {
+    "item": "hbm1201resource:powder_boron_tiny",
+    "count": 3
+  },
+  "duration": 600,
+  "productivity": 0.25
+}

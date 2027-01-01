@@ -1,0 +1,74 @@
+Compiled from "RenderSoyuzLauncher.java"
+public class com.hbm.render.tileentity.RenderSoyuzLauncher extends net.minecraft.client.renderer.tileentity.TileEntitySpecialRenderer {
+  public com.hbm.render.tileentity.RenderSoyuzLauncher();
+    Code:
+       0: aload_0
+       1: invokespecial #9                  // Method net/minecraft/client/renderer/tileentity/TileEntitySpecialRenderer."<init>":()V
+       4: return
+
+  public void func_147500_a(net.minecraft.tileentity.TileEntity, double, double, double, float);
+    Code:
+       0: invokestatic  #18                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+       3: dload_2
+       4: d2f
+       5: ldc           #19                 // float 0.5f
+       7: fadd
+       8: dload         4
+      10: d2f
+      11: ldc           #20                 // float 4.0f
+      13: fsub
+      14: dload         6
+      16: d2f
+      17: ldc           #19                 // float 0.5f
+      19: fadd
+      20: invokestatic  #24                 // Method org/lwjgl/opengl/GL11.glTranslatef:(FFF)V
+      23: aload_1
+      24: checkcast     #26                 // class com/hbm/tileentity/machine/TileEntitySoyuzLauncher
+      27: astore        9
+      29: ldc2_w        #27                 // double 45.0d
+      32: dstore        10
+      34: bipush        20
+      36: istore        12
+      38: dload         10
+      40: dstore        13
+      42: aload         9
+      44: getfield      #32                 // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.rocketType:B
+      47: iflt          53
+      50: dconst_0
+      51: dstore        13
+      53: aload         9
+      55: getfield      #38                 // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.starting:Z
+      58: ifeq          93
+      61: aload         9
+      63: getfield      #42                 // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.countdown:I
+      66: iload         12
+      68: if_icmpge     93
+      71: iload         12
+      73: aload         9
+      75: getfield      #42                 // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.countdown:I
+      78: isub
+      79: i2f
+      80: fload         8
+      82: fadd
+      83: f2d
+      84: dload         10
+      86: dmul
+      87: iload         12
+      89: i2d
+      90: ddiv
+      91: dstore        13
+      93: dload         13
+      95: invokestatic  #48                 // Method com/hbm/render/util/SoyuzLauncherPronter.prontLauncher:(D)V
+      98: aload         9
+     100: getfield      #32                 // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.rocketType:B
+     103: iflt          121
+     106: fconst_0
+     107: ldc           #49                 // float 5.0f
+     109: fconst_0
+     110: invokestatic  #24                 // Method org/lwjgl/opengl/GL11.glTranslatef:(FFF)V
+     113: aload         9
+     115: getfield      #32                 // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.rocketType:B
+     118: invokestatic  #55                 // Method com/hbm/render/util/SoyuzPronter.prontSoyuz:(I)V
+     121: invokestatic  #58                 // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     124: return
+}

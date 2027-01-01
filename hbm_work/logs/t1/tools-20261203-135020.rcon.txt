@@ -1,0 +1,142 @@
+recipe=hbm1201machine:tools_steel_pickaxe result=hbm1201machine:steel_pickaxe count=1
+
+recipe=hbm1201machine:tools_steel_axe result=hbm1201machine:steel_axe count=1
+
+recipe=hbm1201machine:tools_steel_shovel result=hbm1201machine:steel_shovel count=1
+
+recipe=hbm1201machine:tools_steel_hoe result=hbm1201machine:steel_hoe count=1
+
+recipe=hbm1201machine:tools_titanium_pickaxe result=hbm1201machine:titanium_pickaxe count=1
+
+recipe=hbm1201machine:tools_titanium_axe result=hbm1201machine:titanium_axe count=1
+
+recipe=hbm1201machine:tools_titanium_shovel result=hbm1201machine:titanium_shovel count=1
+
+recipe=hbm1201machine:tools_titanium_hoe result=hbm1201machine:titanium_hoe count=1
+
+recipe=hbm1201machine:tools_cmb_pickaxe result=hbm1201machine:cmb_pickaxe count=1
+
+recipe=hbm1201machine:tools_cmb_axe result=hbm1201machine:cmb_axe count=1
+
+recipe=hbm1201machine:tools_cmb_shovel result=hbm1201machine:cmb_shovel count=1
+
+recipe=hbm1201machine:tools_cmb_hoe result=hbm1201machine:cmb_hoe count=1
+
+recipe=hbm1201machine:tools_desh_pickaxe result=hbm1201machine:desh_pickaxe count=1
+
+recipe=hbm1201machine:tools_desh_axe result=hbm1201machine:desh_axe count=1
+
+recipe=hbm1201machine:tools_desh_shovel result=hbm1201machine:desh_shovel count=1
+
+recipe=hbm1201machine:tools_desh_hoe result=hbm1201machine:desh_hoe count=1
+
+recipe=hbm1201machine:tools_schrabidium_pickaxe result=hbm1201machine:schrabidium_pickaxe count=1
+
+recipe=hbm1201machine:tools_schrabidium_axe result=hbm1201machine:schrabidium_axe count=1
+
+recipe=hbm1201machine:tools_schrabidium_shovel result=hbm1201machine:schrabidium_shovel count=1
+
+recipe=hbm1201machine:tools_schrabidium_hoe result=hbm1201machine:schrabidium_hoe count=1
+
+recipe=hbm1201machine:tools_cobalt_pickaxe result=hbm1201machine:cobalt_pickaxe count=1
+
+recipe=hbm1201machine:tools_cobalt_axe result=hbm1201machine:cobalt_axe count=1
+
+recipe=hbm1201machine:tools_cobalt_shovel result=hbm1201machine:cobalt_shovel count=1
+
+recipe=hbm1201machine:tools_cobalt_hoe result=hbm1201machine:cobalt_hoe count=1
+
+recipe=hbm1201machine:tools_cobalt_decorated_pickaxe result=hbm1201machine:cobalt_decorated_pickaxe count=1
+
+recipe=hbm1201machine:tools_cobalt_decorated_axe result=hbm1201machine:cobalt_decorated_axe count=1
+
+recipe=hbm1201machine:tools_cobalt_decorated_shovel result=hbm1201machine:cobalt_decorated_shovel count=1
+
+recipe=hbm1201machine:tools_cobalt_decorated_hoe result=hbm1201machine:cobalt_decorated_hoe count=1
+
+recipe=hbm1201machine:tools_starmetal_pickaxe result=hbm1201machine:starmetal_pickaxe count=1
+
+recipe=hbm1201machine:tools_starmetal_axe result=hbm1201machine:starmetal_axe count=1
+
+recipe=hbm1201machine:tools_starmetal_shovel result=hbm1201machine:starmetal_shovel count=1
+
+recipe=hbm1201machine:tools_starmetal_hoe result=hbm1201machine:starmetal_hoe count=1
+
+[tool] preset=1 area=RECURSION harvest=none silk=0 fortune=0
+
+[tool] preset=2 area=none harvest=SILK silk=1 fortune=0
+
+[tool] preset=3 area=none harvest=LUCK silk=0 fortune=1
+
+[tool] preset=5 area=none harvest=LUCK silk=0 fortune=5
+
+[tool] cycle count=2 preset=2 silk=1 fortune=0
+
+[tool] area preset=1 half=3 broken=250 expected=342 durability=499 energy=0
+
+[tool] area preset=2 half=3 broken=124 expected=342 durability=2875 energy=0
+
+[tool] hit mode=stun heads=0 stunned=true duration=60 fireTicks=-1 health=20.0
+
+[tool] hit mode=behead heads=1 stunned=false duration=0 fireTicks=-1 health=20.0
+
+recipe=hbm1201machine:tools_bismuth_pickaxe result=hbm1201machine:bismuth_pickaxe count=1
+
+recipe=hbm1201machine:tools_bismuth_axe result=hbm1201machine:bismuth_axe count=1
+
+recipe=hbm1201machine:tools_volcanic_pickaxe result=hbm1201machine:volcanic_pickaxe count=1
+
+recipe=hbm1201machine:tools_volcanic_axe result=hbm1201machine:volcanic_axe count=1
+
+recipe=hbm1201machine:tools_chlorophyte_pickaxe result=hbm1201machine:chlorophyte_pickaxe count=1
+
+recipe=hbm1201machine:tools_chlorophyte_axe result=hbm1201machine:chlorophyte_axe count=1
+
+recipe=hbm1201machine:tools_mese_pickaxe result=hbm1201machine:mese_pickaxe count=1
+
+recipe=hbm1201machine:tools_mese_axe result=hbm1201machine:mese_axe count=1
+
+[tool] preset=4 area=none harvest=SMELTER silk=0 fortune=0
+
+[tool] preset=7 area=none harvest=LUCK silk=0 fortune=9
+
+[tool] smelt preset=4 removed=true ingots=1 raw=0
+
+[tool] convert preset=4 block=minecraft:iron_block removed=true drops=hbm1201resource:powder_iron=9
+
+[tool] convert preset=5 block=minecraft:iron_ore removed=true drops=hbm1201resource:powder_iron=3,minecraft:gravel=1
+
+[tool] convert preset=5 block=minecraft:iron_ore removed=true drops=hbm1201resource:crystal_iron=1
+
+[tool] area preset=2 half=4 broken=342 expected=728 durability=0 energy=0
+
+[tool] hit mode=vampire heads=0 stunned=false duration=0 fireTicks=200 health=13.0
+
+[tool] hit mode=fire heads=0 stunned=false duration=0 fireTicks=200 health=20.0
+
+[tool] hit mode=phosphorus heads=0 stunned=true duration=200 fireTicks=1200 health=20.0
+
+recipe=hbm1201machine:tools_elec_pickaxe result=hbm1201machine:elec_pickaxe count=1
+
+recipe=hbm1201machine:tools_elec_axe result=hbm1201machine:elec_axe count=1
+
+recipe=hbm1201machine:tools_elec_shovel result=hbm1201machine:elec_shovel count=1
+
+recipe=hbm1201machine:tools_dwarven_pickaxe result=hbm1201machine:dwarven_pickaxe count=1
+
+recipe=hbm1201machine:tools_smashing_hammer result=hbm1201machine:smashing_hammer count=1
+
+[tool] power powered=true energy=50 canOperate=false
+
+[tool] power powered=true energy=500000 canOperate=true
+
+[tool] power powered=false energy=0 canOperate=true
+
+[tool] area preset=3 half=3 broken=334 expected=342 durability=0 energy=466500
+
+[tool] area preset=1 half=2 broken=26 expected=124 durability=223 energy=0
+
+[tool] convert preset=1 block=minecraft:iron_ore removed=true drops=hbm1201resource:powder_iron=3,minecraft:gravel=1
+
+[tool] convert preset=1 block=minecraft:iron_block removed=true drops=hbm1201resource:powder_iron=9
+

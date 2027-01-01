@@ -1,0 +1,12 @@
+[food] hbm1201resource:coffee nutrition=0 saturation=0.0 alwaysEat=true effects=0 drink=COFFEE
+
+[food] hbm1201resource:coffee_radium nutrition=0 saturation=0.0 alwaysEat=true effects=0 drink=COFFEE_RADIUM
+
+[food] hbm1201resource:chocolate_milk nutrition=0 saturation=0.0 alwaysEat=true effects=0 drink=CHOCOLATE_MILK
+
+recipe=hbm1201machine:food/coffee result=hbm1201resource:coffee count=1
+
+recipe=hbm1201machine:food/coffee_radium result=hbm1201resource:coffee_radium count=1
+
+Stopping the server
+

@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:powder_mingrade",
+    "hbm1201resource:powder_red_copper"
+  ]
+}

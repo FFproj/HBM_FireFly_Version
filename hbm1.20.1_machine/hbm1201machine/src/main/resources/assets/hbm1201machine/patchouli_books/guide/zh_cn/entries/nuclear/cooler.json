@@ -1,0 +1,12 @@
+{
+  "name": "RBMK冷却器",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_cooler",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "冷却是可选部件，可用于冷却 RBMK；但与$(l:nuclear/boiler)蒸汽通道$()不同，冷却器不会把热量提取出来利用。RBMK 冷却器以恒定 50mB/t 消耗冷四氟甲烷并输出常温 PFM，同时以 200°C/t 的速度快速冷却 5×5 范围内的所有 RBMK 部件。"
+    }
+  ]
+}

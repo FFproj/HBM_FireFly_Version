@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_rad_washed_nonmetal"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:fragment_chlorocalcite",
+      "count": 6
+    },
+    {
+      "item": "hbm1201resource:fragment_silicon",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:fragment_silicon",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:bedrock_ore_crumbs_nonmetal",
+      "count": 1
+    }
+  ]
+}

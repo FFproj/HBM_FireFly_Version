@@ -1,0 +1,12 @@
+{
+  "name": "砷青铜",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_arsenic_bronze",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "由$(l:materials/arsenic)砷$()在坩埚中制成的衍生合金，因此需要$(l:fluids/high_performance_solvent)高性能溶剂$()，只有建成 RBMK 后才能获得。$(br2)与$(l:materials/bismuth_bronze)铋青铜$()完全互换。"
+    }
+  ]
+}

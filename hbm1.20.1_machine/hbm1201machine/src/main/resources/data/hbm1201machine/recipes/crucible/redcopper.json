@@ -1,0 +1,21 @@
+{
+  "type": "hbm1201machine:crucible",
+  "name": "crucible.redcopper",
+  "frequency": 2,
+  "input": [
+    [
+      "copper",
+      8
+    ],
+    [
+      "redstone",
+      8
+    ]
+  ],
+  "output": [
+    [
+      "mingrade",
+      16
+    ]
+  ]
+}

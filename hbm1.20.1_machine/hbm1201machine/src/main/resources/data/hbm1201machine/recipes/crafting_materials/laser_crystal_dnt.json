@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QDQ",
+    "SBS",
+    "QDQ"
+  ],
+  "key": {
+    "Q": {
+      "item": "hbm1201machine:glass_quartz"
+    },
+    "D": {
+      "tag": "forge:ingots/dineutronium"
+    },
+    "B": {
+      "item": "hbm1201nuclear:egg_balefire"
+    },
+    "S": {
+      "item": "hbm1201resource:powder_spark_mix"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:laser_crystal_dnt"
+  }
+}

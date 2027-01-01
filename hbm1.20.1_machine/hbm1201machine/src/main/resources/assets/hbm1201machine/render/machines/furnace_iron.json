@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:furnace_iron",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/furnace_iron.obj",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/furnace_iron",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Main"
+  ],
+  "animated_groups": [
+    {
+      "group": "On",
+      "mode": "conditional",
+      "visible_if": "working"
+    },
+    {
+      "group": "Off",
+      "mode": "conditional",
+      "visible_if": "!working"
+    }
+  ],
+  "passes": [
+    {
+      "group": "On",
+      "blend": "cutout",
+      "lighting": "fullbright",
+      "cull": false,
+      "emissive": true
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/furnace_iron.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

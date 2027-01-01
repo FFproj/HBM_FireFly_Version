@@ -1,0 +1,7 @@
+{
+  "textures": {
+    "particle": "hbm1201resource:block/fluid_reformate_still",
+    "still": "hbm1201resource:block/fluid_reformate_still",
+    "flowing": "hbm1201resource:block/fluid_reformate_still"
+  }
+}

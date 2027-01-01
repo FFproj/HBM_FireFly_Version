@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OOO",
+    "PDP",
+    "OOO"
+  ],
+  "key": {
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "D": {
+      "item": "hbm1201resource:ducttape"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:cladding_obsidian"
+  }
+}

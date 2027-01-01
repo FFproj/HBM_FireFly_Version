@@ -1,0 +1,12 @@
+{
+  "name": "Cracked Diesel",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cracked diesel can be obtained by $(l:machines/fractioning)fractioning$() $(l:fluids/cracked_naphtha)cracked naphtha$(). It is primarily used to obtain additional $(l:fluids/kerosene)kerosene$() and $(l:fluids/petroleum_gas)petroleum gas$() through $(l:machines/crackingtower)cracking$() or radiolysis. It may also be mixed to obtain $(l:fluids/high_cetane_cracked_diesel)high-cetane cracked diesel$(), a more powerful combustible $(l:fluids/type_fuels)fuel$()."
+    }
+  ]
+}

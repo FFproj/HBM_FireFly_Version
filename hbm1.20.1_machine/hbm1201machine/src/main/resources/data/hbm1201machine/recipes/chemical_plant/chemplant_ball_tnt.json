@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 100,
+  "power": 1000,
+  "item_inputs": [
+    {
+      "item": "hbm1201resource:powder_kno",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:aromatics",
+      "amount": 500
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201machine:ball_tnt",
+      "count": 4
+    }
+  ],
+  "fluid_outputs": []
+}

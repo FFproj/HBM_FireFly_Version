@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "N N",
+    "MSM",
+    "NCN"
+  ],
+  "key": {
+    "N": {
+      "item": "hbm1201resource:plate_armor_lunar"
+    },
+    "M": {
+      "item": "hbm1201resource:motor_desh"
+    },
+    "S": {
+      "item": "hbm1201nuclear:starmetal_plate"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_advanced"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:bj_plate"
+  }
+}

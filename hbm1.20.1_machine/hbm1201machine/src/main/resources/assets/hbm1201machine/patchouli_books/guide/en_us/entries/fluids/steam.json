@@ -1,0 +1,20 @@
+{
+  "name": "Steam",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Steam can be obtained by $(l:machines/boiler)heating$() water. This method can be done through the $(l:nuclear/boiler)RBMK steam channel$() or the $(l:machines/boiler)boiler$(). It also has many variants depending on how hot it is. Ultra dense steam is the hottest, followed by super dense steam, then dense steam, steam, and lastly low-pressure steam. Any level higher than low-pressure can be produced from water in the $(l:nuclear/boiler)RBMK steam channel$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It is impossible to increase the density and level of steam and it therefore must be produced in the desired tier. It is possible to lower the tier of the steam through the use of a steam turbine. Each turbine will lower the tier by one, meaning that ultra dense will require four turbines to go down to low-pressure steam.$(br2)Low-pressure steam may be converted back into water through $(l:machines/condenser)condensing$() allowing for the creation of a complete cooling loop. Low-pressure steam is also produced from the $(l:machines/crackingtower)cracking tower$() as a byproduct from the required steam input."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Some machines only output certain tiers of steam, such as the ZIRNOX and $(l:power/boiler)fusion reactor boiler$() only producing super dense steam."
+    }
+  ]
+}

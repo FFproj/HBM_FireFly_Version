@@ -1,0 +1,19 @@
+{
+  "type": "hbm1201machine:electrolyser_metal",
+  "input": "hbm1201resource:crystal_plutonium",
+  "output1": [
+    "plutonium",
+    432
+  ],
+  "output2": [
+    "polonium",
+    144
+  ],
+  "byproducts": [
+    {
+      "item": "hbm1201resource:powder_lithium_tiny",
+      "count": 3
+    }
+  ],
+  "duration": 600
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " N ",
+    "PSP",
+    "L L"
+  ],
+  "key": {
+    "N": {
+      "item": "hbm1201resource:bottle_nuka"
+    },
+    "P": {
+      "item": "hbm1201resource:plate_steel"
+    },
+    "S": {
+      "item": "hbm1201resource:syringe_metal_stimpak"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:syringe_metal_super",
+    "count": 1
+  }
+}

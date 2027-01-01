@@ -1,0 +1,12 @@
+{
+  "block.fireflytechcore.machine_part": "Machine Structure Block",
+  "fireflytechcore.status.idle": "Idle",
+  "fireflytechcore.status.working": "Working",
+  "fireflytechcore.status.paused": "Paused",
+  "fireflytechcore.status.no_energy": "No energy",
+  "fireflytechcore.status.no_input": "No input",
+  "fireflytechcore.status.no_output_space": "Output full",
+  "fireflytechcore.status.no_fluid": "No fluid",
+  "fireflytechcore.status.error": "Error",
+  "trait.fireflytechcore.radioactive": "Radioactive"
+}

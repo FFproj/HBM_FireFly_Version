@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PKP",
+    "DSD",
+    "PKP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:ingots/asbestos"
+    },
+    "K": {
+      "item": "hbm1201nuclear:insert_esapi"
+    },
+    "D": {
+      "item": "hbm1201resource:ducttape"
+    },
+    "S": {
+      "tag": "forge:plates/saturnite"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:insert_xsapi"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "W W",
+    "P P"
+  ],
+  "key": {
+    "W": {
+      "item": "hbm1201resource:wire_gold"
+    },
+    "P": {
+      "item": "hbm1201resource:plate_bismuth"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:bismuth_boots"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "High-Speed Steel",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_dura_steel",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Alloy made from $(l:materials/steel)steel$(), tungsten and $(l:materials/cobalt)cobalt$() in a curcible. Created as liquid metal, needs to be cast into ingot or plate shape before being usable."
+    }
+  ]
+}

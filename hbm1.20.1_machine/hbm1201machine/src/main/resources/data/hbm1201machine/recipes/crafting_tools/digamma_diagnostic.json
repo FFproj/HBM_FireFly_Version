@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201nuclear:geiger_counter"
+    },
+    {
+      "item": "hbm1201resource:billet_polonium"
+    },
+    {
+      "item": "hbm1201resource:ingot_asbestos"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:digamma_diagnostic"
+  }
+}

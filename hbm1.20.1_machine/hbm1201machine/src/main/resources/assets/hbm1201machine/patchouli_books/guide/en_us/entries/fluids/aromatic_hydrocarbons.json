@@ -1,0 +1,12 @@
+{
+  "name": "Aromatic Hydrocarbons",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Obtained after $(l:machines/refinery)refining$() $(l:machines/boiler)heated$() cracked crude oil. Aromatic hydrocarbons are primarily used in the production of $(l:materials/bakelite)bakelite$() and $(l:fluids/solvent)solvent$()."
+    }
+  ]
+}

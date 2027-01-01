@@ -1,0 +1,12 @@
+{
+  "name": "反物质",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "反物质可以使用$(l:advanced/pa_detector)粒子加速器$()生产，或作为回旋加速器的副产物获得。它可用于制造某些 RBMK 燃料，或作为野火等离子体的成分用于$(l:power/torus)聚变反应堆容器$()。$(br2)另见：$(br)$(l:advanced/pa_particleaccelerator)粒子加速器$()$(br)$(l:power/fusionreactor)聚变反应堆$()"
+    }
+  ]
+}

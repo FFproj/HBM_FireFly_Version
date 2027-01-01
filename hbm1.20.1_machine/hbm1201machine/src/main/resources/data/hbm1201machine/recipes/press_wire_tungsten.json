@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:press",
+  "stamp": "WIRE",
+  "ingredient": {
+    "tag": "forge:ingots/tungsten"
+  },
+  "result": {
+    "item": "hbm1201resource:wire_tungsten",
+    "count": 8
+  }
+}

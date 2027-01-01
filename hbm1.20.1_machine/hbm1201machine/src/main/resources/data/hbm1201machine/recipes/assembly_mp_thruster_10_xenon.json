@@ -1,0 +1,29 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:seg_10"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/dura"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:arc_electrode_graphite"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:mp_thruster_10_xenon",
+    "count": 1
+  },
+  "duration": 100,
+  "power": 100
+}

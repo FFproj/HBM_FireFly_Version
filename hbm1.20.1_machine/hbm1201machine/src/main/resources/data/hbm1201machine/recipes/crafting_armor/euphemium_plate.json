@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EWE",
+    "EEE",
+    "EEE"
+  ],
+  "key": {
+    "E": {
+      "item": "hbm1201resource:plate_euphemium"
+    },
+    "W": {
+      "item": "hbm1201resource:circuit_atomic_clock"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:euphemium_plate"
+  }
+}

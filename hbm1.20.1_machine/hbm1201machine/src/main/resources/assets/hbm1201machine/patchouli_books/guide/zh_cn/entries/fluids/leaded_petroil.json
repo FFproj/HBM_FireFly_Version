@@ -1,0 +1,12 @@
+{
+  "name": "含铅石油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "混合$(l:fluids/petroil)汽油$()与四乙基铅抗爆剂可获得含铅石油。只能作为$(l:fluids/type_fuels)燃料$()用于补充发电。$(br2)另见：$(br)$(l:oil/oil1)基础石油处理$()"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "tag": "forge:raw_materials/lead"
+  },
+  "fluid": {
+    "id": "peroxide",
+    "amount": 333
+  },
+  "result": {
+    "item": "hbm1201resource:crystal_lead",
+    "count": 1
+  },
+  "duration": 400,
+  "productivity": 0.05
+}

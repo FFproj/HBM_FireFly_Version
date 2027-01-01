@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:crystal_fluorite"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:fluorite",
+      "count": 4
+    },
+    {
+      "item": "hbm1201resource:fluorite",
+      "count": 4
+    },
+    {
+      "item": "hbm1201resource:gem_sodalite",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:powder_lithium_tiny",
+      "count": 1
+    }
+  ]
+}

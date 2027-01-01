@@ -1,0 +1,12 @@
+{
+  "name": "Conclusion",
+  "category": "hbm1201machine:starter",
+  "icon": "minecraft:book",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "If you've reached this far, you're on track to helping rebuild civilization. You've successfully recreated the advanced machinery of the pre-apocalypse - with nuclear power, petrochemicals, and more. I cannot know $(o)how$() you will use these new-found advantages, but it's my personal hope you use them for the good of yourself and others - or at the very least, in self-defense. Au revoir!"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [2, 2] to be force loaded
+
+The difficulty has been set to Easy
+
+Set the time to 18000
+
+Set the weather to clear
+
+Gamerule doMobSpawning is now set to: false
+
+Changed the block at 0, -59, 0
+
+Changed the block at 1, -59, 0
+
+Changed the block at 0, -59, 1
+
+Changed the block at 1, -59, 1
+
+Modified block data of 0, -59, 0
+
+Summoned new Zombie
+
+[turret] target=entity.minecraft.zombie@1, -59, 20 energy=27500 ammo=7 yaw=1.4688007 pitch=-1.4976714 search=10
+
+[turret] target=entity.minecraft.zombie@1, -59, 20 energy=27500 ammo=7 yaw=1.4688007 pitch=-1.4976714 search=10
+
+0, -59, 0 has the following block data: 0
+
+0, -59, 0 has the following block data: {Size: 11, Items: [{Slot: 1, id: "hbm1201machine:ammo_dgk", Count: 7b}]}
+
+0, -59, 0 has the following block data: 85
+

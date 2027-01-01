@@ -1,0 +1,99 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/items/machine_vacuum_distill.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_vacuum_distill.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": {
+    "particle": "hbm1201machine:block/machine_vacuum_distill"
+  },
+  "render_type": "cutout",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -5.2346,
+        -3.0222
+      ],
+      "scale": [
+        0.0944,
+        0.0944,
+        0.0944
+      ]
+    },
+    "ground": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -5.2346,
+        -3.0222
+      ],
+      "scale": [
+        0.0944,
+        0.0944,
+        0.0944
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -5.2346,
+        -3.0222
+      ],
+      "scale": [
+        0.0944,
+        0.0944,
+        0.0944
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -5.2346,
+        -3.0222
+      ],
+      "scale": [
+        0.0944,
+        0.0944,
+        0.0944
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -5.2346,
+        -3.0222
+      ],
+      "scale": [
+        0.0944,
+        0.0944,
+        0.0944
+      ]
+    }
+  }
+}

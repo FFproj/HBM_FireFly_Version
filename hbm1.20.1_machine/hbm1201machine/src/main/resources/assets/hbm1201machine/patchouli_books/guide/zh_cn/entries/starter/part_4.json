@@ -1,0 +1,16 @@
+{
+  "name": "锻模与铸模",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201resource:stamp_book_printing1",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "当前端口不再使用旧版的“机器模板文件夹”：装配机和化工厂直接从配方列表选择配方，不需要模板物品。$(br2)使用$(l)火力锻压机$()需要锻模：用 3 个砖块加 3 个石头、铁锭、钢锭、钛锭或黑曜石合成扁平锻模（也可以用下界砖）；Desh 扁平锻模需要 4 个砖块、4 个 Desh 锭和 1 个 Ferrouranium 锭。然后在$(l)铁砧$()上把扁平锻模加工成板、电线或电路板锻模。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "熔铸使用$(l)铸造模具$()：用耐火砖锭和铁锭合成毛坯铸造模具（`mold_base`），再和对应板材组合，或直接合成简单模具。"
+    }
+  ]
+}

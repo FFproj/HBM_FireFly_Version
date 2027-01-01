@@ -1,0 +1,211 @@
+Compiled from "SatelliteSavedData.java"
+public class com.hbm.saveddata.SatelliteSavedData extends net.minecraft.world.WorldSavedData {
+  public final java.util.HashMap<java.lang.Integer, com.hbm.saveddata.satellites.Satellite> sats;
+
+  public com.hbm.saveddata.SatelliteSavedData(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #17                 // Method net/minecraft/world/WorldSavedData."<init>":(Ljava/lang/String;)V
+       5: aload_0
+       6: new           #19                 // class java/util/HashMap
+       9: dup
+      10: invokespecial #22                 // Method java/util/HashMap."<init>":()V
+      13: putfield      #24                 // Field sats:Ljava/util/HashMap;
+      16: return
+
+  public com.hbm.saveddata.SatelliteSavedData();
+    Code:
+       0: aload_0
+       1: ldc           #30                 // String satellites
+       3: invokespecial #17                 // Method net/minecraft/world/WorldSavedData."<init>":(Ljava/lang/String;)V
+       6: aload_0
+       7: new           #19                 // class java/util/HashMap
+      10: dup
+      11: invokespecial #22                 // Method java/util/HashMap."<init>":()V
+      14: putfield      #24                 // Field sats:Ljava/util/HashMap;
+      17: aload_0
+      18: invokevirtual #33                 // Method func_76185_a:()V
+      21: return
+
+  public boolean isFreqTaken(int);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: invokevirtual #39                 // Method getSatFromFreq:(I)Lcom/hbm/saveddata/satellites/Satellite;
+       5: ifnull        12
+       8: iconst_1
+       9: goto          13
+      12: iconst_0
+      13: ireturn
+
+  public com.hbm.saveddata.satellites.Satellite getSatFromFreq(int);
+    Code:
+       0: aload_0
+       1: getfield      #24                 // Field sats:Ljava/util/HashMap;
+       4: iload_1
+       5: invokestatic  #47                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+       8: invokevirtual #51                 // Method java/util/HashMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      11: checkcast     #53                 // class com/hbm/saveddata/satellites/Satellite
+      14: areturn
+
+  public void func_76184_a(net.minecraft.nbt.NBTTagCompound);
+    Code:
+       0: aload_1
+       1: ldc           #57                 // String satCount
+       3: invokevirtual #63                 // Method net/minecraft/nbt/NBTTagCompound.func_74762_e:(Ljava/lang/String;)I
+       6: istore_2
+       7: iconst_0
+       8: istore_3
+       9: iload_3
+      10: iload_2
+      11: if_icmpge     119
+      14: aload_1
+      15: new           #65                 // class java/lang/StringBuilder
+      18: dup
+      19: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+      22: ldc           #68                 // String sat_id_
+      24: invokevirtual #72                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      27: iload_3
+      28: invokevirtual #75                 // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      31: invokevirtual #79                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      34: invokevirtual #63                 // Method net/minecraft/nbt/NBTTagCompound.func_74762_e:(Ljava/lang/String;)I
+      37: invokestatic  #82                 // Method com/hbm/saveddata/satellites/Satellite.create:(I)Lcom/hbm/saveddata/satellites/Satellite;
+      40: astore        4
+      42: aload         4
+      44: aload_1
+      45: new           #65                 // class java/lang/StringBuilder
+      48: dup
+      49: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+      52: ldc           #84                 // String sat_data_
+      54: invokevirtual #72                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      57: iload_3
+      58: invokevirtual #75                 // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      61: invokevirtual #79                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      64: invokevirtual #88                 // Method net/minecraft/nbt/NBTTagCompound.func_74781_a:(Ljava/lang/String;)Lnet/minecraft/nbt/NBTBase;
+      67: checkcast     #59                 // class net/minecraft/nbt/NBTTagCompound
+      70: invokevirtual #91                 // Method com/hbm/saveddata/satellites/Satellite.readFromNBT:(Lnet/minecraft/nbt/NBTTagCompound;)V
+      73: aload_1
+      74: new           #65                 // class java/lang/StringBuilder
+      77: dup
+      78: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+      81: ldc           #93                 // String sat_freq_
+      83: invokevirtual #72                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      86: iload_3
+      87: invokevirtual #75                 // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      90: invokevirtual #79                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      93: invokevirtual #63                 // Method net/minecraft/nbt/NBTTagCompound.func_74762_e:(Ljava/lang/String;)I
+      96: istore        5
+      98: aload_0
+      99: getfield      #24                 // Field sats:Ljava/util/HashMap;
+     102: iload         5
+     104: invokestatic  #47                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     107: aload         4
+     109: invokevirtual #97                 // Method java/util/HashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     112: pop
+     113: iinc          3, 1
+     116: goto          9
+     119: return
+
+  public void func_76187_b(net.minecraft.nbt.NBTTagCompound);
+    Code:
+       0: aload_1
+       1: ldc           #57                 // String satCount
+       3: aload_0
+       4: getfield      #24                 // Field sats:Ljava/util/HashMap;
+       7: invokevirtual #107                // Method java/util/HashMap.size:()I
+      10: invokevirtual #111                // Method net/minecraft/nbt/NBTTagCompound.func_74768_a:(Ljava/lang/String;I)V
+      13: iconst_0
+      14: istore_2
+      15: aload_0
+      16: getfield      #24                 // Field sats:Ljava/util/HashMap;
+      19: invokevirtual #115                // Method java/util/HashMap.entrySet:()Ljava/util/Set;
+      22: invokeinterface #121,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+      27: astore_3
+      28: aload_3
+      29: invokeinterface #127,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      34: ifeq          175
+      37: aload_3
+      38: invokeinterface #131,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      43: checkcast     #7                  // class java/util/Map$Entry
+      46: astore        4
+      48: new           #59                 // class net/minecraft/nbt/NBTTagCompound
+      51: dup
+      52: invokespecial #132                // Method net/minecraft/nbt/NBTTagCompound."<init>":()V
+      55: astore        5
+      57: aload         4
+      59: invokeinterface #135,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+      64: checkcast     #53                 // class com/hbm/saveddata/satellites/Satellite
+      67: aload         5
+      69: invokevirtual #138                // Method com/hbm/saveddata/satellites/Satellite.writeToNBT:(Lnet/minecraft/nbt/NBTTagCompound;)V
+      72: aload_1
+      73: new           #65                 // class java/lang/StringBuilder
+      76: dup
+      77: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+      80: ldc           #68                 // String sat_id_
+      82: invokevirtual #72                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      85: iload_2
+      86: invokevirtual #75                 // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      89: invokevirtual #79                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      92: aload         4
+      94: invokeinterface #135,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+      99: checkcast     #53                 // class com/hbm/saveddata/satellites/Satellite
+     102: invokevirtual #141                // Method com/hbm/saveddata/satellites/Satellite.getID:()I
+     105: invokevirtual #111                // Method net/minecraft/nbt/NBTTagCompound.func_74768_a:(Ljava/lang/String;I)V
+     108: aload_1
+     109: new           #65                 // class java/lang/StringBuilder
+     112: dup
+     113: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+     116: ldc           #84                 // String sat_data_
+     118: invokevirtual #72                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     121: iload_2
+     122: invokevirtual #75                 // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     125: invokevirtual #79                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     128: aload         5
+     130: invokevirtual #145                // Method net/minecraft/nbt/NBTTagCompound.func_74782_a:(Ljava/lang/String;Lnet/minecraft/nbt/NBTBase;)V
+     133: aload_1
+     134: new           #65                 // class java/lang/StringBuilder
+     137: dup
+     138: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+     141: ldc           #93                 // String sat_freq_
+     143: invokevirtual #72                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     146: iload_2
+     147: invokevirtual #75                 // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     150: invokevirtual #79                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     153: aload         4
+     155: invokeinterface #148,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+     160: checkcast     #43                 // class java/lang/Integer
+     163: invokevirtual #151                // Method java/lang/Integer.intValue:()I
+     166: invokevirtual #111                // Method net/minecraft/nbt/NBTTagCompound.func_74768_a:(Ljava/lang/String;I)V
+     169: iinc          2, 1
+     172: goto          28
+     175: return
+
+  public static com.hbm.saveddata.SatelliteSavedData getData(net.minecraft.world.World);
+    Code:
+       0: aload_0
+       1: getfield      #163                // Field net/minecraft/world/World.perWorldStorage:Lnet/minecraft/world/storage/MapStorage;
+       4: ldc           #2                  // class com/hbm/saveddata/SatelliteSavedData
+       6: ldc           #30                 // String satellites
+       8: invokevirtual #169                // Method net/minecraft/world/storage/MapStorage.func_75742_a:(Ljava/lang/Class;Ljava/lang/String;)Lnet/minecraft/world/WorldSavedData;
+      11: checkcast     #2                  // class com/hbm/saveddata/SatelliteSavedData
+      14: astore_1
+      15: aload_1
+      16: ifnonnull     50
+      19: aload_0
+      20: getfield      #163                // Field net/minecraft/world/World.perWorldStorage:Lnet/minecraft/world/storage/MapStorage;
+      23: ldc           #30                 // String satellites
+      25: new           #2                  // class com/hbm/saveddata/SatelliteSavedData
+      28: dup
+      29: invokespecial #170                // Method "<init>":()V
+      32: invokevirtual #174                // Method net/minecraft/world/storage/MapStorage.func_75745_a:(Ljava/lang/String;Lnet/minecraft/world/WorldSavedData;)V
+      35: aload_0
+      36: getfield      #163                // Field net/minecraft/world/World.perWorldStorage:Lnet/minecraft/world/storage/MapStorage;
+      39: ldc           #2                  // class com/hbm/saveddata/SatelliteSavedData
+      41: ldc           #30                 // String satellites
+      43: invokevirtual #169                // Method net/minecraft/world/storage/MapStorage.func_75742_a:(Ljava/lang/Class;Ljava/lang/String;)Lnet/minecraft/world/WorldSavedData;
+      46: checkcast     #2                  // class com/hbm/saveddata/SatelliteSavedData
+      49: astore_1
+      50: aload_1
+      51: areturn
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Assembly Machine",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_assembly_machine",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Universal machine for building things with up to twelve item inputs. Important early on and used widely throughout progression. Built in an $(l:machines/anvil)anvil$(), using plates from a $(l:machines/press)press$()."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+id	file	pattern	result
+ORE-data	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/ore/OreData.java	record OreInfo	PASS
+ORE-block	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/block/OreBlock.java	class OreBlock	PASS
+ORE-block-register	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/init/ModBlocks.java	ORES	PASS
+ORE-item-register	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/init/ModItems.java	ORE_ITEMS	PASS
+ORE-creative	hbm1.20.1_resource/hbm1201resource/src/main/java/org/ffp/hbm1201resource/common/init/ModCreativeTabs.java	ORE_ITEMS	PASS
+ASSET-ore-blockstates	hbm1.20.1_resource/hbm1201resource/src/main/resources/assets/hbm1201resource/blockstates	count=51	PASS
+ASSET-ore-models	hbm1.20.1_resource/hbm1201resource/src/main/resources/assets/hbm1201resource/models/block	count=51	PASS
+ASSET-ore-textures	hbm1.20.1_resource/hbm1201resource/src/main/resources/assets/hbm1201resource/textures/block	count=51	PASS
+DATA-ore-loot	hbm1.20.1_resource/hbm1201resource/src/main/resources/data/hbm1201resource/loot_tables/blocks	count=51	PASS
+LOG-p4o-resource-compile.log	hbm_work/logs/n0/p4o-resource-compile.log	BUILD SUCCESSFUL	PASS
+LOG-p4o-resource-publish.log	hbm_work/logs/n0/p4o-resource-publish.log	BUILD SUCCESSFUL	PASS
+LOG-p4o-machine-publish.log	hbm_work/logs/n0/p4o-machine-publish.log	BUILD SUCCESSFUL	PASS
+LOG-p4o-nuclear-compile.log	hbm_work/logs/n0/p4o-nuclear-compile.log	BUILD SUCCESSFUL	PASS
+LOG-p4o-client-smoke.log	hbm_work/logs/n0/p4o-client-smoke.log	BUILD SUCCESSFUL	PASS
+LOG-server-smoke	hbm_work/logs/n0/p4o-server-smoke.log	Done (startup)	PASS

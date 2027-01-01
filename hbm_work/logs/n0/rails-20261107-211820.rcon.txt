@@ -1,0 +1,30 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [4, 4] to be force loaded
+
+Gamerule doMobSpawning is now set to: false
+
+Successfully filled 779 block(s)
+
+Successfully filled 13 block(s)
+
+Successfully filled 13 block(s)
+
+Successfully filled 13 block(s)
+
+Successfully filled 13 block(s)
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+Summoned new Minecart
+
+Minecart has the following entity data: [6.558844528783931d, 60.0625d, 8.5d]
+
+Summoned new Minecart
+
+Summoned new Minecart
+

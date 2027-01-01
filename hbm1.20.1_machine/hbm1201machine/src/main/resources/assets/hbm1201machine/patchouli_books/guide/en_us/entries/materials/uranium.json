@@ -1,0 +1,12 @@
+{
+  "name": "Uranium",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_uranium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Natural uranium, slightly radioactive. Not very fissile on its own, can be enriched by turning it into uranium hexafluoride and processing it in gas centrifuges. ZIRNOX, RBMK and Chigago Pile may use natural uranium as fuel without enrichment.$(br2)See also:$(br)$(l:materials/uranium-233)Uranium-233$()$(br)$(l:materials/uranium-235)Uranium-235$()$(br)$(l:materials/uranium-238)Uranium-238$()"
+    }
+  ]
+}

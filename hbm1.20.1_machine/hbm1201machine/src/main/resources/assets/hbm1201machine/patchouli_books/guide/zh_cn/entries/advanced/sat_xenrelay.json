@@ -1,0 +1,12 @@
+{
+  "name": "氙共振器卫星",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "氙共振器允许在同一维度内传送。它可以通过卫星指示器或卫星激光指示器控制。使用卫星指示器时，可以省略 Y 坐标，此时默认使用地表高度。"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "蒸汽冷凝装置",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_condenser",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "将$(l:fluids/steam)低压蒸汽$()转换回水。$(br)小冷凝器的冷凝速率为100mB/t，辅助冷却塔的为1,000mB/t， 大冷却塔的为10,000mB/t，而大功率蒸汽冷凝器的为100,000mB/t。$(br)大功率蒸汽冷凝器需要电力才能工作，其他冷凝器则是被动工作。$(br2)在各种封闭蒸汽循环（如$(l:machines/steamengine)蒸汽机$()、$(l:machines/crackingtower)催化裂化塔$()和大多数核反应堆的蒸汽循环）中，蒸汽冷凝装置都是重要的组成部分。"
+    }
+  ]
+}

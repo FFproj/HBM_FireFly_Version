@@ -1,0 +1,1492 @@
+Compiled from "CrucibleRecipes.java"
+public class com.hbm.inventory.recipes.CrucibleRecipes extends com.hbm.inventory.recipes.loader.GenericRecipes<com.hbm.inventory.recipes.CrucibleRecipe> {
+  public static final com.hbm.inventory.recipes.CrucibleRecipes INSTANCE;
+
+  private static java.util.List<net.minecraft.item.ItemStack[]> moldRecipes;
+
+  public com.hbm.inventory.recipes.CrucibleRecipes();
+    Code:
+       0: aload_0
+       1: invokespecial #56                 // Method com/hbm/inventory/recipes/loader/GenericRecipes."<init>":()V
+       4: return
+
+  public int inputItemLimit();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public int inputFluidLimit();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public int outputItemLimit();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public int outputFluidLimit();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public com.hbm.inventory.recipes.CrucibleRecipe instantiateRecipe(java.lang.String);
+    Code:
+       0: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+       3: dup
+       4: aload_1
+       5: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+       8: areturn
+
+  public void deleteRecipes();
+    Code:
+       0: aload_0
+       1: invokespecial #74                 // Method com/hbm/inventory/recipes/loader/GenericRecipes.deleteRecipes:()V
+       4: aload_0
+       5: pop
+       6: getstatic     #76                 // Field moldRecipes:Ljava/util/List;
+       9: invokeinterface #81,  1           // InterfaceMethod java/util/List.clear:()V
+      14: return
+
+  public void registerDefaults();
+    Code:
+       0: getstatic     #88                 // Field com/hbm/inventory/material/MaterialShapes.NUGGET:Lcom/hbm/inventory/material/MaterialShapes;
+       3: iconst_1
+       4: invokevirtual #92                 // Method com/hbm/inventory/material/MaterialShapes.q:(I)I
+       7: istore_1
+       8: getstatic     #95                 // Field com/hbm/inventory/material/MaterialShapes.INGOT:Lcom/hbm/inventory/material/MaterialShapes;
+      11: iconst_1
+      12: invokevirtual #92                 // Method com/hbm/inventory/material/MaterialShapes.q:(I)I
+      15: istore_2
+      16: aload_0
+      17: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+      20: dup
+      21: ldc           #97                 // String crucible.steel
+      23: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+      26: iconst_2
+      27: new           #99                 // class net/minecraft/item/ItemStack
+      30: dup
+      31: getstatic     #105                // Field com/hbm/items/ModItems.ingot_steel:Lnet/minecraft/item/Item;
+      34: invokespecial #108                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+      37: invokevirtual #112                // Method com/hbm/inventory/recipes/CrucibleRecipe.setup:(ILnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+      40: iconst_2
+      41: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+      44: dup
+      45: iconst_0
+      46: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+      49: dup
+      50: getstatic     #116                // Field com/hbm/inventory/material/Mats.MAT_IRON:Lcom/hbm/inventory/material/NTMMaterial;
+      53: iload_1
+      54: iconst_2
+      55: imul
+      56: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+      59: aastore
+      60: dup
+      61: iconst_1
+      62: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+      65: dup
+      66: getstatic     #122                // Field com/hbm/inventory/material/Mats.MAT_CARBON:Lcom/hbm/inventory/material/NTMMaterial;
+      69: iload_1
+      70: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+      73: aastore
+      74: invokevirtual #126                // Method com/hbm/inventory/recipes/CrucibleRecipe.inputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+      77: iconst_1
+      78: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+      81: dup
+      82: iconst_0
+      83: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+      86: dup
+      87: getstatic     #129                // Field com/hbm/inventory/material/Mats.MAT_STEEL:Lcom/hbm/inventory/material/NTMMaterial;
+      90: iload_1
+      91: iconst_2
+      92: imul
+      93: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+      96: aastore
+      97: invokevirtual #132                // Method com/hbm/inventory/recipes/CrucibleRecipe.outputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     100: invokevirtual #136                // Method register:(Lcom/hbm/inventory/recipes/loader/GenericRecipe;)V
+     103: ldc           #138                // String gregtech
+     105: invokestatic  #144                // Method com/hbm/util/Compat.isModLoaded:(Ljava/lang/String;)Z
+     108: ifeq          372
+     111: aload_0
+     112: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+     115: dup
+     116: ldc           #146                // String crucible.steelWrought
+     118: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+     121: iconst_2
+     122: new           #99                 // class net/minecraft/item/ItemStack
+     125: dup
+     126: getstatic     #105                // Field com/hbm/items/ModItems.ingot_steel:Lnet/minecraft/item/Item;
+     129: invokespecial #108                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     132: invokevirtual #112                // Method com/hbm/inventory/recipes/CrucibleRecipe.setup:(ILnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     135: iconst_2
+     136: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     139: dup
+     140: iconst_0
+     141: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     144: dup
+     145: getstatic     #149                // Field com/hbm/inventory/material/Mats.MAT_WROUGHTIRON:Lcom/hbm/inventory/material/NTMMaterial;
+     148: iload_1
+     149: iconst_2
+     150: imul
+     151: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     154: aastore
+     155: dup
+     156: iconst_1
+     157: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     160: dup
+     161: getstatic     #122                // Field com/hbm/inventory/material/Mats.MAT_CARBON:Lcom/hbm/inventory/material/NTMMaterial;
+     164: iload_1
+     165: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     168: aastore
+     169: invokevirtual #126                // Method com/hbm/inventory/recipes/CrucibleRecipe.inputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     172: iconst_1
+     173: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     176: dup
+     177: iconst_0
+     178: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     181: dup
+     182: getstatic     #129                // Field com/hbm/inventory/material/Mats.MAT_STEEL:Lcom/hbm/inventory/material/NTMMaterial;
+     185: iload_1
+     186: iconst_2
+     187: imul
+     188: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     191: aastore
+     192: invokevirtual #132                // Method com/hbm/inventory/recipes/CrucibleRecipe.outputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     195: invokevirtual #136                // Method register:(Lcom/hbm/inventory/recipes/loader/GenericRecipe;)V
+     198: aload_0
+     199: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+     202: dup
+     203: ldc           #151                // String crucible.steelPig
+     205: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+     208: iconst_2
+     209: new           #99                 // class net/minecraft/item/ItemStack
+     212: dup
+     213: getstatic     #105                // Field com/hbm/items/ModItems.ingot_steel:Lnet/minecraft/item/Item;
+     216: invokespecial #108                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     219: invokevirtual #112                // Method com/hbm/inventory/recipes/CrucibleRecipe.setup:(ILnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     222: iconst_2
+     223: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     226: dup
+     227: iconst_0
+     228: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     231: dup
+     232: getstatic     #154                // Field com/hbm/inventory/material/Mats.MAT_PIGIRON:Lcom/hbm/inventory/material/NTMMaterial;
+     235: iload_1
+     236: iconst_2
+     237: imul
+     238: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     241: aastore
+     242: dup
+     243: iconst_1
+     244: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     247: dup
+     248: getstatic     #122                // Field com/hbm/inventory/material/Mats.MAT_CARBON:Lcom/hbm/inventory/material/NTMMaterial;
+     251: iload_1
+     252: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     255: aastore
+     256: invokevirtual #126                // Method com/hbm/inventory/recipes/CrucibleRecipe.inputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     259: iconst_1
+     260: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     263: dup
+     264: iconst_0
+     265: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     268: dup
+     269: getstatic     #129                // Field com/hbm/inventory/material/Mats.MAT_STEEL:Lcom/hbm/inventory/material/NTMMaterial;
+     272: iload_1
+     273: iconst_2
+     274: imul
+     275: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     278: aastore
+     279: invokevirtual #132                // Method com/hbm/inventory/recipes/CrucibleRecipe.outputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     282: invokevirtual #136                // Method register:(Lcom/hbm/inventory/recipes/loader/GenericRecipe;)V
+     285: aload_0
+     286: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+     289: dup
+     290: ldc           #156                // String crucible.steelMeteoric
+     292: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+     295: iconst_2
+     296: new           #99                 // class net/minecraft/item/ItemStack
+     299: dup
+     300: getstatic     #105                // Field com/hbm/items/ModItems.ingot_steel:Lnet/minecraft/item/Item;
+     303: invokespecial #108                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     306: invokevirtual #112                // Method com/hbm/inventory/recipes/CrucibleRecipe.setup:(ILnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     309: iconst_2
+     310: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     313: dup
+     314: iconst_0
+     315: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     318: dup
+     319: getstatic     #159                // Field com/hbm/inventory/material/Mats.MAT_METEORICIRON:Lcom/hbm/inventory/material/NTMMaterial;
+     322: iload_1
+     323: iconst_2
+     324: imul
+     325: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     328: aastore
+     329: dup
+     330: iconst_1
+     331: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     334: dup
+     335: getstatic     #122                // Field com/hbm/inventory/material/Mats.MAT_CARBON:Lcom/hbm/inventory/material/NTMMaterial;
+     338: iload_1
+     339: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     342: aastore
+     343: invokevirtual #126                // Method com/hbm/inventory/recipes/CrucibleRecipe.inputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     346: iconst_1
+     347: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     350: dup
+     351: iconst_0
+     352: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     355: dup
+     356: getstatic     #129                // Field com/hbm/inventory/material/Mats.MAT_STEEL:Lcom/hbm/inventory/material/NTMMaterial;
+     359: iload_1
+     360: iconst_2
+     361: imul
+     362: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     365: aastore
+     366: invokevirtual #132                // Method com/hbm/inventory/recipes/CrucibleRecipe.outputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     369: invokevirtual #136                // Method register:(Lcom/hbm/inventory/recipes/loader/GenericRecipe;)V
+     372: aload_0
+     373: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+     376: dup
+     377: ldc           #161                // String crucible.hematite
+     379: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+     382: bipush        6
+     384: getstatic     #167                // Field com/hbm/blocks/ModBlocks.stone_resource:Lnet/minecraft/block/Block;
+     387: getstatic     #171                // Field com/hbm/blocks/BlockEnums$EnumStoneType.HEMATITE:Lcom/hbm/blocks/BlockEnums$EnumStoneType;
+     390: invokestatic  #175                // Method com/hbm/inventory/OreDictManager$DictFrame.fromOne:(Lnet/minecraft/block/Block;Ljava/lang/Enum;)Lnet/minecraft/item/ItemStack;
+     393: invokevirtual #112                // Method com/hbm/inventory/recipes/CrucibleRecipe.setup:(ILnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     396: iconst_2
+     397: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     400: dup
+     401: iconst_0
+     402: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     405: dup
+     406: getstatic     #178                // Field com/hbm/inventory/material/Mats.MAT_HEMATITE:Lcom/hbm/inventory/material/NTMMaterial;
+     409: iload_2
+     410: iconst_2
+     411: imul
+     412: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     415: aastore
+     416: dup
+     417: iconst_1
+     418: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     421: dup
+     422: getstatic     #181                // Field com/hbm/inventory/material/Mats.MAT_FLUX:Lcom/hbm/inventory/material/NTMMaterial;
+     425: iload_1
+     426: iconst_2
+     427: imul
+     428: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     431: aastore
+     432: invokevirtual #126                // Method com/hbm/inventory/recipes/CrucibleRecipe.inputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     435: iconst_2
+     436: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     439: dup
+     440: iconst_0
+     441: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     444: dup
+     445: getstatic     #116                // Field com/hbm/inventory/material/Mats.MAT_IRON:Lcom/hbm/inventory/material/NTMMaterial;
+     448: iload_2
+     449: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     452: aastore
+     453: dup
+     454: iconst_1
+     455: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     458: dup
+     459: getstatic     #184                // Field com/hbm/inventory/material/Mats.MAT_SLAG:Lcom/hbm/inventory/material/NTMMaterial;
+     462: iload_1
+     463: iconst_3
+     464: imul
+     465: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     468: aastore
+     469: invokevirtual #132                // Method com/hbm/inventory/recipes/CrucibleRecipe.outputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     472: invokevirtual #136                // Method register:(Lcom/hbm/inventory/recipes/loader/GenericRecipe;)V
+     475: aload_0
+     476: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+     479: dup
+     480: ldc           #186                // String crucible.malachite
+     482: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+     485: bipush        6
+     487: getstatic     #167                // Field com/hbm/blocks/ModBlocks.stone_resource:Lnet/minecraft/block/Block;
+     490: getstatic     #189                // Field com/hbm/blocks/BlockEnums$EnumStoneType.MALACHITE:Lcom/hbm/blocks/BlockEnums$EnumStoneType;
+     493: invokestatic  #175                // Method com/hbm/inventory/OreDictManager$DictFrame.fromOne:(Lnet/minecraft/block/Block;Ljava/lang/Enum;)Lnet/minecraft/item/ItemStack;
+     496: invokevirtual #112                // Method com/hbm/inventory/recipes/CrucibleRecipe.setup:(ILnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     499: iconst_2
+     500: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     503: dup
+     504: iconst_0
+     505: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     508: dup
+     509: getstatic     #192                // Field com/hbm/inventory/material/Mats.MAT_MALACHITE:Lcom/hbm/inventory/material/NTMMaterial;
+     512: iload_2
+     513: iconst_2
+     514: imul
+     515: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     518: aastore
+     519: dup
+     520: iconst_1
+     521: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     524: dup
+     525: getstatic     #181                // Field com/hbm/inventory/material/Mats.MAT_FLUX:Lcom/hbm/inventory/material/NTMMaterial;
+     528: iload_1
+     529: iconst_2
+     530: imul
+     531: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     534: aastore
+     535: invokevirtual #126                // Method com/hbm/inventory/recipes/CrucibleRecipe.inputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     538: iconst_2
+     539: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     542: dup
+     543: iconst_0
+     544: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     547: dup
+     548: getstatic     #195                // Field com/hbm/inventory/material/Mats.MAT_COPPER:Lcom/hbm/inventory/material/NTMMaterial;
+     551: iload_2
+     552: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     555: aastore
+     556: dup
+     557: iconst_1
+     558: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     561: dup
+     562: getstatic     #184                // Field com/hbm/inventory/material/Mats.MAT_SLAG:Lcom/hbm/inventory/material/NTMMaterial;
+     565: iload_1
+     566: iconst_3
+     567: imul
+     568: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     571: aastore
+     572: invokevirtual #132                // Method com/hbm/inventory/recipes/CrucibleRecipe.outputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     575: invokevirtual #136                // Method register:(Lcom/hbm/inventory/recipes/loader/GenericRecipe;)V
+     578: aload_0
+     579: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+     582: dup
+     583: ldc           #197                // String crucible.redcopper
+     585: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+     588: iconst_2
+     589: new           #99                 // class net/minecraft/item/ItemStack
+     592: dup
+     593: getstatic     #200                // Field com/hbm/items/ModItems.ingot_red_copper:Lnet/minecraft/item/Item;
+     596: invokespecial #108                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     599: invokevirtual #112                // Method com/hbm/inventory/recipes/CrucibleRecipe.setup:(ILnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     602: iconst_2
+     603: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     606: dup
+     607: iconst_0
+     608: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     611: dup
+     612: getstatic     #195                // Field com/hbm/inventory/material/Mats.MAT_COPPER:Lcom/hbm/inventory/material/NTMMaterial;
+     615: iload_1
+     616: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     619: aastore
+     620: dup
+     621: iconst_1
+     622: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     625: dup
+     626: getstatic     #203                // Field com/hbm/inventory/material/Mats.MAT_REDSTONE:Lcom/hbm/inventory/material/NTMMaterial;
+     629: iload_1
+     630: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     633: aastore
+     634: invokevirtual #126                // Method com/hbm/inventory/recipes/CrucibleRecipe.inputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     637: iconst_1
+     638: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     641: dup
+     642: iconst_0
+     643: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     646: dup
+     647: getstatic     #206                // Field com/hbm/inventory/material/Mats.MAT_MINGRADE:Lcom/hbm/inventory/material/NTMMaterial;
+     650: iload_1
+     651: iconst_2
+     652: imul
+     653: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     656: aastore
+     657: invokevirtual #132                // Method com/hbm/inventory/recipes/CrucibleRecipe.outputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     660: invokevirtual #136                // Method register:(Lcom/hbm/inventory/recipes/loader/GenericRecipe;)V
+     663: aload_0
+     664: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+     667: dup
+     668: ldc           #208                // String crucible.aa
+     670: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+     673: iconst_2
+     674: new           #99                 // class net/minecraft/item/ItemStack
+     677: dup
+     678: getstatic     #211                // Field com/hbm/items/ModItems.ingot_advanced_alloy:Lnet/minecraft/item/Item;
+     681: invokespecial #108                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     684: invokevirtual #112                // Method com/hbm/inventory/recipes/CrucibleRecipe.setup:(ILnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     687: iconst_2
+     688: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     691: dup
+     692: iconst_0
+     693: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     696: dup
+     697: getstatic     #129                // Field com/hbm/inventory/material/Mats.MAT_STEEL:Lcom/hbm/inventory/material/NTMMaterial;
+     700: iload_1
+     701: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     704: aastore
+     705: dup
+     706: iconst_1
+     707: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     710: dup
+     711: getstatic     #206                // Field com/hbm/inventory/material/Mats.MAT_MINGRADE:Lcom/hbm/inventory/material/NTMMaterial;
+     714: iload_1
+     715: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     718: aastore
+     719: invokevirtual #126                // Method com/hbm/inventory/recipes/CrucibleRecipe.inputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     722: iconst_1
+     723: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     726: dup
+     727: iconst_0
+     728: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     731: dup
+     732: getstatic     #214                // Field com/hbm/inventory/material/Mats.MAT_ALLOY:Lcom/hbm/inventory/material/NTMMaterial;
+     735: iload_1
+     736: iconst_2
+     737: imul
+     738: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     741: aastore
+     742: invokevirtual #132                // Method com/hbm/inventory/recipes/CrucibleRecipe.outputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     745: invokevirtual #136                // Method register:(Lcom/hbm/inventory/recipes/loader/GenericRecipe;)V
+     748: aload_0
+     749: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+     752: dup
+     753: ldc           #216                // String crucible.hss
+     755: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+     758: bipush        9
+     760: new           #99                 // class net/minecraft/item/ItemStack
+     763: dup
+     764: getstatic     #219                // Field com/hbm/items/ModItems.ingot_dura_steel:Lnet/minecraft/item/Item;
+     767: invokespecial #108                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     770: invokevirtual #112                // Method com/hbm/inventory/recipes/CrucibleRecipe.setup:(ILnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     773: iconst_3
+     774: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     777: dup
+     778: iconst_0
+     779: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     782: dup
+     783: getstatic     #129                // Field com/hbm/inventory/material/Mats.MAT_STEEL:Lcom/hbm/inventory/material/NTMMaterial;
+     786: iload_1
+     787: iconst_5
+     788: imul
+     789: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     792: aastore
+     793: dup
+     794: iconst_1
+     795: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     798: dup
+     799: getstatic     #222                // Field com/hbm/inventory/material/Mats.MAT_TUNGSTEN:Lcom/hbm/inventory/material/NTMMaterial;
+     802: iload_1
+     803: iconst_3
+     804: imul
+     805: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     808: aastore
+     809: dup
+     810: iconst_2
+     811: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     814: dup
+     815: getstatic     #225                // Field com/hbm/inventory/material/Mats.MAT_COBALT:Lcom/hbm/inventory/material/NTMMaterial;
+     818: iload_1
+     819: iconst_1
+     820: imul
+     821: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     824: aastore
+     825: invokevirtual #126                // Method com/hbm/inventory/recipes/CrucibleRecipe.inputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     828: iconst_1
+     829: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     832: dup
+     833: iconst_0
+     834: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     837: dup
+     838: getstatic     #228                // Field com/hbm/inventory/material/Mats.MAT_DURA:Lcom/hbm/inventory/material/NTMMaterial;
+     841: iload_1
+     842: bipush        9
+     844: imul
+     845: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     848: aastore
+     849: invokevirtual #132                // Method com/hbm/inventory/recipes/CrucibleRecipe.outputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     852: invokevirtual #136                // Method register:(Lcom/hbm/inventory/recipes/loader/GenericRecipe;)V
+     855: aload_0
+     856: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+     859: dup
+     860: ldc           #230                // String crucible.ferro
+     862: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+     865: iconst_3
+     866: new           #99                 // class net/minecraft/item/ItemStack
+     869: dup
+     870: getstatic     #233                // Field com/hbm/items/ModItems.ingot_ferrouranium:Lnet/minecraft/item/Item;
+     873: invokespecial #108                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     876: invokevirtual #112                // Method com/hbm/inventory/recipes/CrucibleRecipe.setup:(ILnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     879: iconst_2
+     880: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     883: dup
+     884: iconst_0
+     885: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     888: dup
+     889: getstatic     #129                // Field com/hbm/inventory/material/Mats.MAT_STEEL:Lcom/hbm/inventory/material/NTMMaterial;
+     892: iload_1
+     893: iconst_2
+     894: imul
+     895: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     898: aastore
+     899: dup
+     900: iconst_1
+     901: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     904: dup
+     905: getstatic     #236                // Field com/hbm/inventory/material/Mats.MAT_U238:Lcom/hbm/inventory/material/NTMMaterial;
+     908: iload_1
+     909: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     912: aastore
+     913: invokevirtual #126                // Method com/hbm/inventory/recipes/CrucibleRecipe.inputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     916: iconst_1
+     917: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     920: dup
+     921: iconst_0
+     922: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     925: dup
+     926: getstatic     #239                // Field com/hbm/inventory/material/Mats.MAT_FERRO:Lcom/hbm/inventory/material/NTMMaterial;
+     929: iload_1
+     930: iconst_3
+     931: imul
+     932: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     935: aastore
+     936: invokevirtual #132                // Method com/hbm/inventory/recipes/CrucibleRecipe.outputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     939: invokevirtual #136                // Method register:(Lcom/hbm/inventory/recipes/loader/GenericRecipe;)V
+     942: aload_0
+     943: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+     946: dup
+     947: ldc           #241                // String crucible.tcalloy
+     949: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+     952: bipush        9
+     954: new           #99                 // class net/minecraft/item/ItemStack
+     957: dup
+     958: getstatic     #244                // Field com/hbm/items/ModItems.ingot_tcalloy:Lnet/minecraft/item/Item;
+     961: invokespecial #108                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+     964: invokevirtual #112                // Method com/hbm/inventory/recipes/CrucibleRecipe.setup:(ILnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     967: iconst_2
+     968: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     971: dup
+     972: iconst_0
+     973: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     976: dup
+     977: getstatic     #129                // Field com/hbm/inventory/material/Mats.MAT_STEEL:Lcom/hbm/inventory/material/NTMMaterial;
+     980: iload_1
+     981: bipush        8
+     983: imul
+     984: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     987: aastore
+     988: dup
+     989: iconst_1
+     990: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     993: dup
+     994: getstatic     #247                // Field com/hbm/inventory/material/Mats.MAT_TECHNETIUM:Lcom/hbm/inventory/material/NTMMaterial;
+     997: iload_1
+     998: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1001: aastore
+    1002: invokevirtual #126                // Method com/hbm/inventory/recipes/CrucibleRecipe.inputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1005: iconst_1
+    1006: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1009: dup
+    1010: iconst_0
+    1011: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1014: dup
+    1015: getstatic     #250                // Field com/hbm/inventory/material/Mats.MAT_TCALLOY:Lcom/hbm/inventory/material/NTMMaterial;
+    1018: iload_2
+    1019: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1022: aastore
+    1023: invokevirtual #132                // Method com/hbm/inventory/recipes/CrucibleRecipe.outputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1026: invokevirtual #136                // Method register:(Lcom/hbm/inventory/recipes/loader/GenericRecipe;)V
+    1029: aload_0
+    1030: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+    1033: dup
+    1034: ldc           #252                // String crucible.cdalloy
+    1036: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+    1039: bipush        9
+    1041: new           #99                 // class net/minecraft/item/ItemStack
+    1044: dup
+    1045: getstatic     #255                // Field com/hbm/items/ModItems.ingot_cdalloy:Lnet/minecraft/item/Item;
+    1048: invokespecial #108                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+    1051: invokevirtual #112                // Method com/hbm/inventory/recipes/CrucibleRecipe.setup:(ILnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1054: iconst_2
+    1055: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1058: dup
+    1059: iconst_0
+    1060: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1063: dup
+    1064: getstatic     #129                // Field com/hbm/inventory/material/Mats.MAT_STEEL:Lcom/hbm/inventory/material/NTMMaterial;
+    1067: iload_1
+    1068: bipush        8
+    1070: imul
+    1071: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1074: aastore
+    1075: dup
+    1076: iconst_1
+    1077: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1080: dup
+    1081: getstatic     #258                // Field com/hbm/inventory/material/Mats.MAT_CADMIUM:Lcom/hbm/inventory/material/NTMMaterial;
+    1084: iload_1
+    1085: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1088: aastore
+    1089: invokevirtual #126                // Method com/hbm/inventory/recipes/CrucibleRecipe.inputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1092: iconst_1
+    1093: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1096: dup
+    1097: iconst_0
+    1098: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1101: dup
+    1102: getstatic     #261                // Field com/hbm/inventory/material/Mats.MAT_CDALLOY:Lcom/hbm/inventory/material/NTMMaterial;
+    1105: iload_2
+    1106: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1109: aastore
+    1110: invokevirtual #132                // Method com/hbm/inventory/recipes/CrucibleRecipe.outputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1113: invokevirtual #136                // Method register:(Lcom/hbm/inventory/recipes/loader/GenericRecipe;)V
+    1116: aload_0
+    1117: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+    1120: dup
+    1121: ldc_w         #263                // String crucible.bbronze
+    1124: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+    1127: bipush        9
+    1129: new           #99                 // class net/minecraft/item/ItemStack
+    1132: dup
+    1133: getstatic     #266                // Field com/hbm/items/ModItems.ingot_bismuth_bronze:Lnet/minecraft/item/Item;
+    1136: invokespecial #108                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+    1139: invokevirtual #112                // Method com/hbm/inventory/recipes/CrucibleRecipe.setup:(ILnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1142: iconst_3
+    1143: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1146: dup
+    1147: iconst_0
+    1148: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1151: dup
+    1152: getstatic     #195                // Field com/hbm/inventory/material/Mats.MAT_COPPER:Lcom/hbm/inventory/material/NTMMaterial;
+    1155: iload_1
+    1156: bipush        8
+    1158: imul
+    1159: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1162: aastore
+    1163: dup
+    1164: iconst_1
+    1165: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1168: dup
+    1169: getstatic     #269                // Field com/hbm/inventory/material/Mats.MAT_BISMUTH:Lcom/hbm/inventory/material/NTMMaterial;
+    1172: iload_1
+    1173: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1176: aastore
+    1177: dup
+    1178: iconst_2
+    1179: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1182: dup
+    1183: getstatic     #181                // Field com/hbm/inventory/material/Mats.MAT_FLUX:Lcom/hbm/inventory/material/NTMMaterial;
+    1186: iload_1
+    1187: iconst_3
+    1188: imul
+    1189: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1192: aastore
+    1193: invokevirtual #126                // Method com/hbm/inventory/recipes/CrucibleRecipe.inputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1196: iconst_2
+    1197: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1200: dup
+    1201: iconst_0
+    1202: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1205: dup
+    1206: getstatic     #272                // Field com/hbm/inventory/material/Mats.MAT_BBRONZE:Lcom/hbm/inventory/material/NTMMaterial;
+    1209: iload_2
+    1210: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1213: aastore
+    1214: dup
+    1215: iconst_1
+    1216: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1219: dup
+    1220: getstatic     #184                // Field com/hbm/inventory/material/Mats.MAT_SLAG:Lcom/hbm/inventory/material/NTMMaterial;
+    1223: iload_1
+    1224: iconst_3
+    1225: imul
+    1226: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1229: aastore
+    1230: invokevirtual #132                // Method com/hbm/inventory/recipes/CrucibleRecipe.outputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1233: invokevirtual #136                // Method register:(Lcom/hbm/inventory/recipes/loader/GenericRecipe;)V
+    1236: aload_0
+    1237: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+    1240: dup
+    1241: ldc_w         #274                // String crucible.abronze
+    1244: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+    1247: bipush        9
+    1249: new           #99                 // class net/minecraft/item/ItemStack
+    1252: dup
+    1253: getstatic     #277                // Field com/hbm/items/ModItems.ingot_arsenic_bronze:Lnet/minecraft/item/Item;
+    1256: invokespecial #108                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+    1259: invokevirtual #112                // Method com/hbm/inventory/recipes/CrucibleRecipe.setup:(ILnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1262: iconst_3
+    1263: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1266: dup
+    1267: iconst_0
+    1268: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1271: dup
+    1272: getstatic     #195                // Field com/hbm/inventory/material/Mats.MAT_COPPER:Lcom/hbm/inventory/material/NTMMaterial;
+    1275: iload_1
+    1276: bipush        8
+    1278: imul
+    1279: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1282: aastore
+    1283: dup
+    1284: iconst_1
+    1285: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1288: dup
+    1289: getstatic     #280                // Field com/hbm/inventory/material/Mats.MAT_ARSENIC:Lcom/hbm/inventory/material/NTMMaterial;
+    1292: iload_1
+    1293: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1296: aastore
+    1297: dup
+    1298: iconst_2
+    1299: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1302: dup
+    1303: getstatic     #181                // Field com/hbm/inventory/material/Mats.MAT_FLUX:Lcom/hbm/inventory/material/NTMMaterial;
+    1306: iload_1
+    1307: iconst_3
+    1308: imul
+    1309: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1312: aastore
+    1313: invokevirtual #126                // Method com/hbm/inventory/recipes/CrucibleRecipe.inputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1316: iconst_2
+    1317: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1320: dup
+    1321: iconst_0
+    1322: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1325: dup
+    1326: getstatic     #283                // Field com/hbm/inventory/material/Mats.MAT_ABRONZE:Lcom/hbm/inventory/material/NTMMaterial;
+    1329: iload_2
+    1330: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1333: aastore
+    1334: dup
+    1335: iconst_1
+    1336: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1339: dup
+    1340: getstatic     #184                // Field com/hbm/inventory/material/Mats.MAT_SLAG:Lcom/hbm/inventory/material/NTMMaterial;
+    1343: iload_1
+    1344: iconst_3
+    1345: imul
+    1346: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1349: aastore
+    1350: invokevirtual #132                // Method com/hbm/inventory/recipes/CrucibleRecipe.outputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1353: invokevirtual #136                // Method register:(Lcom/hbm/inventory/recipes/loader/GenericRecipe;)V
+    1356: aload_0
+    1357: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+    1360: dup
+    1361: ldc_w         #285                // String crucible.cmb
+    1364: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+    1367: iconst_3
+    1368: new           #99                 // class net/minecraft/item/ItemStack
+    1371: dup
+    1372: getstatic     #288                // Field com/hbm/items/ModItems.ingot_combine_steel:Lnet/minecraft/item/Item;
+    1375: invokespecial #108                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+    1378: invokevirtual #112                // Method com/hbm/inventory/recipes/CrucibleRecipe.setup:(ILnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1381: iconst_2
+    1382: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1385: dup
+    1386: iconst_0
+    1387: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1390: dup
+    1391: getstatic     #291                // Field com/hbm/inventory/material/Mats.MAT_MAGTUNG:Lcom/hbm/inventory/material/NTMMaterial;
+    1394: iload_1
+    1395: bipush        6
+    1397: imul
+    1398: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1401: aastore
+    1402: dup
+    1403: iconst_1
+    1404: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1407: dup
+    1408: getstatic     #294                // Field com/hbm/inventory/material/Mats.MAT_MUD:Lcom/hbm/inventory/material/NTMMaterial;
+    1411: iload_1
+    1412: iconst_3
+    1413: imul
+    1414: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1417: aastore
+    1418: invokevirtual #126                // Method com/hbm/inventory/recipes/CrucibleRecipe.inputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1421: iconst_1
+    1422: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1425: dup
+    1426: iconst_0
+    1427: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1430: dup
+    1431: getstatic     #297                // Field com/hbm/inventory/material/Mats.MAT_CMB:Lcom/hbm/inventory/material/NTMMaterial;
+    1434: iload_2
+    1435: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1438: aastore
+    1439: invokevirtual #132                // Method com/hbm/inventory/recipes/CrucibleRecipe.outputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1442: invokevirtual #136                // Method register:(Lcom/hbm/inventory/recipes/loader/GenericRecipe;)V
+    1445: aload_0
+    1446: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+    1449: dup
+    1450: ldc_w         #299                // String crucible.magtung
+    1453: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+    1456: iconst_3
+    1457: new           #99                 // class net/minecraft/item/ItemStack
+    1460: dup
+    1461: getstatic     #302                // Field com/hbm/items/ModItems.ingot_magnetized_tungsten:Lnet/minecraft/item/Item;
+    1464: invokespecial #108                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+    1467: invokevirtual #112                // Method com/hbm/inventory/recipes/CrucibleRecipe.setup:(ILnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1470: iconst_2
+    1471: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1474: dup
+    1475: iconst_0
+    1476: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1479: dup
+    1480: getstatic     #222                // Field com/hbm/inventory/material/Mats.MAT_TUNGSTEN:Lcom/hbm/inventory/material/NTMMaterial;
+    1483: iload_2
+    1484: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1487: aastore
+    1488: dup
+    1489: iconst_1
+    1490: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1493: dup
+    1494: getstatic     #305                // Field com/hbm/inventory/material/Mats.MAT_SCHRABIDIUM:Lcom/hbm/inventory/material/NTMMaterial;
+    1497: iload_1
+    1498: iconst_1
+    1499: imul
+    1500: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1503: aastore
+    1504: invokevirtual #126                // Method com/hbm/inventory/recipes/CrucibleRecipe.inputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1507: iconst_1
+    1508: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1511: dup
+    1512: iconst_0
+    1513: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1516: dup
+    1517: getstatic     #291                // Field com/hbm/inventory/material/Mats.MAT_MAGTUNG:Lcom/hbm/inventory/material/NTMMaterial;
+    1520: iload_2
+    1521: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1524: aastore
+    1525: invokevirtual #132                // Method com/hbm/inventory/recipes/CrucibleRecipe.outputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1528: invokevirtual #136                // Method register:(Lcom/hbm/inventory/recipes/loader/GenericRecipe;)V
+    1531: aload_0
+    1532: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+    1535: dup
+    1536: ldc_w         #307                // String crucible.bscco
+    1539: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+    1542: iconst_3
+    1543: new           #99                 // class net/minecraft/item/ItemStack
+    1546: dup
+    1547: getstatic     #310                // Field com/hbm/items/ModItems.ingot_bscco:Lnet/minecraft/item/Item;
+    1550: invokespecial #108                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+    1553: invokevirtual #112                // Method com/hbm/inventory/recipes/CrucibleRecipe.setup:(ILnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1556: iconst_4
+    1557: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1560: dup
+    1561: iconst_0
+    1562: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1565: dup
+    1566: getstatic     #269                // Field com/hbm/inventory/material/Mats.MAT_BISMUTH:Lcom/hbm/inventory/material/NTMMaterial;
+    1569: iload_1
+    1570: iconst_2
+    1571: imul
+    1572: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1575: aastore
+    1576: dup
+    1577: iconst_1
+    1578: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1581: dup
+    1582: getstatic     #313                // Field com/hbm/inventory/material/Mats.MAT_STRONTIUM:Lcom/hbm/inventory/material/NTMMaterial;
+    1585: iload_1
+    1586: iconst_2
+    1587: imul
+    1588: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1591: aastore
+    1592: dup
+    1593: iconst_2
+    1594: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1597: dup
+    1598: getstatic     #316                // Field com/hbm/inventory/material/Mats.MAT_CALCIUM:Lcom/hbm/inventory/material/NTMMaterial;
+    1601: iload_1
+    1602: iconst_2
+    1603: imul
+    1604: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1607: aastore
+    1608: dup
+    1609: iconst_3
+    1610: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1613: dup
+    1614: getstatic     #195                // Field com/hbm/inventory/material/Mats.MAT_COPPER:Lcom/hbm/inventory/material/NTMMaterial;
+    1617: iload_1
+    1618: iconst_3
+    1619: imul
+    1620: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1623: aastore
+    1624: invokevirtual #126                // Method com/hbm/inventory/recipes/CrucibleRecipe.inputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1627: iconst_1
+    1628: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1631: dup
+    1632: iconst_0
+    1633: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+    1636: dup
+    1637: getstatic     #319                // Field com/hbm/inventory/material/Mats.MAT_BSCCO:Lcom/hbm/inventory/material/NTMMaterial;
+    1640: iload_2
+    1641: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+    1644: aastore
+    1645: invokevirtual #132                // Method com/hbm/inventory/recipes/CrucibleRecipe.outputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+    1648: invokevirtual #136                // Method register:(Lcom/hbm/inventory/recipes/loader/GenericRecipe;)V
+    1651: invokestatic  #322                // Method registerMoldsForNEI:()V
+    1654: return
+
+  public java.lang.String getFileName();
+    Code:
+       0: ldc_w         #329                // String hbmCrucible.json
+       3: areturn
+
+  public java.lang.String getComment();
+    Code:
+       0: ldc_w         #332                // String ID must be unique, but not sequential. Order in which the recipes are defined determines the order in which they are displayed in-game. Frequency is the amount of ticks between operations, must be at least 1. The names are unlocalized by default, but if they can\'t be found in the lang files the names will be displayed as-is. The icon is what\'s being displayed when holding shift on the template.
+       3: areturn
+
+  public void readRecipe(com.google.gson.JsonElement);
+    Code:
+       0: aload_1
+       1: checkcast     #336                // class com/google/gson/JsonObject
+       4: astore_2
+       5: aload_2
+       6: ldc_w         #337                // String name
+       9: invokevirtual #341                // Method com/google/gson/JsonObject.get:(Ljava/lang/String;)Lcom/google/gson/JsonElement;
+      12: invokevirtual #346                // Method com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+      15: astore_3
+      16: aload_2
+      17: ldc_w         #348                // String frequency
+      20: invokevirtual #341                // Method com/google/gson/JsonObject.get:(Ljava/lang/String;)Lcom/google/gson/JsonElement;
+      23: invokevirtual #351                // Method com/google/gson/JsonElement.getAsInt:()I
+      26: istore        4
+      28: aload_0
+      29: pop
+      30: aload_2
+      31: ldc_w         #353                // String icon
+      34: invokevirtual #341                // Method com/google/gson/JsonObject.get:(Ljava/lang/String;)Lcom/google/gson/JsonElement;
+      37: invokevirtual #357                // Method com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+      40: invokestatic  #361                // Method readItemStack:(Lcom/google/gson/JsonArray;)Lnet/minecraft/item/ItemStack;
+      43: astore        5
+      45: aload_2
+      46: ldc_w         #363                // String input
+      49: invokevirtual #341                // Method com/google/gson/JsonObject.get:(Ljava/lang/String;)Lcom/google/gson/JsonElement;
+      52: invokevirtual #357                // Method com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+      55: invokevirtual #368                // Method com/google/gson/JsonArray.size:()I
+      58: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+      61: astore        6
+      63: iconst_0
+      64: istore        7
+      66: iload         7
+      68: aload         6
+      70: arraylength
+      71: if_icmpge     147
+      74: aload_2
+      75: ldc_w         #363                // String input
+      78: invokevirtual #341                // Method com/google/gson/JsonObject.get:(Ljava/lang/String;)Lcom/google/gson/JsonElement;
+      81: invokevirtual #357                // Method com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+      84: iload         7
+      86: invokevirtual #375                // Method com/google/gson/JsonArray.get:(I)Lcom/google/gson/JsonElement;
+      89: invokevirtual #357                // Method com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+      92: astore        8
+      94: aload         8
+      96: iconst_0
+      97: invokevirtual #375                // Method com/google/gson/JsonArray.get:(I)Lcom/google/gson/JsonElement;
+     100: invokevirtual #346                // Method com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+     103: astore        9
+     105: aload         8
+     107: iconst_1
+     108: invokevirtual #375                // Method com/google/gson/JsonArray.get:(I)Lcom/google/gson/JsonElement;
+     111: invokevirtual #351                // Method com/google/gson/JsonElement.getAsInt:()I
+     114: istore        10
+     116: aload         6
+     118: iload         7
+     120: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     123: dup
+     124: getstatic     #379                // Field com/hbm/inventory/material/Mats.matByName:Ljava/util/HashMap;
+     127: aload         9
+     129: invokevirtual #384                // Method java/util/HashMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+     132: checkcast     #46                 // class com/hbm/inventory/material/NTMMaterial
+     135: iload         10
+     137: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     140: aastore
+     141: iinc          7, 1
+     144: goto          66
+     147: aload_2
+     148: ldc_w         #386                // String output
+     151: invokevirtual #341                // Method com/google/gson/JsonObject.get:(Ljava/lang/String;)Lcom/google/gson/JsonElement;
+     154: invokevirtual #357                // Method com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+     157: invokevirtual #368                // Method com/google/gson/JsonArray.size:()I
+     160: anewarray     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     163: astore        7
+     165: iconst_0
+     166: istore        8
+     168: iload         8
+     170: aload         7
+     172: arraylength
+     173: if_icmpge     249
+     176: aload_2
+     177: ldc_w         #386                // String output
+     180: invokevirtual #341                // Method com/google/gson/JsonObject.get:(Ljava/lang/String;)Lcom/google/gson/JsonElement;
+     183: invokevirtual #357                // Method com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+     186: iload         8
+     188: invokevirtual #375                // Method com/google/gson/JsonArray.get:(I)Lcom/google/gson/JsonElement;
+     191: invokevirtual #357                // Method com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+     194: astore        9
+     196: aload         9
+     198: iconst_0
+     199: invokevirtual #375                // Method com/google/gson/JsonArray.get:(I)Lcom/google/gson/JsonElement;
+     202: invokevirtual #346                // Method com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+     205: astore        10
+     207: aload         9
+     209: iconst_1
+     210: invokevirtual #375                // Method com/google/gson/JsonArray.get:(I)Lcom/google/gson/JsonElement;
+     213: invokevirtual #351                // Method com/google/gson/JsonElement.getAsInt:()I
+     216: istore        11
+     218: aload         7
+     220: iload         8
+     222: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     225: dup
+     226: getstatic     #379                // Field com/hbm/inventory/material/Mats.matByName:Ljava/util/HashMap;
+     229: aload         10
+     231: invokevirtual #384                // Method java/util/HashMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+     234: checkcast     #46                 // class com/hbm/inventory/material/NTMMaterial
+     237: iload         11
+     239: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     242: aastore
+     243: iinc          8, 1
+     246: goto          168
+     249: aload_0
+     250: new           #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+     253: dup
+     254: aload_3
+     255: invokespecial #69                 // Method com/hbm/inventory/recipes/CrucibleRecipe."<init>":(Ljava/lang/String;)V
+     258: iload         4
+     260: aload         5
+     262: invokevirtual #112                // Method com/hbm/inventory/recipes/CrucibleRecipe.setup:(ILnet/minecraft/item/ItemStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     265: aload         6
+     267: invokevirtual #126                // Method com/hbm/inventory/recipes/CrucibleRecipe.inputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     270: aload         7
+     272: invokevirtual #132                // Method com/hbm/inventory/recipes/CrucibleRecipe.outputs:([Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+     275: invokevirtual #136                // Method register:(Lcom/hbm/inventory/recipes/loader/GenericRecipe;)V
+     278: return
+
+  public void writeRecipe(java.lang.Object, com.google.gson.stream.JsonWriter) throws java.io.IOException;
+    Code:
+       0: aload_1
+       1: checkcast     #66                 // class com/hbm/inventory/recipes/CrucibleRecipe
+       4: astore_3
+       5: aload_2
+       6: ldc_w         #337                // String name
+       9: invokevirtual #405                // Method com/google/gson/stream/JsonWriter.name:(Ljava/lang/String;)Lcom/google/gson/stream/JsonWriter;
+      12: aload_3
+      13: invokevirtual #408                // Method com/hbm/inventory/recipes/CrucibleRecipe.getInternalName:()Ljava/lang/String;
+      16: invokevirtual #411                // Method com/google/gson/stream/JsonWriter.value:(Ljava/lang/String;)Lcom/google/gson/stream/JsonWriter;
+      19: pop
+      20: aload_2
+      21: ldc_w         #348                // String frequency
+      24: invokevirtual #405                // Method com/google/gson/stream/JsonWriter.name:(Ljava/lang/String;)Lcom/google/gson/stream/JsonWriter;
+      27: aload_3
+      28: getfield      #413                // Field com/hbm/inventory/recipes/CrucibleRecipe.frequency:I
+      31: i2l
+      32: invokevirtual #416                // Method com/google/gson/stream/JsonWriter.value:(J)Lcom/google/gson/stream/JsonWriter;
+      35: pop
+      36: aload_2
+      37: ldc_w         #353                // String icon
+      40: invokevirtual #405                // Method com/google/gson/stream/JsonWriter.name:(Ljava/lang/String;)Lcom/google/gson/stream/JsonWriter;
+      43: pop
+      44: aload_0
+      45: pop
+      46: aload_3
+      47: invokevirtual #420                // Method com/hbm/inventory/recipes/CrucibleRecipe.getIcon:()Lnet/minecraft/item/ItemStack;
+      50: aload_2
+      51: invokestatic  #424                // Method writeItemStack:(Lnet/minecraft/item/ItemStack;Lcom/google/gson/stream/JsonWriter;)V
+      54: aload_2
+      55: ldc_w         #363                // String input
+      58: invokevirtual #405                // Method com/google/gson/stream/JsonWriter.name:(Ljava/lang/String;)Lcom/google/gson/stream/JsonWriter;
+      61: pop
+      62: aload_2
+      63: invokevirtual #428                // Method com/google/gson/stream/JsonWriter.beginArray:()Lcom/google/gson/stream/JsonWriter;
+      66: pop
+      67: aload_3
+      68: getfield      #430                // Field com/hbm/inventory/recipes/CrucibleRecipe.input:[Lcom/hbm/inventory/material/Mats$MaterialStack;
+      71: astore        4
+      73: aload         4
+      75: arraylength
+      76: istore        5
+      78: iconst_0
+      79: istore        6
+      81: iload         6
+      83: iload         5
+      85: if_icmpge     149
+      88: aload         4
+      90: iload         6
+      92: aaload
+      93: astore        7
+      95: aload_2
+      96: invokevirtual #428                // Method com/google/gson/stream/JsonWriter.beginArray:()Lcom/google/gson/stream/JsonWriter;
+      99: pop
+     100: aload_2
+     101: ldc_w         #434                // String
+     104: invokevirtual #437                // Method com/google/gson/stream/JsonWriter.setIndent:(Ljava/lang/String;)V
+     107: aload_2
+     108: aload         7
+     110: getfield      #440                // Field com/hbm/inventory/material/Mats$MaterialStack.material:Lcom/hbm/inventory/material/NTMMaterial;
+     113: getfield      #444                // Field com/hbm/inventory/material/NTMMaterial.names:[Ljava/lang/String;
+     116: iconst_0
+     117: aaload
+     118: invokevirtual #411                // Method com/google/gson/stream/JsonWriter.value:(Ljava/lang/String;)Lcom/google/gson/stream/JsonWriter;
+     121: aload         7
+     123: getfield      #446                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+     126: i2l
+     127: invokevirtual #416                // Method com/google/gson/stream/JsonWriter.value:(J)Lcom/google/gson/stream/JsonWriter;
+     130: pop
+     131: aload_2
+     132: invokevirtual #449                // Method com/google/gson/stream/JsonWriter.endArray:()Lcom/google/gson/stream/JsonWriter;
+     135: pop
+     136: aload_2
+     137: ldc_w         #451                // String
+     140: invokevirtual #437                // Method com/google/gson/stream/JsonWriter.setIndent:(Ljava/lang/String;)V
+     143: iinc          6, 1
+     146: goto          81
+     149: aload_2
+     150: invokevirtual #449                // Method com/google/gson/stream/JsonWriter.endArray:()Lcom/google/gson/stream/JsonWriter;
+     153: pop
+     154: aload_2
+     155: ldc_w         #386                // String output
+     158: invokevirtual #405                // Method com/google/gson/stream/JsonWriter.name:(Ljava/lang/String;)Lcom/google/gson/stream/JsonWriter;
+     161: pop
+     162: aload_2
+     163: invokevirtual #428                // Method com/google/gson/stream/JsonWriter.beginArray:()Lcom/google/gson/stream/JsonWriter;
+     166: pop
+     167: aload_3
+     168: getfield      #453                // Field com/hbm/inventory/recipes/CrucibleRecipe.output:[Lcom/hbm/inventory/material/Mats$MaterialStack;
+     171: astore        4
+     173: aload         4
+     175: arraylength
+     176: istore        5
+     178: iconst_0
+     179: istore        6
+     181: iload         6
+     183: iload         5
+     185: if_icmpge     249
+     188: aload         4
+     190: iload         6
+     192: aaload
+     193: astore        7
+     195: aload_2
+     196: invokevirtual #428                // Method com/google/gson/stream/JsonWriter.beginArray:()Lcom/google/gson/stream/JsonWriter;
+     199: pop
+     200: aload_2
+     201: ldc_w         #434                // String
+     204: invokevirtual #437                // Method com/google/gson/stream/JsonWriter.setIndent:(Ljava/lang/String;)V
+     207: aload_2
+     208: aload         7
+     210: getfield      #440                // Field com/hbm/inventory/material/Mats$MaterialStack.material:Lcom/hbm/inventory/material/NTMMaterial;
+     213: getfield      #444                // Field com/hbm/inventory/material/NTMMaterial.names:[Ljava/lang/String;
+     216: iconst_0
+     217: aaload
+     218: invokevirtual #411                // Method com/google/gson/stream/JsonWriter.value:(Ljava/lang/String;)Lcom/google/gson/stream/JsonWriter;
+     221: aload         7
+     223: getfield      #446                // Field com/hbm/inventory/material/Mats$MaterialStack.amount:I
+     226: i2l
+     227: invokevirtual #416                // Method com/google/gson/stream/JsonWriter.value:(J)Lcom/google/gson/stream/JsonWriter;
+     230: pop
+     231: aload_2
+     232: invokevirtual #449                // Method com/google/gson/stream/JsonWriter.endArray:()Lcom/google/gson/stream/JsonWriter;
+     235: pop
+     236: aload_2
+     237: ldc_w         #451                // String
+     240: invokevirtual #437                // Method com/google/gson/stream/JsonWriter.setIndent:(Ljava/lang/String;)V
+     243: iinc          6, 1
+     246: goto          181
+     249: aload_2
+     250: invokevirtual #449                // Method com/google/gson/stream/JsonWriter.endArray:()Lcom/google/gson/stream/JsonWriter;
+     253: pop
+     254: return
+
+  public static java.util.HashMap<com.hbm.inventory.RecipesCommon$AStack, java.util.List<net.minecraft.item.ItemStack>> getSmeltingRecipes();
+    Code:
+       0: new           #381                // class java/util/HashMap
+       3: dup
+       4: invokespecial #464                // Method java/util/HashMap."<init>":()V
+       7: astore_0
+       8: getstatic     #467                // Field com/hbm/inventory/material/Mats.orderedList:Ljava/util/List;
+      11: invokeinterface #471,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      16: astore_1
+      17: aload_1
+      18: invokeinterface #477,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      23: ifeq          203
+      26: aload_1
+      27: invokeinterface #481,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      32: checkcast     #46                 // class com/hbm/inventory/material/NTMMaterial
+      35: astore_2
+      36: aload_2
+      37: getfield      #484                // Field com/hbm/inventory/material/NTMMaterial.convIn:I
+      40: istore_3
+      41: aload_2
+      42: getfield      #487                // Field com/hbm/inventory/material/NTMMaterial.convOut:I
+      45: istore        4
+      47: aload_2
+      48: getfield      #490                // Field com/hbm/inventory/material/NTMMaterial.smeltsInto:Lcom/hbm/inventory/material/NTMMaterial;
+      51: astore        5
+      53: aload         5
+      55: getfield      #494                // Field com/hbm/inventory/material/NTMMaterial.smeltable:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      58: getstatic     #497                // Field com/hbm/inventory/material/NTMMaterial$SmeltingBehavior.SMELTABLE:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      61: if_acmpeq     75
+      64: aload         5
+      66: getfield      #494                // Field com/hbm/inventory/material/NTMMaterial.smeltable:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      69: getstatic     #500                // Field com/hbm/inventory/material/NTMMaterial$SmeltingBehavior.ADDITIVE:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      72: if_acmpne     200
+      75: getstatic     #503                // Field com/hbm/inventory/material/MaterialShapes.allShapes:Ljava/util/List;
+      78: invokeinterface #471,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      83: astore        6
+      85: aload         6
+      87: invokeinterface #477,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      92: ifeq          200
+      95: aload         6
+      97: invokeinterface #481,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     102: checkcast     #84                 // class com/hbm/inventory/material/MaterialShapes
+     105: astore        7
+     107: aload         7
+     109: getfield      #507                // Field com/hbm/inventory/material/MaterialShapes.noAutogen:Z
+     112: ifne          197
+     115: aload         7
+     117: aload_2
+     118: invokevirtual #511                // Method com/hbm/inventory/material/MaterialShapes.make:(Lcom/hbm/inventory/material/NTMMaterial;)Ljava/lang/String;
+     121: astore        8
+     123: aload         8
+     125: invokestatic  #517                // Method net/minecraftforge/oredict/OreDictionary.getOres:(Ljava/lang/String;)Ljava/util/ArrayList;
+     128: astore        9
+     130: aload         9
+     132: invokeinterface #520,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+     137: ifne          197
+     140: new           #522                // class java/util/ArrayList
+     143: dup
+     144: invokespecial #523                // Method java/util/ArrayList."<init>":()V
+     147: astore        10
+     149: aload         10
+     151: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     154: dup
+     155: aload         5
+     157: aload         7
+     159: iconst_1
+     160: invokevirtual #92                 // Method com/hbm/inventory/material/MaterialShapes.q:(I)I
+     163: iload         4
+     165: imul
+     166: iload_3
+     167: idiv
+     168: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+     171: iconst_1
+     172: invokestatic  #529                // Method com/hbm/items/machine/ItemScraps.create:(Lcom/hbm/inventory/material/Mats$MaterialStack;Z)Lnet/minecraft/item/ItemStack;
+     175: invokeinterface #533,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     180: pop
+     181: aload_0
+     182: new           #31                 // class com/hbm/inventory/RecipesCommon$OreDictStack
+     185: dup
+     186: aload         8
+     188: invokespecial #534                // Method com/hbm/inventory/RecipesCommon$OreDictStack."<init>":(Ljava/lang/String;)V
+     191: aload         10
+     193: invokevirtual #538                // Method java/util/HashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     196: pop
+     197: goto          85
+     200: goto          17
+     203: getstatic     #541                // Field com/hbm/inventory/material/Mats.materialOreEntries:Ljava/util/HashMap;
+     206: invokevirtual #545                // Method java/util/HashMap.entrySet:()Ljava/util/Set;
+     209: invokeinterface #548,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+     214: astore_1
+     215: aload_1
+     216: invokeinterface #477,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     221: ifeq          321
+     224: aload_1
+     225: invokeinterface #481,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     230: checkcast     #13                 // class java/util/Map$Entry
+     233: astore_2
+     234: new           #522                // class java/util/ArrayList
+     237: dup
+     238: invokespecial #523                // Method java/util/ArrayList."<init>":()V
+     241: astore_3
+     242: aload_2
+     243: invokeinterface #551,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+     248: checkcast     #78                 // class java/util/List
+     251: invokeinterface #471,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     256: astore        4
+     258: aload         4
+     260: invokeinterface #477,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     265: ifeq          296
+     268: aload         4
+     270: invokeinterface #481,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     275: checkcast     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     278: astore        5
+     280: aload_3
+     281: aload         5
+     283: iconst_1
+     284: invokestatic  #529                // Method com/hbm/items/machine/ItemScraps.create:(Lcom/hbm/inventory/material/Mats$MaterialStack;Z)Lnet/minecraft/item/ItemStack;
+     287: invokeinterface #533,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     292: pop
+     293: goto          258
+     296: aload_0
+     297: new           #31                 // class com/hbm/inventory/RecipesCommon$OreDictStack
+     300: dup
+     301: aload_2
+     302: invokeinterface #554,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+     307: checkcast     #370                // class java/lang/String
+     310: invokespecial #534                // Method com/hbm/inventory/RecipesCommon$OreDictStack."<init>":(Ljava/lang/String;)V
+     313: aload_3
+     314: invokevirtual #538                // Method java/util/HashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     317: pop
+     318: goto          215
+     321: getstatic     #557                // Field com/hbm/inventory/material/Mats.materialEntries:Ljava/util/HashMap;
+     324: invokevirtual #545                // Method java/util/HashMap.entrySet:()Ljava/util/Set;
+     327: invokeinterface #548,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+     332: astore_1
+     333: aload_1
+     334: invokeinterface #477,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     339: ifeq          435
+     342: aload_1
+     343: invokeinterface #481,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     348: checkcast     #13                 // class java/util/Map$Entry
+     351: astore_2
+     352: new           #522                // class java/util/ArrayList
+     355: dup
+     356: invokespecial #523                // Method java/util/ArrayList."<init>":()V
+     359: astore_3
+     360: aload_2
+     361: invokeinterface #551,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+     366: checkcast     #78                 // class java/util/List
+     369: invokeinterface #471,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     374: astore        4
+     376: aload         4
+     378: invokeinterface #477,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     383: ifeq          414
+     386: aload         4
+     388: invokeinterface #481,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     393: checkcast     #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+     396: astore        5
+     398: aload_3
+     399: aload         5
+     401: iconst_1
+     402: invokestatic  #529                // Method com/hbm/items/machine/ItemScraps.create:(Lcom/hbm/inventory/material/Mats$MaterialStack;Z)Lnet/minecraft/item/ItemStack;
+     405: invokeinterface #533,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     410: pop
+     411: goto          376
+     414: aload_0
+     415: aload_2
+     416: invokeinterface #554,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+     421: checkcast     #18                 // class com/hbm/inventory/RecipesCommon$ComparableStack
+     424: invokevirtual #561                // Method com/hbm/inventory/RecipesCommon$ComparableStack.copy:()Lcom/hbm/inventory/RecipesCommon$ComparableStack;
+     427: aload_3
+     428: invokevirtual #538                // Method java/util/HashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     431: pop
+     432: goto          333
+     435: aload_0
+     436: areturn
+
+  public static java.util.List<net.minecraft.item.ItemStack[]> getMoldRecipes();
+    Code:
+       0: getstatic     #76                 // Field moldRecipes:Ljava/util/List;
+       3: invokeinterface #520,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+       8: ifeq          14
+      11: invokestatic  #322                // Method registerMoldsForNEI:()V
+      14: getstatic     #76                 // Field moldRecipes:Ljava/util/List;
+      17: areturn
+
+  private static void registerMoldsForNEI();
+    Code:
+       0: getstatic     #467                // Field com/hbm/inventory/material/Mats.orderedList:Ljava/util/List;
+       3: invokeinterface #471,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+       8: astore_0
+       9: aload_0
+      10: invokeinterface #477,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      15: ifeq          198
+      18: aload_0
+      19: invokeinterface #481,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      24: checkcast     #46                 // class com/hbm/inventory/material/NTMMaterial
+      27: astore_1
+      28: aload_1
+      29: getfield      #494                // Field com/hbm/inventory/material/NTMMaterial.smeltable:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      32: getstatic     #497                // Field com/hbm/inventory/material/NTMMaterial$SmeltingBehavior.SMELTABLE:Lcom/hbm/inventory/material/NTMMaterial$SmeltingBehavior;
+      35: if_acmpeq     41
+      38: goto          9
+      41: getstatic     #579                // Field com/hbm/items/machine/ItemMold.molds:Ljava/util/List;
+      44: invokeinterface #471,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      49: astore_2
+      50: aload_2
+      51: invokeinterface #477,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      56: ifeq          195
+      59: aload_2
+      60: invokeinterface #481,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      65: checkcast     #26                 // class com/hbm/items/machine/ItemMold$Mold
+      68: astore_3
+      69: aload_3
+      70: aload_1
+      71: invokevirtual #583                // Method com/hbm/items/machine/ItemMold$Mold.getOutput:(Lcom/hbm/inventory/material/NTMMaterial;)Lnet/minecraft/item/ItemStack;
+      74: astore        4
+      76: aload         4
+      78: ifnull        192
+      81: new           #8                  // class com/hbm/inventory/material/Mats$MaterialStack
+      84: dup
+      85: aload_1
+      86: aload_3
+      87: invokevirtual #586                // Method com/hbm/items/machine/ItemMold$Mold.getCost:()I
+      90: invokespecial #119                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+      93: iconst_1
+      94: invokestatic  #529                // Method com/hbm/items/machine/ItemScraps.create:(Lcom/hbm/inventory/material/Mats$MaterialStack;Z)Lnet/minecraft/item/ItemStack;
+      97: astore        5
+      99: new           #99                 // class net/minecraft/item/ItemStack
+     102: dup
+     103: getstatic     #589                // Field com/hbm/items/ModItems.mold:Lnet/minecraft/item/Item;
+     106: iconst_1
+     107: aload_3
+     108: getfield      #592                // Field com/hbm/items/machine/ItemMold$Mold.id:I
+     111: invokespecial #595                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;II)V
+     114: astore        6
+     116: new           #99                 // class net/minecraft/item/ItemStack
+     119: dup
+     120: aload_3
+     121: getfield      #597                // Field com/hbm/items/machine/ItemMold$Mold.size:I
+     124: ifne          133
+     127: getstatic     #600                // Field com/hbm/blocks/ModBlocks.foundry_mold:Lnet/minecraft/block/Block;
+     130: goto          150
+     133: aload_3
+     134: getfield      #597                // Field com/hbm/items/machine/ItemMold$Mold.size:I
+     137: iconst_1
+     138: if_icmpne     147
+     141: getstatic     #603                // Field com/hbm/blocks/ModBlocks.foundry_basin:Lnet/minecraft/block/Block;
+     144: goto          150
+     147: getstatic     #609                // Field net/minecraft/init/Blocks.field_150480_ab:Lnet/minecraft/block/BlockFire;
+     150: invokespecial #614                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/block/Block;)V
+     153: astore        7
+     155: iconst_4
+     156: anewarray     #99                 // class net/minecraft/item/ItemStack
+     159: dup
+     160: iconst_0
+     161: aload         5
+     163: aastore
+     164: dup
+     165: iconst_1
+     166: aload         6
+     168: aastore
+     169: dup
+     170: iconst_2
+     171: aload         7
+     173: aastore
+     174: dup
+     175: iconst_3
+     176: aload         4
+     178: aastore
+     179: astore        8
+     181: getstatic     #76                 // Field moldRecipes:Ljava/util/List;
+     184: aload         8
+     186: invokeinterface #533,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     191: pop
+     192: goto          50
+     195: goto          9
+     198: return
+
+  public com.hbm.inventory.recipes.loader.GenericRecipe instantiateRecipe(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #621                // Method instantiateRecipe:(Ljava/lang/String;)Lcom/hbm/inventory/recipes/CrucibleRecipe;
+       5: areturn
+
+  static {};
+    Code:
+       0: new           #2                  // class com/hbm/inventory/recipes/CrucibleRecipes
+       3: dup
+       4: invokespecial #623                // Method "<init>":()V
+       7: putstatic     #625                // Field INSTANCE:Lcom/hbm/inventory/recipes/CrucibleRecipes;
+      10: new           #522                // class java/util/ArrayList
+      13: dup
+      14: invokespecial #523                // Method java/util/ArrayList."<init>":()V
+      17: putstatic     #76                 // Field moldRecipes:Ljava/util/List;
+      20: return
+}

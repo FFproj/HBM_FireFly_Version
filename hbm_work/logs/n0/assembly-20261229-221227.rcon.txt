@@ -1,0 +1,73 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 1] to be force loaded
+
+Changed the block at 0, -60, 0
+
+Modified block data of 0, -60, 0
+
+Changed the block at 5, -60, 0
+
+Modified block data of 5, -60, 0
+
+Changed the block at 10, -60, 0
+
+Modified block data of 10, -60, 0
+
+10, -60, 0 has the following block data: {in_type: "hbm1201resource:oxygen", in: {FluidName: "hbm1201resource:oxygen", Amount: 1000}, out_type: "hbm1201resource:hydrogen", in_p: 0s, recipe: "hbm1201machine:assembly_test_fluid", processing: {duration: 1200, progress: 66, version: 1, status: "WORKING"}, progress: 22.0d, inventory: {Size: 17, Items: [{Slot: 4, id: "minecraft:diamond", Count: 1b}]}, out_p: 0s, autoRecipe: 1b, status: 1}
+
+Changed the block at 15, -60, 0
+
+Changed the block at 15, -57, 0
+
+Modified block data of 15, -57, 0
+
+Changed the block at 20, -60, 0
+
+Modified block data of 20, -60, 0
+
+0, -60, 0 has the following block data: {Size: 17, Items: [{Slot: 16, id: "hbm1201resource:plate_iron", Count: 1b}]}
+
+15, -60, 0 has the following block data: {Size: 17, Items: [{Slot: 4, id: "minecraft:dirt", Count: 1b}]}
+
+5, -60, 0 has the following block data: {Size: 17, Items: [{Slot: 16, id: "hbm1201resource:circuit_basic", Count: 1b}]}
+
+Found no elements matching behavior.recipe
+
+10, -60, 0 has the following block data: {FluidName: "hbm1201resource:oxygen", Amount: 1000}
+
+10, -60, 0 has the following block data: "hbm1201resource:oxygen"
+
+10, -60, 0 has the following block data: "hbm1201machine:assembly_test_fluid"
+
+20, -60, 0 has the following block data: 4
+
+Modified block data of 0, -60, 0
+
+0, -60, 0 has the following block data: {Size: 17, Items: [{Slot: 2, id: "hbm1201resource:upgrade_speed_3", Count: 1b}, {Slot: 16, id: "hbm1201resource:plate_iron", Count: 1b}]}
+
+Modified block data of 20, -60, 0
+
+20, -60, 0 has the following block data: {Size: 17, Items: [{Slot: 0, id: "hbm1201resource:battery_creative", Count: 1b}, {Slot: 16, id: "hbm1201resource:circuit_basic", Count: 1b}]}
+
+10, -60, 0 has the following block data: {Size: 17, Items: [{Slot: 16, id: "hbm1201resource:circuit_basic", Count: 1b}]}
+
+10, -60, 0 has the following block data: {FluidName: "hbm1201resource:hydrogen", Amount: 500}
+
+10, -60, 0 has the following block data: "hbm1201resource:hydrogen"
+
+Found no elements matching behavior.in
+
+Modified block data of 10, -60, 0
+
+Changed the block at 13, -60, 0
+
+Changed the block at 12, -60, 0
+
+10, -60, 0 has the following block data: 25000000L
+
+[gui] custom menu AssemblyMachineMenu data=14:18784,381,0,60,0,0,0,-1,152,-1,0,-1,0,0
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

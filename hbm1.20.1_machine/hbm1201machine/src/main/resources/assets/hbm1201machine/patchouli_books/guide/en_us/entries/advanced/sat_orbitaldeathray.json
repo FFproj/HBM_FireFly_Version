@@ -1,0 +1,16 @@
+{
+  "name": "Orbital Death Ray",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The orbital death ray is a powerful nuclear-powered orbital weapon firing a laser that deals as much damage as a high-yield mini nuke, but without the radiation. Despite the powerful energy source, the ray takes five minutes to fully charge. Unlike the $(l:advanced/sat_orbitallaser)precision laser$(), it lacks the entity targeting option that would let it shoot down missiles or hit fast-moving targets."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "* '$(e)fire$()' will fire the laser at the current target position, assuming the ray has finished charging.$(br)* '$(e)canfire$()' will write either 'TRUE' or 'FALSE' to RX depending on whether the cooldown has elapsed and the death ray is ready to fire."
+    }
+  ]
+}

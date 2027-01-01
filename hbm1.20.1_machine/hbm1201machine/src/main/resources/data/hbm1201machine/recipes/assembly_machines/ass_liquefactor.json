@@ -1,0 +1,40 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:shell_steel"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_copper"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:oil_tar"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_capacitor"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:coil_tungsten"
+      },
+      "count": 8
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:machine_liquefactor"
+  },
+  "duration": 200,
+  "power": 100
+}

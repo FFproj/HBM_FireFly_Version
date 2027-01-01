@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BHB"
+  ],
+  "key": {
+    "H": {
+      "item": "hbm1201resource:shell_steel"
+    },
+    "B": {
+      "item": "minecraft:iron_bars"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:fraction_spacer",
+    "count": 1
+  }
+}

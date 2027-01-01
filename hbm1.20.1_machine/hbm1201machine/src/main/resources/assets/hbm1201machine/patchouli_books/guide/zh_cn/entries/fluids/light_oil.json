@@ -1,0 +1,12 @@
+{
+  "name": "轻油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在$(l:machines/refinery)炼油厂$()$(l:machines/boiler)加热$()原油后获得。轻油主要用于制造$(l:materials/desh)戴什合金$()。也可用于获取燃料，例如$(l:materials/solidfuel)固体燃料$()、$(l:fluids/diesel)柴油$()或$(l:fluids/kerosene)煤油$()。$(br2)另见：$(br)$(l:oil/oil1)基础石油处理$()$(br)$(l:oil/oil2)高级石油处理$()$(br)$(l:oil/oil3)真空石油处理$()"
+    }
+  ]
+}

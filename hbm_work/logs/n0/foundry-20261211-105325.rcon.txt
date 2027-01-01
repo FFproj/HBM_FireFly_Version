@@ -1,0 +1,232 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [2, 2] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Changed the block at 10, -60, 4
+
+Changed the block at 10, -61, 2
+
+Changed the block at 11, -61, 2
+
+Modified block data of 4, -60, 4
+
+Modified block data of 10, -60, 4
+
+Changed the block at 12, -62, 4
+
+Modified block data of 12, -62, 4
+
+Changed the block at 14, -62, 4
+
+Modified block data of 14, -62, 4
+
+Changed the block at 20, -61, 4
+
+Changed the block at 20, -61, 3
+
+Changed the block at 20, -62, 4
+
+Modified block data of 20, -62, 4
+
+Modified block data of 20, -61, 3
+
+Changed the block at 24, -60, 4
+
+Changed the block at 24, -60, 3
+
+Changed the block at 24, -62, 4
+
+Changed the block at 24, -61, 4
+
+Modified block data of 24, -60, 3
+
+Changed the block at 30, -60, 4
+
+Changed the block at 31, -60, 4
+
+Changed the block at 30, -60, 5
+
+Changed the block at 30, -60, 3
+
+Changed the block at 29, -60, 4
+
+Changed the block at 34, -60, 4
+
+Changed the block at 35, -60, 4
+
+Changed the block at 40, -60, 10
+
+Changed the block at 50, -60, 4
+
+[select] accepted=true mode=LOCKED selected=hbm1201machine:crucible/steel
+
+Modified block data of 50, -60, 4
+
+Changed the block at 60, -60, 4
+
+Changed the block at 64, -60, 4
+
+[use] result=CONSUME inv=0=1xhbm1201resource:mold_ingots
+
+[use] result=CONSUME inv=empty
+
+60, -60, 4 has the following block data: {Size: 2, Items: [{Slot: 0, id: "hbm1201resource:mold_ingots", Count: 1b}]}
+
+Changed the block at 70, -60, 4
+
+Changed the block at 70, -61, 6
+
+[select] accepted=true mode=LOCKED selected=hbm1201machine:crucible/steel
+
+Modified block data of 70, -61, 6
+
+Modified block data of 70, -60, 4
+
+4, -60, 4 has the following block data: {heat: 43931, wasteStack: {Count: 1, S0: {Amount: 72, Material: "hbm1201resource:iron"}}, recipeStack: {Count: 0}, recipe: "null", progress: 0, inventory: {Size: 10, Items: []}}
+
+4, -60, 4 has the following block data: 43802
+
+11, -61, 2 has the following block data: 72
+
+12, -62, 4 has the following block data: {amount: 0, steamAmount: 3240, lastProgress: 127L, inventory: {Size: 7, Items: [{Slot: 0, id: "hbm1201resource:mold_ingot", Count: 1b}]}, waterAmount: 60760}
+
+12, -62, 4 has the following block data: 3240
+
+14, -62, 4 has the following block data: 720
+
+Test passed, count: 1
+
+20, -62, 4 has the following block data: {amount: 144, cooloff: 200, type: "hbm1201resource:iron", inventory: {Size: 2, Items: [{Slot: 0, id: "hbm1201resource:mold_ingots", Count: 1b}]}}
+
+Test passed
+
+24, -61, 4 has the following block data: 144
+
+Changed the block at 30, -61, 8
+
+Changed the block at 30, -61, 7
+
+Changed the block at 30, -62, 8
+
+Changed the block at 32, -61, 8
+
+Changed the block at 32, -61, 7
+
+Changed the block at 32, -62, 8
+
+Modified block data of 30, -62, 8
+
+Modified block data of 32, -62, 8
+
+Modified block data of 32, -61, 8
+
+Modified block data of 30, -61, 7
+
+Modified block data of 32, -61, 7
+
+Changed the block at 36, -62, 8
+
+Modified block data of 36, -62, 8
+
+Changed the block at 54, -60, 4
+
+Changed the block at 54, -61, 6
+
+Changed the block at 54, -61, 2
+
+Modified block data of 54, -61, 6
+
+Modified block data of 54, -61, 2
+
+Modified block data of 54, -60, 4
+
+Changed the block at 90, -60, 4
+
+Modified block data of 90, -60, 4
+
+Changed the block at 94, -60, 4
+
+Changed the block at 94, -60, 6
+
+Modified block data of 94, -60, 6
+
+Modified block data of 94, -60, 4
+
+Changed the block at 98, -60, 4
+
+Modified block data of 98, -60, 4
+
+24, -60, 3 has the following block data: {amount: 0}
+
+Test failed
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+Changed the block at 31, -60, 4
+
+Test passed
+
+[shape] 4, -60, 4 Crucible shape=[-1.000,0.000,-1.000..2.000,0.500,2.000 -0.750,0.500,-0.750..-0.500,1.500,1.750 -0.500,0.500,-0.750..1.750,1.500,-0.500 -0.500,0.500,1.500..1.750,1.500,1.750 1.500,0.500,-0.500..1.750,1.500,1.500] collision=[-1.000,0.000,-1.000..2.000,0.500,2.000 -0.750,0.500,-0.750..-0.500,1.500,1.750 -0.500,0.500,-0.750..1.750,1.500,-0.500 -0.500,0.500,1.500..1.750,1.500,1.750 1.500,0.500,-0.500..1.750,1.500,1.500]
+
+[shape] 20, -61, 4 Foundry Outlet shape=[0.313,0.000,0.625..0.688,0.500,1.000] collision=[0.313,0.000,0.625..0.688,0.500,1.000]
+
+[shape] 40, -60, 10 Foundry Channel shape=[0.313,0.000,0.313..0.688,0.500,0.688] collision=[0.313,0.000,0.313..0.688,0.500,0.688]
+
+[catalog] choices=14 mode=FIRST_MATCH selected=null first=hbm1201machine:crucible/aa|Alloy
+
+50, -60, 4 has the following block data: {Count: 3, S0: {Amount: 8, Material: "hbm1201resource:iron"}, S1: {Amount: 4, Material: "hbm1201resource:carbon"}, S2: {Amount: 64, Material: "hbm1201resource:steel"}}
+
+70, -61, 6 has the following block data: {Size: 2, Items: [{Slot: 0, id: "hbm1201resource:mold_plates_cast", Count: 1b}, {Slot: 1, id: "hbm1201resource:plate_cast_steel", Count: 3b}]}
+
+[gui] custom menu CrucibleMenu data=8:0,25679,0,72,16777215,16753241,-1,14
+
+[select] accepted=true mode=LOCKED selected=hbm1201machine:crucible/steel
+
+[catalog] choices=14 mode=LOCKED selected=hbm1201machine:crucible/steel first=hbm1201machine:crucible/aa|Alloy
+
+[select] auto accepted=true mode=FIRST_MATCH selected=null
+
+[catalog] choices=14 mode=FIRST_MATCH selected=null first=hbm1201machine:crucible/aa|Alloy
+
+30, -62, 8 has the following block data: {Size: 2, Items: [{Slot: 0, id: "hbm1201resource:mold_ingots", Count: 1b}, {Slot: 1, id: "minecraft:iron_ingot", Count: 9b}]}
+
+32, -62, 8 has the following block data: {Size: 2, Items: [{Slot: 0, id: "hbm1201resource:mold_ingots", Count: 1b}]}
+
+Modified block data of 32, -61, 8
+
+32, -62, 8 has the following block data: {Size: 2, Items: [{Slot: 0, id: "hbm1201resource:mold_ingots", Count: 1b}, {Slot: 1, id: "minecraft:iron_ingot", Count: 9b}]}
+
+32, -61, 8 has the following block data: {filter: "hbm1201resource:iron", amount: 0, invertRedstone: 0b, invertFilter: 0b}
+
+32, -61, 7 has the following block data: {amount: 0}
+
+32, -62, 8 has the following block data: {amount: 0, cooloff: 200, inventory: {Size: 2, Items: [{Slot: 0, id: "hbm1201resource:mold_ingots", Count: 1b}, {Slot: 1, id: "minecraft:iron_ingot", Count: 9b}]}}
+
+[use] result=CONSUME inv=0=1xhbm1201resource:mold_ingots
+
+[machine] machine_crucible behavior=CrucibleBehavior energy=0/0 signal=0 status=Cold: 0 / 100000 TU | §7Pour: §cblocked §7(target rejects: basin needs a matching mold and an empty output slot)
+[contents] recipe=[648q hbm1201resource:steel] waste=[] craftable=[]
+[pour] facing=south | product stacks=648 1.875/0.25=none 1.875/1.25=none 1.5/0.25=none 1.5/1.25=none | waste stacks=0 1.875/0.25=none 1.875/1.25=none 1.5/0.25=90, -60, 3:up 1.5/1.25=90, -60, 3:up
+
+94, -60, 6 has the following block data: {Size: 2, Items: [{Slot: 0, id: "hbm1201resource:mold_ingots", Count: 1b}, {Slot: 1, id: "minecraft:iron_ingot", Count: 9b}]}
+
+[use] result=CONSUME inv=none
+
+98, -60, 4 has the following block data: 0
+
+36, -62, 8 has the following block data: {amount: 0, cooloff: 200, inventory: {Size: 2, Items: [{Slot: 0, id: "hbm1201resource:mold_ingots", Count: 1b}]}}
+
+54, -61, 2 has the following block data: {Size: 2, Items: [{Slot: 0, id: "hbm1201resource:mold_ingots", Count: 1b}, {Slot: 1, id: "minecraft:iron_ingot", Count: 9b}]}
+
+54, -61, 6 has the following block data: {Size: 2, Items: [{Slot: 0, id: "hbm1201resource:mold_ingots", Count: 1b}]}
+
+Test passed
+
+Test passed
+

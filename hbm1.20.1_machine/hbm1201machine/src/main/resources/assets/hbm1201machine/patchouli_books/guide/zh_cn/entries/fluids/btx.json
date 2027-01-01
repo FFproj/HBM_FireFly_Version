@@ -1,0 +1,12 @@
+{
+  "name": "轻质芳烃（BTX）",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对$(l:fluids/reformate)重整油$()或$(l:fluids/desulfurized_naphtha)脱硫石脑油$()进行$(l:machines/fractioning)分馏$()可获得 BTX。主要与光气结合生产硬质塑料。后期用于通过$(l:machines/acidizer)酸浸$()富勒烯来生产结晶富勒石。可经$(l:machines/crackingtower)裂化$()获得额外的$(l:fluids/aromatic_hydrocarbons)芳香烃$()和$(l:fluids/petroleum_gas)石油气$()。"
+    }
+  ]
+}

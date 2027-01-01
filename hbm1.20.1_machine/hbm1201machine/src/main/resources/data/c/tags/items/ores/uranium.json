@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:uranium_ore",
+    "hbm1201resource:ore_uranium",
+    "hbm1201resource:ore_uranium_deepslate",
+    "hbm1201resource:ore_uranium_scorched",
+    "hbm1201resource:ore_nether_uranium",
+    "hbm1201resource:ore_nether_uranium_scorched",
+    "hbm1201resource:ore_gneiss_uranium",
+    "hbm1201resource:ore_gneiss_uranium_scorched"
+  ]
+}

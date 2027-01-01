@@ -1,0 +1,46 @@
+================ git ================
+ab482467 feat(machine): soyuz launch flow (countdown, rocket, capsule)
+## foundry-refactor
+?? hbmold/
+================ dev_status ================
+== git
+branch: foundry-refactor
+head:   ab482467
+?? hbmold/
+
+== coverage
+registry=129 implemented=129 skeleton=0
+
+== latest CMD
+| CMD-2026-11-09-335 | 2026-11-09 | `mass_storage` 实现：4 变体（100/10k/1M/100k）+ 3 槽库存 + 176×221 GUI + 输出/提供/红石 + 冒烟 | ✅ 4/4、gate/client PASS；覆盖 125/129（分析/308） |
+| CMD-2026-11-09-336 | 2026-11-09 | soyuz 基础设施：resource 模块新增 `concrete`/`concrete_smooth`/`struct_launcher`/`struct_scaffold` 装饰方块 | ✅ publish/gate/client PASS；无覆盖变化（分析/309） |
+| CMD-2026-11-09-337 | 2026-11-09 | soyuz 结构核心（精确 13×13+塔架校验）+ launcher 空壳（27 槽/128k 两罐/1M FE/176×222 GUI） | ✅ 冒烟 5/5、gate/client PASS；覆盖 127/129（分析/310） |
+================ dev_gate ================
+
+[dev-gate] PASS
+================ api alignment ================
+[api-align] CHECK PASS
+================ resource paths ================
+resource paths: checked=224 FAIL=0
+report: hbm_work\audit\resource_paths.tsv
+================ smokes ================
+----- smoke_foundry_core
+===== foundry core smoke: 0 failure(s) =====
+----- smoke_foundry
+===== foundry smoke: 0 failure(s) =====
+----- smoke_foundry_recipes
+===== foundry recipe smoke: 0 failure(s) =====
+----- smoke_foundry_golden
+===== foundry golden smoke: 0 failure(s) =====
+----- smoke_forcefield
+===== forcefield smoke: 0 failure(s) =====
+----- smoke_radar_api
+===== radar-api smoke: 0 failure(s) =====
+----- smoke_radar
+===== radar smoke: 0 failure(s) =====
+----- smoke_teleporter
+===== teleporter smoke: 0 failure(s) =====
+----- smoke_client_render
+[client-render] PASS
+================ summary ================
+ALL PASS

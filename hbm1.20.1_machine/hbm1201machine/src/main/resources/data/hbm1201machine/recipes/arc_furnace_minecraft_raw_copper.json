@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:arc_furnace",
+  "ingredient": {
+    "item": "minecraft:raw_copper"
+  },
+  "result": {
+    "item": "hbm1201resource:ingot_copper",
+    "count": 1
+  },
+  "energy": 1000,
+  "processingTime": 400
+}

@@ -1,0 +1,13 @@
+{
+  "type": "hbm1201machine:coker",
+  "input": "hbm1201resource:vitriol",
+  "inputAmount": 4000,
+  "output": {
+    "item": "hbm1201resource:powder_iron",
+    "count": 1
+  },
+  "byproduct": {
+    "fluid": "hbm1201resource:sulfuric_acid",
+    "amount": 500
+  }
+}

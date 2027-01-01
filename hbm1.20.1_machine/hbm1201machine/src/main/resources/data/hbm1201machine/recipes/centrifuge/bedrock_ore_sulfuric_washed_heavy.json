@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_sulfuric_washed_heavy"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:fragment_gold",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:fragment_gold",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:fragment_beryllium",
+      "count": 3
+    },
+    {
+      "item": "hbm1201resource:bedrock_ore_crumbs_heavy",
+      "count": 1
+    }
+  ]
+}

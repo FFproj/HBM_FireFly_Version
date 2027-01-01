@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:sliding_blast_door",
+  "backend": "BER",
+  "model": "hbm1201machine:models/machines/sliding_blast_door.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/legacy_sliding_blast_door",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [],
+  "animated_groups": [
+    {
+      "group": "LeftDoor",
+      "axis": "Y",
+      "mode": "PROGRESS",
+      "state": "progress",
+      "distance": 0
+    },
+    {
+      "group": "RightLock",
+      "axis": "Y",
+      "mode": "PROGRESS",
+      "state": "progress",
+      "distance": 0
+    },
+    {
+      "group": "Frame",
+      "axis": "Y",
+      "mode": "PROGRESS",
+      "state": "progress",
+      "distance": 0
+    },
+    {
+      "group": "RightDoor",
+      "axis": "Y",
+      "mode": "PROGRESS",
+      "state": "progress",
+      "distance": 0
+    },
+    {
+      "group": "LeftLock",
+      "axis": "Y",
+      "mode": "PROGRESS",
+      "state": "progress",
+      "distance": 0
+    }
+  ],
+  "item_pose": "static"
+}

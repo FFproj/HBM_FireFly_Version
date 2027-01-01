@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201nuclear:radaway"
+    },
+    {
+      "item": "hbm1201machine:mush"
+    }
+  ],
+  "result": {
+    "item": "hbm1201nuclear:radaway_strong"
+  }
+}

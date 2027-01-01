@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SPS",
+    "PWP",
+    "SPS"
+  ],
+  "key": {
+    "S": { "tag": "forge:ingots/steel" },
+    "P": { "item": "hbm1201machine:fluid_pipe" },
+    "W": { "item": "minecraft:water_bucket" }
+  },
+  "result": { "item": "hbm1201machine:rbmk_steam_inlet", "count": 1 }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 1,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:deco_titanium"
+      },
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201resource:ingot_titanium",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

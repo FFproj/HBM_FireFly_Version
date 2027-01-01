@@ -1,0 +1,81 @@
+machine	block.hbm1201machine.machine_bat9000	tile.machine_bat9000.name	巨尻-9000 储罐	巨尻-9000 储罐（遗留）
+machine	block.hbm1201machine.machine_difurnace_extension	tile.machine_difurnace_extension.name	高炉烟道	高炉烟道（遗留）
+machine	block.hbm1201machine.machine_turbine	tile.machine_turbine.name	汽轮机	汽轮机（遗留）
+machine	item.hbm1201machine.sat_miner	item.sat_miner.name	小行星采矿飞船	小行星采矿飞船（遗留）
+machine	item.hbm1201machine.missile_soyuz.desc	item.missile_soyuz.name	强大的运载火箭。	联盟-FG运载火箭
+machine	item.hbm1201machine.missile_soyuz.skin.0	item.missile_soyuz.name	原版	联盟-FG运载火箭
+machine	item.hbm1201machine.missile_soyuz.skin.1	item.missile_soyuz.name	月球	联盟-FG运载火箭
+machine	item.hbm1201machine.missile_soyuz.skin.2	item.missile_soyuz.name	战争	联盟-FG运载火箭
+machine	item.hbm1201machine.missile_soyuz_lander.desc	item.missile_soyuz_lander.name	也能当个蹩脚着陆器用！	联盟号轨道舱
+machine	item.hbm1201machine.sat_mapper	item.sat_mapper.name	地表测绘卫星	地表测绘卫星（遗留）
+machine	item.hbm1201machine.sat_scanner	item.sat_scanner.name	深度资源扫描卫星	绘测和资源探测卫星（遗留）
+machine	item.hbm1201machine.sat_radar	item.sat_radar.name	雷达勘测卫星	雷达探测卫星（遗留）
+machine	item.hbm1201machine.sat_laser	item.sat_laser.name	轨道死光	轨道死光炮（遗留）
+machine	item.hbm1201machine.sat_resonator	item.sat_resonator.name	氙共振器卫星	X晶体共振卫星（遗留）
+machine	item.hbm1201machine.sat_foeq	item.sat_foeq.name	PEAF Mk.I FOEQ 杜娜核动力探测器	实验型核能PEAF-Mk.I FOEQ Duna探测器（遗留）
+machine	item.hbm1201machine.sat_lunar_miner	item.sat_lunar_miner.name	月球采矿飞船	月球采矿飞船（遗留）
+machine	item.hbm1201machine.mirror_tool.linked	item.mirror_tool.name	已关联太阳能锅炉	定日镜调整工具
+machine	item.hbm1201machine.mirror_tool.aimed	item.mirror_tool.name	阳光镜已对准锅炉	定日镜调整工具
+machine	item.hbm1201machine.mirror_tool.reach	item.mirror_tool.name	目标超出范围（最大 100 格）	定日镜调整工具
+machine	item.hbm1201machine.mirror_tool.angle	item.mirror_tool.name	阳光镜必须位于锅炉下方	定日镜调整工具
+machine	item.hbm1201machine.rbmk_tool.desc	item.rbmk_tool.name	右键 RBMK 柱记录位置，再右键控制台、大屏或起重机控制台绑定。	RBMK石墨式反应堆控制台连接装置
+machine	item.hbm1201machine.rbmk_tool.linked	item.rbmk_tool.name	已记录 RBMK 柱：%s	RBMK石墨式反应堆控制台连接装置
+machine	item.hbm1201machine.rbmk_tool.set	item.rbmk_tool.name	目标已设为 %s	RBMK石墨式反应堆控制台连接装置
+machine	item.hbm1201machine.rbmk_tool.rotated	item.rbmk_tool.name	大屏已旋转到 %s 度	RBMK石墨式反应堆控制台连接装置
+machine	item.hbm1201machine.rbmk_tool.linked_at	item.rbmk_tool.name	已记录：%s	RBMK石墨式反应堆控制台连接装置
+machine	item.hbm1201machine.rbmk_tool.crane_set	item.rbmk_tool.name	起重机已对准 %s	RBMK石墨式反应堆控制台连接装置
+machine	rbmk.column.control	rbmk.control.level	控制棒	%s
+machine	rbmk.column.boiler	rbmk.boiler.water	蒸汽通道	供水速率: %s / %s
+nuclear	item.hbm1201nuclear.gas_mask.no_filter	item.gas_mask.name	未安装过滤器	防毒面具
+nuclear	item.hbm1201nuclear.gas_mask.filter	item.gas_mask.name	过滤器：%s	防毒面具
+nuclear	item.hbm1201nuclear.gas_mask.blacklist	item.gas_mask.name	无法阻挡全部气体危害	防毒面具
+nuclear	item.hbm1201nuclear.detonator.tooltip.set	item.detonator.name	Shift + 右键设置起爆位置，	起爆器
+nuclear	item.hbm1201nuclear.detonator.tooltip.detonate	item.detonator.name	右键起爆！	起爆器
+nuclear	item.hbm1201nuclear.detonator.position_set	item.detonator.name	位置已设置！	起爆器
+nuclear	item.hbm1201nuclear.detonator.no_position	item.detonator.name	未设置位置！	起爆器
+nuclear	item.hbm1201nuclear.detonator.linked	item.detonator.name	已连接至 %s, %s, %s	起爆器
+nuclear	item.hbm1201nuclear.detonator_multi.tooltip.add	item.detonator_multi.name	Shift + 右键方块添加坐标，	多发起爆器
+nuclear	item.hbm1201nuclear.detonator_multi.tooltip.detonate	item.detonator_multi.name	右键起爆全部已连接目标！	多发起爆器
+nuclear	item.hbm1201nuclear.detonator_multi.tooltip.clear	item.detonator_multi.name	Shift + 右键空气清空坐标。	多发起爆器
+nuclear	item.hbm1201nuclear.detonator_multi.position_added	item.detonator_multi.name	坐标已添加！	多发起爆器
+nuclear	item.hbm1201nuclear.detonator_multi.cleared	item.detonator_multi.name	坐标已清空！	多发起爆器
+nuclear	item.hbm1201nuclear.detonator_multi.triggered	item.detonator_multi.name	已触发 %s/%s！	多发起爆器
+nuclear	item.hbm1201nuclear.detonator_laser.tooltip	item.detonator_laser.name	瞄准并右键起爆！	激光起爆器
+nuclear	item.hbm1201nuclear.detonator_deadman.tooltip.set	item.detonator_deadman.name	Shift + 右键设置起爆位置，	死亡雷管
+nuclear	item.hbm1201nuclear.detonator_deadman.tooltip.drop	item.detonator_deadman.name	丢弃即起爆！	死亡雷管
+nuclear	item.hbm1201nuclear.detonator_de.tooltip	item.detonator_de.name	丢弃时爆炸！	死亡炸弹
+nuclear	item.hbm1201nuclear.igniter.tooltip	item.igniter.name	对着原型核弹右键使用	点火器
+nuclear	block.hbm1201nuclear.pink_barrel	tile.pink_barrel.name	煤油桶（方块）	煤油桶
+nuclear	block.hbm1201nuclear.lox_barrel	tile.lox_barrel.name	液氧桶（方块）	液氧桶
+nuclear	item.hbm1201nuclear.igniter	item.igniter.name	点燃器	点火器
+nuclear	item.hbm1201nuclear.gadget_explosive	item.gadget_explosive.name	第一代炸药透镜	炸药
+nuclear	item.hbm1201nuclear.man_explosive	item.man_explosive.name	炸药透镜	炸药
+nuclear	item.hbm1201nuclear.man_igniter	item.man_igniter.name	炸弹点火器	点火器
+nuclear	item.hbm1201nuclear.defuser.tooltip	item.defuser.name	右键地雷可安全拆除	高科技拆弹装置
+nuclear	item.hbm1201nuclear.ajro_helmet	item.ajro_helmet.name	AJR动力装甲 头盔	AJR 动力装甲头盔
+nuclear	item.hbm1201nuclear.ajro_plate	item.ajro_plate.name	AJR动力装甲 胸甲	AJR 动力装甲胸甲
+nuclear	item.hbm1201nuclear.ajro_legs	item.ajro_legs.name	AJR动力装甲 护腿	AJR 动力装甲护腿
+resource	item.hbm1201resource.steel_plate	item.steel_plate.name	钢板（遗留）	钢胸甲
+resource	item.hbm1201resource.plate_saturnite	item.plate_saturnite.name	土星板（遗留）	土星板
+resource	item.hbm1201resource.nugget_zirconium	item.nugget_zirconium.name	锆粒	锆碎片
+resource	item.hbm1201resource.nugget_mercury	item.nugget_mercury.name	一小滴水银	一滴水银
+resource	item.hbm1201resource.billet_pu_mix	item.billet_pu_mix.name	反应堆级钚坯料（遗留）	反应堆级钚坯料
+resource	item.hbm1201resource.billet_am_mix	item.billet_am_mix.name	反应堆级镅坯料（遗留）	反应堆级镅坯料
+resource	item.hbm1201resource.plate_dura_steel	item.plate_dura_steel.name	高速钢板（遗留）	高速钢板
+resource	item.hbm1201resource.plate_combine_steel	item.plate_combine_steel.name	CMB钢板（遗留）	CMB钢板
+resource	item.hbm1201resource.plate_mixed	item.plate_mixed.name	混合板	合金板
+resource	item.hbm1201resource.crystal_cinnebar	item.crystal_cinnebar.name	朱砂晶体（遗留）	朱砂晶体
+resource	item.hbm1201resource.powder_combine_steel	item.powder_combine_steel.name	CMB钢粉（遗留）	CMB钢粉
+resource	item.hbm1201resource.powder_magnetized_tungsten	item.powder_magnetized_tungsten.name	磁化钨粉（遗留）	磁化钨粉
+resource	item.hbm1201resource.powder_red_copper	item.powder_red_copper.name	紫铜粉（遗留）	紫铜粉
+resource	item.hbm1201resource.powder_dura_steel	item.powder_dura_steel.name	高速钢粉（遗留）	高速钢粉
+resource	item.hbm1201resource.canister_full.empty	item.canister_full.name	空油桶	油桶：
+resource	item.hbm1201resource.gas_full.empty	item.gas_full.name	空气罐	气体罐：
+resource	item.hbm1201resource.fluid_tank_full.empty	item.fluid_tank_full.name	空通用流体罐	通用流体罐: %s
+resource	item.hbm1201resource.fluid_tank_lead_full.empty	item.fluid_tank_lead_full.name	空危险品罐	危险品罐：%s
+resource	item.hbm1201resource.fluorite	item.fluorite.name	氟石粉（遗留）	氟石粉
+resource	item.hbm1201resource.sulfur	item.sulfur.name	硫粉（遗留）	硫粉
+resource	item.hbm1201resource.battery_lithium	item.battery_lithium.name	锂离子电池	锂电池（遗留）
+resource	item.hbm1201resource.battery_schrabidium	item.battery_schrabidium.name	Sa326电池	Sa326电池（遗留）
+resource	item.hbm1201resource.fluid_barrel_full.empty	item.fluid_barrel_full.name	空桶	流体桶: %s
+resource	item.hbm1201resource.fluid_barrel_infinite.empty	item.fluid_barrel_infinite.name	无限流体桶（未设定类型）	无限流体桶

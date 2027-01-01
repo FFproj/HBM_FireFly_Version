@@ -1,0 +1,32 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_cast_dura"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_copper"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:wire_dense_gold"
+      },
+      "count": 16
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:entanglement_kit"
+  },
+  "duration": 200,
+  "power": 100,
+  "fluid_input": {
+    "fluid": "hbm1201resource:xenon",
+    "amount": 8000
+  }
+}

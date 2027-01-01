@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "DXD",
+    "C C"
+  ],
+  "key": {
+    "C": {
+      "item": "hbm1201resource:plate_copper"
+    },
+    "D": {
+      "item": "hbm1201resource:ingot_desh"
+    },
+    "X": {
+      "item": "hbm1201nuclear:steel_legs"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:steamsuit_legs"
+  }
+}

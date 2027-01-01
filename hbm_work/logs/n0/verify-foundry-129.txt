@@ -1,0 +1,50 @@
+================ git ================
+c6039c57 feat(machine): conveyor infrastructure C1 (moving items + classic belt)
+## foundry-refactor
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/SlicedMachinePartBlock.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/CommonSetupEvents.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachineRegistry.java
+ M hbm_work/audit/api_alignment.tsv
+================ dev_status ================
+== git
+branch: foundry-refactor
+head:   c6039c57
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/SlicedMachinePartBlock.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/CommonSetupEvents.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachineRegistry.java
+ M hbm_work/audit/api_alignment.tsv
+ M hbm_work/audit/fluid_ports.tsv
+ M hbm_work/audit/fluid_ports_report.txt
+ M hbm_work/audit/machine_coverage.tsv
+ M hbm_work/audit/render_policy.tsv
+ M 分析/122_渲染策略表.md
+================ dev_gate ================
+
+[dev-gate] PASS
+================ api alignment ================
+[api-align] CHECK PASS
+================ resource paths ================
+resource paths: checked=218 FAIL=0
+report: hbm_work\audit\resource_paths.tsv
+================ smokes ================
+----- smoke_foundry_core
+===== foundry core smoke: 0 failure(s) =====
+----- smoke_foundry
+===== foundry smoke: 0 failure(s) =====
+----- smoke_foundry_recipes
+===== foundry recipe smoke: 0 failure(s) =====
+----- smoke_foundry_golden
+===== foundry golden smoke: 0 failure(s) =====
+----- smoke_forcefield
+===== forcefield smoke: 0 failure(s) =====
+----- smoke_radar_api
+===== radar-api smoke: 0 failure(s) =====
+----- smoke_radar
+Downloading: https://piston-meta.mojang.com/v1/packages/ada52cc672270e8dc69e912b2ba0ea9c141ed664/5.json
+  !! smoke_radar reported a failure
+----- smoke_teleporter
+===== teleporter smoke: 0 failure(s) =====
+----- smoke_client_render
+[client-render] PASS
+================ summary ================
+1 smoke(s) failed

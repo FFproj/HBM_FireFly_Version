@@ -1,0 +1,12 @@
+{
+  "name": "NITAN© 100号辛烷超级燃料",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "将$(l:fluids/mercury)水银$()、$(l:fluids/kerosene)煤油$()和 NITAN 混合液混合可制得 NITAN© 100 号辛烷超级燃料。用作可燃$(l:fluids/type_fuels)燃料$()来发电。"
+    }
+  ]
+}

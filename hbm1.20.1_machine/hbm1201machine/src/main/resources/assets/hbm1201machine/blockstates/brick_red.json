@@ -1,0 +1,44 @@
+{
+  "variants": {
+    "facing=up,plain=false": {
+      "model": "hbm1201machine:block/brick_red_top"
+    },
+    "facing=down,plain=false": {
+      "model": "hbm1201machine:block/brick_red_top",
+      "x": 180
+    },
+    "facing=north,plain=false": {
+      "model": "hbm1201machine:block/brick_red"
+    },
+    "facing=east,plain=false": {
+      "model": "hbm1201machine:block/brick_red",
+      "y": 90
+    },
+    "facing=south,plain=false": {
+      "model": "hbm1201machine:block/brick_red",
+      "y": 180
+    },
+    "facing=west,plain=false": {
+      "model": "hbm1201machine:block/brick_red",
+      "y": 270
+    },
+    "facing=up,plain=true": {
+      "model": "hbm1201machine:block/brick_red_plain"
+    },
+    "facing=down,plain=true": {
+      "model": "hbm1201machine:block/brick_red_plain"
+    },
+    "facing=north,plain=true": {
+      "model": "hbm1201machine:block/brick_red_plain"
+    },
+    "facing=east,plain=true": {
+      "model": "hbm1201machine:block/brick_red_plain"
+    },
+    "facing=south,plain=true": {
+      "model": "hbm1201machine:block/brick_red_plain"
+    },
+    "facing=west,plain=true": {
+      "model": "hbm1201machine:block/brick_red_plain"
+    }
+  }
+}

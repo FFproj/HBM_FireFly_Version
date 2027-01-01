@@ -1,0 +1,1592 @@
+  meteor spawn: Meteor inbound at 0, 0
+  PASS meteor entity spawned
+  PASS meteor impacted
+  PASS recipe hbm1201machine:anvil_construction/machine_blast_furnace = hbm1201machine:machine_blast_furnace x1
+  PASS recipe hbm1201machine:anvil_construction/machine_rotary_furnace = hbm1201machine:machine_rotary_furnace x1
+  PASS recipe hbm1201machine:anvil_construction/plate_desh_craft = hbm1201resource:plate_desh x4
+  PASS recipe hbm1201machine:anvil_construction/stamp_iron_to_plate = hbm1201resource:stamp_iron_plate x1
+  PASS recipe hbm1201machine:anvil_construction/recycle_deco_titanium = hbm1201resource:ingot_titanium x1
+  PASS recipe hbm1201machine:crafting_machines/machine_press = hbm1201machine:machine_press x1
+  PASS recipe hbm1201machine:crafting_machines/machine_autocrafter = hbm1201machine:machine_autocrafter x1
+  PASS recipe hbm1201machine:crafting_machines/machine_mixer = hbm1201machine:machine_mixer x1
+  PASS recipe hbm1201machine:crafting_machines/machine_tape_drive = hbm1201machine:machine_tape_drive x1
+  PASS recipe hbm1201machine:crafting_storage/crate_iron = hbm1201machine:crate_iron x1
+  PASS recipe hbm1201machine:crafting_storage/barrel_steel = hbm1201machine:barrel_steel x1
+  PASS recipe hbm1201machine:crafting_storage/barrel_tcalloy = hbm1201machine:barrel_tcalloy x1
+  PASS recipe hbm1201machine:crafting_materials/tank_steel = hbm1201resource:tank_steel x2
+  PASS recipe hbm1201machine:crafting_machines/machine_storage_drum = hbm1201machine:machine_storage_drum x1
+  PASS recipe hbm1201machine:crafting_machines/machine_drain = hbm1201machine:machine_drain x1
+  PASS recipe hbm1201machine:crafting_machines/machine_intake = hbm1201machine:machine_intake x1
+  PASS recipe hbm1201machine:assembly_machines/ass_diesel_generator = hbm1201machine:machine_diesel x1
+  PASS recipe hbm1201machine:assembly_machines/ass_shredder = hbm1201machine:machine_shredder x1
+  PASS recipe hbm1201machine:assembly_machines/ass_refinery = hbm1201machine:machine_refinery x1
+  PASS recipe hbm1201machine:assembly_machines/ass_purex = hbm1201machine:machine_purex x1
+  PASS recipe hbm1201machine:assembly_machines/ass_silex = hbm1201machine:machine_silex x1
+  PASS recipe hbm1201machine:assembly_machines/ass_pumpjack = hbm1201machine:machine_pumpjack x1
+  PASS recipe hbm1201machine:assembly_machines/ass_centrifuge_element = hbm1201resource:centrifuge_element x1
+  PASS recipe hbm1201machine:assembly_machines/ass_centrifuge = hbm1201machine:machine_centrifuge x1
+  PASS recipe hbm1201machine:assembly_machines/ass_gascent = hbm1201machine:machine_gascent x1
+  PASS recipe hbm1201machine:crafting_materials/arc_electrode_graphite = hbm1201resource:arc_electrode_graphite x1
+  PASS recipe hbm1201machine:assembly_machines/ass_electrolyser = hbm1201machine:machine_electrolyser x1
+  PASS recipe hbm1201machine:assembly_machines/ass_arc_welder = hbm1201machine:machine_arc_welder x1
+  PASS recipe hbm1201machine:crafting_materials/crt_display = hbm1201resource:crt_display x4
+  PASS recipe hbm1201machine:assembly_machines/ass_radar = hbm1201machine:machine_radar x1
+  PASS recipe hbm1201machine:assembly_machines/ass_radar_large = hbm1201machine:machine_radar_large x1
+  PASS recipe hbm1201machine:crafting_materials/turbine_titanium = hbm1201resource:turbine_titanium x1
+  PASS recipe hbm1201machine:crafting_materials/turbine_tungsten = hbm1201resource:turbine_tungsten x1
+  PASS recipe hbm1201machine:assembly_machines/ass_turbofan = hbm1201machine:machine_turbofan x1
+  PASS recipe hbm1201machine:assembly_machines/ass_gasturbine = hbm1201machine:machine_turbinegas x1
+  PASS recipe hbm1201machine:assembly_machines/ass_iturbine = hbm1201machine:machine_industrial_turbine x1
+  PASS recipe hbm1201machine:assembly_machines/ass_leviturbine = hbm1201machine:machine_chungus x1
+  PASS recipe hbm1201machine:crafting_storage/steel_scaffold_steel = hbm1201machine:steel_scaffold_steel x8
+  PASS recipe hbm1201machine:assembly_machines/ass_crackingtower = hbm1201machine:machine_catalytic_cracker x1
+  PASS recipe hbm1201machine:assembly_machines/ass_thermoelement = hbm1201resource:thermo_element x1
+  PASS recipe hbm1201machine:assembly_machines/ass_rtgunit = hbm1201resource:rtg_unit x1
+  PASS recipe hbm1201machine:assembly_machines/ass_rtg = hbm1201machine:machine_rtg_grey x1
+  PASS recipe hbm1201machine:shredder_limestone = hbm1201resource:powder_limestone x4
+  PASS recipe hbm1201machine:crafting_materials/cement = hbm1201resource:powder_cement x4
+  PASS recipe hbm1201machine:chemical_plant/chemplant_concrete = hbm1201resource:concrete_smooth x16
+  PASS recipe hbm1201machine:crafting_machines/machine_transformer = hbm1201machine:machine_transformer x1
+  PASS recipe hbm1201machine:assembly_machines/ass_pyrooven = hbm1201machine:machine_pyrooven x1
+  PASS recipe hbm1201machine:assembly_machines/ass_fracker = hbm1201machine:machine_fracking_tower x1
+  PASS recipe hbm1201machine:assembly_machines/ass_arcfurnace = hbm1201machine:machine_arc_furnace x1
+  PASS recipe hbm1201machine:crafting_storage/crate_tungsten = hbm1201machine:crate_tungsten x1
+  PASS recipe hbm1201machine:crafting_storage/crate_desh = hbm1201machine:crate_desh x1
+  PASS recipe hbm1201machine:assembly_machines/ass_fluidtank = hbm1201machine:machine_fluidtank x1
+  PASS recipe hbm1201machine:assembly_machines/ass_bigasstank = hbm1201machine:machine_bigasstank x1
+  PASS recipe hbm1201machine:crafting_machines/filing_cabinet = hbm1201machine:filing_cabinet x1
+  PASS recipe hbm1201machine:crafting_machines/radiorec = hbm1201machine:radiorec x1
+  PASS recipe hbm1201machine:crafting_machines/machine_detector = hbm1201machine:machine_detector x1
+  PASS recipe hbm1201machine:crafting_machines/machine_microwave = hbm1201machine:machine_microwave x1
+  PASS recipe hbm1201machine:crafting_machines/charger = hbm1201machine:charger x1
+  PASS recipe hbm1201machine:assembly_machines/ass_piston_hydraulic = hbm1201resource:part_generic_piston_hydraulic x4
+  PASS recipe hbm1201machine:crafting_materials/catalyst_clay = hbm1201resource:catalyst_clay x1
+  PASS recipe hbm1201machine:crafting_materials/sphere_steel = hbm1201resource:sphere_steel x1
+  PASS recipe hbm1201machine:crafting_materials/deuterium_filter = hbm1201resource:deuterium_filter x1
+  PASS recipe hbm1201machine:assembly_machines/ass_epress = hbm1201machine:machine_epress x1
+  PASS recipe hbm1201machine:assembly_machines/ass_vacuumdistill = hbm1201machine:machine_vacuum_distill x1
+  PASS recipe hbm1201machine:anvil_construction/machine_deuterium_tower = hbm1201machine:machine_deuterium_tower x1
+  PASS recipe hbm1201machine:anvil_construction/heater_oilburner = hbm1201machine:heater_oilburner x1
+  PASS recipe hbm1201machine:anvil_construction/heater_electric = hbm1201machine:heater_electric x1
+  PASS recipe hbm1201machine:anvil_construction/heater_heatex = hbm1201machine:heater_heatex x1
+  PASS recipe hbm1201machine:anvil_construction/furnace_steel = hbm1201machine:furnace_steel x1
+  PASS recipe hbm1201machine:crafting_machines/machine_solar_boiler = hbm1201machine:machine_solar_boiler x1
+  PASS recipe hbm1201machine:crafting_machines/furnace_iron = hbm1201machine:furnace_iron x1
+  PASS recipe hbm1201machine:crafting_machines/fraction_spacer = hbm1201machine:fraction_spacer x1
+  PASS recipe hbm1201machine:crafting_machines/mass_storage = hbm1201machine:mass_storage_iron x1
+  PASS recipe hbm1201machine:assembly_machines/ass_flare = hbm1201machine:machine_flare x1
+  PASS recipe hbm1201machine:assembly_machines/ass_filtercoal = hbm1201resource:filter_coal x1
+  PASS recipe hbm1201machine:anvil_construction/chimney_industrial = hbm1201machine:chimney_industrial x1
+  PASS recipe hbm1201machine:anvil_construction/machine_tower_large = hbm1201machine:machine_tower_large x1
+  PASS recipe hbm1201machine:crafting_machines/mass_storage_wood = hbm1201machine:mass_storage_wood x1
+  PASS recipe hbm1201machine:crafting_machines/mass_storage_desh = hbm1201machine:mass_storage_desh x1
+  PASS recipe hbm1201machine:crafting_machines/mass_storage_steel = hbm1201machine:mass_storage_steel x1
+  PASS recipe hbm1201machine:assembly_machines/ass_chemfac = hbm1201machine:machine_chemical_factory x1
+  PASS recipe hbm1201machine:assembly_machines/ass_cyclotron = hbm1201machine:machine_cyclotron x1
+  PASS recipe hbm1201machine:assembly_machines/ass_precass = hbm1201machine:machine_precass x1
+  PASS recipe hbm1201machine:assembly_machines/ass_supercomputer = hbm1201machine:machine_supercomputer x1
+  PASS recipe hbm1201nuclear:gas_mask_filter = hbm1201nuclear:gas_mask_filter x1
+  PASS recipe hbm1201nuclear:gas_mask_filter_mono = hbm1201nuclear:gas_mask_filter_mono x1
+  PASS recipe hbm1201nuclear:gas_mask_filter_combo = hbm1201nuclear:gas_mask_filter_combo x1
+  PASS recipe hbm1201machine:assembly_machines/ass_radiolysis = hbm1201machine:machine_radiolysis x1
+  PASS recipe hbm1201machine:assembly_machines/ass_fel = hbm1201machine:machine_fel x1
+  PASS recipe hbm1201machine:assembly_machines/ass_forcefield = hbm1201machine:machine_forcefield x1
+  PASS recipe hbm1201machine:assembly_machines/ass_satdock = hbm1201machine:sat_dock x1
+  PASS recipe hbm1201machine:crafting_machines/machine_waste_drum = hbm1201machine:machine_waste_drum x1
+  PASS recipe hbm1201machine:crafting_machines/solar_mirror = hbm1201machine:solar_mirror x3
+  PASS recipe hbm1201machine:crafting_machines/fan = hbm1201machine:fan x1
+  PASS recipe hbm1201machine:crafting_storage/barrel_antimatter = hbm1201machine:barrel_antimatter x1
+  PASS recipe hbm1201machine:crafting_machines/teleanchor = hbm1201machine:teleanchor x1
+  PASS recipe hbm1201machine:crafting_machines/field_disturber = hbm1201machine:field_disturber x1
+  PASS recipe hbm1201machine:assembly_machines/ass_reactorcore = hbm1201resource:reactor_core x1
+  PASS recipe hbm1201machine:assembly_machines/ass_entanglementkit = hbm1201resource:entanglement_kit x1
+  PASS recipe hbm1201machine:crafting_materials/ring_starmetal = hbm1201resource:ring_starmetal x1
+  PASS recipe hbm1201machine:assembly_machines/ass_orbus = hbm1201machine:machine_orbus x1
+  PASS recipe hbm1201machine:assembly_machines/ass_radgen = hbm1201machine:machine_radgen x1
+  PASS recipe hbm1201machine:assembly_machines/ass_zirnox = hbm1201machine:machine_zirnox x1
+  PASS recipe hbm1201machine:crafting_machines/radiobox = hbm1201machine:radiobox x1
+  PASS recipe hbm1201machine:crafting_machines/machine_conveyor_press = hbm1201machine:machine_conveyor_press x1
+  PASS recipe hbm1201machine:assembly_machines/ass_teleporter = hbm1201machine:machine_teleporter x1
+  PASS recipe hbm1201machine:crafting_machines/furnace_brick = hbm1201machine:machine_furnace_brick x1
+  PASS recipe hbm1201machine:assembly_machines/ass_soyuzlauncher = hbm1201machine:soyuz_launcher x1
+  PASS recipe hbm1201machine:anvil_smithing/anvil_mold_wire = hbm1201resource:mold_wire x1
+  PASS recipe hbm1201machine:anvil_smithing/anvil_mold_wire_dense = hbm1201resource:mold_wire_dense x1
+  PASS recipe hbm1201machine:anvil_smithing/anvil_mold_ingots = hbm1201resource:mold_ingots x1
+  PASS recipe hbm1201machine:anvil_smithing/anvil_mold_plates = hbm1201resource:mold_plates x1
+  PASS recipe hbm1201machine:anvil_smithing/anvil_mold_plates_cast = hbm1201resource:mold_plates_cast x1
+  PASS recipe hbm1201machine:anvil_smithing/anvil_mold_wires_dense = hbm1201resource:mold_wires_dense x1
+  PASS recipe hbm1201machine:anvil_smithing/anvil_mold_blades = hbm1201resource:mold_blades x1
+  PASS recipe hbm1201machine:anvil_smithing/anvil_mold_stamp = hbm1201resource:mold_stamp x1
+  PASS recipe hbm1201machine:anvil_smithing/anvil_upgrade_iron_to_dnt = hbm1201nuclear:anvil_dnt x1
+  PASS recipe hbm1201machine:anvil_smithing/anvil_upgrade_lead_to_dnt = hbm1201nuclear:anvil_dnt x1
+  PASS recipe hbm1201machine:chemical_plant/chemplant_polymer = hbm1201resource:ingot_polymer x4
+  PASS recipe hbm1201machine:chemical_plant/chemplant_rubber = hbm1201resource:ingot_rubber x2
+  PASS recipe hbm1201machine:chemical_plant/chemplant_pvc = hbm1201resource:ingot_pvc x2
+  PASS recipe hbm1201machine:chemical_plant/chemplant_desh = hbm1201resource:ingot_desh x1
+  PASS recipe hbm1201machine:chemical_plant/chemplant_deshcracked = hbm1201resource:ingot_desh x1
+  PASS recipe hbm1201machine:chemical_plant/chemplant_asphalt = hbm1201machine:asphalt x16
+  PASS recipe hbm1201machine:chemical_plant/chemplant_concreteasbestos = hbm1201machine:concrete_asbestos x16
+  PASS recipe hbm1201machine:chemical_plant/chemplant_schrabidate = hbm1201resource:powder_schrabidate x1
+  PASS recipe hbm1201machine:chemical_plant/chemplant_polarized = hbm1201resource:part_generic_glass_polarized x16
+  PASS recipe hbm1201machine:chemical_plant/chemplant_yellowcake = hbm1201resource:powder_yellowcake x1
+  PASS recipe hbm1201machine:chemical_plant/chemplant_uf6 = hbm1201resource:sulfur x2
+  PASS recipe hbm1201machine:chemical_plant/chemplant_tarsand = minecraft:sand x16
+  PASS exists hbm1201machine:chemical_plant/chemplant_perfluoromethyl
+  PASS exists hbm1201machine:chemical_plant/chemplant_cccentrifuge
+  PASS exists hbm1201machine:chemical_plant/chemplant_sulfuricacid
+  PASS exists hbm1201machine:chemical_plant/chemplant_nitricacid
+  PASS exists hbm1201machine:chemical_plant/chemplant_coltanpain
+  PASS exists hbm1201machine:chemical_plant/chemplant_puf6
+  PASS exists hbm1201machine:chemical_plant/chemplant_sas3
+  PASS recipe hbm1201machine:crafting_materials/biomass_apple = hbm1201resource:biomass x4
+  PASS recipe hbm1201machine:crafting_materials/biomass_wheat = hbm1201resource:biomass x4
+  PASS recipe hbm1201machine:crafting_materials/biomass_potato = hbm1201resource:biomass x4
+  PASS recipe hbm1201machine:crafting_materials/biomass_leaves = hbm1201resource:biomass x4
+  PASS recipe hbm1201machine:crystallizer/pellet_charged = hbm1201resource:pellet_charged x1
+  PASS recipe hbm1201machine:chemical_plant/chemplant_biosolidfuel = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:chemical_plant/chemplant_biooilsolidfuel = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:chemical_plant/chemplant_tel = hbm1201resource:fuel_additive_antiknock x1
+  PASS recipe hbm1201machine:chemical_plant/chemplant_deicer = hbm1201resource:fuel_additive_deicer x1
+  PASS recipe hbm1201machine:chemical_plant/chemplant_lightconstruction = hbm1201resource:part_generic_plate_alclad_generic x1
+  PASS recipe hbm1201machine:chemical_plant/chemplant_ducrete = hbm1201machine:ducrete_smooth x8
+  PASS recipe hbm1201machine:chemical_plant/chemplant_rustysteel = hbm1201machine:deco_rusty_steel x8
+  PASS exists hbm1201machine:chemical_plant/chemplant_biogas
+  PASS exists hbm1201machine:chemical_plant/chemplant_schrabidic
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_smear = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_heatingoil = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_heatingoil_vacuum = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_reclaimed = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_petroil = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_naphtha = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_naphtha_crack = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_diesel = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_diesel_reform = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_diesel_crack = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_diesel_crack_reform = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_lightoil = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_lightoil_crack = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_lightoil_vacuum = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_kerosene = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_kerosene_reform = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_sourgas = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_reformgas = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_syngas = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_petroleum = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_lpg = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_biofuel = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_aromatics = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_unsaturateds = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_reformate = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_sf_xylene = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:pyrooven/pyro_biomass_to_syngas = minecraft:charcoal x1
+  PASS exists hbm1201machine:pyrooven/pyro_cokergas_to_reformgas
+  PASS recipe hbm1201machine:assembly_machines/ass_hazcloth = hbm1201resource:hazmat_cloth x4
+  PASS recipe hbm1201machine:assembly_machines/ass_firecloth = hbm1201resource:asbestos_cloth x4
+  PASS recipe hbm1201machine:crafting_materials/hazmat_cloth_red = hbm1201resource:hazmat_cloth_red x1
+  PASS recipe hbm1201machine:crafting_materials/hazmat_cloth_grey = hbm1201resource:hazmat_cloth_grey x1
+  PASS recipe hbm1201machine:crafting_materials/asbestos_cloth = hbm1201resource:asbestos_cloth x8
+  PASS recipe hbm1201machine:crafting_materials/rag = hbm1201resource:rag x4
+  PASS recipe hbm1201machine:crafting_armor/hazmat_helmet = hbm1201nuclear:hazmat_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/hazmat_plate = hbm1201nuclear:hazmat_plate x1
+  PASS recipe hbm1201machine:crafting_armor/hazmat_legs = hbm1201nuclear:hazmat_legs x1
+  PASS recipe hbm1201machine:crafting_armor/hazmat_boots = hbm1201nuclear:hazmat_boots x1
+  PASS recipe hbm1201machine:crafting_armor/hazmat_helmet_red = hbm1201nuclear:hazmat_helmet_red x1
+  PASS recipe hbm1201machine:crafting_armor/hazmat_plate_red = hbm1201nuclear:hazmat_plate_red x1
+  PASS recipe hbm1201machine:crafting_armor/hazmat_legs_red = hbm1201nuclear:hazmat_legs_red x1
+  PASS recipe hbm1201machine:crafting_armor/hazmat_boots_red = hbm1201nuclear:hazmat_boots_red x1
+  PASS recipe hbm1201machine:crafting_armor/hazmat_helmet_grey = hbm1201nuclear:hazmat_helmet_grey x1
+  PASS recipe hbm1201machine:crafting_armor/hazmat_plate_grey = hbm1201nuclear:hazmat_plate_grey x1
+  PASS recipe hbm1201machine:crafting_armor/hazmat_legs_grey = hbm1201nuclear:hazmat_legs_grey x1
+  PASS recipe hbm1201machine:crafting_armor/hazmat_boots_grey = hbm1201nuclear:hazmat_boots_grey x1
+  PASS recipe hbm1201machine:crafting_armor/asbestos_helmet = hbm1201nuclear:asbestos_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/asbestos_plate = hbm1201nuclear:asbestos_plate x1
+  PASS recipe hbm1201machine:crafting_armor/asbestos_legs = hbm1201nuclear:asbestos_legs x1
+  PASS recipe hbm1201machine:crafting_armor/asbestos_boots = hbm1201nuclear:asbestos_boots x1
+  PASS recipe hbm1201machine:crafting_armor/gas_mask = hbm1201nuclear:gas_mask x1
+  PASS recipe hbm1201machine:crafting_armor/gas_mask_m65 = hbm1201nuclear:gas_mask_m65 x1
+  PASS recipe hbm1201machine:crafting_armor/gas_mask_mono = hbm1201nuclear:gas_mask_mono x1
+  PASS recipe hbm1201machine:crafting_tools/steel_pickaxe = hbm1201machine:steel_pickaxe x1
+  PASS recipe hbm1201machine:crafting_tools/steel_axe = hbm1201machine:steel_axe x1
+  PASS recipe hbm1201machine:crafting_tools/steel_shovel = hbm1201machine:steel_shovel x1
+  PASS recipe hbm1201machine:crafting_tools/steel_hoe = hbm1201machine:steel_hoe x1
+  PASS recipe hbm1201machine:crafting_tools/titanium_pickaxe = hbm1201machine:titanium_pickaxe x1
+  PASS recipe hbm1201machine:crafting_tools/titanium_axe = hbm1201machine:titanium_axe x1
+  PASS recipe hbm1201machine:crafting_tools/titanium_shovel = hbm1201machine:titanium_shovel x1
+  PASS recipe hbm1201machine:crafting_tools/titanium_hoe = hbm1201machine:titanium_hoe x1
+  PASS recipe hbm1201machine:crafting_tools/cobalt_pickaxe = hbm1201machine:cobalt_pickaxe x1
+  PASS recipe hbm1201machine:crafting_tools/cobalt_axe = hbm1201machine:cobalt_axe x1
+  PASS recipe hbm1201machine:crafting_tools/cobalt_shovel = hbm1201machine:cobalt_shovel x1
+  PASS recipe hbm1201machine:crafting_tools/cobalt_hoe = hbm1201machine:cobalt_hoe x1
+  PASS recipe hbm1201machine:crafting_tools/cmb_pickaxe = hbm1201machine:cmb_pickaxe x1
+  PASS recipe hbm1201machine:crafting_tools/cmb_axe = hbm1201machine:cmb_axe x1
+  PASS recipe hbm1201machine:crafting_tools/cmb_shovel = hbm1201machine:cmb_shovel x1
+  PASS recipe hbm1201machine:crafting_tools/cmb_hoe = hbm1201machine:cmb_hoe x1
+  PASS recipe hbm1201machine:crafting_tools/desh_pickaxe = hbm1201machine:desh_pickaxe x1
+  PASS recipe hbm1201machine:crafting_tools/desh_axe = hbm1201machine:desh_axe x1
+  PASS recipe hbm1201machine:crafting_tools/desh_shovel = hbm1201machine:desh_shovel x1
+  PASS recipe hbm1201machine:crafting_tools/desh_hoe = hbm1201machine:desh_hoe x1
+  PASS recipe hbm1201machine:crafting_tools/dwarven_pickaxe = hbm1201machine:dwarven_pickaxe x1
+  PASS recipe hbm1201machine:crafting_tools/smashing_hammer = hbm1201machine:smashing_hammer x1
+  PASS recipe hbm1201machine:crafting_tools/elec_pickaxe = hbm1201machine:elec_pickaxe x1
+  PASS recipe hbm1201machine:crafting_tools/elec_axe = hbm1201machine:elec_axe x1
+  PASS recipe hbm1201machine:crafting_tools/elec_shovel = hbm1201machine:elec_shovel x1
+  PASS recipe hbm1201machine:crafting_upgrades/upgrade_template = hbm1201resource:upgrade_template x1
+  PASS recipe hbm1201machine:crafting_upgrades/upgrade_template_alt = hbm1201resource:upgrade_template x1
+  PASS recipe hbm1201machine:crafting_upgrades/upgrade_muffler = hbm1201resource:upgrade_muffler x16
+  PASS recipe hbm1201machine:crafting_upgrades/upgrade_nullifier = hbm1201resource:upgrade_nullifier x1
+  PASS recipe hbm1201machine:crafting_upgrades/upgrade_smelter = hbm1201resource:upgrade_smelter x1
+  PASS recipe hbm1201machine:crafting_upgrades/upgrade_shredder = hbm1201resource:upgrade_shredder x1
+  PASS recipe hbm1201machine:crafting_upgrades/upgrade_centrifuge = hbm1201resource:upgrade_centrifuge x1
+  PASS recipe hbm1201machine:crafting_upgrades/upgrade_crystallizer = hbm1201resource:upgrade_crystallizer x1
+  PASS recipe hbm1201machine:crafting_upgrades/upgrade_screm = hbm1201resource:upgrade_screm x1
+  PASS recipe hbm1201machine:crafting_upgrades/upgrade_gc_speed = hbm1201resource:upgrade_gc_speed x1
+  PASS recipe hbm1201machine:crafting_upgrades/upgrade_stack_1 = hbm1201resource:upgrade_stack_1 x1
+  PASS recipe hbm1201machine:crafting_upgrades/upgrade_stack_2 = hbm1201resource:upgrade_stack_2 x1
+  PASS recipe hbm1201machine:crafting_upgrades/upgrade_stack_3 = hbm1201resource:upgrade_stack_3 x1
+  PASS recipe hbm1201machine:crafting_upgrades/upgrade_ejector_1 = hbm1201resource:upgrade_ejector_1 x1
+  PASS recipe hbm1201machine:crafting_upgrades/upgrade_ejector_2 = hbm1201resource:upgrade_ejector_2 x1
+  PASS recipe hbm1201machine:crafting_upgrades/upgrade_ejector_3 = hbm1201resource:upgrade_ejector_3 x1
+  PASS recipe hbm1201machine:crafting_upgrades/upgrade_5g = hbm1201resource:upgrade_5g x1
+  PASS recipe hbm1201machine:soldering/soldering_upgrade_speed_1 = hbm1201resource:upgrade_speed_1 x1
+  PASS recipe hbm1201machine:soldering/soldering_upgrade_effect_1 = hbm1201resource:upgrade_effect_1 x1
+  PASS recipe hbm1201machine:soldering/soldering_upgrade_power_1 = hbm1201resource:upgrade_power_1 x1
+  PASS recipe hbm1201machine:soldering/soldering_upgrade_fortune_1 = hbm1201resource:upgrade_fortune_1 x1
+  PASS recipe hbm1201machine:soldering/soldering_upgrade_afterburn_1 = hbm1201resource:upgrade_afterburn_1 x1
+  PASS recipe hbm1201machine:soldering/soldering_upgrade_radius = hbm1201resource:upgrade_radius x1
+  PASS recipe hbm1201machine:soldering/soldering_upgrade_health = hbm1201resource:upgrade_health x1
+  PASS recipe hbm1201machine:precass/precass_upgrade_effect_ii = hbm1201resource:upgrade_effect_2 x1
+  PASS recipe hbm1201machine:precass/precass_upgrade_effect_iii = hbm1201resource:upgrade_effect_3 x1
+  PASS recipe hbm1201machine:precass/precass_upgrade_power_iii = hbm1201resource:upgrade_power_3 x1
+  PASS recipe hbm1201machine:precass/precass_upgrade_fortune_ii = hbm1201resource:upgrade_fortune_2 x1
+  PASS recipe hbm1201machine:precass/precass_upgrade_fortune_iii = hbm1201resource:upgrade_fortune_3 x1
+  PASS recipe hbm1201machine:precass/precass_upgrade_afterburn_ii = hbm1201resource:upgrade_afterburn_2 x1
+  PASS recipe hbm1201machine:precass/precass_upgrade_afterburn_iii = hbm1201resource:upgrade_afterburn_3 x1
+  PASS recipe hbm1201machine:precass/precass_upgrade_overdrive_i = hbm1201resource:upgrade_overdrive_1 x1
+  PASS recipe hbm1201machine:precass/precass_upgrade_overdrive_ii = hbm1201resource:upgrade_overdrive_2 x1
+  PASS recipe hbm1201machine:precass/precass_upgrade_overdrive_iii = hbm1201resource:upgrade_overdrive_3 x1
+  PASS recipe hbm1201machine:food/can_luna = hbm1201resource:can_luna x1
+  PASS recipe hbm1201machine:food/can_redbomb = hbm1201resource:can_redbomb x1
+  PASS recipe hbm1201machine:food/tem_flakes = hbm1201resource:tem_flakes x1
+  PASS recipe hbm1201machine:crafting_materials/cladding_rubber = hbm1201nuclear:cladding_rubber x1
+  PASS recipe hbm1201machine:crafting_materials/cladding_lead = hbm1201nuclear:cladding_lead x1
+  PASS recipe hbm1201machine:crafting_materials/cladding_desh = hbm1201nuclear:cladding_desh x1
+  PASS recipe hbm1201machine:crafting_materials/servo_set = hbm1201nuclear:servo_set x1
+  PASS recipe hbm1201machine:crafting_materials/servo_set_desh = hbm1201nuclear:servo_set_desh x1
+  PASS recipe hbm1201machine:crafting_materials/insert_steel = hbm1201nuclear:insert_steel x1
+  PASS recipe hbm1201machine:crafting_materials/insert_du = hbm1201nuclear:insert_du x1
+  PASS recipe hbm1201machine:crafting_materials/insert_kevlar = hbm1201nuclear:insert_kevlar x1
+  PASS recipe hbm1201machine:crafting_deco/gneiss_tile = hbm1201machine:gneiss_tile x4
+  PASS recipe hbm1201machine:crafting_deco/gneiss_brick = hbm1201machine:gneiss_brick x4
+  PASS recipe hbm1201machine:crafting_deco/gneiss_chiseled = hbm1201machine:gneiss_chiseled x1
+  PASS recipe hbm1201machine:crafting_deco/tile_lab = hbm1201machine:tile_lab x4
+  PASS recipe hbm1201machine:crafting_deco/tile_lab_cracked = hbm1201machine:tile_lab_cracked x6
+  PASS recipe hbm1201machine:crafting_deco/tile_lab_broken = hbm1201machine:tile_lab_broken x6
+  PASS recipe hbm1201machine:smelting_basalt = hbm1201machine:basalt_smooth x1
+  PASS recipe hbm1201machine:crafting_deco/basalt_polished = hbm1201machine:basalt_polished x4
+  PASS recipe hbm1201machine:crafting_deco/basalt_brick = hbm1201machine:basalt_brick x4
+  PASS recipe hbm1201machine:crafting_deco/basalt_tiles = hbm1201machine:basalt_tiles x4
+  PASS recipe hbm1201machine:crafting_deco/reinforced_light = hbm1201machine:reinforced_light x1
+  PASS recipe hbm1201machine:crafting_deco/reinforced_lamp_off = hbm1201machine:reinforced_lamp_off x1
+  PASS recipe hbm1201machine:crafting_deco/reinforced_sand = hbm1201machine:reinforced_sand x4
+  PASS recipe hbm1201machine:crafting_deco/reinforced_laminate_pane = hbm1201machine:reinforced_laminate_pane x16
+  PASS recipe hbm1201machine:chemical_plant/chemplant_reinforced_laminate = hbm1201machine:reinforced_laminate x1
+  PASS recipe hbm1201machine:crafting_armor/bismuth_helmet = hbm1201nuclear:bismuth_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/bismuth_plate = hbm1201nuclear:bismuth_plate x1
+  PASS recipe hbm1201machine:crafting_armor/bismuth_legs = hbm1201nuclear:bismuth_legs x1
+  PASS recipe hbm1201machine:crafting_armor/bismuth_boots = hbm1201nuclear:bismuth_boots x1
+  PASS recipe hbm1201machine:crafting_armor/security_helmet = hbm1201nuclear:security_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/security_plate = hbm1201nuclear:security_plate x1
+  PASS recipe hbm1201machine:crafting_armor/security_legs = hbm1201nuclear:security_legs x1
+  PASS recipe hbm1201machine:crafting_armor/security_boots = hbm1201nuclear:security_boots x1
+  PASS recipe hbm1201machine:crafting_armor/zirconium_legs = hbm1201nuclear:zirconium_legs x1
+  PASS recipe hbm1201machine:crafting_armor/liquidator_helmet = hbm1201nuclear:liquidator_helmet x1
+  PASS recipe hbm1201machine:precass/precass_rpa_helmet = hbm1201nuclear:rpa_helmet x1
+  PASS recipe hbm1201machine:precass/precass_rpa_legs = hbm1201nuclear:rpa_legs x1
+  PASS recipe hbm1201machine:precass/precass_rpa_boots = hbm1201nuclear:rpa_boots x1
+  PASS block hbm1201machine:ancient_scrap
+  PASS recipe hbm1201machine:crafting_armor/fau_plate = hbm1201nuclear:fau_plate x1
+  PASS recipe hbm1201machine:crafting_armor/bj_legs = hbm1201nuclear:bj_legs x1
+  PASS recipe hbm1201machine:crafting_armor/bj_boots = hbm1201nuclear:bj_boots x1
+  PASS recipe hbm1201machine:crafting_armor/dns_legs = hbm1201nuclear:dns_legs x1
+  PASS recipe hbm1201machine:crafting_armor/dns_boots = hbm1201nuclear:dns_boots x1
+  PASS recipe hbm1201machine:crafting_armor/t51_helmet = hbm1201nuclear:t51_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/t51_plate = hbm1201nuclear:t51_plate x1
+  PASS recipe hbm1201machine:crafting_armor/t51_legs = hbm1201nuclear:t51_legs x1
+  PASS recipe hbm1201machine:crafting_armor/t51_boots = hbm1201nuclear:t51_boots x1
+  PASS recipe hbm1201machine:crafting_armor/ajr_helmet = hbm1201nuclear:ajr_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/ajr_plate = hbm1201nuclear:ajr_plate x1
+  PASS recipe hbm1201machine:crafting_armor/ajr_legs = hbm1201nuclear:ajr_legs x1
+  PASS recipe hbm1201machine:crafting_armor/ajr_boots = hbm1201nuclear:ajr_boots x1
+  PASS recipe hbm1201machine:crafting_armor/ajro_helmet = hbm1201nuclear:ajro_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/ajro_plate = hbm1201nuclear:ajro_plate x1
+  PASS recipe hbm1201machine:crafting_armor/ajro_legs = hbm1201nuclear:ajro_legs x1
+  PASS recipe hbm1201machine:crafting_armor/ajro_boots = hbm1201nuclear:ajro_boots x1
+  PASS recipe hbm1201machine:crafting_armor/hev_helmet = hbm1201nuclear:hev_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/hev_plate = hbm1201nuclear:hev_plate x1
+  PASS recipe hbm1201machine:crafting_armor/hev_legs = hbm1201nuclear:hev_legs x1
+  PASS recipe hbm1201machine:crafting_armor/hev_boots = hbm1201nuclear:hev_boots x1
+  PASS recipe hbm1201machine:crafting_armor/steamsuit_helmet = hbm1201nuclear:steamsuit_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/steamsuit_plate = hbm1201nuclear:steamsuit_plate x1
+  PASS recipe hbm1201machine:crafting_armor/steamsuit_legs = hbm1201nuclear:steamsuit_legs x1
+  PASS recipe hbm1201machine:crafting_armor/steamsuit_boots = hbm1201nuclear:steamsuit_boots x1
+  PASS recipe hbm1201machine:crafting_armor/dieselsuit_helmet = hbm1201nuclear:dieselsuit_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/dieselsuit_plate = hbm1201nuclear:dieselsuit_plate x1
+  PASS recipe hbm1201machine:crafting_armor/dieselsuit_legs = hbm1201nuclear:dieselsuit_legs x1
+  PASS recipe hbm1201machine:crafting_armor/dieselsuit_boots = hbm1201nuclear:dieselsuit_boots x1
+  PASS recipe hbm1201machine:crafting_armor/envsuit_helmet = hbm1201nuclear:envsuit_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/envsuit_plate = hbm1201nuclear:envsuit_plate x1
+  PASS recipe hbm1201machine:crafting_armor/envsuit_legs = hbm1201nuclear:envsuit_legs x1
+  PASS recipe hbm1201machine:crafting_armor/envsuit_boots = hbm1201nuclear:envsuit_boots x1
+  PASS recipe hbm1201machine:crafting_armor/fau_helmet = hbm1201nuclear:fau_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/fau_legs = hbm1201nuclear:fau_legs x1
+  PASS recipe hbm1201machine:crafting_armor/fau_boots = hbm1201nuclear:fau_boots x1
+  PASS recipe hbm1201machine:crafting_armor/bj_helmet = hbm1201nuclear:bj_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/bj_plate = hbm1201nuclear:bj_plate x1
+  PASS recipe hbm1201machine:crafting_armor/dns_helmet = hbm1201nuclear:dns_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/steel_helmet = hbm1201nuclear:steel_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/steel_plate = hbm1201nuclear:steel_plate x1
+  PASS recipe hbm1201machine:crafting_armor/steel_legs = hbm1201nuclear:steel_legs x1
+  PASS recipe hbm1201machine:crafting_armor/steel_boots = hbm1201nuclear:steel_boots x1
+  PASS recipe hbm1201machine:crafting_armor/titanium_helmet = hbm1201nuclear:titanium_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/titanium_plate = hbm1201nuclear:titanium_plate x1
+  PASS recipe hbm1201machine:crafting_armor/titanium_legs = hbm1201nuclear:titanium_legs x1
+  PASS recipe hbm1201machine:crafting_armor/titanium_boots = hbm1201nuclear:titanium_boots x1
+  PASS recipe hbm1201machine:crafting_armor/cmb_helmet = hbm1201nuclear:cmb_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/cmb_plate = hbm1201nuclear:cmb_plate x1
+  PASS recipe hbm1201machine:crafting_armor/cmb_legs = hbm1201nuclear:cmb_legs x1
+  PASS recipe hbm1201machine:crafting_armor/cmb_boots = hbm1201nuclear:cmb_boots x1
+  PASS recipe hbm1201machine:crafting_armor/starmetal_helmet = hbm1201nuclear:starmetal_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/starmetal_plate = hbm1201nuclear:starmetal_plate x1
+  PASS recipe hbm1201machine:crafting_armor/starmetal_legs = hbm1201nuclear:starmetal_legs x1
+  PASS recipe hbm1201machine:crafting_armor/starmetal_boots = hbm1201nuclear:starmetal_boots x1
+  PASS recipe hbm1201machine:crafting_armor/schrabidium_helmet = hbm1201nuclear:schrabidium_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/schrabidium_plate = hbm1201nuclear:schrabidium_plate x1
+  PASS recipe hbm1201machine:crafting_armor/schrabidium_legs = hbm1201nuclear:schrabidium_legs x1
+  PASS recipe hbm1201machine:crafting_armor/schrabidium_boots = hbm1201nuclear:schrabidium_boots x1
+  PASS recipe hbm1201machine:crafting_armor/cobalt_helmet = hbm1201nuclear:cobalt_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/cobalt_plate = hbm1201nuclear:cobalt_plate x1
+  PASS recipe hbm1201machine:crafting_armor/cobalt_legs = hbm1201nuclear:cobalt_legs x1
+  PASS recipe hbm1201machine:crafting_armor/cobalt_boots = hbm1201nuclear:cobalt_boots x1
+  PASS recipe hbm1201machine:crafting_armor/dnt_helmet = hbm1201nuclear:dnt_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/dnt_plate = hbm1201nuclear:dnt_plate x1
+  PASS recipe hbm1201machine:crafting_armor/dnt_legs = hbm1201nuclear:dnt_legs x1
+  PASS recipe hbm1201machine:crafting_armor/dnt_boots = hbm1201nuclear:dnt_boots x1
+  PASS recipe hbm1201machine:crafting_armor/euphemium_helmet = hbm1201nuclear:euphemium_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/euphemium_plate = hbm1201nuclear:euphemium_plate x1
+  PASS recipe hbm1201machine:crafting_armor/euphemium_legs = hbm1201nuclear:euphemium_legs x1
+  PASS recipe hbm1201machine:crafting_armor/euphemium_boots = hbm1201nuclear:euphemium_boots x1
+  PASS recipe hbm1201machine:crafting_armor/goggles = hbm1201nuclear:goggles x1
+  PASS recipe hbm1201machine:crafting_armor/ashglasses = hbm1201nuclear:ashglasses x1
+  PASS recipe hbm1201machine:crafting_armor/attachment_mask = hbm1201nuclear:attachment_mask x1
+  PASS recipe hbm1201machine:crafting_armor/attachment_mask_mono = hbm1201nuclear:attachment_mask_mono x1
+  PASS recipe hbm1201machine:crafting_armor/hazmat_paa_helmet = hbm1201nuclear:hazmat_paa_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/hazmat_paa_plate = hbm1201nuclear:hazmat_paa_plate x1
+  PASS recipe hbm1201machine:crafting_armor/hazmat_paa_legs = hbm1201nuclear:hazmat_paa_legs x1
+  PASS recipe hbm1201machine:crafting_armor/hazmat_paa_boots = hbm1201nuclear:hazmat_paa_boots x1
+  PASS recipe hbm1201machine:crafting_armor/paa_plate = hbm1201nuclear:paa_plate x1
+  PASS recipe hbm1201machine:crafting_armor/paa_legs = hbm1201nuclear:paa_legs x1
+  PASS recipe hbm1201machine:crafting_armor/paa_boots = hbm1201nuclear:paa_boots x1
+  PASS recipe hbm1201machine:crafting_tools/pipette = hbm1201resource:pipette x1
+  PASS recipe hbm1201machine:crafting_tools/pipette_boron = hbm1201resource:pipette_boron x1
+  PASS recipe hbm1201machine:crafting_tools/pipette_laboratory = hbm1201resource:pipette_laboratory x1
+  PASS recipe hbm1201machine:crafting_tools/siphon = hbm1201resource:siphon x1
+  PASS recipe hbm1201machine:crafting_tools/chemistry_set = hbm1201resource:chemistry_set x1
+  PASS recipe hbm1201machine:crafting_tools/chemistry_set_boron = hbm1201resource:chemistry_set_boron x1
+  PASS recipe hbm1201machine:crafting_tools/fuse = hbm1201resource:fuse x1
+  PASS recipe hbm1201machine:assembly_machines/ass_emptypackage = hbm1201resource:fluid_pack_empty x1
+  PASS recipe hbm1201machine:crafting_tools/rangefinder = hbm1201resource:rangefinder x1
+  PASS recipe hbm1201machine:crafting_tools/oil_detector = hbm1201resource:oil_detector x1
+  PASS recipe hbm1201machine:crafting_tools/survey_scanner = hbm1201resource:survey_scanner x1
+  PASS recipe hbm1201machine:crafting_tools/designator_range = hbm1201resource:designator_range x1
+  PASS recipe hbm1201machine:crafting_tools/designator_manual = hbm1201resource:designator_manual x1
+  PASS recipe hbm1201machine:crafting_tools/designator_arty_range = hbm1201resource:designator_arty_range x1
+  PASS recipe hbm1201machine:crafting_tools/digamma_diagnostic = hbm1201resource:digamma_diagnostic x1
+  PASS recipe hbm1201machine:crafting_tools/coltan_tool = hbm1201resource:coltan_tool x1
+  PASS recipe hbm1201machine:crafting_tools/mech_key = hbm1201resource:mech_key x1
+  PASS recipe hbm1201machine:crafting_tools/geiger_counter = hbm1201nuclear:geiger_counter x1
+  PASS recipe hbm1201machine:crafting_tools/dosimeter = hbm1201nuclear:dosimeter x1
+  PASS recipe hbm1201machine:crafting_tools/pollution_detector = hbm1201nuclear:pollution_detector x1
+  PASS recipe hbm1201machine:crafting_tools/ore_density_scanner = hbm1201resource:ore_density_scanner x1
+  PASS recipe hbm1201machine:crafting_tools/defuser = hbm1201nuclear:defuser x1
+  PASS recipe hbm1201machine:crafting_tools/linker = hbm1201machine:linker x1
+  PASS recipe hbm1201machine:crafting_tools/crowbar = hbm1201machine:crowbar x1
+  PASS recipe hbm1201machine:crafting_tools/blowtorch = hbm1201machine:blowtorch x1
+  PASS recipe hbm1201machine:anvil_construction/deco_aluminium_construct = hbm1201machine:deco_aluminium x4
+  PASS recipe hbm1201machine:anvil_construction/deco_aluminium_recycle = hbm1201resource:ingot_aluminium x1
+  PASS recipe hbm1201machine:anvil_construction/deco_beryllium_construct = hbm1201machine:deco_beryllium x4
+  PASS recipe hbm1201machine:anvil_construction/deco_beryllium_recycle = hbm1201resource:ingot_beryllium x1
+  PASS recipe hbm1201machine:anvil_construction/deco_lead_construct = hbm1201machine:deco_lead x4
+  PASS recipe hbm1201machine:anvil_construction/deco_lead_recycle = hbm1201resource:ingot_lead x1
+  PASS recipe hbm1201machine:anvil_construction/deco_red_copper_construct = hbm1201machine:deco_red_copper x4
+  PASS recipe hbm1201machine:anvil_construction/deco_red_copper_recycle = hbm1201resource:ingot_red_copper x1
+  PASS recipe hbm1201machine:anvil_construction/deco_steel_construct = hbm1201machine:deco_steel x4
+  PASS recipe hbm1201machine:anvil_construction/deco_steel_recycle = hbm1201resource:ingot_steel x1
+  PASS recipe hbm1201machine:anvil_construction/deco_titanium_construct = hbm1201machine:deco_titanium x4
+  PASS recipe hbm1201machine:anvil_construction/deco_titanium_recycle = hbm1201resource:ingot_titanium x1
+  PASS recipe hbm1201machine:anvil_construction/deco_tungsten_construct = hbm1201machine:deco_tungsten x4
+  PASS recipe hbm1201machine:anvil_construction/deco_tungsten_recycle = hbm1201resource:ingot_tungsten x1
+  PASS recipe hbm1201machine:anvil_construction/deco_rusty_steel_recycle = hbm1201resource:ingot_steel x1
+  PASS recipe hbm1201machine:anvil_construction/deco_asbestos_recycle = hbm1201resource:ingot_asbestos x1
+  PASS recipe hbm1201machine:crafting_deco/brick_light = hbm1201machine:brick_light x4
+  PASS recipe hbm1201machine:crafting_deco/brick_obsidian = hbm1201machine:brick_obsidian x4
+  PASS recipe hbm1201machine:crafting_deco/brick_compound = hbm1201machine:brick_compound x4
+  PASS recipe hbm1201machine:crafting_deco/brick_asbestos = hbm1201machine:brick_asbestos x2
+  PASS recipe hbm1201machine:crafting_deco/ladder_steel = hbm1201machine:ladder_steel x8
+  PASS recipe hbm1201machine:crafting_deco/ladder_copper = hbm1201machine:ladder_copper x8
+  PASS recipe hbm1201machine:crafting_deco/ladder_gold = hbm1201machine:ladder_gold x8
+  PASS recipe hbm1201machine:crafting_deco/ladder_titanium = hbm1201machine:ladder_titanium x8
+  PASS recipe hbm1201machine:crafting_deco/ladder_sturdy = hbm1201machine:ladder_sturdy x8
+  PASS recipe hbm1201machine:crafting_deco/door_metal = hbm1201machine:door_metal x1
+  PASS recipe hbm1201machine:crafting_deco/door_office = hbm1201machine:door_office x1
+  PASS recipe hbm1201machine:crafting_deco/door_bunker = hbm1201machine:door_bunker x1
+  PASS recipe hbm1201machine:crafting_deco/concrete_pillar = hbm1201machine:concrete_pillar x6
+  PASS recipe hbm1201machine:crafting_deco/concrete_white = hbm1201machine:concrete_white x8
+  PASS recipe hbm1201machine:crafting_deco/concrete_orange = hbm1201machine:concrete_orange x8
+  PASS recipe hbm1201machine:crafting_deco/concrete_magenta = hbm1201machine:concrete_magenta x8
+  PASS recipe hbm1201machine:crafting_deco/concrete_light_blue = hbm1201machine:concrete_light_blue x8
+  PASS recipe hbm1201machine:crafting_deco/concrete_yellow = hbm1201machine:concrete_yellow x8
+  PASS recipe hbm1201machine:crafting_deco/concrete_lime = hbm1201machine:concrete_lime x8
+  PASS recipe hbm1201machine:crafting_deco/concrete_pink = hbm1201machine:concrete_pink x8
+  PASS recipe hbm1201machine:crafting_deco/concrete_gray = hbm1201machine:concrete_gray x8
+  PASS recipe hbm1201machine:crafting_deco/concrete_silver = hbm1201machine:concrete_silver x8
+  PASS recipe hbm1201machine:crafting_deco/concrete_cyan = hbm1201machine:concrete_cyan x8
+  PASS recipe hbm1201machine:crafting_deco/concrete_purple = hbm1201machine:concrete_purple x8
+  PASS recipe hbm1201machine:crafting_deco/concrete_blue = hbm1201machine:concrete_blue x8
+  PASS recipe hbm1201machine:crafting_deco/concrete_brown = hbm1201machine:concrete_brown x8
+  PASS recipe hbm1201machine:crafting_deco/concrete_green = hbm1201machine:concrete_green x8
+  PASS recipe hbm1201machine:crafting_deco/concrete_red = hbm1201machine:concrete_red x8
+  PASS recipe hbm1201machine:crafting_deco/concrete_black = hbm1201machine:concrete_black x8
+  PASS recipe hbm1201machine:crafting_deco/concrete_colored_machine = hbm1201machine:concrete_colored_machine x6
+  PASS recipe hbm1201machine:crafting_deco/concrete_colored_machine_stripe = hbm1201machine:concrete_colored_machine_stripe x6
+  PASS recipe hbm1201machine:crafting_deco/concrete_colored_indigo = hbm1201machine:concrete_colored_indigo x6
+  PASS recipe hbm1201machine:crafting_deco/concrete_colored_purple = hbm1201machine:concrete_colored_purple x6
+  PASS recipe hbm1201machine:crafting_deco/concrete_colored_pink = hbm1201machine:concrete_colored_pink x6
+  PASS recipe hbm1201machine:crafting_deco/concrete_colored_hazard = hbm1201machine:concrete_colored_hazard x6
+  PASS recipe hbm1201machine:crafting_deco/concrete_colored_sand = hbm1201machine:concrete_colored_sand x6
+  PASS recipe hbm1201machine:crafting_deco/concrete_colored_bronze = hbm1201machine:concrete_colored_bronze x6
+  PASS recipe hbm1201machine:food/med_ipecac = hbm1201resource:med_ipecac x1
+  PASS recipe hbm1201machine:food/med_ptsd = hbm1201resource:med_ptsd x1
+  PASS recipe hbm1201machine:food/siox = hbm1201resource:siox x8
+  PASS recipe hbm1201machine:food/plan_c = hbm1201resource:plan_c x1
+  PASS block hbm1201machine:barbed_wire
+  PASS block hbm1201machine:barbed_wire_fire
+  PASS block hbm1201machine:barbed_wire_poison
+  PASS block hbm1201machine:barbed_wire_acid
+  PASS block hbm1201machine:barbed_wire_wither
+  PASS block hbm1201machine:barbed_wire_ultradeath
+  PASS block hbm1201machine:brick_jungle_fragile
+  PASS block hbm1201machine:brick_jungle_glyph_0
+  PASS block hbm1201machine:brick_jungle_glyph_1
+  PASS block hbm1201machine:brick_jungle_glyph_2
+  PASS block hbm1201machine:brick_jungle_glyph_3
+  PASS block hbm1201machine:brick_jungle_glyph_4
+  PASS block hbm1201machine:brick_jungle_glyph_5
+  PASS block hbm1201machine:brick_jungle_glyph_6
+  PASS block hbm1201machine:brick_jungle_glyph_7
+  PASS block hbm1201machine:brick_jungle_glyph_8
+  PASS block hbm1201machine:brick_jungle_glyph_9
+  PASS block hbm1201machine:brick_jungle_glyph_10
+  PASS block hbm1201machine:brick_jungle_glyph_11
+  PASS block hbm1201machine:brick_jungle_glyph_12
+  PASS block hbm1201machine:brick_jungle_glyph_13
+  PASS block hbm1201machine:brick_jungle_glyph_14
+  PASS block hbm1201machine:brick_jungle_glyph_15
+  PASS block hbm1201machine:depth_brick
+  PASS block hbm1201machine:depth_tiles
+  PASS block hbm1201machine:depth_nether_brick
+  PASS block hbm1201machine:depth_nether_tiles
+  PASS block hbm1201machine:depth_dnt
+  PASS block hbm1201machine:brick_jungle
+  PASS block hbm1201machine:brick_jungle_cracked
+  PASS block hbm1201machine:brick_jungle_circle
+  PASS block hbm1201machine:brick_jungle_lava
+  PASS block hbm1201machine:brick_jungle_ooze
+  PASS block hbm1201machine:brick_jungle_mystic
+  PASS recipe hbm1201machine:crafting_materials/solid_fuel_presto = hbm1201machine:solid_fuel_presto x1
+  PASS recipe hbm1201machine:crafting_materials/solid_fuel_presto_bf = hbm1201machine:solid_fuel_presto_bf x1
+  PASS recipe hbm1201machine:crafting_materials/solid_fuel_presto_triplet_bf = hbm1201machine:solid_fuel_presto_triplet_bf x1
+  PASS recipe hbm1201machine:solidification_balefire = hbm1201machine:solid_fuel_bf x1
+  PASS recipe hbm1201machine:blast_furnace/blast_magnetized_tungsten = hbm1201resource:ingot_magnetized_tungsten x1
+  PASS recipe hbm1201machine:blast_furnace/blast_tcalloy = hbm1201resource:ingot_tcalloy x1
+  PASS recipe hbm1201machine:blast_furnace/blast_starmetal = hbm1201resource:ingot_starmetal x2
+  PASS block hbm1201resource:block_red_copper
+  PASS block hbm1201resource:block_white_phosphorus
+  PASS block hbm1201resource:block_red_phosphorus
+  PASS block hbm1201resource:block_yellowcake
+  PASS block hbm1201resource:block_trinitite
+  PASS block hbm1201resource:block_magnetized_tungsten
+  PASS block hbm1201resource:block_dura_steel
+  PASS block hbm1201resource:block_electrical_scrap
+  PASS block hbm1201resource:gravel_obsidian
+  PASS block hbm1201resource:moon_turf
+  PASS block hbm1201resource:sand_dirty
+  PASS block hbm1201resource:sand_dirty_red
+  PASS block hbm1201resource:stone_cracked
+  PASS block hbm1201resource:cmb_brick
+  PASS block hbm1201resource:cmb_brick_reinforced
+  PASS block hbm1201resource:tektite
+  PASS exists hbm1201machine:chemical_plant/chemplant_helium3
+  PASS recipe hbm1201machine:chemical_plant/chemplant_balefire = hbm1201resource:powder_balefire x1
+  PASS recipe hbm1201machine:crafting_materials/bottle_mercury = hbm1201resource:bottle_mercury x1
+  PASS recipe hbm1201machine:crafting_materials/mercury_from_bottle = hbm1201resource:ingot_mercury x8
+  PASS recipe hbm1201machine:smelt_combine_scrap = hbm1201resource:ingot_combine_steel x1
+  PASS recipe hbm1201machine:solidification_salient = hbm1201resource:bio_wafer x8
+  PASS recipe hbm1201machine:press_briquette_coal = hbm1201resource:briquette_coal x1
+  PASS recipe hbm1201machine:press_briquette_lignite = hbm1201resource:briquette_lignite x1
+  PASS recipe hbm1201machine:press_briquette_wood = hbm1201resource:briquette_wood x1
+  PASS recipe hbm1201machine:smelt_briquette_coal = hbm1201resource:coke_coal x1
+  PASS recipe hbm1201machine:smelt_briquette_lignite = hbm1201resource:coke_lignite x1
+  PASS recipe hbm1201machine:smelt_briquette_wood = minecraft:charcoal x1
+  PASS recipe hbm1201machine:combination/combination_briquette_coal = hbm1201resource:coke_coal x1
+  PASS recipe hbm1201machine:combination/combination_briquette_lignite = hbm1201resource:coke_lignite x1
+  PASS recipe hbm1201machine:combination/combination_briquette_wood = minecraft:charcoal x1
+  PASS recipe hbm1201machine:combination/combination_lignite = hbm1201resource:coke_lignite x1
+  PASS recipe hbm1201machine:combination/combination_cryolite = hbm1201resource:powder_aluminium x1
+  PASS recipe hbm1201machine:combination/combination_oil_tar = hbm1201resource:coke_petroleum x1
+  PASS recipe hbm1201machine:precass/precass_chip_quantum = hbm1201resource:circuit_chip_quantum x1
+  PASS recipe hbm1201machine:precass/precass_controller_quantum = hbm1201resource:circuit_controller_quantum x1
+  PASS recipe hbm1201machine:gas_centrifuge/mud = hbm1201resource:powder_lead x1
+  PASS recipe hbm1201machine:press_wire_steel = hbm1201resource:wire_steel x8
+  PASS recipe hbm1201machine:press_wire_lead = hbm1201resource:wire_lead x8
+  PASS recipe hbm1201machine:press_wire_zirconium = hbm1201resource:wire_zirconium x8
+  PASS recipe hbm1201machine:press_wire_magtung = hbm1201resource:wire_magtung x8
+  PASS recipe hbm1201machine:press_flat_coke = hbm1201resource:ingot_graphite x1
+  PASS recipe hbm1201machine:press_flat_biomass = hbm1201resource:biomass_compressed x1
+  PASS exists hbm1201machine:coker_calcium_solution
+  PASS exists hbm1201machine:coker_vitriol
+  PASS recipe hbm1201machine:blast_furnace/blast_steel_dust = hbm1201resource:ingot_steel x2
+  PASS recipe hbm1201machine:blast_furnace/blast_firebrick = hbm1201resource:ingot_firebrick x8
+  PASS recipe hbm1201machine:blast_furnace/blast_firebrick_limestone = hbm1201resource:ingot_firebrick x8
+  PASS recipe hbm1201machine:blast_furnace/blast_mingrade_dust = hbm1201resource:ingot_red_copper x2
+  PASS recipe hbm1201machine:blast_furnace/blast_mingrade_ingot = hbm1201resource:ingot_red_copper x2
+  PASS recipe hbm1201machine:blast_furnace/blast_mingrade_cursed = hbm1201resource:ingot_red_copper x2
+  PASS recipe hbm1201machine:blast_furnace/blast_mingrade_ore = hbm1201resource:ingot_red_copper x6
+  PASS recipe hbm1201machine:arc_welder_part_lde_aluminium = hbm1201resource:part_generic_low_density_element x1
+  PASS recipe hbm1201machine:arc_welder_part_lde_titanium = hbm1201resource:part_generic_low_density_element x1
+  PASS recipe hbm1201machine:arc_welder_neutron_reflector = hbm1201machine:neutron_reflector x2
+  PASS recipe hbm1201machine:arc_welder_wire_dense_copper = hbm1201resource:wire_dense_copper x1
+  PASS recipe hbm1201machine:arc_welder_wire_dense_mingrade = hbm1201resource:wire_dense_mingrade x1
+  PASS recipe hbm1201machine:arc_welder_wire_dense_gold = hbm1201resource:wire_dense_gold x1
+  PASS recipe hbm1201machine:arc_welder_plate_welded_zirconium = hbm1201resource:plate_welded_zirconium x1
+  PASS recipe hbm1201machine:arc_welder_plate_welded_aluminium = hbm1201resource:plate_welded_aluminium x1
+  PASS recipe hbm1201machine:arc_welder_plate_welded_tcalloy = hbm1201resource:plate_welded_tcalloy x1
+  PASS recipe hbm1201machine:arc_welder_plate_welded_cdalloy = hbm1201resource:plate_welded_cdalloy x1
+  PASS recipe hbm1201machine:arc_welder_plate_welded_tungsten = hbm1201resource:plate_welded_tungsten x1
+  PASS recipe hbm1201machine:arc_welder_plate_welded_cmb = hbm1201resource:plate_welded_cmb x1
+  PASS recipe hbm1201machine:arc_welder_plate_welded_osmiridium = hbm1201resource:plate_welded_osmiridium x1
+  PASS recipe hbm1201machine:crystallizer/schrabidium_ore = hbm1201resource:crystal_schrabidium x1
+  PASS recipe hbm1201machine:crystallizer/calcium_cement = hbm1201resource:powder_cement x8
+  PASS recipe hbm1201machine:crystallizer/cinnabar_ore = hbm1201resource:crystal_cinnebar x1
+  PASS recipe hbm1201machine:crystallizer/nether_fire_phosphorus = hbm1201resource:crystal_phosphorus x1
+  PASS recipe hbm1201machine:crystallizer/tikite = hbm1201resource:crystal_trixite x1
+  PASS recipe hbm1201machine:crystallizer/schraranium = hbm1201resource:crystal_schraranium x1
+  PASS recipe hbm1201machine:crystallizer/sand_fiberglass = hbm1201resource:ingot_fiberglass x1
+  PASS recipe hbm1201machine:crystallizer/silicon_quartz = minecraft:quartz x2
+  PASS recipe hbm1201machine:crystallizer/redstone_block_mercury = hbm1201resource:ingot_mercury x1
+  PASS recipe hbm1201machine:crystallizer/cinnabar_crystal_mercury = hbm1201resource:ingot_mercury x3
+  PASS recipe hbm1201machine:crystallizer/borax_boron = hbm1201resource:powder_boron_tiny x3
+  PASS recipe hbm1201machine:crystallizer/coal_block_graphite = hbm1201machine:block_graphite x1
+  PASS recipe hbm1201machine:crystallizer/cobble_reinforced = hbm1201machine:reinforced_stone x1
+  PASS recipe hbm1201machine:crystallizer/gravel_obsidian_brick = hbm1201machine:brick_obsidian x1
+  PASS recipe hbm1201machine:crystallizer/rotten_flesh_leather = minecraft:leather x1
+  PASS recipe hbm1201machine:crystallizer/coal_infernal_solid_fuel = hbm1201machine:solid_fuel x1
+  PASS recipe hbm1201machine:crystallizer/gneiss_lithium = hbm1201resource:powder_lithium x1
+  PASS recipe hbm1201machine:crystallizer/bonemeal_slime = minecraft:slime_ball x4
+  PASS recipe hbm1201machine:crystallizer/bone_slime = minecraft:slime_ball x16
+  PASS recipe hbm1201machine:crystallizer/scrap_oil_arsenic = hbm1201resource:nugget_arsenic x1
+  PASS recipe hbm1201machine:crystallizer/fullerene_cft = hbm1201resource:ingot_cft x1
+  PASS recipe hbm1201machine:crystallizer/diamond_dust = minecraft:diamond x1
+  PASS recipe hbm1201machine:crystallizer/emerald_dust = minecraft:emerald x1
+  PASS recipe hbm1201machine:crystallizer/lapis_dust = minecraft:lapis_lazuli x1
+  PASS recipe hbm1201machine:crystallizer/semtex = hbm1201resource:ingot_semtex x1
+  PASS recipe hbm1201machine:crystallizer/desh = hbm1201resource:ingot_desh x1
+  PASS recipe hbm1201machine:crystallizer/meteorite_fragment = hbm1201resource:fragment_meteorite x1
+  PASS recipe hbm1201machine:crystallizer/cadmium_rubber = hbm1201resource:ingot_rubber x16
+  PASS recipe hbm1201machine:crystallizer/latex_rubber = hbm1201resource:ingot_rubber x1
+  PASS recipe hbm1201machine:crystallizer/impure_osmiridium = hbm1201resource:crystal_osmiridium x1
+  PASS recipe hbm1201machine:crystallizer/sand_clay = minecraft:clay x1
+  PASS recipe hbm1201machine:crystallizer/pill_red = hbm1201resource:pill_red x1
+  PASS recipe hbm1201machine:crystallizer/moon_turf = hbm1201resource:chunk_ore_moonstone x1
+  PASS recipe hbm1201machine:centrifuge/chunk_ore_rare = hbm1201resource:powder_cobalt_tiny x2
+  PASS recipe hbm1201machine:centrifuge/aluminium_ore = hbm1201resource:chunk_ore_cryolite x2
+  PASS recipe hbm1201machine:centrifuge/schrabidium_ore = hbm1201resource:powder_schrabidium x1
+  PASS recipe hbm1201machine:centrifuge/ore_tikite = hbm1201resource:powder_plutonium x2
+  PASS recipe hbm1201machine:centrifuge/euphemium_cluster = hbm1201resource:nugget_euphemium x7
+  PASS recipe hbm1201machine:centrifuge/ore_nether_fire = minecraft:blaze_powder x2
+  PASS recipe hbm1201machine:centrifuge/powder_tektite = hbm1201resource:powder_meteorite_tiny x1
+  PASS recipe hbm1201machine:centrifuge/block_slag = minecraft:gravel x1
+  PASS recipe hbm1201machine:centrifuge/powder_ash_coal = hbm1201resource:powder_coal_tiny x2
+  PASS recipe hbm1201machine:centrifuge/blaze_rod = minecraft:blaze_powder x1
+  PASS recipe hbm1201machine:centrifuge/crystal_coal = hbm1201resource:powder_coal x3
+  PASS recipe hbm1201machine:centrifuge/crystal_iron = hbm1201resource:powder_iron x2
+  PASS recipe hbm1201machine:centrifuge/crystal_gold = hbm1201resource:powder_gold x2
+  PASS recipe hbm1201machine:centrifuge/crystal_redstone = minecraft:redstone x3
+  PASS recipe hbm1201machine:centrifuge/crystal_lapis = hbm1201resource:powder_lapis x4
+  PASS recipe hbm1201machine:centrifuge/crystal_diamond = hbm1201resource:powder_diamond x1
+  PASS recipe hbm1201machine:centrifuge/crystal_uranium = hbm1201resource:powder_uranium x2
+  PASS recipe hbm1201machine:centrifuge/crystal_thorium = hbm1201resource:powder_thorium x2
+  PASS recipe hbm1201machine:centrifuge/crystal_plutonium = hbm1201resource:powder_plutonium x2
+  PASS recipe hbm1201machine:centrifuge/crystal_titanium = hbm1201resource:powder_titanium x2
+  PASS recipe hbm1201machine:centrifuge/crystal_sulfur = hbm1201resource:sulfur x4
+  PASS recipe hbm1201machine:centrifuge/crystal_niter = hbm1201resource:niter x3
+  PASS recipe hbm1201machine:centrifuge/crystal_copper = hbm1201resource:powder_copper x2
+  PASS recipe hbm1201machine:centrifuge/crystal_tungsten = hbm1201resource:powder_tungsten x2
+  PASS recipe hbm1201machine:centrifuge/crystal_aluminium = hbm1201resource:chunk_ore_cryolite x3
+  PASS recipe hbm1201machine:centrifuge/crystal_fluorite = hbm1201resource:fluorite x4
+  PASS recipe hbm1201machine:centrifuge/crystal_beryllium = hbm1201resource:powder_beryllium x2
+  PASS recipe hbm1201machine:centrifuge/crystal_lead = hbm1201resource:powder_lead x2
+  PASS recipe hbm1201machine:centrifuge/crystal_schraranium = hbm1201resource:nugget_schrabidium x2
+  PASS recipe hbm1201machine:centrifuge/crystal_schrabidium = hbm1201resource:powder_schrabidium x2
+  PASS recipe hbm1201machine:centrifuge/crystal_rare = hbm1201resource:powder_desh_mix x1
+  PASS recipe hbm1201machine:centrifuge/crystal_phosphorus = hbm1201resource:powder_fire x3
+  PASS recipe hbm1201machine:centrifuge/crystal_trixite = hbm1201resource:powder_plutonium x2
+  PASS recipe hbm1201machine:centrifuge/crystal_lithium = hbm1201resource:powder_lithium x2
+  PASS recipe hbm1201machine:centrifuge/crystal_starmetal = hbm1201resource:powder_dura_steel x3
+  PASS recipe hbm1201machine:centrifuge/crystal_cobalt = hbm1201resource:powder_cobalt x2
+  PASS recipe hbm1201machine:assembly_plate_mixed = hbm1201resource:plate_mixed x4
+  PASS recipe hbm1201machine:assembly_plate_dalekanium = hbm1201resource:plate_dalekanium x1
+  PASS recipe hbm1201machine:assembly_flashdrive = hbm1201machine:drive_flash_empty x1
+  PASS recipe hbm1201machine:assembly_diskdrive = hbm1201machine:drive_disk_empty x1
+  PASS recipe hbm1201machine:assembly_part_beryllium = hbm1201machine:part_beryllium x8
+  PASS recipe hbm1201machine:assembly_part_carbon = hbm1201machine:part_carbon x8
+  PASS recipe hbm1201machine:assembly_part_copper = hbm1201machine:part_copper x8
+  PASS recipe hbm1201machine:assembly_part_plutonium = hbm1201machine:part_plutonium x8
+  PASS recipe hbm1201machine:assembly_seal_frame = hbm1201machine:seal_frame x1
+  PASS recipe hbm1201machine:assembly_seal_controller = hbm1201machine:seal_controller x1
+  PASS recipe hbm1201machine:assembly_vitrified_barrel = hbm1201nuclear:vitrified_barrel x1
+  PASS recipe hbm1201machine:assembly_vault_door = hbm1201machine:vault_door x1
+  PASS recipe hbm1201machine:assembly_blast_door = hbm1201machine:blast_door x1
+  PASS recipe hbm1201machine:assembly_fire_door = hbm1201machine:fire_door x1
+  PASS recipe hbm1201machine:assembly_transition_seal = hbm1201machine:transition_seal x1
+  PASS recipe hbm1201machine:assembly_sliding_blast_door = hbm1201machine:sliding_blast_door x1
+  PASS recipe hbm1201machine:assembly_large_vehicle_door = hbm1201machine:large_vehicle_door x1
+  PASS recipe hbm1201machine:assembly_water_door = hbm1201machine:water_door x1
+  PASS recipe hbm1201machine:assembly_qe_containment = hbm1201machine:qe_containment x1
+  PASS recipe hbm1201machine:assembly_qe_sliding_door = hbm1201machine:qe_sliding_door x1
+  PASS recipe hbm1201machine:assembly_round_airlock_door = hbm1201machine:round_airlock_door x1
+  PASS recipe hbm1201machine:assembly_secure_access_door = hbm1201machine:secure_access_door x1
+  PASS recipe hbm1201machine:assembly_sliding_seal_door = hbm1201machine:sliding_seal_door x1
+  PASS recipe hbm1201machine:assembly_silo_hatch = hbm1201machine:silo_hatch x1
+  PASS recipe hbm1201machine:assembly_silo_hatch_large = hbm1201machine:silo_hatch_large x1
+  PASS recipe hbm1201machine:assembly_cargo_door = hbm1201machine:cargo_door x1
+  PASS recipe hbm1201machine:assembly_drillbit_steel = hbm1201resource:drillbit_steel x1
+  PASS recipe hbm1201machine:assembly_drillbit_hss = hbm1201resource:drillbit_hss x1
+  PASS recipe hbm1201machine:assembly_drillbit_desh = hbm1201resource:drillbit_desh x1
+  PASS recipe hbm1201machine:assembly_drillbit_tcalloy = hbm1201resource:drillbit_tcalloy x1
+  PASS recipe hbm1201machine:assembly_drillbit_ferro = hbm1201resource:drillbit_ferro x1
+  PASS recipe hbm1201machine:assembly_piston_set_steel = hbm1201resource:piston_set_steel x1
+  PASS recipe hbm1201machine:assembly_piston_set_dura = hbm1201resource:piston_set_dura x1
+  PASS recipe hbm1201machine:assembly_piston_set_desh = hbm1201resource:piston_set_desh x1
+  PASS recipe hbm1201machine:assembly_piston_set_starmetal = hbm1201resource:piston_set_starmetal x1
+  PASS recipe hbm1201machine:assembly_pa_beamline = hbm1201machine:pa_beamline x1
+  PASS recipe hbm1201machine:assembly_pa_rfc = hbm1201machine:pa_rfc x1
+  PASS recipe hbm1201machine:assembly_pa_quadrupole = hbm1201machine:pa_quadrupole x1
+  PASS recipe hbm1201machine:assembly_pa_dipole = hbm1201machine:pa_dipole x1
+  PASS recipe hbm1201machine:assembly_pa_source = hbm1201machine:pa_source x1
+  PASS recipe hbm1201machine:assembly_pa_detector = hbm1201machine:pa_detector x1
+  PASS recipe hbm1201machine:assembly_pa_coil_gold = hbm1201machine:pa_coil_gold x1
+  PASS recipe hbm1201machine:assembly_pa_coil_niobium = hbm1201machine:pa_coil_niobium x1
+  PASS recipe hbm1201machine:assembly_pa_coil_bscco = hbm1201machine:pa_coil_bscco x1
+  PASS recipe hbm1201machine:assembly_pa_coil_chlorophyte = hbm1201machine:pa_coil_chlorophyte x1
+  PASS recipe hbm1201machine:assembly_exposure_chamber = hbm1201machine:machine_exposure_chamber x1
+  PASS recipe hbm1201machine:arc_furnace_flint = hbm1201resource:nugget_silicon x4
+  PASS recipe hbm1201machine:arc_furnace_quartz_gem = hbm1201resource:nugget_silicon x3
+  PASS recipe hbm1201machine:arc_furnace_quartz_dust = hbm1201resource:nugget_silicon x3
+  PASS recipe hbm1201machine:arc_furnace_quartz_block = hbm1201resource:nugget_silicon x12
+  PASS recipe hbm1201machine:arc_furnace_fiber_ingot = hbm1201resource:nugget_silicon x4
+  PASS recipe hbm1201machine:arc_furnace_fiber_block = hbm1201resource:nugget_silicon x40
+  PASS recipe hbm1201machine:arc_furnace_asbestos_ingot = hbm1201resource:nugget_silicon x4
+  PASS recipe hbm1201machine:arc_furnace_asbestos_dust = hbm1201resource:nugget_silicon x4
+  PASS recipe hbm1201machine:arc_furnace_asbestos_block = hbm1201resource:nugget_silicon x40
+  PASS recipe hbm1201machine:arc_furnace_borax_dust = hbm1201resource:powder_boron_tiny x3
+  PASS exists hbm1201machine:silex/death
+  PASS exists hbm1201machine:silex/vitriol
+  PASS exists hbm1201machine:silex/redmud
+  PASS exists hbm1201machine:silex/fullerene
+  PASS exists hbm1201machine:silex/fallout
+  PASS exists hbm1201machine:silex/gravel
+  PASS recipe hbm1201machine:shredder_quartz_stairs = hbm1201resource:powder_quartz x3
+  PASS recipe hbm1201machine:shredder_quartz_slab = hbm1201resource:powder_quartz x2
+  PASS recipe hbm1201machine:shredder_quartz_chiseled = hbm1201resource:powder_quartz x4
+  PASS recipe hbm1201machine:shredder_quartz_pillar = hbm1201resource:powder_quartz x4
+  PASS recipe hbm1201machine:shredder_ore_nether_fire = hbm1201resource:powder_fire x6
+  PASS recipe hbm1201machine:shredder_packed_ice = hbm1201resource:powder_ice x1
+  PASS recipe hbm1201machine:shredder_brick_light = minecraft:clay_ball x4
+  PASS recipe hbm1201machine:shredder_concrete = minecraft:gravel x1
+  PASS recipe hbm1201machine:shredder_concrete_smooth = minecraft:gravel x1
+  PASS recipe hbm1201machine:shredder_brick_concrete = minecraft:gravel x1
+  PASS recipe hbm1201machine:shredder_brick_concrete_mossy = minecraft:gravel x1
+  PASS recipe hbm1201machine:shredder_brick_concrete_cracked = minecraft:gravel x1
+  PASS recipe hbm1201machine:shredder_brick_concrete_broken = minecraft:gravel x1
+  PASS recipe hbm1201machine:shredder_brick_obsidian = hbm1201resource:gravel_obsidian x1
+  PASS recipe hbm1201machine:shredder_obsidian = hbm1201resource:gravel_obsidian x1
+  PASS recipe hbm1201machine:shredder_ore_oil_empty = minecraft:gravel x1
+  PASS recipe hbm1201machine:shredder_bricks = minecraft:clay_ball x4
+  PASS recipe hbm1201machine:shredder_brick_stairs = minecraft:clay_ball x3
+  PASS recipe hbm1201machine:shredder_flower_pot = minecraft:clay_ball x3
+  PASS recipe hbm1201machine:shredder_brick = minecraft:clay_ball x1
+  PASS recipe hbm1201machine:shredder_sandstone_stairs = minecraft:sand x6
+  PASS recipe hbm1201machine:shredder_stone_gneiss = hbm1201resource:powder_lithium_tiny x1
+  PASS recipe hbm1201machine:shredder_fragment_neodymium = hbm1201resource:powder_neodymium_tiny x1
+  PASS recipe hbm1201machine:shredder_fragment_cobalt = hbm1201resource:powder_cobalt_tiny x1
+  PASS recipe hbm1201machine:shredder_fragment_niobium = hbm1201resource:powder_niobium_tiny x1
+  PASS recipe hbm1201machine:shredder_fragment_cerium = hbm1201resource:powder_cerium_tiny x1
+  PASS recipe hbm1201machine:shredder_fragment_lanthanium = hbm1201resource:powder_lanthanium_tiny x1
+  PASS recipe hbm1201machine:shredder_fragment_actinium = hbm1201resource:powder_actinium_tiny x1
+  PASS recipe hbm1201machine:shredder_fragment_boron = hbm1201resource:powder_boron_tiny x1
+  PASS recipe hbm1201machine:shredder_fragment_meteorite = hbm1201resource:powder_meteorite_tiny x1
+  PASS recipe hbm1201machine:shredder_block_meteor = hbm1201resource:powder_meteorite x10
+  PASS recipe hbm1201machine:shredder_enchanted_book = hbm1201resource:powder_magic x1
+  PASS recipe hbm1201machine:shredder_meteor_polished = hbm1201resource:powder_meteorite x1
+  PASS recipe hbm1201machine:shredder_meteor_brick = hbm1201resource:powder_meteorite x1
+  PASS recipe hbm1201machine:shredder_meteor_brick_mossy = hbm1201resource:powder_meteorite x1
+  PASS recipe hbm1201machine:shredder_meteor_brick_cracked = hbm1201resource:powder_meteorite x1
+  PASS recipe hbm1201machine:shredder_meteor_brick_chiseled = hbm1201resource:powder_meteorite x1
+  PASS recipe hbm1201machine:shredder_meteor_pillar = hbm1201resource:powder_meteorite x1
+  PASS recipe hbm1201machine:shredder_ore_rare = hbm1201resource:powder_desh_mix x1
+  PASS recipe hbm1201machine:shredder_ingot_schrabidate = hbm1201resource:powder_schrabidate x1
+  PASS recipe hbm1201machine:shredder_block_schrabidate = hbm1201resource:powder_schrabidate x9
+  PASS recipe hbm1201machine:shredder_ore_tektite_osmiridium = hbm1201resource:powder_tektite x1
+  PASS recipe hbm1201machine:shredder_dirt = hbm1201resource:dust x1
+  PASS recipe hbm1201machine:shredder_can_empty = hbm1201resource:powder_aluminium x2
+  PASS recipe hbm1201machine:shredder_chunk_ore_rare = hbm1201resource:powder_desh_mix x1
+  PASS recipe hbm1201machine:shredder_block_slag = hbm1201resource:powder_cement x4
+  PASS recipe hbm1201machine:shredder_drive_flash_broken = hbm1201resource:powder_polymer x2
+  PASS recipe hbm1201machine:shredder_drive_disk_broken = hbm1201resource:powder_polymer x4
+  PASS recipe hbm1201machine:shredder_lapis_dust = hbm1201resource:powder_cobalt_tiny x1
+  PASS recipe hbm1201machine:shredder_crystal_schraranium = hbm1201resource:nugget_schrabidium x3
+  PASS recipe hbm1201machine:shredder_ingot_schraranium = hbm1201resource:nugget_schrabidium x2
+  PASS recipe hbm1201machine:shredder_steel_poles = hbm1201resource:powder_steel_tiny x2
+  PASS recipe hbm1201machine:shredder_steel_roof = hbm1201resource:powder_steel_tiny x9
+  PASS recipe hbm1201machine:shredder_steel_wall = hbm1201resource:powder_steel_tiny x9
+  PASS recipe hbm1201machine:shredder_skeleton_skull = hbm1201resource:biomass x4
+  PASS recipe hbm1201machine:shredder_wither_skeleton_skull = hbm1201resource:biomass x4
+  PASS recipe hbm1201machine:shredder_zombie_head = hbm1201resource:biomass x4
+  PASS recipe hbm1201machine:shredder_player_head = hbm1201resource:biomass x4
+  PASS recipe hbm1201machine:shredder_creeper_head = hbm1201resource:biomass x4
+  PASS exists hbm1201machine:purex/purex_flashgold
+  PASS exists hbm1201machine:purex/purex_flashlead
+  PASS exists hbm1201machine:purex/purex_schraranium
+  PASS recipe hbm1201machine:crystallizer/mustardwillow_cadmium = hbm1201resource:powder_cadmium x1
+  PASS recipe hbm1201machine:crystallizer/dye_black_woodoil = hbm1201resource:chemical_dye_black x4
+  PASS recipe hbm1201machine:crystallizer/dye_black_fishoil = hbm1201resource:chemical_dye_black x4
+  PASS recipe hbm1201machine:crystallizer/dye_black_lightoil = hbm1201resource:chemical_dye_black x4
+  PASS recipe hbm1201machine:crystallizer/dye_white_woodoil = hbm1201resource:chemical_dye_white x4
+  PASS recipe hbm1201machine:crystallizer/dye_white_fishoil = hbm1201resource:chemical_dye_white x4
+  PASS recipe hbm1201machine:crystallizer/dye_white_lightoil = hbm1201resource:chemical_dye_white x4
+  PASS recipe hbm1201machine:crystallizer/dye_red_woodoil = hbm1201resource:chemical_dye_red x4
+  PASS recipe hbm1201machine:crystallizer/dye_red_fishoil = hbm1201resource:chemical_dye_red x4
+  PASS recipe hbm1201machine:crystallizer/dye_red_lightoil = hbm1201resource:chemical_dye_red x4
+  PASS recipe hbm1201machine:crystallizer/dye_yellow_woodoil = hbm1201resource:chemical_dye_yellow x4
+  PASS recipe hbm1201machine:crystallizer/dye_yellow_fishoil = hbm1201resource:chemical_dye_yellow x4
+  PASS recipe hbm1201machine:crystallizer/dye_yellow_lightoil = hbm1201resource:chemical_dye_yellow x4
+  PASS recipe hbm1201machine:crystallizer/dye_green_woodoil = hbm1201resource:chemical_dye_green x4
+  PASS recipe hbm1201machine:crystallizer/dye_green_fishoil = hbm1201resource:chemical_dye_green x4
+  PASS recipe hbm1201machine:crystallizer/dye_green_lightoil = hbm1201resource:chemical_dye_green x4
+  PASS recipe hbm1201machine:crystallizer/dye_blue_woodoil = hbm1201resource:chemical_dye_blue x4
+  PASS recipe hbm1201machine:crystallizer/dye_blue_fishoil = hbm1201resource:chemical_dye_blue x4
+  PASS recipe hbm1201machine:crystallizer/dye_blue_lightoil = hbm1201resource:chemical_dye_blue x4
+  PASS recipe hbm1201machine:press_printing1 = hbm1201resource:page_of_1 x1
+  PASS recipe hbm1201machine:press_printing2 = hbm1201resource:page_of_2 x1
+  PASS recipe hbm1201machine:press_printing3 = hbm1201resource:page_of_3 x1
+  PASS recipe hbm1201machine:press_printing4 = hbm1201resource:page_of_4 x1
+  PASS recipe hbm1201machine:press_printing5 = hbm1201resource:page_of_5 x1
+  PASS recipe hbm1201machine:press_printing6 = hbm1201resource:page_of_6 x1
+  PASS recipe hbm1201machine:press_printing7 = hbm1201resource:page_of_7 x1
+  PASS recipe hbm1201machine:press_printing8 = hbm1201resource:page_of_8 x1
+  PASS recipe hbm1201machine:press_flat_resin = hbm1201resource:ball_resin x1
+  PASS recipe hbm1201machine:assembly_exsteelplating = hbm1201resource:item_expensive_steel_plating x1
+  PASS recipe hbm1201machine:assembly_exheavyframe = hbm1201resource:item_expensive_heavy_frame x1
+  PASS recipe hbm1201machine:assembly_excircuit = hbm1201resource:item_expensive_circuit x1
+  PASS recipe hbm1201machine:assembly_exleadplating = hbm1201resource:item_expensive_lead_plating x1
+  PASS recipe hbm1201machine:assembly_exferroplating = hbm1201resource:item_expensive_ferro_plating x1
+  PASS recipe hbm1201machine:assembly_excomputer = hbm1201resource:item_expensive_computer x1
+  PASS recipe hbm1201machine:assembly_bronzetubes = hbm1201resource:item_expensive_bronze_tubes x1
+  PASS recipe hbm1201machine:assembly_explastic = hbm1201resource:item_expensive_plastic x1
+  PASS recipe hbm1201machine:assembly_exgold = hbm1201resource:item_expensive_gold_dust x1
+  PASS recipe hbm1201machine:assembly_protoreactor = hbm1201resource:dysfunctional_reactor x1
+  PASS recipe hbm1201machine:assembly_rpa_plate = hbm1201nuclear:rpa_plate x1
+  PASS exists hbm1201machine:precass/precass_crystalcircuit
+  PASS exists hbm1201machine:precass/precass_blueprints
+  PASS exists hbm1201machine:precass/precass_beigeprints
+  PASS exists hbm1201machine:supercomputer/com_blueprints
+  PASS exists hbm1201machine:supercomputer/com_beigeprints
+  PASS block hbm1201resource:sand_mix_boron
+  PASS block hbm1201resource:sand_mix_lead
+  PASS block hbm1201resource:sand_mix_uranium
+  PASS block hbm1201resource:sand_mix_polonium
+  PASS block hbm1201resource:sand_mix_quartz
+  PASS block hbm1201resource:gravel_diamond
+  PASS block hbm1201resource:boxcar
+  PASS block hbm1201resource:rebar
+  PASS block hbm1201resource:titanium_tetrachloride_fluid
+  PASS recipe hbm1201machine:crafting_materials/sand_mix_boron = hbm1201resource:sand_mix_boron x8
+  PASS recipe hbm1201machine:crafting_materials/sand_mix_lead = hbm1201resource:sand_mix_lead x8
+  PASS recipe hbm1201machine:crafting_materials/sand_mix_uranium = hbm1201resource:sand_mix_uranium x8
+  PASS recipe hbm1201machine:crafting_materials/sand_mix_polonium = hbm1201resource:sand_mix_polonium x8
+  PASS recipe hbm1201machine:crafting_materials/sand_mix_quartz = hbm1201resource:sand_mix_quartz x1
+  PASS recipe hbm1201machine:crafting_materials/rebar_steel = hbm1201resource:rebar x8
+  PASS recipe hbm1201machine:arc_furnace_ilmenite_ingot = hbm1201resource:ingot_titanium x3
+  PASS recipe hbm1201machine:arc_furnace_sand_mix_quartz = hbm1201machine:glass_quartz x1
+  PASS recipe hbm1201machine:crystallizer/gravel_diamond = hbm1201resource:crystal_diamond x1
+  PASS recipe hbm1201machine:crystallizer/rebar_concrete = hbm1201machine:concrete_rebar x1
+  PASS exists hbm1201machine:rotary_furnace/titanium_tetrachloride
+  PASS exists hbm1201machine:pyrooven/pyro_titanium_tetrachloride
+  PASS exists hbm1201machine:chemical_plant/chemplant_ticl4
+  PASS recipe hbm1201machine:shredder_diamond_ore = hbm1201resource:gravel_diamond x2
+  PASS recipe hbm1201machine:shredder_ore_sellafield_diamond = hbm1201resource:gravel_diamond x2
+  PASS recipe hbm1201machine:shredder_boxcar = hbm1201resource:powder_steel x32
+  PASS exists hbm1201machine:purex/purex_vitliquid
+  PASS exists hbm1201machine:purex/purex_vitgaseous
+  PASS exists hbm1201machine:purex/purex_vitsolid
+  PASS exists hbm1201machine:purex/purex_zirnoxnu
+  PASS exists hbm1201machine:purex/purex_zirnoxmeu
+  PASS exists hbm1201machine:purex/purex_zirnoxthmeu
+  PASS exists hbm1201machine:purex/purex_zirnoxmox
+  PASS exists hbm1201machine:purex/purex_zirnoxmep
+  PASS exists hbm1201machine:purex/purex_zirnoxheu233
+  PASS exists hbm1201machine:purex/purex_zirnoxheu235
+  PASS exists hbm1201machine:purex/purex_zirnoxles
+  PASS exists hbm1201machine:purex/purex_zirnoxzfbmox
+  PASS exists hbm1201machine:purex/purex_platemox
+  PASS exists hbm1201machine:purex/purex_platepu238be
+  PASS exists hbm1201machine:purex/purex_platepu239
+  PASS exists hbm1201machine:purex/purex_platera226be
+  PASS exists hbm1201machine:purex/purex_platesa326
+  PASS exists hbm1201machine:purex/purex_plateu233
+  PASS exists hbm1201machine:purex/purex_plateu235
+  PASS exists hbm1201machine:purex/purex_watzschrab
+  PASS exists hbm1201machine:purex/purex_watzhes
+  PASS exists hbm1201machine:purex/purex_watzmes
+  PASS exists hbm1201machine:purex/purex_watzles
+  PASS exists hbm1201machine:purex/purex_watzhen
+  PASS exists hbm1201machine:purex/purex_watzmeu
+  PASS exists hbm1201machine:purex/purex_watzmep
+  PASS exists hbm1201machine:purex/purex_watzlead
+  PASS exists hbm1201machine:purex/purex_watzboron
+  PASS exists hbm1201machine:purex/purex_watzdu
+  PASS exists hbm1201machine:purex/purex_watznaqadria
+  PASS exists hbm1201machine:purex/purex_schrabzirnox
+  PASS recipe hbm1201machine:crafting_materials/nitra_from_small = hbm1201resource:nitra x1
+  PASS recipe hbm1201machine:crafting_materials/nitra_small_from_nitra = hbm1201resource:nitra_small x4
+  PASS recipe hbm1201machine:crafting_materials/crayon_red = hbm1201resource:crayon x4
+  PASS recipe hbm1201machine:crafting_materials/protection_charm = hbm1201resource:protection_charm x1
+  PASS recipe hbm1201machine:crafting_materials/meteor_charm = hbm1201resource:meteor_charm x1
+  PASS recipe hbm1201machine:crafting_materials/neutrino_lens = hbm1201resource:neutrino_lens x1
+  PASS recipe hbm1201machine:crafting_materials/gas_tester = hbm1201resource:gas_tester x1
+  PASS recipe hbm1201machine:crafting_materials/ballistic_gauntlet = hbm1201resource:ballistic_gauntlet x1
+  PASS recipe hbm1201machine:crafting_materials/analysis_tool = hbm1201resource:analysis_tool x1
+  PASS recipe hbm1201machine:crafting_materials/settings_tool = hbm1201resource:settings_tool x1
+  PASS recipe hbm1201machine:crafting_materials/reacher = hbm1201resource:reacher x1
+  PASS recipe hbm1201machine:crafting_materials/toolbox = hbm1201resource:toolbox x1
+  PASS recipe hbm1201machine:crafting_materials/acetylene_torch = hbm1201resource:acetylene_torch x1
+  PASS recipe hbm1201machine:crafting_materials/rebar_placer = hbm1201resource:rebar_placer x1
+  PASS recipe hbm1201machine:crafting_materials/matchstick = hbm1201resource:matchstick x16
+  PASS recipe hbm1201machine:crafting_materials/boat_rubber = hbm1201resource:boat_rubber x1
+  PASS recipe hbm1201machine:smelt_rag_damp = hbm1201resource:rag x1
+  PASS recipe hbm1201machine:smelt_rag_piss = hbm1201resource:rag x1
+  PASS recipe hbm1201machine:crafting_materials/balefire_and_ham = hbm1201resource:balefire_and_ham x1
+  PASS recipe hbm1201machine:crafting_materials/peas = hbm1201resource:peas x1
+  PASS recipe hbm1201machine:crafting_materials/canteen_vodka = hbm1201resource:canteen_vodka x1
+  PASS recipe hbm1201machine:crafting_materials/syringe_antidote = hbm1201resource:syringe_antidote x6
+  PASS recipe hbm1201machine:crafting_materials/syringe_poison = hbm1201resource:syringe_poison x1
+  PASS recipe hbm1201machine:crafting_materials/syringe_awesome = hbm1201resource:syringe_awesome x1
+  PASS recipe hbm1201machine:crafting_materials/fmn = hbm1201resource:fmn x1
+  PASS recipe hbm1201machine:crafting_materials/five_htp = hbm1201resource:five_htp x1
+  PASS recipe hbm1201machine:crafting_materials/cigarette = hbm1201resource:cigarette x16
+  PASS recipe hbm1201machine:crafting_materials/iv_empty = hbm1201resource:iv_empty x4
+  PASS recipe hbm1201machine:crafting_materials/iv_xp_empty = hbm1201resource:iv_xp_empty x1
+  PASS recipe hbm1201machine:crafting_materials/stealth_boy = hbm1201resource:stealth_boy x1
+  PASS recipe hbm1201machine:smelt_glyphid_meat = hbm1201resource:glyphid_meat_grilled x1
+  PASS recipe hbm1201machine:crafting_materials/liquidator_plate = hbm1201nuclear:liquidator_plate x1
+  PASS recipe hbm1201machine:crafting_materials/liquidator_legs = hbm1201nuclear:liquidator_legs x1
+  PASS recipe hbm1201machine:crafting_materials/liquidator_boots = hbm1201nuclear:liquidator_boots x1
+  PASS recipe hbm1201machine:crafting_materials/gas_mask_olde = hbm1201nuclear:gas_mask_olde x1
+  PASS recipe hbm1201machine:crafting_materials/mask_of_infamy = hbm1201nuclear:mask_of_infamy x1
+  PASS recipe hbm1201machine:crafting_materials/guide_book = hbm1201machine:guide_book x1
+  PASS recipe hbm1201machine:crafting_armor/mask_rag = hbm1201nuclear:mask_rag x1
+  PASS recipe hbm1201machine:crafting_armor/mask_piss = hbm1201nuclear:mask_piss x1
+  PASS recipe hbm1201machine:crafting_materials/stamp_stone_flat = hbm1201resource:stamp_stone_flat x1
+  PASS recipe hbm1201machine:crafting_materials/stamp_stone_flat_nether = hbm1201resource:stamp_stone_flat x1
+  PASS recipe hbm1201machine:crafting_materials/stamp_iron_flat = hbm1201resource:stamp_iron_flat x1
+  PASS recipe hbm1201machine:crafting_materials/stamp_iron_flat_nether = hbm1201resource:stamp_iron_flat x1
+  PASS recipe hbm1201machine:crafting_materials/stamp_steel_flat = hbm1201resource:stamp_steel_flat x1
+  PASS recipe hbm1201machine:crafting_materials/stamp_steel_flat_nether = hbm1201resource:stamp_steel_flat x1
+  PASS recipe hbm1201machine:crafting_materials/stamp_titanium_flat = hbm1201resource:stamp_titanium_flat x1
+  PASS recipe hbm1201machine:crafting_materials/stamp_titanium_flat_nether = hbm1201resource:stamp_titanium_flat x1
+  PASS recipe hbm1201machine:crafting_materials/stamp_obsidian_flat = hbm1201resource:stamp_obsidian_flat x1
+  PASS recipe hbm1201machine:crafting_materials/stamp_obsidian_flat_nether = hbm1201resource:stamp_obsidian_flat x1
+  PASS recipe hbm1201machine:crafting_materials/stamp_desh_flat = hbm1201resource:stamp_desh_flat x1
+  PASS recipe hbm1201machine:crafting_materials/stamp_desh_flat_nether = hbm1201resource:stamp_desh_flat x1
+  PASS recipe hbm1201machine:crafting_materials/vitrified_waste_tiny_to_item = hbm1201machine:nuclear_waste_vitrified x1
+  PASS recipe hbm1201machine:crafting_materials/vitrified_waste_item_to_tiny = hbm1201machine:nuclear_waste_vitrified_tiny x9
+  PASS recipe hbm1201machine:crafting_materials/vitrified_waste_block = hbm1201resource:block_waste_vitrified x1
+  PASS recipe hbm1201machine:crafting_materials/vitrified_waste_from_block = hbm1201machine:nuclear_waste_vitrified x9
+  PASS block hbm1201resource:block_waste
+  PASS block hbm1201resource:block_waste_painted
+  PASS block hbm1201resource:block_waste_vitrified
+  PASS block hbm1201machine:chlorine_gas
+  PASS block hbm1201machine:gas_coal
+  PASS block hbm1201machine:gas_asbestos
+  PASS block hbm1201machine:gas_monoxide
+  PASS block hbm1201machine:gas_flammable
+  PASS block hbm1201machine:gas_explosive
+  PASS block hbm1201machine:gas_radon_tomb
+  PASS block hbm1201machine:vent_chlorine
+  PASS block hbm1201machine:vent_cloud
+  PASS block hbm1201machine:vent_pink_cloud
+  PASS block hbm1201machine:vent_chlorine_seal
+  PASS block hbm1201machine:vault_door
+  PASS block hbm1201machine:fire_door
+  PASS block hbm1201machine:transition_seal
+  PASS block hbm1201machine:secure_access_door
+  PASS block hbm1201machine:large_vehicle_door
+  PASS block hbm1201machine:qe_containment
+  PASS block hbm1201machine:qe_sliding_door
+  PASS block hbm1201machine:round_airlock_door
+  PASS block hbm1201machine:water_door
+  PASS recipe hbm1201machine:crafting_materials/ducttape = hbm1201resource:ducttape x4
+  PASS recipe hbm1201machine:crafting_materials/canister_empty = hbm1201resource:canister_empty x2
+  PASS recipe hbm1201machine:crafting_materials/fluid_barrel_empty = hbm1201resource:fluid_barrel_empty x2
+  PASS recipe hbm1201machine:crafting_materials/circuit_pcb = hbm1201resource:circuit_pcb x1
+  PASS recipe hbm1201machine:crafting_materials/photo_panel = hbm1201resource:photo_panel x1
+  PASS recipe hbm1201machine:crafting_materials/coil_gold = hbm1201resource:coil_gold x1
+  PASS recipe hbm1201machine:crafting_materials/crystal_xen = hbm1201resource:crystal_xen x1
+  PASS recipe hbm1201machine:crafting_materials/red_cable_classic = hbm1201machine:red_cable_classic x16
+  PASS recipe hbm1201machine:chemical_plant/chemplant_battery_lithium = hbm1201resource:battery_lithium x1
+  PASS recipe hbm1201machine:assembly_machines/ass_thruster_nuclear = hbm1201resource:thruster_nuclear x1
+  PASS recipe hbm1201machine:assembly_crystal_circuit = hbm1201resource:circuit_crystal x1
+  PASS recipe hbm1201machine:ass_part_hde = hbm1201resource:part_generic_heavy_duty_element x1
+  PASS recipe hbm1201machine:assembly_machines/ass_satellite_base = hbm1201machine:sat_base x1
+  PASS recipe hbm1201machine:assembly_machines/ass_satellite_head_mapper = hbm1201machine:sat_head_mapper x1
+  PASS recipe hbm1201machine:assembly_machines/ass_satellite_head_scanner = hbm1201machine:sat_head_scanner x1
+  PASS recipe hbm1201machine:assembly_machines/ass_satellite_head_radar = hbm1201machine:sat_head_radar x1
+  PASS recipe hbm1201machine:assembly_machines/ass_satellite_head_laser = hbm1201machine:sat_head_laser x1
+  PASS recipe hbm1201machine:assembly_machines/ass_satellite_head_resonator = hbm1201machine:sat_head_resonator x1
+  PASS recipe hbm1201machine:arc_welder_sat_mapper = hbm1201machine:sat_mapper x1
+  PASS recipe hbm1201machine:arc_welder_sat_scanner = hbm1201machine:sat_scanner x1
+  PASS recipe hbm1201machine:arc_welder_sat_radar = hbm1201machine:sat_radar x1
+  PASS recipe hbm1201machine:arc_welder_sat_laser = hbm1201machine:sat_laser x1
+  PASS recipe hbm1201machine:arc_welder_sat_resonator = hbm1201machine:sat_resonator x1
+  PASS recipe hbm1201machine:assembly_machines/ass_satellite_relay = hbm1201machine:sat_foeq x1
+  PASS recipe hbm1201machine:assembly_machines/ass_satellite_miner = hbm1201machine:sat_miner x1
+  PASS recipe hbm1201machine:assembly_machines/ass_satellite_lunar_miner = hbm1201machine:sat_lunar_miner x1
+  PASS recipe hbm1201machine:assembly_machines/ass_satellite_detector = hbm1201machine:sat_detector x1
+  PASS recipe hbm1201machine:assembly_machines/ass_satellite_science = hbm1201machine:sat_science x1
+  PASS recipe hbm1201machine:anvil_construction/sat_gerald = hbm1201machine:sat_gerald x1
+  PASS recipe hbm1201machine:sat_relay = hbm1201machine:sat_relay x1
+  PASS recipe hbm1201machine:assembly_machines/ass_missile_assembly = hbm1201machine:missile_assembly x1
+  PASS recipe hbm1201machine:assembly_machines/ass_soyuz = hbm1201machine:missile_soyuz x1
+  PASS recipe hbm1201machine:assembly_machines/ass_soyuz_lander = hbm1201machine:missile_soyuz_lander x1
+  PASS recipe hbm1201machine:assembly_machines/ass_shuttle_missile = hbm1201machine:missile_shuttle x1
+  PASS recipe hbm1201machine:assembly_machines/ass_stealth_missile = hbm1201machine:missile_stealth x1
+  PASS recipe hbm1201machine:assembly_machines/ass_lambda_rocket = hbm1201machine:missile_lambda x1
+  PASS recipe hbm1201machine:anvil_construction/missile_doomsday = hbm1201machine:missile_doomsday x1
+  PASS recipe hbm1201machine:mp_thruster_15_balefire_large_rad = hbm1201machine:mp_thruster_15_balefire_large_rad x1
+  PASS recipe hbm1201machine:assembly_machines/ass_mp_warhead_15_boxcar = hbm1201machine:mp_warhead_15_boxcar x1
+  PASS recipe hbm1201machine:assembly_machines/ass_struct_soyuz_core = hbm1201machine:struct_soyuz_core x1
+  PASS recipe hbm1201machine:struct_launcher = hbm1201resource:struct_launcher x8
+  PASS recipe hbm1201machine:struct_scaffold = hbm1201resource:struct_scaffold x8
+  PASS recipe hbm1201machine:crafting_deco/asphalt_light = hbm1201machine:asphalt_light x1
+  PASS recipe hbm1201machine:crafting_deco/asphalt_slab = hbm1201machine:asphalt_slab x6
+  PASS recipe hbm1201machine:crafting_deco/barbed_wire = hbm1201machine:barbed_wire x16
+  PASS recipe hbm1201machine:crafting_deco/barbed_wire_fire = hbm1201machine:barbed_wire_fire x8
+  PASS recipe hbm1201machine:crafting_deco/barbed_wire_poison = hbm1201machine:barbed_wire_poison x8
+  PASS recipe hbm1201machine:crafting_deco/barbed_wire_ultradeath = hbm1201machine:barbed_wire_ultradeath x4
+  PASS recipe hbm1201machine:crafting_deco/barbed_wire_wither = hbm1201machine:barbed_wire_wither x8
+  PASS recipe hbm1201machine:crafting_deco/brick_asbestos_slab = hbm1201machine:brick_asbestos_slab x6
+  PASS recipe hbm1201machine:crafting_deco/brick_asbestos_stairs = hbm1201machine:brick_asbestos_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/brick_compound_slab = hbm1201machine:brick_compound_slab x6
+  PASS recipe hbm1201machine:crafting_deco/brick_compound_stairs = hbm1201machine:brick_compound_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/brick_concrete = hbm1201machine:brick_concrete x4
+  PASS recipe hbm1201machine:crafting_deco/brick_concrete_broken = hbm1201machine:brick_concrete_broken x6
+  PASS recipe hbm1201machine:crafting_deco/brick_concrete_broken_slab = hbm1201machine:brick_concrete_broken_slab x6
+  PASS recipe hbm1201machine:crafting_deco/brick_concrete_broken_stairs = hbm1201machine:brick_concrete_broken_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/brick_concrete_cracked = hbm1201machine:brick_concrete_cracked x6
+  PASS recipe hbm1201machine:crafting_deco/brick_concrete_cracked_slab = hbm1201machine:brick_concrete_cracked_slab x6
+  PASS recipe hbm1201machine:crafting_deco/brick_concrete_cracked_stairs = hbm1201machine:brick_concrete_cracked_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/brick_concrete_mossy = hbm1201machine:brick_concrete_mossy x8
+  PASS recipe hbm1201machine:crafting_deco/brick_concrete_mossy_slab = hbm1201machine:brick_concrete_mossy_slab x6
+  PASS recipe hbm1201machine:crafting_deco/brick_concrete_mossy_stairs = hbm1201machine:brick_concrete_mossy_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/brick_concrete_slab = hbm1201machine:brick_concrete_slab x6
+  PASS recipe hbm1201machine:crafting_deco/brick_concrete_stairs = hbm1201machine:brick_concrete_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/brick_ducrete = hbm1201machine:brick_ducrete x4
+  PASS recipe hbm1201machine:crafting_deco/brick_ducrete_slab = hbm1201machine:brick_ducrete_slab x6
+  PASS recipe hbm1201machine:crafting_deco/brick_ducrete_stairs = hbm1201machine:brick_ducrete_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/brick_fire_slab = hbm1201machine:brick_fire_slab x6
+  PASS recipe hbm1201machine:crafting_deco/brick_fire_stairs = hbm1201machine:brick_fire_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/brick_light_slab = hbm1201machine:brick_light_slab x6
+  PASS recipe hbm1201machine:crafting_deco/brick_light_stairs = hbm1201machine:brick_light_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/brick_obsidian_slab = hbm1201machine:brick_obsidian_slab x6
+  PASS recipe hbm1201machine:crafting_deco/brick_obsidian_stairs = hbm1201machine:brick_obsidian_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/concrete_asbestos_slab = hbm1201machine:concrete_asbestos_slab x6
+  PASS recipe hbm1201machine:crafting_deco/concrete_asbestos_stairs = hbm1201machine:concrete_asbestos_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/concrete_slab = hbm1201machine:concrete_slab x6
+  PASS recipe hbm1201machine:crafting_deco/concrete_smooth_slab = hbm1201machine:concrete_smooth_slab x6
+  PASS recipe hbm1201machine:crafting_deco/concrete_smooth_stairs = hbm1201machine:concrete_smooth_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/concrete_stairs = hbm1201machine:concrete_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/deco_rbmk = hbm1201machine:deco_rbmk x8
+  PASS recipe hbm1201machine:crafting_deco/deco_rbmk_smooth = hbm1201machine:deco_rbmk_smooth x1
+  PASS recipe hbm1201machine:crafting_deco/depth_brick = hbm1201machine:depth_brick x4
+  PASS recipe hbm1201machine:crafting_deco/depth_nether_brick = hbm1201machine:depth_nether_brick x4
+  PASS recipe hbm1201machine:crafting_deco/depth_nether_tiles = hbm1201machine:depth_nether_tiles x4
+  PASS recipe hbm1201machine:crafting_deco/depth_tiles = hbm1201machine:depth_tiles x4
+  PASS recipe hbm1201machine:crafting_deco/ducrete = hbm1201machine:ducrete x4
+  PASS recipe hbm1201machine:crafting_deco/ducrete_slab = hbm1201machine:ducrete_slab x6
+  PASS recipe hbm1201machine:crafting_deco/ducrete_smooth_slab = hbm1201machine:ducrete_smooth_slab x6
+  PASS recipe hbm1201machine:crafting_deco/ducrete_smooth_stairs = hbm1201machine:ducrete_smooth_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/ducrete_stairs = hbm1201machine:ducrete_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/glass_polarized = hbm1201machine:glass_polarized x4
+  PASS recipe hbm1201machine:crafting_deco/glass_trinitite = hbm1201machine:glass_trinitite x1
+  PASS recipe hbm1201machine:crafting_deco/lightstone_bricks = hbm1201machine:lightstone_bricks x4
+  PASS recipe hbm1201machine:crafting_deco/lightstone_bricks_chiseled = hbm1201machine:lightstone_bricks_chiseled x1
+  PASS recipe hbm1201machine:crafting_deco/lightstone_bricks_slab = hbm1201machine:lightstone_bricks_slab x6
+  PASS recipe hbm1201machine:crafting_deco/lightstone_bricks_stairs = hbm1201machine:lightstone_bricks_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/lightstone_chiseled = hbm1201machine:lightstone_chiseled x1
+  PASS recipe hbm1201machine:crafting_deco/lightstone_tile = hbm1201machine:lightstone_tile x4
+  PASS recipe hbm1201machine:crafting_deco/lightstone_tile_slab = hbm1201machine:lightstone_tile_slab x6
+  PASS recipe hbm1201machine:crafting_deco/lightstone_tile_stairs = hbm1201machine:lightstone_tile_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/lightstone_unrefined = hbm1201machine:lightstone_unrefined x4
+  PASS recipe hbm1201machine:crafting_deco/meteor_battery = hbm1201machine:meteor_battery x1
+  PASS recipe hbm1201machine:crafting_deco/meteor_brick = hbm1201machine:meteor_brick x4
+  PASS recipe hbm1201machine:crafting_deco/meteor_brick_cracked = hbm1201machine:meteor_brick_cracked x6
+  PASS recipe hbm1201machine:crafting_deco/meteor_brick_mossy = hbm1201machine:meteor_brick_mossy x8
+  PASS recipe hbm1201machine:crafting_deco/meteor_pillar = hbm1201machine:meteor_pillar x2
+  PASS recipe hbm1201machine:crafting_deco/meteor_polished = hbm1201machine:meteor_polished x4
+  PASS recipe hbm1201machine:crafting_deco/pipe_anchor = hbm1201machine:pipe_anchor x2
+  PASS recipe hbm1201machine:crafting_deco/reinforced_brick = hbm1201machine:reinforced_brick x4
+  PASS recipe hbm1201machine:crafting_deco/reinforced_brick_slab = hbm1201machine:reinforced_brick_slab x6
+  PASS recipe hbm1201machine:crafting_deco/reinforced_brick_stairs = hbm1201machine:reinforced_brick_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/reinforced_ducrete = hbm1201machine:reinforced_ducrete x4
+  PASS recipe hbm1201machine:crafting_deco/reinforced_glass = hbm1201machine:reinforced_glass x4
+  PASS recipe hbm1201machine:crafting_deco/reinforced_glass_pane = hbm1201machine:reinforced_glass_pane x16
+  PASS recipe hbm1201machine:crafting_deco/reinforced_stone_slab = hbm1201machine:reinforced_stone_slab x6
+  PASS recipe hbm1201machine:crafting_deco/reinforced_stone_stairs = hbm1201machine:reinforced_stone_stairs x4
+  PASS recipe hbm1201machine:crafting_deco/spotlight_fluoro = hbm1201machine:spotlight_fluoro x8
+  PASS recipe hbm1201machine:crafting_deco/spotlight_halogen = hbm1201machine:spotlight_halogen x8
+  PASS recipe hbm1201machine:crafting_deco/spotlight_incandescent = hbm1201machine:spotlight_incandescent x8
+  PASS recipe hbm1201machine:crafting_deco/steel_beam = hbm1201machine:steel_beam x8
+  PASS recipe hbm1201machine:crafting_deco/steel_corner = hbm1201machine:steel_corner x1
+  PASS recipe hbm1201machine:crafting_deco/steel_grate = hbm1201machine:steel_grate x4
+  PASS recipe hbm1201machine:crafting_deco/steel_grate_wide = hbm1201machine:steel_grate_wide x4
+  PASS recipe hbm1201machine:crafting_deco/steel_poles = hbm1201machine:steel_poles x16
+  PASS recipe hbm1201machine:crafting_deco/steel_roof = hbm1201machine:steel_roof x2
+  PASS recipe hbm1201machine:crafting_deco/steel_scaffold_red = hbm1201machine:steel_scaffold_red x8
+  PASS recipe hbm1201machine:crafting_deco/steel_scaffold_white = hbm1201machine:steel_scaffold_white x8
+  PASS recipe hbm1201machine:crafting_deco/steel_scaffold_yellow = hbm1201machine:steel_scaffold_yellow x8
+  PASS recipe hbm1201machine:crafting_deco/steel_wall = hbm1201machine:steel_wall x4
+  PASS recipe hbm1201machine:crafting_deco/struct_watz_core = hbm1201machine:struct_watz_core x1
+  PASS recipe hbm1201machine:crafting_deco/floodlight = hbm1201nuclear:floodlight x2
+  PASS recipe hbm1201machine:crafting_deco/concrete = hbm1201resource:concrete x4
+  PASS recipe hbm1201machine:crafting_deco/glass_trinitite_from_red = hbm1201machine:glass_trinitite x1
+  PASS recipe hbm1201machine:crafting_deco/coil_tungsten = hbm1201resource:coil_tungsten x1
+  PASS recipe hbm1201machine:crafting_deco/circuit_capacitor = hbm1201resource:circuit_capacitor x1
+  PASS recipe hbm1201machine:assembly_machines/ass_watz_cooler = hbm1201machine:watz_cooler x3
+  PASS recipe hbm1201machine:assembly_machines/ass_barbed_wire_acid = hbm1201machine:barbed_wire_acid x8
+  PASS recipe hbm1201machine:assembly_machines/ass_lamp_tritium_blue_off = hbm1201machine:lamp_tritium_blue_off x1
+  PASS recipe hbm1201machine:assembly_machines/ass_lamp_tritium_green_off = hbm1201machine:lamp_tritium_green_off x1
+  PASS recipe hbm1201machine:assembly_machines/ass_cmb_brick = hbm1201resource:cmb_brick x8
+  PASS recipe hbm1201machine:assembly_machines/ass_cmb_brick_reinforced = hbm1201resource:cmb_brick_reinforced x8
+  PASS recipe hbm1201machine:assembly_machines/ass_struct_torus_core = hbm1201machine:struct_torus_core x1
+  PASS recipe hbm1201machine:anvil_construction/depth_dnt = hbm1201machine:depth_dnt x1
+  PASS recipe hbm1201machine:crafting_tools/mirror_tool = hbm1201machine:mirror_tool x1
+  PASS recipe hbm1201machine:crafting_tools/defuser_gold = hbm1201nuclear:defuser_gold x1
+  PASS recipe hbm1201machine:crafting_tools/detonator = hbm1201nuclear:detonator x1
+  PASS recipe hbm1201machine:crafting_tools/detonator_deadman = hbm1201nuclear:detonator_deadman x1
+  PASS recipe hbm1201machine:crafting_tools/detonator_de = hbm1201nuclear:detonator_de x1
+  PASS recipe hbm1201machine:crafting_tools/detonator_laser = hbm1201nuclear:detonator_laser x1
+  PASS recipe hbm1201machine:crafting_tools/detonator_multi = hbm1201nuclear:detonator_multi x1
+  PASS recipe hbm1201machine:crafting_tools/igniter = hbm1201nuclear:igniter x1
+  PASS recipe hbm1201machine:crafting_tools/power_net_tool = hbm1201resource:power_net_tool x1
+  PASS recipe hbm1201machine:crafting_tools/screwdriver = hbm1201resource:screwdriver x1
+  PASS recipe hbm1201machine:crafting_tools/screwdriver_desh = hbm1201resource:screwdriver_desh x1
+  PASS recipe hbm1201machine:crafting_tools/wrench = hbm1201resource:wrench x1
+  PASS recipe hbm1201machine:crafting_tools/wrench_flipped = hbm1201resource:wrench_flipped x1
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_balefire = hbm1201machine:rbmk_pellet_balefire x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_balefire_gold = hbm1201machine:rbmk_pellet_balefire_gold x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_drx = hbm1201machine:rbmk_pellet_drx x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_flashlead = hbm1201machine:rbmk_pellet_flashlead x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_hea241 = hbm1201machine:rbmk_pellet_hea241 x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_hea242 = hbm1201machine:rbmk_pellet_hea242 x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_heaus = hbm1201machine:rbmk_pellet_heaus x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_hen = hbm1201machine:rbmk_pellet_hen x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_hep239 = hbm1201machine:rbmk_pellet_hep239 x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_hep241 = hbm1201machine:rbmk_pellet_hep241 x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_hes = hbm1201machine:rbmk_pellet_hes x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_heu233 = hbm1201machine:rbmk_pellet_heu233 x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_heu235 = hbm1201machine:rbmk_pellet_heu235 x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_lea = hbm1201machine:rbmk_pellet_lea x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_leaus = hbm1201machine:rbmk_pellet_leaus x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_lep = hbm1201machine:rbmk_pellet_lep x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_les = hbm1201machine:rbmk_pellet_les x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_mea = hbm1201machine:rbmk_pellet_mea x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_men = hbm1201machine:rbmk_pellet_men x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_mep = hbm1201machine:rbmk_pellet_mep x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_mes = hbm1201machine:rbmk_pellet_mes x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_meu = hbm1201machine:rbmk_pellet_meu x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_mox = hbm1201machine:rbmk_pellet_mox x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_po210be = hbm1201machine:rbmk_pellet_po210be x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_pu238be = hbm1201machine:rbmk_pellet_pu238be x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_ra226be = hbm1201machine:rbmk_pellet_ra226be x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_thmeu = hbm1201machine:rbmk_pellet_thmeu x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_ueu = hbm1201machine:rbmk_pellet_ueu x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_uzh = hbm1201machine:rbmk_pellet_uzh x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_zfb_am_mix = hbm1201machine:rbmk_pellet_zfb_am_mix x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_zfb_bismuth = hbm1201machine:rbmk_pellet_zfb_bismuth x8
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_zfb_pu241 = hbm1201machine:rbmk_pellet_zfb_pu241 x8
+  PASS exists hbm1201machine:silex/fluid_puf6
+  PASS exists hbm1201machine:silex/fluid_uf6
+  PASS exists hbm1201machine:silex/nuclear_waste_long_depleted
+  PASS exists hbm1201machine:silex/nuclear_waste_long
+  PASS exists hbm1201machine:silex/nuclear_waste_short_depleted
+  PASS exists hbm1201machine:silex/nuclear_waste_short
+  PASS exists hbm1201machine:silex/powder_australium
+  PASS exists hbm1201machine:silex/powder_lapis
+  PASS exists hbm1201machine:silex/powder_plutonium
+  PASS exists hbm1201machine:silex/powder_uranium
+  PASS exists hbm1201machine:silex/pellet_balefire
+  PASS exists hbm1201machine:silex/pellet_balefire_gold
+  PASS exists hbm1201machine:silex/pellet_flashlead
+  PASS exists hbm1201machine:silex/pellet_heaus
+  PASS exists hbm1201machine:silex/pellet_hen
+  PASS exists hbm1201machine:silex/pellet_hep241
+  PASS exists hbm1201machine:silex/pellet_hep239
+  PASS exists hbm1201machine:silex/pellet_hes
+  PASS exists hbm1201machine:silex/pellet_heu233
+  PASS exists hbm1201machine:silex/pellet_heu235
+  PASS exists hbm1201machine:silex/pellet_leaus
+  PASS exists hbm1201machine:silex/pellet_lep
+  PASS exists hbm1201machine:silex/pellet_les
+  PASS exists hbm1201machine:silex/pellet_men
+  PASS exists hbm1201machine:silex/pellet_mep
+  PASS exists hbm1201machine:silex/pellet_mes
+  PASS exists hbm1201machine:silex/pellet_meu
+  PASS exists hbm1201machine:silex/pellet_mox
+  PASS exists hbm1201machine:silex/pellet_po210be
+  PASS exists hbm1201machine:silex/pellet_pu238be
+  PASS exists hbm1201machine:silex/pellet_ra226be
+  PASS exists hbm1201machine:silex/pellet_thmeu
+  PASS exists hbm1201machine:silex/pellet_ueu
+  PASS exists hbm1201machine:silex/pellet_uzh
+  PASS exists hbm1201machine:silex/pellet_zfb_am_mix
+  PASS exists hbm1201machine:silex/pellet_zfb_bismuth
+  PASS exists hbm1201machine:silex/pellet_zfb_pu241
+  PASS recipe hbm1201machine:crafting_armor/armor_battery = hbm1201nuclear:armor_battery x1
+  PASS recipe hbm1201machine:crafting_armor/armor_battery_mk2 = hbm1201nuclear:armor_battery_mk2 x1
+  PASS recipe hbm1201machine:crafting_armor/armor_battery_mk3 = hbm1201nuclear:armor_battery_mk3 x1
+  PASS recipe hbm1201machine:assembly_machines/ass_bj_plate_jetpack = hbm1201nuclear:bj_plate_jetpack x1
+  PASS recipe hbm1201machine:crafting_armor/cladding_ghiorsium = hbm1201nuclear:cladding_ghiorsium x1
+  PASS recipe hbm1201machine:crafting_armor/cladding_iron = hbm1201nuclear:cladding_iron x1
+  PASS recipe hbm1201machine:crafting_armor/cladding_obsidian = hbm1201nuclear:cladding_obsidian x1
+  PASS recipe hbm1201machine:crafting_armor/cladding_paint = hbm1201nuclear:cladding_paint x1
+  PASS recipe hbm1201machine:crafting_armor/dns_plate = hbm1201nuclear:dns_plate x1
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_box_copper_0 = hbm1201machine:fluid_duct_box_copper_0 x1
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_box_copper_1 = hbm1201machine:fluid_duct_box_copper_1 x1
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_box_copper_2 = hbm1201machine:fluid_duct_box_copper_2 x1
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_box_copper_3 = hbm1201machine:fluid_duct_box_copper_3 x1
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_box_copper_4 = hbm1201machine:fluid_duct_box_copper_4 x1
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_box_silver_0 = hbm1201machine:fluid_duct_box_silver_0 x1
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_box_silver_1 = hbm1201machine:fluid_duct_box_silver_1 x1
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_box_silver_2 = hbm1201machine:fluid_duct_box_silver_2 x1
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_box_silver_3 = hbm1201machine:fluid_duct_box_silver_3 x1
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_box_silver_4 = hbm1201machine:fluid_duct_box_silver_4 x1
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_box_white_0 = hbm1201machine:fluid_duct_box_white_0 x1
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_box_white_1 = hbm1201machine:fluid_duct_box_white_1 x1
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_box_white_2 = hbm1201machine:fluid_duct_box_white_2 x1
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_box_white_3 = hbm1201machine:fluid_duct_box_white_3 x1
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_box_white_4 = hbm1201machine:fluid_duct_box_white_4 x1
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_exhaust_0 = hbm1201machine:fluid_duct_exhaust_0 x8
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_exhaust_1 = hbm1201machine:fluid_duct_exhaust_1 x8
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_exhaust_2 = hbm1201machine:fluid_duct_exhaust_2 x8
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_exhaust_3 = hbm1201machine:fluid_duct_exhaust_3 x8
+  PASS recipe hbm1201machine:anvil_construction/fluid_duct_exhaust_4 = hbm1201machine:fluid_duct_exhaust_4 x8
+  PASS recipe hbm1201machine:crafting_deco/fluid_duct_gauge = hbm1201machine:fluid_duct_gauge x1
+  PASS recipe hbm1201machine:crafting_deco/fluid_duct_paintable = hbm1201machine:fluid_duct_paintable x8
+  PASS recipe hbm1201machine:crafting_deco/fluid_identifier_multi = hbm1201resource:fluid_identifier_multi x1
+  PASS recipe hbm1201machine:assembly_machines/ass_fusion_boiler = hbm1201machine:fusion_boiler x1
+  PASS recipe hbm1201machine:assembly_machines/ass_fusion_breeder = hbm1201machine:fusion_breeder x1
+  PASS recipe hbm1201machine:assembly_machines/ass_fusion_collector = hbm1201machine:fusion_collector x1
+  PASS recipe hbm1201machine:assembly_machines/ass_fusion_component = hbm1201machine:fusion_component x2
+  PASS recipe hbm1201machine:assembly_machines/ass_fusion_coupler = hbm1201machine:fusion_coupler x1
+  PASS recipe hbm1201machine:assembly_machines/ass_fusion_klystron = hbm1201machine:fusion_klystron x1
+  PASS recipe hbm1201machine:assembly_machines/ass_fusion_mhdt = hbm1201machine:fusion_mhdt x1
+  PASS recipe hbm1201machine:crafting_armor/hev_battery = hbm1201resource:hev_battery x4
+  PASS recipe hbm1201machine:crafting_armor/insert_era = hbm1201nuclear:insert_era x1
+  PASS recipe hbm1201machine:crafting_armor/insert_esapi = hbm1201nuclear:insert_esapi x1
+  PASS recipe hbm1201machine:crafting_armor/insert_ghiorsium = hbm1201nuclear:insert_ghiorsium x1
+  PASS recipe hbm1201machine:crafting_armor/insert_polonium = hbm1201nuclear:insert_polonium x1
+  PASS recipe hbm1201machine:crafting_armor/insert_sapi = hbm1201nuclear:insert_sapi x1
+  PASS recipe hbm1201machine:crafting_armor/insert_xsapi = hbm1201nuclear:insert_xsapi x1
+  PASS recipe hbm1201machine:crafting_armor/insert_yharonite = hbm1201nuclear:insert_yharonite x1
+  PASS recipe hbm1201machine:crafting_armor/jetpack_boost = hbm1201nuclear:jetpack_boost x1
+  PASS recipe hbm1201machine:crafting_armor/jetpack_break = hbm1201nuclear:jetpack_break x1
+  PASS recipe hbm1201machine:crafting_armor/jetpack_fly = hbm1201nuclear:jetpack_fly x1
+  PASS recipe hbm1201machine:assembly_machines/ass_jetpack_tank = hbm1201resource:jetpack_tank x1
+  PASS recipe hbm1201machine:crafting_armor/jetpack_vector = hbm1201nuclear:jetpack_vector x1
+  PASS recipe hbm1201machine:anvil_construction/red_cable_box_0 = hbm1201machine:red_cable_box_0 x16
+  PASS recipe hbm1201machine:anvil_construction/red_cable_box_1 = hbm1201machine:red_cable_box_1 x16
+  PASS recipe hbm1201machine:anvil_construction/red_cable_box_2 = hbm1201machine:red_cable_box_2 x16
+  PASS recipe hbm1201machine:anvil_construction/red_cable_box_3 = hbm1201machine:red_cable_box_3 x16
+  PASS recipe hbm1201machine:anvil_construction/red_cable_box_4 = hbm1201machine:red_cable_box_4 x16
+  PASS recipe hbm1201machine:crafting_deco/red_cable_gauge = hbm1201machine:red_cable_gauge x1
+  PASS recipe hbm1201machine:crafting_deco/red_cable_paintable = hbm1201machine:red_cable_paintable x16
+  PASS recipe hbm1201machine:crafting_armor/robes_boots = hbm1201nuclear:robes_boots x1
+  PASS recipe hbm1201machine:crafting_armor/robes_helmet = hbm1201nuclear:robes_helmet x1
+  PASS recipe hbm1201machine:crafting_armor/robes_legs = hbm1201nuclear:robes_legs x1
+  PASS recipe hbm1201machine:crafting_armor/robes_plate = hbm1201nuclear:robes_plate x1
+  PASS recipe hbm1201machine:assembly_machines/ass_watz_element = hbm1201machine:watz_element x3
+  PASS recipe hbm1201machine:crafting_machines/watz_pellet_boron = hbm1201machine:watz_pellet_boron x1
+  PASS recipe hbm1201machine:crafting_machines/watz_pellet_du = hbm1201machine:watz_pellet_du x1
+  PASS recipe hbm1201machine:crafting_machines/watz_pellet_hen = hbm1201machine:watz_pellet_hen x1
+  PASS recipe hbm1201machine:crafting_machines/watz_pellet_hes = hbm1201machine:watz_pellet_hes x1
+  PASS recipe hbm1201machine:crafting_machines/watz_pellet_lead = hbm1201machine:watz_pellet_lead x1
+  PASS recipe hbm1201machine:crafting_machines/watz_pellet_les = hbm1201machine:watz_pellet_les x1
+  PASS recipe hbm1201machine:crafting_machines/watz_pellet_mep = hbm1201machine:watz_pellet_mep x1
+  PASS recipe hbm1201machine:crafting_machines/watz_pellet_mes = hbm1201machine:watz_pellet_mes x1
+  PASS recipe hbm1201machine:crafting_machines/watz_pellet_meu = hbm1201machine:watz_pellet_meu x1
+  PASS recipe hbm1201machine:crafting_machines/watz_pellet_schrabidium = hbm1201machine:watz_pellet_schrabidium x1
+  PASS recipe hbm1201machine:crafting_machines/watz_pump = hbm1201machine:watz_pump x1
+  PASS recipe hbm1201machine:crafting_materials/circuit_capacitor_tantalium = hbm1201resource:circuit_capacitor_tantalium x1
+  PASS recipe hbm1201machine:crafting_materials/circuit_controller_chassis = hbm1201resource:circuit_controller_chassis x1
+  PASS recipe hbm1201machine:crafting_materials/circuit_numitron = hbm1201resource:circuit_numitron x3
+  PASS recipe hbm1201machine:crafting_materials/circuit_vacuum_tube = hbm1201resource:circuit_vacuum_tube x1
+  PASS recipe hbm1201machine:chemical_plant/chemplant_battery_lead = hbm1201resource:battery_lead x1
+  PASS recipe hbm1201machine:crafting_materials/battery_potato = hbm1201resource:battery_potato x1
+  PASS recipe hbm1201machine:crafting_materials/battery_potatos = hbm1201resource:battery_potatos x1
+  PASS recipe hbm1201machine:chemical_plant/chemplant_battery_quantum = hbm1201resource:battery_quantum x1
+  PASS recipe hbm1201machine:crafting_materials/battery_redstone = hbm1201resource:battery_redstone x1
+  PASS recipe hbm1201machine:crafting_materials/battery_sc_am241 = hbm1201resource:battery_sc_am241 x1
+  PASS recipe hbm1201machine:crafting_materials/battery_sc_au198 = hbm1201resource:battery_sc_au198 x1
+  PASS recipe hbm1201machine:crafting_materials/battery_sc_co60 = hbm1201resource:battery_sc_co60 x1
+  PASS recipe hbm1201machine:crafting_materials/battery_sc_empty = hbm1201resource:battery_sc_empty x1
+  PASS recipe hbm1201machine:crafting_materials/battery_sc_pb209 = hbm1201resource:battery_sc_pb209 x1
+  PASS recipe hbm1201machine:crafting_materials/battery_sc_po210 = hbm1201resource:battery_sc_po210 x1
+  PASS recipe hbm1201machine:crafting_materials/battery_sc_pu238 = hbm1201resource:battery_sc_pu238 x1
+  PASS recipe hbm1201machine:crafting_materials/battery_sc_ra226 = hbm1201resource:battery_sc_ra226 x1
+  PASS recipe hbm1201machine:crafting_materials/battery_sc_tc99 = hbm1201resource:battery_sc_tc99 x1
+  PASS recipe hbm1201machine:crafting_materials/battery_sc_waste = hbm1201resource:battery_sc_waste x1
+  PASS recipe hbm1201machine:chemical_plant/chemplant_battery_schrabidium = hbm1201resource:battery_schrabidium x1
+  PASS recipe hbm1201machine:chemical_plant/chemplant_battery_sodium = hbm1201resource:battery_sodium x1
+  PASS recipe hbm1201machine:crafting_materials/battery_spark = hbm1201resource:battery_spark x1
+  PASS recipe hbm1201machine:crafting_materials/battery_trixite = hbm1201resource:battery_trixite x1
+  PASS recipe hbm1201machine:crafting_materials/pellet_rtg = hbm1201machine:pellet_rtg x1
+  PASS recipe hbm1201machine:crafting_materials/pellet_rtg_actinium = hbm1201machine:pellet_rtg_actinium x1
+  PASS recipe hbm1201machine:crafting_materials/pellet_rtg_americium = hbm1201machine:pellet_rtg_americium x1
+  PASS recipe hbm1201machine:crafting_materials/pellet_rtg_cobalt = hbm1201machine:pellet_rtg_cobalt x1
+  PASS recipe hbm1201machine:crafting_materials/pellet_rtg_gold = hbm1201machine:pellet_rtg_gold x1
+  PASS recipe hbm1201machine:crafting_materials/pellet_rtg_lead = hbm1201machine:pellet_rtg_lead x1
+  PASS recipe hbm1201machine:crafting_materials/pellet_rtg_polonium = hbm1201machine:pellet_rtg_polonium x1
+  PASS recipe hbm1201machine:crafting_materials/pellet_rtg_radium = hbm1201machine:pellet_rtg_radium x1
+  PASS recipe hbm1201machine:crafting_materials/pellet_rtg_strontium = hbm1201machine:pellet_rtg_strontium x1
+  PASS recipe hbm1201machine:crafting_materials/pellet_rtg_weak = hbm1201machine:pellet_rtg_weak x1
+  PASS recipe hbm1201machine:assembly_machines/ass_watz_end = hbm1201machine:watz_end x3
+  PASS recipe hbm1201machine:crafting_armor/armor_table = hbm1201nuclear:armor_table x1
+  PASS recipe hbm1201machine:crafting_deco/glass_boron = hbm1201machine:glass_boron x1
+  PASS recipe hbm1201machine:crafting_deco/glass_lead = hbm1201machine:glass_lead x1
+  PASS recipe hbm1201machine:crafting_deco/glass_polonium = hbm1201machine:glass_polonium x1
+  PASS recipe hbm1201machine:crafting_deco/glass_uranium = hbm1201machine:glass_uranium x1
+  PASS recipe hbm1201machine:assembly_machines/ass_laser_crystal_cmb = hbm1201machine:laser_crystal_cmb x1
+  PASS recipe hbm1201machine:assembly_machines/ass_laser_crystal_co2 = hbm1201machine:laser_crystal_co2 x1
+  PASS recipe hbm1201machine:crafting_materials/rod_co = hbm1201machine:rod_co x1
+  PASS recipe hbm1201machine:crafting_materials/rod_dual_co = hbm1201machine:rod_dual_co x1
+  PASS recipe hbm1201machine:crafting_materials/rod_dual_lead = hbm1201machine:rod_dual_lead x1
+  PASS recipe hbm1201machine:crafting_materials/rod_dual_lithium = hbm1201machine:rod_dual_lithium x1
+  PASS recipe hbm1201machine:crafting_materials/rod_dual_ra226 = hbm1201machine:rod_dual_ra226 x1
+  PASS recipe hbm1201machine:crafting_materials/rod_dual_th232 = hbm1201machine:rod_dual_th232 x1
+  PASS recipe hbm1201machine:crafting_materials/rod_dual_u235 = hbm1201machine:rod_dual_u235 x1
+  PASS recipe hbm1201machine:crafting_materials/rod_dual_u238 = hbm1201machine:rod_dual_u238 x1
+  PASS recipe hbm1201machine:crafting_materials/rod_dual_uranium = hbm1201machine:rod_dual_uranium x1
+  PASS recipe hbm1201machine:crafting_materials/rod_lead = hbm1201machine:rod_lead x1
+  PASS recipe hbm1201machine:crafting_materials/rod_lithium = hbm1201machine:rod_lithium x1
+  PASS recipe hbm1201machine:crafting_materials/rod_quad_co = hbm1201machine:rod_quad_co x1
+  PASS recipe hbm1201machine:crafting_materials/rod_quad_lead = hbm1201machine:rod_quad_lead x1
+  PASS recipe hbm1201machine:crafting_materials/rod_quad_lithium = hbm1201machine:rod_quad_lithium x1
+  PASS recipe hbm1201machine:crafting_materials/rod_quad_ra226 = hbm1201machine:rod_quad_ra226 x1
+  PASS recipe hbm1201machine:crafting_materials/rod_quad_th232 = hbm1201machine:rod_quad_th232 x1
+  PASS recipe hbm1201machine:crafting_materials/rod_quad_u235 = hbm1201machine:rod_quad_u235 x1
+  PASS recipe hbm1201machine:crafting_materials/rod_quad_u238 = hbm1201machine:rod_quad_u238 x1
+  PASS recipe hbm1201machine:crafting_materials/rod_quad_uranium = hbm1201machine:rod_quad_uranium x1
+  PASS recipe hbm1201machine:crafting_materials/rod_ra226 = hbm1201machine:rod_ra226 x1
+  PASS recipe hbm1201machine:crafting_materials/rod_th232 = hbm1201machine:rod_th232 x1
+  PASS recipe hbm1201machine:crafting_materials/rod_u235 = hbm1201machine:rod_u235 x1
+  PASS recipe hbm1201machine:crafting_materials/rod_u238 = hbm1201machine:rod_u238 x1
+  PASS recipe hbm1201machine:crafting_materials/rod_uranium = hbm1201machine:rod_uranium x1
+  PASS recipe hbm1201machine:crafting_materials/chemical_dye_brown = hbm1201resource:chemical_dye_brown x2
+  PASS recipe hbm1201machine:crafting_materials/chemical_dye_cyan = hbm1201resource:chemical_dye_cyan x2
+  PASS recipe hbm1201machine:crafting_materials/chemical_dye_gray = hbm1201resource:chemical_dye_gray x2
+  PASS recipe hbm1201machine:crafting_materials/chemical_dye_lightblue = hbm1201resource:chemical_dye_lightblue x2
+  PASS recipe hbm1201machine:crafting_materials/chemical_dye_lime = hbm1201resource:chemical_dye_lime x2
+  PASS recipe hbm1201machine:crafting_materials/chemical_dye_magenta = hbm1201resource:chemical_dye_magenta x2
+  PASS recipe hbm1201machine:crafting_materials/chemical_dye_orange = hbm1201resource:chemical_dye_orange x2
+  PASS recipe hbm1201machine:crafting_materials/chemical_dye_pink = hbm1201resource:chemical_dye_pink x2
+  PASS recipe hbm1201machine:crafting_materials/chemical_dye_purple = hbm1201resource:chemical_dye_purple x2
+  PASS recipe hbm1201machine:crafting_materials/chemical_dye_silver = hbm1201resource:chemical_dye_silver x2
+  PASS recipe hbm1201machine:assembly_machines/ass_capacitor_bismuth = hbm1201resource:capacitor_bismuth x1
+  PASS recipe hbm1201machine:crafting_materials/capacitor_copper = hbm1201resource:capacitor_copper x1
+  PASS recipe hbm1201machine:assembly_machines/ass_capacitor_gold = hbm1201resource:capacitor_gold x1
+  PASS recipe hbm1201machine:assembly_machines/ass_capacitor_niobium = hbm1201resource:capacitor_niobium x1
+  PASS recipe hbm1201machine:assembly_machines/ass_capacitor_tantalum = hbm1201resource:capacitor_tantalum x1
+  PASS recipe hbm1201machine:crafting_materials/laser_crystal_bismuth = hbm1201machine:laser_crystal_bismuth x1
+  PASS recipe hbm1201machine:crafting_materials/laser_crystal_dnt = hbm1201machine:laser_crystal_dnt x1
+  PASS recipe hbm1201machine:assembly_machines/ass_drillbit_desh_diamond = hbm1201resource:drillbit_desh_diamond x1
+  PASS recipe hbm1201machine:assembly_machines/ass_drillbit_ferro_diamond = hbm1201resource:drillbit_ferro_diamond x1
+  PASS recipe hbm1201machine:assembly_machines/ass_drillbit_hss_diamond = hbm1201resource:drillbit_hss_diamond x1
+  PASS recipe hbm1201machine:assembly_machines/ass_drillbit_steel_diamond = hbm1201resource:drillbit_steel_diamond x1
+  PASS recipe hbm1201machine:assembly_machines/ass_drillbit_tcalloy_diamond = hbm1201resource:drillbit_tcalloy_diamond x1
+  PASS recipe hbm1201machine:crafting_materials/fins_big_steel = hbm1201resource:fins_big_steel x1
+  PASS recipe hbm1201machine:crafting_materials/fins_flat = hbm1201resource:fins_flat x1
+  PASS recipe hbm1201machine:crafting_materials/fins_quad_titanium = hbm1201resource:fins_quad_titanium x1
+  PASS recipe hbm1201machine:crafting_materials/fins_small_steel = hbm1201resource:fins_small_steel x1
+  PASS recipe hbm1201machine:crafting_materials/fins_tri_steel = hbm1201resource:fins_tri_steel x1
+  PASS recipe hbm1201machine:crafting_materials/anvil_iron = hbm1201nuclear:anvil_iron x1
+  PASS recipe hbm1201machine:crafting_materials/anvil_lead = hbm1201nuclear:anvil_lead x1
+  PASS recipe hbm1201machine:crafting_materials/arc_electrode_desh = hbm1201resource:arc_electrode_desh x1
+  PASS recipe hbm1201machine:crafting_materials/arc_electrode_lanthanium = hbm1201resource:arc_electrode_lanthanium x1
+  PASS recipe hbm1201machine:crafting_materials/arc_electrode_saturnite = hbm1201resource:arc_electrode_saturnite x1
+  PASS recipe hbm1201machine:crafting_materials/bolt_lead = hbm1201resource:bolt_lead x16
+  PASS recipe hbm1201machine:crafting_materials/bolt_spike = hbm1201resource:bolt_spike x2
+  PASS recipe hbm1201machine:crafting_materials/bolt_steel = hbm1201resource:bolt_steel x16
+  PASS recipe hbm1201machine:crafting_materials/bolt_tungsten = hbm1201resource:bolt_tungsten x16
+  PASS recipe hbm1201machine:crafting_materials/coil_copper_torus = hbm1201resource:coil_copper_torus x2
+  PASS recipe hbm1201machine:crafting_materials/coil_gold_torus = hbm1201resource:coil_gold_torus x2
+  PASS recipe hbm1201machine:crafting_materials/coil_magnetized_tungsten = hbm1201resource:coil_magnetized_tungsten x1
+  PASS recipe hbm1201machine:crafting_materials/hand_drill = hbm1201resource:hand_drill x1
+  PASS recipe hbm1201machine:crafting_materials/hand_drill_desh = hbm1201resource:hand_drill_desh x1
+  PASS recipe hbm1201machine:crafting_materials/injector_5htp = hbm1201resource:injector_5htp x1
+  PASS recipe hbm1201machine:crafting_materials/injector_knife = hbm1201resource:injector_knife x1
+  PASS recipe hbm1201machine:crafting_materials/motor_bismuth = hbm1201resource:motor_bismuth x1
+  PASS recipe hbm1201machine:crafting_materials/motor_desh = hbm1201resource:motor_desh x1
+  PASS recipe hbm1201machine:crafting_materials/padlock = hbm1201machine:padlock x1
+  PASS recipe hbm1201machine:crafting_materials/padlock_reinforced = hbm1201machine:padlock_reinforced x1
+  PASS recipe hbm1201machine:crafting_materials/padlock_rusty = hbm1201machine:padlock_rusty x1
+  PASS recipe hbm1201machine:crafting_materials/padlock_unbreakable = hbm1201machine:padlock_unbreakable x1
+  PASS recipe hbm1201machine:crafting_materials/pads_rubber = hbm1201nuclear:pads_rubber x1
+  PASS recipe hbm1201machine:crafting_materials/pads_slime = hbm1201nuclear:pads_slime x1
+  PASS recipe hbm1201machine:crafting_materials/pads_static = hbm1201nuclear:pads_static x1
+  PASS recipe hbm1201machine:crafting_materials/part_generic_piston_electric = hbm1201resource:part_generic_piston_electric x4
+  PASS recipe hbm1201machine:crafting_materials/part_generic_piston_pneumatic = hbm1201resource:part_generic_piston_pneumatic x4
+  PASS recipe hbm1201machine:assembly_machines/ass_part_lithium = hbm1201machine:part_lithium x8
+  PASS recipe hbm1201machine:crafting_materials/pill_iodine = hbm1201nuclear:pill_iodine x8
+  PASS recipe hbm1201machine:crafting_materials/radaway = hbm1201nuclear:radaway x1
+  PASS recipe hbm1201machine:crafting_materials/radaway_flush = hbm1201nuclear:radaway_flush x1
+  PASS recipe hbm1201machine:crafting_materials/radaway_strong = hbm1201nuclear:radaway_strong x1
+  PASS recipe hbm1201machine:crafting_materials/egg_balefire = hbm1201nuclear:egg_balefire x1
+  PASS recipe hbm1201machine:crafting_materials/egg_balefire_shard = hbm1201nuclear:egg_balefire_shard x1
+  PASS recipe hbm1201machine:crafting_materials/vent_chlorine = hbm1201machine:vent_chlorine x1
+  PASS recipe hbm1201machine:crafting_materials/vent_chlorine_seal = hbm1201machine:vent_chlorine_seal x1
+  PASS recipe hbm1201machine:crafting_materials/anchor_remote = hbm1201machine:anchor_remote x1
+  PASS recipe hbm1201machine:crafting_materials/pole_top = hbm1201machine:pole_top x1
+  PASS recipe hbm1201machine:crafting_materials/reactor_sensor = hbm1201machine:reactor_sensor x1
+  PASS recipe hbm1201machine:crafting_materials/trapdoor_steel = hbm1201machine:trapdoor_steel x1
+  PASS recipe hbm1201machine:crafting_materials/bathwater_mk2 = hbm1201nuclear:bathwater_mk2 x1
+  PASS recipe hbm1201machine:crafting_materials/cargo_elevator = hbm1201nuclear:cargo_elevator x3
+  PASS recipe hbm1201machine:crafting_materials/fireworks = hbm1201nuclear:fireworks x1
+  PASS recipe hbm1201machine:crafting_materials/horseshoe_magnet = hbm1201nuclear:horseshoe_magnet x1
+  PASS recipe hbm1201machine:crafting_materials/industrial_magnet = hbm1201nuclear:industrial_magnet x1
+  PASS recipe hbm1201machine:crafting_materials/ink = hbm1201nuclear:ink x1
+  PASS recipe hbm1201machine:crafting_materials/medal_liquidator = hbm1201nuclear:medal_liquidator x1
+  PASS recipe hbm1201machine:crafting_materials/night_vision = hbm1201nuclear:night_vision x1
+  PASS recipe hbm1201machine:crafting_materials/radx = hbm1201nuclear:radx x1
+  PASS recipe hbm1201machine:crafting_materials/refueler = hbm1201nuclear:refueler x1
+  PASS recipe hbm1201machine:crafting_materials/bottle_opener = hbm1201resource:bottle_opener x1
+  PASS recipe hbm1201machine:crafting_materials/catalytic_converter = hbm1201resource:catalytic_converter x1
+  PASS recipe hbm1201machine:crafting_materials/cbt_device = hbm1201resource:cbt_device x1
+  PASS recipe hbm1201machine:crafting_materials/containment_box = hbm1201resource:containment_box x1
+  PASS recipe hbm1201machine:crafting_materials/crackpipe = hbm1201resource:crackpipe x1
+  PASS recipe hbm1201machine:crafting_materials/definitelyfood = hbm1201resource:definitelyfood x4
+  PASS recipe hbm1201machine:crafting_materials/gear_large_steel = hbm1201resource:gear_large_steel x1
+  PASS recipe hbm1201machine:crafting_materials/glowing_stew = hbm1201resource:glowing_stew x1
+  PASS recipe hbm1201machine:crafting_materials/lemon = hbm1201resource:lemon x1
+  PASS recipe hbm1201machine:crafting_materials/loops = hbm1201resource:loops x1
+  PASS recipe hbm1201machine:crafting_materials/pedestal_steel = hbm1201resource:pedestal_steel x1
+  PASS recipe hbm1201machine:crafting_materials/pin = hbm1201resource:pin x1
+  PASS recipe hbm1201machine:crafting_materials/piston_selenium = hbm1201resource:piston_selenium x1
+  PASS recipe hbm1201machine:crafting_materials/polaroid = hbm1201resource:polaroid x1
+  PASS recipe hbm1201machine:crafting_materials/safety_fuse = hbm1201resource:safety_fuse x8
+  PASS recipe hbm1201machine:crafting_materials/sawblade = hbm1201resource:sawblade x1
+  PASS recipe hbm1201machine:crafting_materials/schnitzel_vegan = hbm1201resource:schnitzel_vegan x3
+  PASS recipe hbm1201machine:crafting_materials/watch = hbm1201resource:watch x1
+  PASS recipe hbm1201machine:crafting_materials/wiring_red_copper = hbm1201resource:wiring_red_copper x1
+  PASS recipe hbm1201machine:crafting_materials/xanax = hbm1201resource:xanax x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_board_blank_peroxide = hbm1201resource:circuit_star_piece_board_blank x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_board_converter_peroxide = hbm1201resource:circuit_star_piece_board_converter x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_board_transistor_peroxide = hbm1201resource:circuit_star_piece_board_transistor x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_bridge_bios_peroxide = hbm1201resource:circuit_star_piece_bridge_bios x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_bridge_bus_peroxide = hbm1201resource:circuit_star_piece_bridge_bus x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_bridge_chipset_peroxide = hbm1201resource:circuit_star_piece_bridge_chipset x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_bridge_cmos_peroxide = hbm1201resource:circuit_star_piece_bridge_cmos x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_bridge_io_peroxide = hbm1201resource:circuit_star_piece_bridge_io x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_bridge_north_peroxide = hbm1201resource:circuit_star_piece_bridge_north x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_bridge_south_peroxide = hbm1201resource:circuit_star_piece_bridge_south x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_card_board_peroxide = hbm1201resource:circuit_star_piece_card_board x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_card_processor_peroxide = hbm1201resource:circuit_star_piece_card_processor x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_cpu_cache_peroxide = hbm1201resource:circuit_star_piece_cpu_cache x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_cpu_clock_peroxide = hbm1201resource:circuit_star_piece_cpu_clock x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_cpu_ext_peroxide = hbm1201resource:circuit_star_piece_cpu_ext x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_cpu_logic_peroxide = hbm1201resource:circuit_star_piece_cpu_logic x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_cpu_register_peroxide = hbm1201resource:circuit_star_piece_cpu_register x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_cpu_socket_peroxide = hbm1201resource:circuit_star_piece_cpu_socket x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_mem_16k_a_peroxide = hbm1201resource:circuit_star_piece_mem_16k_a x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_mem_16k_b_peroxide = hbm1201resource:circuit_star_piece_mem_16k_b x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_mem_16k_c_peroxide = hbm1201resource:circuit_star_piece_mem_16k_c x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_mem_16k_d_peroxide = hbm1201resource:circuit_star_piece_mem_16k_d x1
+  PASS recipe hbm1201machine:crystallizer/scrap_plastic_mem_socket_peroxide = hbm1201resource:circuit_star_piece_mem_socket x1
+  PASS recipe hbm1201machine:crafting_materials/circuit_star_component_card = hbm1201resource:circuit_star_component_card x1
+  PASS recipe hbm1201machine:crafting_materials/circuit_star_component_chipset = hbm1201resource:circuit_star_component_chipset x1
+  PASS recipe hbm1201machine:crafting_materials/circuit_star_component_cpu = hbm1201resource:circuit_star_component_cpu x1
+  PASS recipe hbm1201machine:crafting_materials/circuit_star_component_ram = hbm1201resource:circuit_star_component_ram x1
+  PASS recipe hbm1201machine:crafting_materials/circuit_star = hbm1201resource:circuit_star x1
+  PASS recipe hbm1201machine:crafting_materials/ballistite = hbm1201resource:ballistite x3
+  PASS recipe hbm1201machine:crafting_materials/solid_fuel_presto_triplet = hbm1201machine:solid_fuel_presto_triplet x1
+  PASS recipe hbm1201machine:crafting_materials/pill_herbal = hbm1201resource:pill_herbal x1
+  PASS recipe hbm1201machine:crafting_materials/plant_item_rope = hbm1201resource:plant_item_rope x4
+  PASS recipe hbm1201machine:crafting_materials/plant_item_tobacco = hbm1201resource:plant_item_tobacco x1
+  PASS recipe hbm1201machine:chemical_plant/chemplant_ball_dynamite = hbm1201resource:ball_dynamite x2
+  PASS recipe hbm1201machine:chemical_plant/chemplant_cordite = hbm1201resource:cordite x4
+  PASS recipe hbm1201machine:crafting_deco/glass_ash = hbm1201machine:glass_ash x1
+  PASS recipe hbm1201machine:crafting_materials/shackles = hbm1201nuclear:shackles x1
+  PASS block hbm1201resource:ash_digamma
+  PASS block hbm1201resource:dungeon_chain
+  PASS recipe hbm1201machine:crafting_materials/pellet_gas = hbm1201resource:pellet_gas x2
+  PASS recipe hbm1201machine:assembly_machines/ass_inf_water = hbm1201resource:inf_water x1
+  PASS recipe hbm1201machine:crafting_materials/inf_water_mk2 = hbm1201resource:inf_water_mk2 x1
+  PASS recipe hbm1201machine:crafting_materials/fluid_tank_empty = hbm1201resource:fluid_tank_empty x8
+  PASS recipe hbm1201machine:crafting_materials/fluid_tank_lead_empty = hbm1201resource:fluid_tank_lead_empty x4
+  PASS recipe hbm1201machine:assembly_machines/ass_singularity = hbm1201resource:singularity x1
+  PASS recipe hbm1201machine:crafting_materials/singularity_counter_resonant = hbm1201resource:singularity_counter_resonant x1
+  PASS recipe hbm1201machine:crafting_materials/singularity_super_heated = hbm1201resource:singularity_super_heated x1
+  PASS recipe hbm1201machine:crafting_materials/black_hole = hbm1201resource:black_hole x1
+  PASS recipe hbm1201machine:crafting_materials/singularity_spark = hbm1201resource:singularity_spark x1
+  PASS recipe hbm1201machine:crafting_materials/tape_recorder = hbm1201machine:tape_recorder x4
+  PASS recipe hbm1201machine:crafting_materials/australium_iii = hbm1201nuclear:australium_iii x1
+  PASS recipe hbm1201machine:crafting_materials/black_diamond = hbm1201nuclear:black_diamond x1
+  PASS recipe hbm1201machine:anvil_construction/demon_core_open = hbm1201nuclear:demon_core_open x1
+  PASS recipe hbm1201machine:crafting_materials/gas_mask_filter_piss = hbm1201nuclear:gas_mask_filter_piss x1
+  PASS recipe hbm1201machine:crafting_materials/gas_mask_filter_rag = hbm1201nuclear:gas_mask_filter_rag x1
+  PASS recipe hbm1201machine:crafting_materials/jackt = hbm1201nuclear:jackt x1
+  PASS recipe hbm1201machine:crafting_materials/jackt2 = hbm1201nuclear:jackt2 x1
+  PASS recipe hbm1201machine:anvil_construction/wings_limp = hbm1201nuclear:wings_limp x1
+  PASS recipe hbm1201machine:anvil_smithing/wings_murk = hbm1201nuclear:wings_murk x1
+  PASS recipe hbm1201machine:anvil_construction/yellow_barrel = hbm1201nuclear:yellow_barrel x1
+  PASS recipe hbm1201machine:crafting_materials/balefire_and_steel = hbm1201resource:balefire_and_steel x1
+  PASS recipe hbm1201machine:crafting_materials/balefire_scrambled = hbm1201resource:balefire_scrambled x1
+  PASS recipe hbm1201machine:assembly_machines/ass_can_creature = hbm1201resource:can_creature x1
+  PASS recipe hbm1201machine:chemical_plant/chemplant_capacitor_spark = hbm1201resource:capacitor_spark x1
+  PASS recipe hbm1201machine:assembly_machines/ass_chocolate_milk = hbm1201resource:chocolate_milk x1
+  PASS recipe hbm1201machine:crafting_materials/gas_empty = hbm1201resource:gas_empty x2
+  PASS recipe hbm1201machine:assembly_machines/ass_item_expensive_cmb_tubes = hbm1201resource:item_expensive_cmb_tubes x1
+  PASS recipe hbm1201machine:crafting_materials/mucho_mango = hbm1201resource:mucho_mango x1
+  PASS recipe hbm1201machine:crafting_materials/pellet_antimatter = hbm1201resource:pellet_antimatter x1
+  PASS recipe hbm1201machine:crafting_materials/record_lc = hbm1201resource:record_lc x1
+  PASS recipe hbm1201machine:crafting_materials/record_ss = hbm1201resource:record_ss x1
+  PASS recipe hbm1201machine:crafting_materials/record_vc = hbm1201resource:record_vc x1
+  PASS recipe hbm1201machine:crafting_materials/rune_blank = hbm1201resource:rune_blank x1
+  PASS recipe hbm1201machine:crafting_materials/rune_dagaz = hbm1201resource:rune_dagaz x1
+  PASS recipe hbm1201machine:crafting_materials/rune_hagalaz = hbm1201resource:rune_hagalaz x1
+  PASS recipe hbm1201machine:crafting_materials/rune_isa = hbm1201resource:rune_isa x1
+  PASS recipe hbm1201machine:crafting_materials/rune_jera = hbm1201resource:rune_jera x1
+  PASS recipe hbm1201machine:crafting_materials/rune_thurisaz = hbm1201resource:rune_thurisaz x1
+  PASS recipe hbm1201machine:shredder_scrap_oil = hbm1201resource:scrap_oil x1
+  PASS recipe hbm1201machine:crafting_materials/syringe_taint = hbm1201resource:syringe_taint x1
+  PASS recipe hbm1201machine:crafting_materials/heart_container = hbm1201nuclear:heart_container x1
+  PASS recipe hbm1201machine:crafting_materials/heart_booster = hbm1201nuclear:heart_booster x1
+  PASS recipe hbm1201machine:crafting_materials/heart_fab = hbm1201nuclear:heart_fab x1
+  PASS recipe hbm1201machine:crafting_materials/decon = hbm1201nuclear:decon x1
+  PASS recipe hbm1201machine:crafting_materials/back_tesla = hbm1201resource:back_tesla x1
+  PASS recipe hbm1201machine:crafting_materials/drone_linker = hbm1201resource:drone_linker x1
+  PASS block hbm1201resource:rad_absorber
+  PASS block hbm1201resource:tesla
+  PASS block hbm1201resource:drone_waypoint
+  PASS recipe hbm1201machine:crafting_materials/book_of_ = hbm1201resource:book_of_ x1
+  PASS recipe hbm1201machine:crafting_materials/holotape_damaged = hbm1201resource:holotape_damaged x1
+  PASS recipe hbm1201machine:crafting_materials/bdcl = hbm1201resource:bdcl x1
+  PASS recipe hbm1201machine:shredder_bobblehead_strength = hbm1201resource:scrap_plastic_bridge_bios x1
+  PASS recipe hbm1201machine:shredder_bobblehead_perception = hbm1201resource:scrap_plastic_bridge_north x1
+  PASS recipe hbm1201machine:shredder_bobblehead_endurance = hbm1201resource:scrap_plastic_bridge_south x1
+  PASS recipe hbm1201machine:shredder_bobblehead_charisma = hbm1201resource:scrap_plastic_bridge_io x1
+  PASS recipe hbm1201machine:shredder_bobblehead_intelligence = hbm1201resource:scrap_plastic_bridge_bus x1
+  PASS recipe hbm1201machine:shredder_bobblehead_agility = hbm1201resource:scrap_plastic_bridge_chipset x1
+  PASS recipe hbm1201machine:shredder_bobblehead_luck = hbm1201resource:scrap_plastic_bridge_cmos x1
+  PASS recipe hbm1201machine:shredder_bobblehead_bob = hbm1201resource:scrap_plastic_cpu_socket x1
+  PASS recipe hbm1201machine:shredder_bobblehead_frizzle = hbm1201resource:scrap_plastic_cpu_clock x1
+  PASS recipe hbm1201machine:shredder_bobblehead_pu238 = hbm1201resource:scrap_plastic_cpu_register x1
+  PASS recipe hbm1201machine:shredder_bobblehead_vt = hbm1201resource:scrap_plastic_cpu_ext x1
+  PASS recipe hbm1201machine:shredder_bobblehead_doc = hbm1201resource:scrap_plastic_cpu_cache x1
+  PASS recipe hbm1201machine:shredder_bobblehead_bluehat = hbm1201resource:scrap_plastic_mem_16k_a x1
+  PASS recipe hbm1201machine:shredder_bobblehead_pheo = hbm1201resource:scrap_plastic_mem_16k_b x1
+  PASS recipe hbm1201machine:shredder_bobblehead_adam29 = hbm1201resource:scrap_plastic_mem_16k_c x1
+  PASS recipe hbm1201machine:shredder_bobblehead_uffr = hbm1201resource:scrap_plastic_mem_socket x1
+  PASS recipe hbm1201machine:shredder_bobblehead_vaer = hbm1201resource:scrap_plastic_mem_16k_d x1
+  PASS recipe hbm1201machine:shredder_bobblehead_nos = hbm1201resource:scrap_plastic_board_transistor x1
+  PASS recipe hbm1201machine:shredder_bobblehead_drillgon = hbm1201resource:scrap_plastic_cpu_logic x1
+  PASS recipe hbm1201machine:shredder_bobblehead_cirno = hbm1201resource:scrap_plastic_board_blank x1
+  PASS recipe hbm1201machine:shredder_bobblehead_microwave = hbm1201resource:scrap_plastic_board_converter x1
+  PASS recipe hbm1201machine:shredder_bobblehead_peep = hbm1201resource:scrap_plastic_card_board x1
+  PASS recipe hbm1201machine:shredder_bobblehead_mellow = hbm1201resource:scrap_plastic_card_processor x1
+  PASS recipe hbm1201machine:shredder_bobblehead_abel = hbm1201resource:scrap_plastic_cpu_register x1
+  PASS recipe hbm1201machine:shredder_bobblehead_movblock = hbm1201resource:scrap_plastic_cpu_logic x1
+  PASS recipe hbm1201machine:shredder_bobblehead_leafia = hbm1201resource:scrap_plastic_board_blank x1
+  PASS recipe hbm1201machine:shredder_bobblehead_hacker6329 = hbm1201resource:scrap_plastic_card_board x1
+  PASS recipe hbm1201machine:shredder_bobblehead_eos = hbm1201resource:scrap_plastic_mem_16k_a x1
+  PASS recipe hbm1201machine:shredder_bobblehead_golem = hbm1201resource:scrap_plastic_cpu_cache x1
+  PASS recipe hbm1201machine:shredder_bobblehead_norwood = hbm1201resource:scrap_plastic_cpu_clock x1
+  PASS recipe hbm1201machine:shredder_bobblehead_silentyeti = hbm1201resource:scrap_plastic_cpu_register x1
+  PASS recipe hbm1201machine:shredder_bobblehead_clawd = hbm1201resource:scrap_plastic_card_processor x1
+  PASS recipe hbm1201machine:assembly_machines/ass_bobbleclawd = hbm1201resource:bobblehead_clawd x1
+  PASS recipe hbm1201machine:anvil_construction/recycle_egg_glyphid = hbm1201resource:glyphid_meat x2
+  PASS recipe hbm1201machine:anvil_construction/recycle_deco_computer = hbm1201resource:crt_display x1
+  PASS recipe hbm1201machine:anvil_construction/recycle_deco_crt = hbm1201resource:crt_display x1
+  PASS recipe hbm1201machine:anvil_construction/recycle_deco_crt_broken = hbm1201resource:crt_display x1
+  PASS recipe hbm1201machine:anvil_construction/recycle_deco_crt_blinking = hbm1201resource:crt_display x1
+  PASS recipe hbm1201machine:anvil_construction/recycle_deco_crt_bsod = hbm1201resource:crt_display x1
+  PASS recipe hbm1201machine:anvil_construction/recycle_deco_toaster = hbm1201resource:plate_iron x3
+  PASS recipe hbm1201machine:anvil_construction/recycle_deco_toaster_steel = hbm1201resource:plate_steel x3
+  PASS recipe hbm1201machine:anvil_construction/recycle_deco_toaster_wood = hbm1201resource:powder_sawdust x4
+  PASS recipe hbm1201machine:anvil_construction/recycle_filing_cabinet = hbm1201resource:plate_steel x2
+  PASS recipe hbm1201machine:crafting_rbmk/disassemble_heu235 = hbm1201machine:rbmk_pellet_heu235 x8
+  PASS exists hbm1201machine:silex/pellet_heu235
+  PASS exists hbm1201machine:silex/pellet_heu235_s0
+  PASS exists hbm1201machine:silex/pellet_heu235_s9
+  PASS exists hbm1201machine:silex/pellet_balefire_s0
+  PASS exists hbm1201machine:silex/pellet_balefire
+  PASS rbmk/silex behavior probe
+  PASS recipe hbm1201machine:crafting_materials/rad_absorber = hbm1201resource:rad_absorber x1
+  PASS recipe hbm1201machine:crafting_materials/rad_absorber_red = hbm1201resource:rad_absorber_red x1
+  PASS recipe hbm1201machine:crafting_materials/rad_absorber_green = hbm1201resource:rad_absorber_green x1
+  PASS recipe hbm1201machine:crafting_materials/rad_absorber_pink = hbm1201resource:rad_absorber_pink x1
+  PASS block hbm1201resource:rad_absorber_red
+  PASS block hbm1201resource:rad_absorber_green
+  PASS block hbm1201resource:rad_absorber_pink
+  PASS tesla faraday/back_tesla/sound probe
+  PASS empty bucket input-tank recovery probe
+  PASS recipe hbm1201machine:anvil_construction/shell_steel = hbm1201resource:shell_steel x1
+  PASS recipe hbm1201machine:anvil_construction/shell_titanium = hbm1201resource:shell_titanium x1
+  PASS recipe hbm1201machine:anvil_construction/shell_copper = hbm1201resource:shell_copper x1
+  PASS recipe hbm1201machine:anvil_construction/shell_aluminium = hbm1201resource:shell_aluminium x1
+  PASS recipe hbm1201machine:anvil_construction/shell_saturn = hbm1201resource:shell_saturn x1
+  PASS recipe hbm1201machine:anvil_construction/shell_weaponsteel = hbm1201resource:shell_weaponsteel x1
+  PASS recipe hbm1201machine:anvil_construction/pipe_steel = hbm1201resource:pipe_steel x1
+  PASS recipe hbm1201machine:anvil_construction/pipe_copper = hbm1201resource:pipe_copper x1
+  PASS recipe hbm1201machine:anvil_construction/pipe_aluminium = hbm1201resource:pipe_aluminium x1
+  PASS recipe hbm1201machine:anvil_construction/pipe_lead = hbm1201resource:pipe_lead x1
+  PASS recipe hbm1201machine:anvil_construction/pipe_dura = hbm1201resource:pipe_dura x1
+  PASS recipe hbm1201machine:anvil_construction/pipe_iron = hbm1201resource:pipe_iron x1
+  PASS recipe hbm1201machine:anvil_construction/pipe_rubber = hbm1201resource:pipe_rubber x1
+  PASS recipe hbm1201machine:crafting_materials/plate_cast_iron_from_bolts = hbm1201resource:plate_cast_iron x1
+  PASS recipe hbm1201machine:crafting_materials/billet_uranium_from_ingot = hbm1201resource:billet_uranium x3
+  PASS recipe hbm1201machine:crafting_materials/ingot_uranium_from_billet_uranium = hbm1201resource:ingot_uranium x2
+  PASS recipe hbm1201machine:crafting_materials/billet_uranium_from_nugget = hbm1201resource:billet_uranium x1
+  PASS recipe hbm1201machine:crafting_materials/nugget_uranium_from_billet_uranium = hbm1201resource:nugget_uranium x6
+  PASS recipe hbm1201machine:crafting_materials/billet_u235_from_ingot = hbm1201resource:billet_u235 x3
+  PASS recipe hbm1201machine:crafting_materials/ingot_th232_from_billet_th232 = hbm1201resource:ingot_th232 x2
+  PASS recipe hbm1201machine:crafting_materials/billet_australium_lesser_from_nugget = hbm1201resource:billet_australium_lesser x1
+  PASS recipe hbm1201machine:crafting_materials/nugget_australium_lesser_from_billet_australium_lesser = hbm1201resource:nugget_australium_lesser x6
+  PASS recipe hbm1201machine:crafting_materials/billet_nuclear_waste_from_nugget = hbm1201resource:billet_nuclear_waste x1
+  PASS supercomputer/bigasstank/excavator/rockmill port tables
+  PASS large machine relocation machine_bigasstank
+  PASS large machine relocation machine_supercomputer
+  PASS large machine relocation machine_rockmill
+  PASS no load exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/machine-crafting-20270101-165217.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/machine-crafting-20270101-165217.rcon.txt
+[machine-crafting] PASS

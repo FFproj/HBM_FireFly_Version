@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:smoke",
+    "hbm1201resource:smoke_leaded",
+    "hbm1201resource:smoke_poison"
+  ]
+}

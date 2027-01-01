@@ -1,0 +1,5 @@
+nml at 592 82 160 biome=true surface=hbm1201nuclear:waste_earth
+Marked chunk [37, 10] in minecraft:overworld to be force loaded
+
+Stopping the server
+

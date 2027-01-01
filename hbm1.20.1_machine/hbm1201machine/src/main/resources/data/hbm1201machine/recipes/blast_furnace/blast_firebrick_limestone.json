@@ -1,0 +1,17 @@
+{
+  "type": "hbm1201machine:blast_furnace",
+  "inputs": [
+    {
+      "tag": "forge:dusts/limestone",
+      "count": 1
+    },
+    {
+      "item": "minecraft:clay_ball",
+      "count": 6
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:ingot_firebrick",
+    "count": 8
+  }
+}

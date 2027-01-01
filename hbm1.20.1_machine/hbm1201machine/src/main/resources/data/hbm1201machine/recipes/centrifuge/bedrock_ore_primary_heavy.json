@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_primary_heavy"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:fragment_tungsten",
+      "count": 9
+    },
+    {
+      "item": "hbm1201resource:fragment_lead",
+      "count": 9
+    }
+  ]
+}

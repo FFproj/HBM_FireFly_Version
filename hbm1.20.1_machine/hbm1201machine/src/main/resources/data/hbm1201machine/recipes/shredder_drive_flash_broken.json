@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:shredder",
+  "ingredient": {
+    "item": "hbm1201machine:drive_flash_broken"
+  },
+  "result": {
+    "item": "hbm1201resource:powder_polymer",
+    "count": 2
+  }
+}

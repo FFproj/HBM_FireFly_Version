@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:gas_centrifuge",
+  "stage": "LEUF6",
+  "consumed": 300,
+  "produced": 200,
+  "output": "MEUF6",
+  "high_speed": false,
+  "results": [
+    { "item": "hbm1201resource:nugget_u238", "count": 1 },
+    { "item": "hbm1201resource:fluorite", "count": 1 }
+  ]
+}

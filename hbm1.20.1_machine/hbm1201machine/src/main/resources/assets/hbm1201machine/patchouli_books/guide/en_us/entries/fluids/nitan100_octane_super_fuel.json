@@ -1,0 +1,12 @@
+{
+  "name": "NITAN© 100 Octane Super Fuel",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "NITAN© 100 octane super fuel can be produced by mixing $(l:fluids/mercury)mercury$(), $(l:fluids/kerosene)kerosene$(), and nitanium blend together. It is used as a combustible $(l:fluids/type_fuels)fuel$() source for power production."
+    }
+  ]
+}

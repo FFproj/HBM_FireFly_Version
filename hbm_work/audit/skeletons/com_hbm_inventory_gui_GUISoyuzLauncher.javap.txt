@@ -1,0 +1,881 @@
+Compiled from "GUISoyuzLauncher.java"
+public class com.hbm.inventory.gui.GUISoyuzLauncher extends com.hbm.inventory.gui.GuiInfoContainer {
+  private static net.minecraft.util.ResourceLocation texture;
+
+  private com.hbm.tileentity.machine.TileEntitySoyuzLauncher launcher;
+
+  public com.hbm.inventory.gui.GUISoyuzLauncher(net.minecraft.entity.player.InventoryPlayer, com.hbm.tileentity.machine.TileEntitySoyuzLauncher);
+    Code:
+       0: aload_0
+       1: new           #13                 // class com/hbm/inventory/container/ContainerSoyuzLauncher
+       4: dup
+       5: aload_1
+       6: aload_2
+       7: invokespecial #15                 // Method com/hbm/inventory/container/ContainerSoyuzLauncher."<init>":(Lnet/minecraft/entity/player/InventoryPlayer;Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;)V
+      10: invokespecial #18                 // Method com/hbm/inventory/gui/GuiInfoContainer."<init>":(Lnet/minecraft/inventory/Container;)V
+      13: aload_0
+      14: aload_2
+      15: putfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+      18: aload_0
+      19: sipush        176
+      22: putfield      #24                 // Field field_146999_f:I
+      25: aload_0
+      26: sipush        222
+      29: putfield      #27                 // Field field_147000_g:I
+      32: return
+
+  public void func_73863_a(int, int, float);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: iload_2
+       3: fload_3
+       4: invokespecial #36                 // Method com/hbm/inventory/gui/GuiInfoContainer.func_73863_a:(IIF)V
+       7: aload_0
+       8: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+      11: getfield      #42                 // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.tanks:[Lcom/hbm/inventory/fluid/tank/FluidTank;
+      14: iconst_0
+      15: aaload
+      16: aload_0
+      17: iload_1
+      18: iload_2
+      19: aload_0
+      20: getfield      #45                 // Field field_147003_i:I
+      23: bipush        8
+      25: iadd
+      26: aload_0
+      27: getfield      #48                 // Field field_147009_r:I
+      30: bipush        36
+      32: iadd
+      33: bipush        16
+      35: bipush        52
+      37: invokevirtual #54                 // Method com/hbm/inventory/fluid/tank/FluidTank.renderTankInfo:(Lcom/hbm/inventory/gui/GuiInfoContainer;IIIIII)V
+      40: aload_0
+      41: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+      44: getfield      #42                 // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.tanks:[Lcom/hbm/inventory/fluid/tank/FluidTank;
+      47: iconst_1
+      48: aaload
+      49: aload_0
+      50: iload_1
+      51: iload_2
+      52: aload_0
+      53: getfield      #45                 // Field field_147003_i:I
+      56: bipush        26
+      58: iadd
+      59: aload_0
+      60: getfield      #48                 // Field field_147009_r:I
+      63: bipush        36
+      65: iadd
+      66: bipush        16
+      68: bipush        52
+      70: invokevirtual #54                 // Method com/hbm/inventory/fluid/tank/FluidTank.renderTankInfo:(Lcom/hbm/inventory/gui/GuiInfoContainer;IIIIII)V
+      73: aload_0
+      74: aload_0
+      75: iload_1
+      76: iload_2
+      77: aload_0
+      78: getfield      #45                 // Field field_147003_i:I
+      81: bipush        49
+      83: iadd
+      84: aload_0
+      85: getfield      #48                 // Field field_147009_r:I
+      88: bipush        72
+      90: iadd
+      91: bipush        6
+      93: bipush        34
+      95: aload_0
+      96: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+      99: getfield      #58                 // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.power:J
+     102: aload_0
+     103: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     106: pop
+     107: ldc2_w        #59                 // long 1000000l
+     110: invokevirtual #64                 // Method drawElectricityInfo:(Lcom/hbm/inventory/gui/GuiInfoContainer;IIIIIIJJ)V
+     113: aload_0
+     114: iload_1
+     115: iload_2
+     116: aload_0
+     117: getfield      #45                 // Field field_147003_i:I
+     120: bipush        43
+     122: iadd
+     123: aload_0
+     124: getfield      #48                 // Field field_147009_r:I
+     127: bipush        17
+     129: iadd
+     130: bipush        18
+     132: bipush        18
+     134: iload_1
+     135: iload_2
+     136: iconst_1
+     137: anewarray     #66                 // class java/lang/String
+     140: dup
+     141: iconst_0
+     142: ldc           #68                 // String The Soyuz goes here
+     144: aastore
+     145: invokevirtual #72                 // Method drawCustomInfoStat:(IIIIIIII[Ljava/lang/String;)V
+     148: aload_0
+     149: iload_1
+     150: iload_2
+     151: aload_0
+     152: getfield      #45                 // Field field_147003_i:I
+     155: bipush        43
+     157: iadd
+     158: aload_0
+     159: getfield      #48                 // Field field_147009_r:I
+     162: bipush        35
+     164: iadd
+     165: bipush        18
+     167: bipush        18
+     169: iload_1
+     170: iload_2
+     171: iconst_1
+     172: anewarray     #66                 // class java/lang/String
+     175: dup
+     176: iconst_0
+     177: ldc           #74                 // String Designator only for CARGO MODE
+     179: aastore
+     180: invokevirtual #72                 // Method drawCustomInfoStat:(IIIIIIII[Ljava/lang/String;)V
+     183: aload_0
+     184: iload_1
+     185: iload_2
+     186: aload_0
+     187: getfield      #45                 // Field field_147003_i:I
+     190: sipush        133
+     193: iadd
+     194: aload_0
+     195: getfield      #48                 // Field field_147009_r:I
+     198: bipush        17
+     200: iadd
+     201: bipush        18
+     203: bipush        18
+     205: iload_1
+     206: iload_2
+     207: iconst_1
+     208: anewarray     #66                 // class java/lang/String
+     211: dup
+     212: iconst_0
+     213: ldc           #76                 // String The payload for SATELLITE MODE
+     215: aastore
+     216: invokevirtual #72                 // Method drawCustomInfoStat:(IIIIIIII[Ljava/lang/String;)V
+     219: aload_0
+     220: iload_1
+     221: iload_2
+     222: aload_0
+     223: getfield      #45                 // Field field_147003_i:I
+     226: sipush        133
+     229: iadd
+     230: aload_0
+     231: getfield      #48                 // Field field_147009_r:I
+     234: bipush        35
+     236: iadd
+     237: bipush        18
+     239: bipush        18
+     241: iload_1
+     242: iload_2
+     243: iconst_1
+     244: anewarray     #66                 // class java/lang/String
+     247: dup
+     248: iconst_0
+     249: ldc           #78                 // String The orbital module for special payloads
+     251: aastore
+     252: invokevirtual #72                 // Method drawCustomInfoStat:(IIIIIIII[Ljava/lang/String;)V
+     255: aload_0
+     256: iload_1
+     257: iload_2
+     258: aload_0
+     259: getfield      #45                 // Field field_147003_i:I
+     262: bipush        88
+     264: iadd
+     265: aload_0
+     266: getfield      #48                 // Field field_147009_r:I
+     269: bipush        17
+     271: iadd
+     272: bipush        18
+     274: bipush        18
+     276: iload_1
+     277: iload_2
+     278: iconst_1
+     279: anewarray     #66                 // class java/lang/String
+     282: dup
+     283: iconst_0
+     284: ldc           #80                 // String SATELLITE MODE
+     286: aastore
+     287: invokevirtual #72                 // Method drawCustomInfoStat:(IIIIIIII[Ljava/lang/String;)V
+     290: aload_0
+     291: iload_1
+     292: iload_2
+     293: aload_0
+     294: getfield      #45                 // Field field_147003_i:I
+     297: bipush        88
+     299: iadd
+     300: aload_0
+     301: getfield      #48                 // Field field_147009_r:I
+     304: bipush        35
+     306: iadd
+     307: bipush        18
+     309: bipush        18
+     311: iload_1
+     312: iload_2
+     313: iconst_1
+     314: anewarray     #66                 // class java/lang/String
+     317: dup
+     318: iconst_0
+     319: ldc           #82                 // String CARGO MODE
+     321: aastore
+     322: invokevirtual #72                 // Method drawCustomInfoStat:(IIIIIIII[Ljava/lang/String;)V
+     325: return
+
+  protected void func_73864_a(int, int, int);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: iload_2
+       3: iload_3
+       4: invokespecial #90                 // Method com/hbm/inventory/gui/GuiInfoContainer.func_73864_a:(III)V
+       7: aload_0
+       8: getfield      #45                 // Field field_147003_i:I
+      11: bipush        88
+      13: iadd
+      14: iload_1
+      15: if_icmpgt     116
+      18: aload_0
+      19: getfield      #45                 // Field field_147003_i:I
+      22: bipush        88
+      24: iadd
+      25: bipush        18
+      27: iadd
+      28: iload_1
+      29: if_icmple     116
+      32: aload_0
+      33: getfield      #48                 // Field field_147009_r:I
+      36: bipush        17
+      38: iadd
+      39: iload_2
+      40: if_icmpge     116
+      43: aload_0
+      44: getfield      #48                 // Field field_147009_r:I
+      47: bipush        17
+      49: iadd
+      50: bipush        18
+      52: iadd
+      53: iload_2
+      54: if_icmplt     116
+      57: aload_0
+      58: getfield      #94                 // Field field_146297_k:Lnet/minecraft/client/Minecraft;
+      61: invokevirtual #100                // Method net/minecraft/client/Minecraft.func_147118_V:()Lnet/minecraft/client/audio/SoundHandler;
+      64: new           #102                // class net/minecraft/util/ResourceLocation
+      67: dup
+      68: ldc           #104                // String gui.button.press
+      70: invokespecial #107                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+      73: fconst_1
+      74: invokestatic  #113                // Method net/minecraft/client/audio/PositionedSoundRecord.func_147674_a:(Lnet/minecraft/util/ResourceLocation;F)Lnet/minecraft/client/audio/PositionedSoundRecord;
+      77: invokevirtual #119                // Method net/minecraft/client/audio/SoundHandler.func_147682_a:(Lnet/minecraft/client/audio/ISound;)V
+      80: getstatic     #125                // Field com/hbm/packet/PacketDispatcher.wrapper:Lcom/hbm/main/NetworkHandler;
+      83: new           #127                // class com/hbm/packet/toserver/AuxButtonPacket
+      86: dup
+      87: aload_0
+      88: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+      91: getfield      #130                // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.field_145851_c:I
+      94: aload_0
+      95: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+      98: getfield      #133                // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.field_145848_d:I
+     101: aload_0
+     102: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     105: getfield      #136                // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.field_145849_e:I
+     108: iconst_0
+     109: iconst_0
+     110: invokespecial #139                // Method com/hbm/packet/toserver/AuxButtonPacket."<init>":(IIIII)V
+     113: invokevirtual #145                // Method com/hbm/main/NetworkHandler.sendToServer:(Lcpw/mods/fml/common/network/simpleimpl/IMessage;)V
+     116: aload_0
+     117: getfield      #45                 // Field field_147003_i:I
+     120: bipush        88
+     122: iadd
+     123: iload_1
+     124: if_icmpgt     225
+     127: aload_0
+     128: getfield      #45                 // Field field_147003_i:I
+     131: bipush        88
+     133: iadd
+     134: bipush        18
+     136: iadd
+     137: iload_1
+     138: if_icmple     225
+     141: aload_0
+     142: getfield      #48                 // Field field_147009_r:I
+     145: bipush        35
+     147: iadd
+     148: iload_2
+     149: if_icmpge     225
+     152: aload_0
+     153: getfield      #48                 // Field field_147009_r:I
+     156: bipush        35
+     158: iadd
+     159: bipush        18
+     161: iadd
+     162: iload_2
+     163: if_icmplt     225
+     166: aload_0
+     167: getfield      #94                 // Field field_146297_k:Lnet/minecraft/client/Minecraft;
+     170: invokevirtual #100                // Method net/minecraft/client/Minecraft.func_147118_V:()Lnet/minecraft/client/audio/SoundHandler;
+     173: new           #102                // class net/minecraft/util/ResourceLocation
+     176: dup
+     177: ldc           #104                // String gui.button.press
+     179: invokespecial #107                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     182: fconst_1
+     183: invokestatic  #113                // Method net/minecraft/client/audio/PositionedSoundRecord.func_147674_a:(Lnet/minecraft/util/ResourceLocation;F)Lnet/minecraft/client/audio/PositionedSoundRecord;
+     186: invokevirtual #119                // Method net/minecraft/client/audio/SoundHandler.func_147682_a:(Lnet/minecraft/client/audio/ISound;)V
+     189: getstatic     #125                // Field com/hbm/packet/PacketDispatcher.wrapper:Lcom/hbm/main/NetworkHandler;
+     192: new           #127                // class com/hbm/packet/toserver/AuxButtonPacket
+     195: dup
+     196: aload_0
+     197: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     200: getfield      #130                // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.field_145851_c:I
+     203: aload_0
+     204: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     207: getfield      #133                // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.field_145848_d:I
+     210: aload_0
+     211: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     214: getfield      #136                // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.field_145849_e:I
+     217: iconst_1
+     218: iconst_0
+     219: invokespecial #139                // Method com/hbm/packet/toserver/AuxButtonPacket."<init>":(IIIII)V
+     222: invokevirtual #145                // Method com/hbm/main/NetworkHandler.sendToServer:(Lcpw/mods/fml/common/network/simpleimpl/IMessage;)V
+     225: aload_0
+     226: getfield      #45                 // Field field_147003_i:I
+     229: sipush        151
+     232: iadd
+     233: iload_1
+     234: if_icmpgt     336
+     237: aload_0
+     238: getfield      #45                 // Field field_147003_i:I
+     241: sipush        151
+     244: iadd
+     245: bipush        18
+     247: iadd
+     248: iload_1
+     249: if_icmple     336
+     252: aload_0
+     253: getfield      #48                 // Field field_147009_r:I
+     256: bipush        17
+     258: iadd
+     259: iload_2
+     260: if_icmpge     336
+     263: aload_0
+     264: getfield      #48                 // Field field_147009_r:I
+     267: bipush        17
+     269: iadd
+     270: bipush        18
+     272: iadd
+     273: iload_2
+     274: if_icmplt     336
+     277: aload_0
+     278: getfield      #94                 // Field field_146297_k:Lnet/minecraft/client/Minecraft;
+     281: invokevirtual #100                // Method net/minecraft/client/Minecraft.func_147118_V:()Lnet/minecraft/client/audio/SoundHandler;
+     284: new           #102                // class net/minecraft/util/ResourceLocation
+     287: dup
+     288: ldc           #104                // String gui.button.press
+     290: invokespecial #107                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+     293: fconst_1
+     294: invokestatic  #113                // Method net/minecraft/client/audio/PositionedSoundRecord.func_147674_a:(Lnet/minecraft/util/ResourceLocation;F)Lnet/minecraft/client/audio/PositionedSoundRecord;
+     297: invokevirtual #119                // Method net/minecraft/client/audio/SoundHandler.func_147682_a:(Lnet/minecraft/client/audio/ISound;)V
+     300: getstatic     #125                // Field com/hbm/packet/PacketDispatcher.wrapper:Lcom/hbm/main/NetworkHandler;
+     303: new           #127                // class com/hbm/packet/toserver/AuxButtonPacket
+     306: dup
+     307: aload_0
+     308: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     311: getfield      #130                // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.field_145851_c:I
+     314: aload_0
+     315: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     318: getfield      #133                // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.field_145848_d:I
+     321: aload_0
+     322: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     325: getfield      #136                // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.field_145849_e:I
+     328: iconst_0
+     329: iconst_1
+     330: invokespecial #139                // Method com/hbm/packet/toserver/AuxButtonPacket."<init>":(IIIII)V
+     333: invokevirtual #145                // Method com/hbm/main/NetworkHandler.sendToServer:(Lcpw/mods/fml/common/network/simpleimpl/IMessage;)V
+     336: return
+
+  protected void func_146979_b(int, int);
+    Code:
+       0: aload_0
+       1: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+       4: invokevirtual #154                // Method com/hbm/tileentity/machine/TileEntitySoyuzLauncher.func_145818_k_:()Z
+       7: ifeq          20
+      10: aload_0
+      11: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+      14: invokevirtual #158                // Method com/hbm/tileentity/machine/TileEntitySoyuzLauncher.func_145825_b:()Ljava/lang/String;
+      17: goto          34
+      20: aload_0
+      21: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+      24: invokevirtual #158                // Method com/hbm/tileentity/machine/TileEntitySoyuzLauncher.func_145825_b:()Ljava/lang/String;
+      27: iconst_0
+      28: anewarray     #160                // class java/lang/Object
+      31: invokestatic  #166                // Method net/minecraft/client/resources/I18n.func_135052_a:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      34: astore_3
+      35: aload_0
+      36: getfield      #170                // Field field_146289_q:Lnet/minecraft/client/gui/FontRenderer;
+      39: aload_3
+      40: aload_0
+      41: getfield      #24                 // Field field_146999_f:I
+      44: iconst_2
+      45: idiv
+      46: aload_0
+      47: getfield      #170                // Field field_146289_q:Lnet/minecraft/client/gui/FontRenderer;
+      50: aload_3
+      51: invokevirtual #176                // Method net/minecraft/client/gui/FontRenderer.func_78256_a:(Ljava/lang/String;)I
+      54: iconst_2
+      55: idiv
+      56: isub
+      57: bipush        6
+      59: ldc           #177                // int 4210752
+      61: invokevirtual #181                // Method net/minecraft/client/gui/FontRenderer.func_78276_b:(Ljava/lang/String;III)I
+      64: pop
+      65: aload_0
+      66: getfield      #170                // Field field_146289_q:Lnet/minecraft/client/gui/FontRenderer;
+      69: ldc           #183                // String container.inventory
+      71: iconst_0
+      72: anewarray     #160                // class java/lang/Object
+      75: invokestatic  #166                // Method net/minecraft/client/resources/I18n.func_135052_a:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      78: bipush        8
+      80: aload_0
+      81: getfield      #27                 // Field field_147000_g:I
+      84: bipush        96
+      86: isub
+      87: iconst_2
+      88: iadd
+      89: ldc           #177                // int 4210752
+      91: invokevirtual #181                // Method net/minecraft/client/gui/FontRenderer.func_78276_b:(Ljava/lang/String;III)I
+      94: pop
+      95: new           #185                // class java/lang/StringBuilder
+      98: dup
+      99: invokespecial #188                // Method java/lang/StringBuilder."<init>":()V
+     102: ldc           #190                // String
+     104: invokevirtual #194                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     107: aload_0
+     108: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     111: getfield      #197                // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.countdown:I
+     114: bipush        20
+     116: idiv
+     117: invokevirtual #200                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     120: invokevirtual #203                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     123: astore        4
+     125: new           #185                // class java/lang/StringBuilder
+     128: dup
+     129: invokespecial #188                // Method java/lang/StringBuilder."<init>":()V
+     132: ldc           #190                // String
+     134: invokevirtual #194                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     137: aload_0
+     138: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     141: getfield      #197                // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.countdown:I
+     144: bipush        20
+     146: irem
+     147: iconst_5
+     148: imul
+     149: invokevirtual #200                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     152: invokevirtual #203                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     155: astore        5
+     157: aload         4
+     159: invokevirtual #207                // Method java/lang/String.length:()I
+     162: iconst_1
+     163: if_icmpne     188
+     166: new           #185                // class java/lang/StringBuilder
+     169: dup
+     170: invokespecial #188                // Method java/lang/StringBuilder."<init>":()V
+     173: ldc           #209                // String 0
+     175: invokevirtual #194                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     178: aload         4
+     180: invokevirtual #194                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     183: invokevirtual #203                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     186: astore        4
+     188: aload         5
+     190: invokevirtual #207                // Method java/lang/String.length:()I
+     193: iconst_1
+     194: if_icmpne     219
+     197: new           #185                // class java/lang/StringBuilder
+     200: dup
+     201: invokespecial #188                // Method java/lang/StringBuilder."<init>":()V
+     204: aload         5
+     206: invokevirtual #194                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     209: ldc           #209                // String 0
+     211: invokevirtual #194                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     214: invokevirtual #203                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     217: astore        5
+     219: ldc           #210                // float 0.5f
+     221: fstore        6
+     223: fload         6
+     225: fload         6
+     227: fconst_1
+     228: invokestatic  #216                // Method org/lwjgl/opengl/GL11.glScalef:(FFF)V
+     231: aload_0
+     232: getfield      #170                // Field field_146289_q:Lnet/minecraft/client/gui/FontRenderer;
+     235: new           #185                // class java/lang/StringBuilder
+     238: dup
+     239: invokespecial #188                // Method java/lang/StringBuilder."<init>":()V
+     242: aload         4
+     244: invokevirtual #194                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     247: ldc           #218                // String :
+     249: invokevirtual #194                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     252: aload         5
+     254: invokevirtual #194                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     257: invokevirtual #203                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     260: ldc           #219                // float 153.5f
+     262: fload         6
+     264: fdiv
+     265: f2i
+     266: ldc           #220                // float 37.5f
+     268: fload         6
+     270: fdiv
+     271: f2i
+     272: ldc           #221                // int 16711680
+     274: invokevirtual #181                // Method net/minecraft/client/gui/FontRenderer.func_78276_b:(Ljava/lang/String;III)I
+     277: pop
+     278: fconst_1
+     279: fload         6
+     281: fdiv
+     282: fconst_1
+     283: fload         6
+     285: fdiv
+     286: fconst_1
+     287: invokestatic  #216                // Method org/lwjgl/opengl/GL11.glScalef:(FFF)V
+     290: return
+
+  protected void func_146976_a(float, int, int);
+    Code:
+       0: fconst_1
+       1: fconst_1
+       2: fconst_1
+       3: fconst_1
+       4: invokestatic  #233                // Method org/lwjgl/opengl/GL11.glColor4f:(FFFF)V
+       7: invokestatic  #237                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      10: invokevirtual #241                // Method net/minecraft/client/Minecraft.func_110434_K:()Lnet/minecraft/client/renderer/texture/TextureManager;
+      13: getstatic     #243                // Field texture:Lnet/minecraft/util/ResourceLocation;
+      16: invokevirtual #249                // Method net/minecraft/client/renderer/texture/TextureManager.func_110577_a:(Lnet/minecraft/util/ResourceLocation;)V
+      19: aload_0
+      20: aload_0
+      21: getfield      #45                 // Field field_147003_i:I
+      24: aload_0
+      25: getfield      #48                 // Field field_147009_r:I
+      28: iconst_0
+      29: iconst_0
+      30: aload_0
+      31: getfield      #24                 // Field field_146999_f:I
+      34: aload_0
+      35: getfield      #27                 // Field field_147000_g:I
+      38: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+      41: aload_0
+      42: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+      45: ldc2_w        #254                // long 34l
+      48: invokevirtual #259                // Method com/hbm/tileentity/machine/TileEntitySoyuzLauncher.getPowerScaled:(J)J
+      51: l2i
+      52: istore        4
+      54: aload_0
+      55: aload_0
+      56: getfield      #45                 // Field field_147003_i:I
+      59: bipush        49
+      61: iadd
+      62: aload_0
+      63: getfield      #48                 // Field field_147009_r:I
+      66: bipush        106
+      68: iadd
+      69: iload         4
+      71: isub
+      72: sipush        194
+      75: bipush        52
+      77: iload         4
+      79: isub
+      80: bipush        6
+      82: iload         4
+      84: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+      87: aload_0
+      88: aload_0
+      89: getfield      #45                 // Field field_147003_i:I
+      92: bipush        61
+      94: iadd
+      95: aload_0
+      96: getfield      #48                 // Field field_147009_r:I
+      99: bipush        17
+     101: iadd
+     102: sipush        176
+     105: aload_0
+     106: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     109: invokevirtual #262                // Method com/hbm/tileentity/machine/TileEntitySoyuzLauncher.hasRocket:()Z
+     112: ifeq          120
+     115: bipush        18
+     117: goto          121
+     120: iconst_0
+     121: iadd
+     122: iconst_0
+     123: bipush        18
+     125: bipush        18
+     127: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+     130: aload_0
+     131: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     134: invokevirtual #265                // Method com/hbm/tileentity/machine/TileEntitySoyuzLauncher.designator:()I
+     137: istore        5
+     139: iload         5
+     141: ifle          178
+     144: aload_0
+     145: aload_0
+     146: getfield      #45                 // Field field_147003_i:I
+     149: bipush        61
+     151: iadd
+     152: aload_0
+     153: getfield      #48                 // Field field_147009_r:I
+     156: bipush        35
+     158: iadd
+     159: sipush        176
+     162: iload         5
+     164: iconst_1
+     165: isub
+     166: bipush        18
+     168: imul
+     169: iadd
+     170: iconst_0
+     171: bipush        18
+     173: bipush        18
+     175: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+     178: aload_0
+     179: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     182: getfield      #269                // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.mode:B
+     185: istore        6
+     187: aload_0
+     188: aload_0
+     189: getfield      #45                 // Field field_147003_i:I
+     192: bipush        88
+     194: iadd
+     195: aload_0
+     196: getfield      #48                 // Field field_147009_r:I
+     199: bipush        17
+     201: iadd
+     202: iload         6
+     204: bipush        18
+     206: imul
+     207: iadd
+     208: sipush        176
+     211: bipush        18
+     213: iload         6
+     215: bipush        18
+     217: imul
+     218: iadd
+     219: bipush        18
+     221: bipush        18
+     223: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+     226: aload_0
+     227: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     230: invokevirtual #272                // Method com/hbm/tileentity/machine/TileEntitySoyuzLauncher.orbital:()I
+     233: istore        7
+     235: iload         7
+     237: ifle          274
+     240: aload_0
+     241: aload_0
+     242: getfield      #45                 // Field field_147003_i:I
+     245: bipush        115
+     247: iadd
+     248: aload_0
+     249: getfield      #48                 // Field field_147009_r:I
+     252: bipush        35
+     254: iadd
+     255: sipush        176
+     258: iload         7
+     260: iconst_1
+     261: isub
+     262: bipush        18
+     264: imul
+     265: iadd
+     266: iconst_0
+     267: bipush        18
+     269: bipush        18
+     271: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+     274: aload_0
+     275: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     278: invokevirtual #275                // Method com/hbm/tileentity/machine/TileEntitySoyuzLauncher.satellite:()I
+     281: istore        8
+     283: iload         8
+     285: ifle          322
+     288: aload_0
+     289: aload_0
+     290: getfield      #45                 // Field field_147003_i:I
+     293: bipush        115
+     295: iadd
+     296: aload_0
+     297: getfield      #48                 // Field field_147009_r:I
+     300: bipush        17
+     302: iadd
+     303: sipush        176
+     306: iload         8
+     308: iconst_1
+     309: isub
+     310: bipush        18
+     312: imul
+     313: iadd
+     314: iconst_0
+     315: bipush        18
+     317: bipush        18
+     319: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+     322: aload_0
+     323: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     326: getfield      #279                // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.starting:Z
+     329: ifeq          360
+     332: aload_0
+     333: aload_0
+     334: getfield      #45                 // Field field_147003_i:I
+     337: sipush        151
+     340: iadd
+     341: aload_0
+     342: getfield      #48                 // Field field_147009_r:I
+     345: bipush        17
+     347: iadd
+     348: sipush        176
+     351: bipush        54
+     353: bipush        18
+     355: bipush        18
+     357: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+     360: aload_0
+     361: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     364: invokevirtual #282                // Method com/hbm/tileentity/machine/TileEntitySoyuzLauncher.hasFuel:()Z
+     367: ifeq          399
+     370: aload_0
+     371: aload_0
+     372: getfield      #45                 // Field field_147003_i:I
+     375: bipush        13
+     377: iadd
+     378: aload_0
+     379: getfield      #48                 // Field field_147009_r:I
+     382: bipush        23
+     384: iadd
+     385: sipush        212
+     388: iconst_0
+     389: bipush        6
+     391: bipush        8
+     393: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+     396: goto          425
+     399: aload_0
+     400: aload_0
+     401: getfield      #45                 // Field field_147003_i:I
+     404: bipush        13
+     406: iadd
+     407: aload_0
+     408: getfield      #48                 // Field field_147009_r:I
+     411: bipush        23
+     413: iadd
+     414: sipush        218
+     417: iconst_0
+     418: bipush        6
+     420: bipush        8
+     422: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+     425: aload_0
+     426: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     429: invokevirtual #285                // Method com/hbm/tileentity/machine/TileEntitySoyuzLauncher.hasOxy:()Z
+     432: ifeq          464
+     435: aload_0
+     436: aload_0
+     437: getfield      #45                 // Field field_147003_i:I
+     440: bipush        31
+     442: iadd
+     443: aload_0
+     444: getfield      #48                 // Field field_147009_r:I
+     447: bipush        23
+     449: iadd
+     450: sipush        212
+     453: iconst_0
+     454: bipush        6
+     456: bipush        8
+     458: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+     461: goto          490
+     464: aload_0
+     465: aload_0
+     466: getfield      #45                 // Field field_147003_i:I
+     469: bipush        31
+     471: iadd
+     472: aload_0
+     473: getfield      #48                 // Field field_147009_r:I
+     476: bipush        23
+     478: iadd
+     479: sipush        218
+     482: iconst_0
+     483: bipush        6
+     485: bipush        8
+     487: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+     490: aload_0
+     491: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     494: invokevirtual #288                // Method com/hbm/tileentity/machine/TileEntitySoyuzLauncher.hasPower:()Z
+     497: ifeq          529
+     500: aload_0
+     501: aload_0
+     502: getfield      #45                 // Field field_147003_i:I
+     505: bipush        49
+     507: iadd
+     508: aload_0
+     509: getfield      #48                 // Field field_147009_r:I
+     512: bipush        59
+     514: iadd
+     515: sipush        212
+     518: iconst_0
+     519: bipush        6
+     521: bipush        8
+     523: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+     526: goto          555
+     529: aload_0
+     530: aload_0
+     531: getfield      #45                 // Field field_147003_i:I
+     534: bipush        49
+     536: iadd
+     537: aload_0
+     538: getfield      #48                 // Field field_147009_r:I
+     541: bipush        59
+     543: iadd
+     544: sipush        218
+     547: iconst_0
+     548: bipush        6
+     550: bipush        8
+     552: invokevirtual #253                // Method func_73729_b:(IIIIII)V
+     555: aload_0
+     556: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     559: getfield      #42                 // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.tanks:[Lcom/hbm/inventory/fluid/tank/FluidTank;
+     562: iconst_0
+     563: aaload
+     564: aload_0
+     565: getfield      #45                 // Field field_147003_i:I
+     568: bipush        8
+     570: iadd
+     571: aload_0
+     572: getfield      #48                 // Field field_147009_r:I
+     575: bipush        88
+     577: iadd
+     578: aload_0
+     579: getfield      #291                // Field field_73735_i:F
+     582: f2d
+     583: bipush        16
+     585: bipush        52
+     587: invokevirtual #295                // Method com/hbm/inventory/fluid/tank/FluidTank.renderTank:(IIDII)V
+     590: aload_0
+     591: getfield      #20                 // Field launcher:Lcom/hbm/tileentity/machine/TileEntitySoyuzLauncher;
+     594: getfield      #42                 // Field com/hbm/tileentity/machine/TileEntitySoyuzLauncher.tanks:[Lcom/hbm/inventory/fluid/tank/FluidTank;
+     597: iconst_1
+     598: aaload
+     599: aload_0
+     600: getfield      #45                 // Field field_147003_i:I
+     603: bipush        26
+     605: iadd
+     606: aload_0
+     607: getfield      #48                 // Field field_147009_r:I
+     610: bipush        88
+     612: iadd
+     613: aload_0
+     614: getfield      #291                // Field field_73735_i:F
+     617: f2d
+     618: bipush        16
+     620: bipush        52
+     622: invokevirtual #295                // Method com/hbm/inventory/fluid/tank/FluidTank.renderTank:(IIDII)V
+     625: return
+
+  static {};
+    Code:
+       0: new           #102                // class net/minecraft/util/ResourceLocation
+       3: dup
+       4: ldc_w         #304                // String hbm:textures/gui/gui_soyuz.png
+       7: invokespecial #107                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+      10: putstatic     #243                // Field texture:Lnet/minecraft/util/ResourceLocation;
+      13: return
+}

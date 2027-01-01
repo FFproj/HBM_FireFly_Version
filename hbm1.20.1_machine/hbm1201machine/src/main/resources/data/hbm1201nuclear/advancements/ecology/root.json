@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "hbm1201nuclear:dirt_dead"
+    },
+    "title": {
+      "translate": "advancements.hbm1201nuclear.root.title"
+    },
+    "description": {
+      "translate": "advancements.hbm1201nuclear.root.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "background": "minecraft:textures/block/coarse_dirt.png"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "hbm1201nuclear:dirt_dead"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_item"
+    ]
+  ],
+  "rewards": {
+    "experience": 5
+  }
+}

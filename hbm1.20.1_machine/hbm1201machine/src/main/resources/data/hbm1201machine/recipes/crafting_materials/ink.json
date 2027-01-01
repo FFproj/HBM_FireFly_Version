@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FPF",
+    "PIP",
+    "FPF"
+  ],
+  "key": {
+    "F": {
+      "item": "minecraft:poppy"
+    },
+    "P": {
+      "item": "hbm1201nuclear:armor_polish"
+    },
+    "I": {
+      "item": "minecraft:black_dye"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:ink"
+  }
+}

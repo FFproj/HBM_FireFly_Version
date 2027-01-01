@@ -1,0 +1,12 @@
+{
+  "name": "粉碎机",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_shredder",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "可将矿物粉碎为粉，以得到双倍产量。任何没有粉碎配方的物品也可以被粉碎， 粉碎后产出废料。需要两个粉碎机刀片才能工作，$(l:materials/desh)Desh$()制的粉碎机刀片永不损坏。 每次能够同时处理内部所有槽位中的一个物品，因此填满所有的槽位可以使效 率最大化。"
+    }
+  ]
+}

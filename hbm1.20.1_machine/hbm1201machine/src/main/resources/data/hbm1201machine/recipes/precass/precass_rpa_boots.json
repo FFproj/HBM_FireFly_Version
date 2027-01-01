@@ -1,0 +1,31 @@
+{
+  "type": "hbm1201machine:precass",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_armor_ajr"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_cast_saturn"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_kevlar"
+      },
+      "count": 8
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201nuclear:rpa_boots",
+      "count": 1
+    }
+  ],
+  "duration": 60,
+  "power": 25000
+}

@@ -1,0 +1,72 @@
+Changed the block at 0, 4, 0
+
+Changed the block at 1, 4, 0
+
+Changed the block at 2, 4, 0
+
+[pa] energy=1000000
+
+[pa] temp=123.0
+
+[pa] slot 1 <- minecraft:redstone
+
+[pa] slot 2 <- minecraft:gunpowder
+
+[pa] energy=1000000
+
+[pa] temp=123.0
+
+Changed the block at 5, 4, 0
+
+Changed the block at 6, 4, 0
+
+Changed the block at 6, 4, -1
+
+[pa] energy=1000000
+
+[pa] temp=123.0
+
+[pa] slot 1 <- minecraft:redstone
+
+[pa] slot 2 <- minecraft:gunpowder
+
+[pa] energy=2000000
+
+[pa] temp=123.0
+
+[pa] slot 1 <- hbm1201machine:pa_coil_gold
+
+[pa] energy=1000000
+
+[pa] temp=123.0
+
+Changed the block at 10, 4, 0
+
+Changed the block at 11, 4, 0
+
+Changed the block at 12, 4, 0
+
+Changed the block at 13, 4, 0
+
+[pa] energy=1000000
+
+[pa] temp=123.0
+
+[pa] slot 1 <- minecraft:redstone
+
+[pa] slot 2 <- minecraft:gunpowder
+
+[pa] energy=1000000
+
+[pa] temp=123.0
+
+[pa] energy=1000000
+
+[pa] temp=123.0
+
+[pa] slot 1 <- hbm1201machine:pa_coil_gold
+
+[pa] energy=1000000
+
+[pa] temp=123.0
+

@@ -1,0 +1,25 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 1916169,
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/dineutronium"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:depth_brick"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201machine:depth_dnt",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": { "tag": "forge:ores/redstone" },
+  "results": [
+    { "item": "minecraft:redstone", "count": 3 },
+    { "item": "minecraft:redstone", "count": 3 },
+    { "item": "hbm1201resource:ingot_mercury", "count": 1 },
+    { "item": "minecraft:gravel", "count": 1 }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Condenser",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_condenser",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Turns $(l:fluids/steam)low-pressure steam$() back into water. A small condenser can handle 100mB/t, an auxiliary cooling tower 1,000mb/t, a large cooling tower 10,000mB/t and a high-power condenser 1,000,000mB/t. The high-power condenser needs electricity to work, all other condensers work passively.$(br2)An important part of any closed steam cycle, for example for $(l:machines/steamengine)steam engines$(), $(l:machines/crackingtower)cracking towers$() or most nuclear reactors."
+    }
+  ]
+}

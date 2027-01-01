@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "hbm1201machine:block/icf/icf_controller",
+    "side": "hbm1201machine:block/icf/icf_casing",
+    "top": "hbm1201machine:block/icf/icf_casing",
+    "bottom": "hbm1201machine:block/icf/icf_casing"
+  }
+}

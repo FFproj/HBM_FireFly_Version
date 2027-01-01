@@ -1,0 +1,20 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_primary_solvent_actinide"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:bedrock_ore_primary_nosolvent_actinide",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:bedrock_ore_sulfuric_byproduct_actinide",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:bedrock_ore_solvent_byproduct_actinide",
+      "count": 2
+    }
+  ]
+}

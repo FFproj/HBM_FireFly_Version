@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CBC",
+    "BHB",
+    "CBC"
+  ],
+  "key": {
+    "B": {
+      "tag": "forge:plates/cast_tcalloy"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_advanced"
+    },
+    "H": {
+      "item": "hbm1201machine:watz_cooler"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:struct_watz_core"
+  }
+}

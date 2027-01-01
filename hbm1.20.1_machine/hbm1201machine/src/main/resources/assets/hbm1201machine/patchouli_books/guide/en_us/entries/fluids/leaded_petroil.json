@@ -1,0 +1,12 @@
+{
+  "name": "Leaded Petroil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Leaded petroil can be obtained from mixing $(l:fluids/petroil)petroil$() and tetraethyllead antiknock agent. It can only be used as a $(l:fluids/type_fuels)fuel$() source for additional power.$(br2)See also:$(br)$(l:oil/oil1)Basic Oil Processing$()"
+    }
+  ]
+}

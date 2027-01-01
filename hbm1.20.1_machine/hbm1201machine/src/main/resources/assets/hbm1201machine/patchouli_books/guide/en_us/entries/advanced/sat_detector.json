@@ -1,0 +1,20 @@
+{
+  "name": "Wideband Radio Emission Detector Satellite",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The wideband radio emission detector is a type of $(l:advanced/sat_satellite)satellite$() that can detect certain types of high-energy events from the entire map, albeit with low accuracy. The detector can only give a very rough idea of where such an event is taking place, for more accurate results, the area needs to be scanned wither with a $(l:advanced/sat_spysat)spy satellite$() or $(l:advanced/sat_rayscanner)narrowband scanner$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The types of events this satellite can pick up are as follows:$(br)* Mini nuke explosions (low intensity, accuracy <10,000m)$(br)* Radar (medium intensity, accuracy <2,500m)$(br)* Particle accelerator operations (medium intensity, accuracy <2,500m)$(br)Nuclear explosions (high intensity, accuracy <500m)$(br2)Events are timed, medium intense ones are the shortest lived as they only show up for half a second, while other events can show up for multiple seconds or even up to a minute. It is therefore important to scan any given area multiple times in rapid succession to get an accurate result."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "* '$(e)survey$()' will report any recent events that have not timed out yet. The detector's field of view covers the entire map, so there is no range limitations. All detected results are saved to an internal list.$(br)* '$(e)count$()' will write the amount of detected events to RX.$(br)* '$(e)gettype $(e)<index>$()' will write the type (LOW/MEDIUM/HIGH) of the specified event to RX.$(br)* '$(e)getposition $(e)<index>$()' will write the estimated X/Z position of the specified event to RX. The coordinated are separated by semicolon."
+    }
+  ]
+}

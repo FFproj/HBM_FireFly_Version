@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_rad_roasted_crystal",
+    "count": 4
+  },
+  "fluid": {
+    "id": "water",
+    "amount": 250
+  },
+  "result": {
+    "item": "hbm1201resource:bedrock_ore_rad_washed_crystal",
+    "count": 1
+  },
+  "duration": 100
+}

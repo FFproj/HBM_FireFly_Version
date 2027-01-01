@@ -1,0 +1,12 @@
+{
+  "name": "橡胶",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_rubber",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "一种石化产品，衍生自$(l:fluids/unsaturated_hydrocarbons)不饱和烃$()和$(l:materials/sulfur)硫$()。至少需要一台$(l:machines/crackingtower)催化裂化塔$()才能制作。可在所有配方中替代$(l:materials/latex)乳胶$()。"
+    }
+  ]
+}

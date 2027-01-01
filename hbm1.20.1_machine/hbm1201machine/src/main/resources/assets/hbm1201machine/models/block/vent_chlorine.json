@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "hbm1201machine:block/vent_blank",
+    "bottom": "hbm1201machine:block/vent_blank",
+    "side": "hbm1201machine:block/vent_chlorine"
+  }
+}

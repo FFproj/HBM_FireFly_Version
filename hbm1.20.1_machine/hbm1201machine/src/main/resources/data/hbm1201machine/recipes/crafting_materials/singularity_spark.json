@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XAX",
+    "BCB",
+    "XAX"
+  ],
+  "key": {
+    "X": {
+      "item": "hbm1201resource:plate_dineutronium"
+    },
+    "A": {
+      "item": "hbm1201resource:singularity_counter_resonant"
+    },
+    "B": {
+      "item": "hbm1201resource:singularity_super_heated"
+    },
+    "C": {
+      "item": "hbm1201resource:black_hole"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:singularity_spark",
+    "count": 1
+  }
+}

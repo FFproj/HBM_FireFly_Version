@@ -1,0 +1,10 @@
+  PASS GUI texture present: processing/gui_furnace_combination.png
+  PASS no server/recipe exceptions
+  PASS coal baked into one coke_coal
+  PASS output tank holds 100 mB coalcreosote
+  PASS input consumed
+  PASS combination menu uses MenuDataBuilder (data=4:0,65978,100,159)
+  PASS no heat: nothing was processed
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/furnace-combination-20261108-124157.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/furnace-combination-20261108-124157.rcon.txt
+[furnace-combination] PASS

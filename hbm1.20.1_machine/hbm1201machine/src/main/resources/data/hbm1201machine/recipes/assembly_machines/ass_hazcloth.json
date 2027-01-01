@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:powder_lead"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:string"
+      },
+      "count": 8
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:hazmat_cloth",
+    "count": 4
+  },
+  "duration": 50,
+  "power": 100
+}

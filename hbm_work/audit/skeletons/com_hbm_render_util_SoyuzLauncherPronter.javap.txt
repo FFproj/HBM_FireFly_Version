@@ -1,0 +1,81 @@
+Compiled from "SoyuzLauncherPronter.java"
+public class com.hbm.render.util.SoyuzLauncherPronter {
+  public com.hbm.render.util.SoyuzLauncherPronter();
+    Code:
+       0: aload_0
+       1: invokespecial #9                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void prontLauncher(double);
+    Code:
+       0: invokestatic  #18                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+       3: sipush        2884
+       6: invokestatic  #22                 // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+       9: invokestatic  #28                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      12: invokevirtual #32                 // Method net/minecraft/client/Minecraft.func_110434_K:()Lnet/minecraft/client/renderer/texture/TextureManager;
+      15: astore_2
+      16: aload_2
+      17: getstatic     #38                 // Field com/hbm/main/ResourceManager.soyuz_launcher_legs_tex:Lnet/minecraft/util/ResourceLocation;
+      20: invokevirtual #44                 // Method net/minecraft/client/renderer/texture/TextureManager.func_110577_a:(Lnet/minecraft/util/ResourceLocation;)V
+      23: getstatic     #48                 // Field com/hbm/main/ResourceManager.soyuz_launcher_legs:Lnet/minecraftforge/client/model/IModelCustom;
+      26: invokeinterface #53,  1           // InterfaceMethod net/minecraftforge/client/model/IModelCustom.renderAll:()V
+      31: aload_2
+      32: getstatic     #56                 // Field com/hbm/main/ResourceManager.soyuz_launcher_table_tex:Lnet/minecraft/util/ResourceLocation;
+      35: invokevirtual #44                 // Method net/minecraft/client/renderer/texture/TextureManager.func_110577_a:(Lnet/minecraft/util/ResourceLocation;)V
+      38: getstatic     #59                 // Field com/hbm/main/ResourceManager.soyuz_launcher_table:Lnet/minecraftforge/client/model/IModelCustom;
+      41: invokeinterface #53,  1           // InterfaceMethod net/minecraftforge/client/model/IModelCustom.renderAll:()V
+      46: aload_2
+      47: getstatic     #62                 // Field com/hbm/main/ResourceManager.soyuz_launcher_tower_base_tex:Lnet/minecraft/util/ResourceLocation;
+      50: invokevirtual #44                 // Method net/minecraft/client/renderer/texture/TextureManager.func_110577_a:(Lnet/minecraft/util/ResourceLocation;)V
+      53: getstatic     #65                 // Field com/hbm/main/ResourceManager.soyuz_launcher_tower_base:Lnet/minecraftforge/client/model/IModelCustom;
+      56: invokeinterface #53,  1           // InterfaceMethod net/minecraftforge/client/model/IModelCustom.renderAll:()V
+      61: invokestatic  #18                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+      64: aload_2
+      65: getstatic     #68                 // Field com/hbm/main/ResourceManager.soyuz_launcher_tower_tex:Lnet/minecraft/util/ResourceLocation;
+      68: invokevirtual #44                 // Method net/minecraft/client/renderer/texture/TextureManager.func_110577_a:(Lnet/minecraft/util/ResourceLocation;)V
+      71: dconst_0
+      72: ldc2_w        #69                 // double 5.5d
+      75: ldc2_w        #69                 // double 5.5d
+      78: invokestatic  #74                 // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+      81: dload_0
+      82: dconst_1
+      83: dconst_0
+      84: dconst_0
+      85: invokestatic  #78                 // Method org/lwjgl/opengl/GL11.glRotated:(DDDD)V
+      88: dconst_0
+      89: ldc2_w        #79                 // double -5.5d
+      92: ldc2_w        #79                 // double -5.5d
+      95: invokestatic  #74                 // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+      98: getstatic     #83                 // Field com/hbm/main/ResourceManager.soyuz_launcher_tower:Lnet/minecraftforge/client/model/IModelCustom;
+     101: invokeinterface #53,  1           // InterfaceMethod net/minecraftforge/client/model/IModelCustom.renderAll:()V
+     106: invokestatic  #86                 // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     109: aload_2
+     110: getstatic     #89                 // Field com/hbm/main/ResourceManager.soyuz_launcher_support_base_tex:Lnet/minecraft/util/ResourceLocation;
+     113: invokevirtual #44                 // Method net/minecraft/client/renderer/texture/TextureManager.func_110577_a:(Lnet/minecraft/util/ResourceLocation;)V
+     116: getstatic     #92                 // Field com/hbm/main/ResourceManager.soyuz_launcher_support_base:Lnet/minecraftforge/client/model/IModelCustom;
+     119: invokeinterface #53,  1           // InterfaceMethod net/minecraftforge/client/model/IModelCustom.renderAll:()V
+     124: invokestatic  #18                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+     127: aload_2
+     128: getstatic     #95                 // Field com/hbm/main/ResourceManager.soyuz_launcher_support_tex:Lnet/minecraft/util/ResourceLocation;
+     131: invokevirtual #44                 // Method net/minecraft/client/renderer/texture/TextureManager.func_110577_a:(Lnet/minecraft/util/ResourceLocation;)V
+     134: dconst_0
+     135: ldc2_w        #69                 // double 5.5d
+     138: ldc2_w        #96                 // double -6.5d
+     141: invokestatic  #74                 // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+     144: dload_0
+     145: ldc2_w        #98                 // double -1.0d
+     148: dconst_0
+     149: dconst_0
+     150: invokestatic  #78                 // Method org/lwjgl/opengl/GL11.glRotated:(DDDD)V
+     153: dconst_0
+     154: ldc2_w        #79                 // double -5.5d
+     157: ldc2_w        #100                // double 6.5d
+     160: invokestatic  #74                 // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+     163: getstatic     #104                // Field com/hbm/main/ResourceManager.soyuz_launcher_support:Lnet/minecraftforge/client/model/IModelCustom;
+     166: invokeinterface #53,  1           // InterfaceMethod net/minecraftforge/client/model/IModelCustom.renderAll:()V
+     171: invokestatic  #86                 // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     174: sipush        2884
+     177: invokestatic  #107                // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+     180: invokestatic  #86                 // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     183: return
+}

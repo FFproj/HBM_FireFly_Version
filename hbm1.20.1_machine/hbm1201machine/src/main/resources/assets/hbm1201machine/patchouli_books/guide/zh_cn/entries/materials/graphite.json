@@ -1,0 +1,12 @@
+{
+  "name": "石墨",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_graphite",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "通过锻压焦炭获取。用于核反应堆、电弧炉电极，也可作为部分坩埚配方中碳的来源。"
+    }
+  ]
+}

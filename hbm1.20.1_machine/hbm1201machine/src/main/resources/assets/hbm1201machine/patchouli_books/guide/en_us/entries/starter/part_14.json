@@ -1,0 +1,12 @@
+{
+  "name": "The Chicago Pile (Legacy)",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201machine:block_graphite",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The old $(l)Chicago Pile$() is kept in this port only as legacy blocks and items marked `Legacy`. The graphite blocks and fuel/control rods exist for compatibility and the creative tab, but drilling, rod insertion, neutron simulation and breeding are not implemented yet.$(br2)Do not try to build the old Chicago Pile for fuel breeding in this port; use the working $(l)ZIRNOX$() or $(l)RBMK$() lines instead. The Chicago Pile is scheduled to be replaced by a future reactor system."
+    }
+  ]
+}

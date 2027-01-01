@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/bismuth"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_copper"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:pwr_heatsink",
+    "count": 4
+  },
+  "duration": 200,
+  "power": 500
+}

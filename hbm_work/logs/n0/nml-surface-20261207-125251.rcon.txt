@@ -1,0 +1,4 @@
+Placed "hbm1201machine:nml_surface" at 8, -59, 8
+
+Stopping the server
+

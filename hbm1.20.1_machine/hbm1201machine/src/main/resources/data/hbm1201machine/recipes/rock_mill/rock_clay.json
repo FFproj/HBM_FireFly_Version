@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:rock_mill",
+  "duration": 200,
+  "power": 25,
+  "item_inputs": [
+    { "items": ["minecraft:sand", "minecraft:red_sand"], "count": 2 }
+  ],
+  "fluid_input": { "fluid": "hbm1201resource:colloid", "amount": 2500 },
+  "item_outputs": [
+    { "item": "minecraft:clay_ball", "count": 4 }
+  ]
+}

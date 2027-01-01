@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SPS",
+    "DSD",
+    "SPS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:slime_ball"
+    },
+    "P": {
+      "item": "hbm1201nuclear:pads_rubber"
+    },
+    "D": {
+      "item": "hbm1201resource:ducttape"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:pads_slime"
+  }
+}

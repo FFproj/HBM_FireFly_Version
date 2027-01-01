@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SMS",
+    " B ",
+    "SMS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:ingots/steel"
+    },
+    "M": {
+      "item": "hbm1201nuclear:horseshoe_magnet"
+    },
+    "B": {
+      "item": "hbm1201resource:wiring_red_copper"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:industrial_magnet"
+  }
+}

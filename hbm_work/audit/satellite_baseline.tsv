@@ -1,0 +1,25 @@
+# S0 baseline — 1.0.27_X5687 jar, javap -p -c (2026-11-09). kind: satellite|machine|item|entity|packet|command|saveddata|gui
+kind	id	old_class	old_item	sat_iface	actions	gui	slots	footprint	nbt	notes
+saveddata	SatelliteSavedData	com.hbm.saveddata.SatelliteSavedData	-	-	-	-	-	-	satCount,sat_id_<i>,sat_data_<i>,sat_freq_<i>	per-world MapStorage key "satellites"; HashMap<Integer freq,Satellite>; isFreqTaken/getSatFromFreq/getData
+satellite	0	SatelliteMapper	sat_mapper	SAT_PANEL	HAS_MAP	-	-	-	-	item is ItemSatChip; no NBT of its own
+satellite	1	SatelliteScanner	sat_scanner	SAT_PANEL	HAS_ORES	-	-	-	-	item is ItemSatChip
+satellite	2	SatelliteRadar	sat_radar	SAT_PANEL	HAS_MAP,HAS_RADAR	-	-	-	-	item is ItemSatChip; does not use api.radar
+satellite	3	SatelliteLaser	sat_laser	SAT_PANEL	HAS_MAP,SHOW_COORDS,CAN_CLICK	-	-	-	lastOp(10s)	onClick spawns EntityDeathBlast at surface (S4)
+satellite	4	SatelliteResonator	sat_resonator	SAT_COORD	coord:HAS_Y	-	-	-	-	onCoordAction teleports player (S4)
+satellite	5	SatelliteRelay	sat_foeq	NONE	-	-	-	-	-	onOrbit achievement only (S4)
+satellite	6	SatelliteMiner	sat_miner	NONE	-	-	-	-	lastOp(J)	cargo pool POOL_SAT_MINER; lastOp drives SatDock 600000 ms cooldown
+satellite	7	SatelliteLunarMiner	sat_lunar_miner	NONE	-	-	-	-	lastOp(J)	extends SatelliteMiner; inherits cargo POOL_SAT_MINER
+satellite	8	SatelliteHorizons	sat_gerald	SAT_COORD	-	-	-	-	used(bool)	onCoordAction spawns EntityTom y=600 + server broadcast (S4)
+machine	machine_satlinker	com.hbm.blocks.machine.MachineSatLinker / TileEntityMachineSatLinker	-	-	-	gui_linker.png 176x166	3 @ (44/80/116,35)	1x1x1	items,list slot byte; name	tick: slot0 freq -> slot1; slot2 assigned random 0..99999 if !isFreqTaken; no automation insert; extract top=slot0 bottom=slot1 side=slot2
+machine	sat_dock	com.hbm.blocks.machine.MachineSatDock / TileEntityMachineSatDock	-	-	-	gui_dock.png 176x168	16 = 15 take-only @ (62/80/98/116/134, 17/35/53) + chip @ (26,35)	3x3, master hitbox 1x0.75x1, 8x dummy_plate_cargo	dock chip freq; 600000 ms cooldown; rocket spawn y=300; wrong-freq rocket -> small nuke; cargo 10..15 items; eject 1/tick to x±2/z±2
+item	sat_chip	ItemSatChip	-	-	-	-	-	-	freq	base chip; command orbit rejects plain sat_chip; tooltip satchip.frequency
+item	sat_interface	ItemSatInterface	-	-	-	gui_sat_interface/gui_sat_coord	-	-	freq	opens SAT_PANEL/SAT_COORD; static currentSat (S4)
+item	sat_designator	ItemSatDesignator	-	-	-	gui_designator.png	-	-	freq	coord-action designator (S4)
+item	sat_coord	sat_coord	-	-	-	-	-	-	freq	"Satellite Designator" item id; separate from sat_designator
+item	sat_base / sat_head_* / sat_relay / sat_foeq / sat_gerald	ItemSatChip	-	-	-	-	-	-	freq	crafting components + final satellite items (S5 recipes)
+item	sat_mapper..sat_scanner (9)	ItemSatChip	-	-	-	-	-	-	freq	one item per satellite type id 0..8
+entity	EntityMinerRocket	com.hbm.entity.missile.EntityMinerRocket	-	-	-	-	-	1x3	dw16 mode, dw17 freq, timer	mode0 descend -0.75/t; lands on sat_dock -> mode1; timer>100 -> mode2 ascend +1/t; y>300 discard; blocked -> ExplosionLarge.explodeFire 10
+packet	SatPanelPacket	S→C	-	-	-	-	-	-	type + Satellite NBT	append-only (S4)
+packet	SatCoordPacket	C→S	-	-	-	-	-	-	x,y,z,freq	append-only (S4)
+packet	SatLaserPacket	C→S	-	-	-	-	-	-	x,z,freq	append-only (S4)
+command	ntmsatellites	CommandSatellites	-	-	-	-	-	-	-	orbit (player + held ISatChip != sat_chip) | descend <freq> | list; tab completion; new command = /hbm satellite (perm 2)

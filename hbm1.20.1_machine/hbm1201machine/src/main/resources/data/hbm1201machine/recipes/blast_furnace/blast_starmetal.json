@@ -1,0 +1,8 @@
+{
+  "type": "hbm1201machine:blast_furnace",
+  "inputs": [
+    { "tag": "forge:ingots/saturnite" },
+    { "item": "hbm1201resource:ingot_meteorite" }
+  ],
+  "result": { "item": "hbm1201resource:ingot_starmetal", "count": 2 }
+}

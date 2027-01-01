@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PP",
+    "SS",
+    "BB"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/titanium"
+    },
+    "S": {
+      "item": "hbm1201resource:struct_scaffold"
+    },
+    "B": {
+      "item": "hbm1201resource:struct_scaffold"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:seg_15"
+  }
+}

@@ -1,0 +1,47 @@
+render audit: policy=167 static_models=1633 descriptors=197
+FAIL=0 WARN=45
+WARN policy machine_cyclotron group B1 missing from machine_cyclotron.obj
+WARN policy machine_cyclotron group B2 missing from machine_cyclotron.obj
+WARN policy machine_cyclotron group B3 missing from machine_cyclotron.obj
+WARN policy machine_cyclotron group B4 missing from machine_cyclotron.obj
+WARN policy machine_centrifuge group Centrifuge missing from machine_centrifuge.obj
+WARN policy machine_centrifuge group Flag missing from machine_centrifuge.obj
+WARN policy machine_crystallizer group Fluid missing from machine_crystallizer.obj
+WARN policy machine_fracking_tower group pX missing from machine_fracking_tower.obj
+WARN policy machine_fracking_tower group nX missing from machine_fracking_tower.obj
+WARN policy machine_fracking_tower group pZ missing from machine_fracking_tower.obj
+WARN policy machine_fracking_tower group nZ missing from machine_fracking_tower.obj
+WARN policy machine_fluidtank group TankInner missing from machine_fluidtank.obj
+WARN policy BER machine_orbus lists static groups: Sphere.002;Fluid
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\fan.json: pre-split missing (static, Blades); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\foundry_channel.json: pre-split missing (static, Molten); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_autosaw.json: pre-split missing (static, Main); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_crucible.json: pre-split missing (static, Lava); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_fensu.json: pre-split missing (static, Disc); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_radar.json: pre-split missing (static, Dish); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_radar_large.json: pre-split missing (static, Dish); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_radgen.json: pre-split missing (static, Rotor, Light); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_strand_caster.json: pre-split missing (static, plate); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\radar_screen.json: pre-split missing (static, Screen); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\fan.json: pre-split missing (static, Blades); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\foundry_channel.json: pre-split missing (static, Molten); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_autosaw.json: pre-split missing (static, Main); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_crucible.json: pre-split missing (static, Lava); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_fensu.json: pre-split missing (static, Disc); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_radar.json: pre-split missing (static, Dish); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_radar_large.json: pre-split missing (static, Dish); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_radgen.json: pre-split missing (static, Rotor, Light); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_strand_caster.json: pre-split missing (static, plate); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\radar_screen.json: pre-split missing (static, Screen); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\fan.json: pre-split missing (static, Blades); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\foundry_channel.json: pre-split missing (static, Molten); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_autosaw.json: pre-split missing (static, Main); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_crucible.json: pre-split missing (static, Lava); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_fensu.json: pre-split missing (static, Disc); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_radar.json: pre-split missing (static, Dish); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_radar_large.json: pre-split missing (static, Dish); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_radgen.json: pre-split missing (static, Rotor, Light); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\machine_strand_caster.json: pre-split missing (static, plate); runtime split fallback
+WARN hbm1.20.1_machine\hbm1201machine\src\main\resources\assets\hbm1201machine\render\machines\radar_screen.json: pre-split missing (static, Screen); runtime split fallback
+WARN hbm1.20.1_addon_template\hbmaddontemplate\src\main\resources\assets\hbmaddontemplate\render\machines\demo_machine.json: pre-split missing (static, Rotor); runtime split fallback
+WARN hbm1.20.1_addon_template\hbmaddontemplate\src\generated\resources\assets\hbmaddontemplate\render\machines\demo_processing_machine.json: pre-split missing (static, Rotor); runtime split fallback

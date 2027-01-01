@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "L L",
+    "I I",
+    "ILI"
+  ],
+  "key": {
+    "L": {
+      "item": "hbm1201nuclear:lodestone"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:horseshoe_magnet"
+  }
+}

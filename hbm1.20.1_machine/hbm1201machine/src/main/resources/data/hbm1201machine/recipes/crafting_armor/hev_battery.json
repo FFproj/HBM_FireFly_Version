@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " W ",
+    "IEI",
+    "ICI"
+  ],
+  "key": {
+    "C": {
+      "tag": "forge:dusts/cobalt"
+    },
+    "E": {
+      "item": "minecraft:redstone"
+    },
+    "I": {
+      "item": "hbm1201resource:plate_polymer"
+    },
+    "W": {
+      "tag": "forge:wires/gold"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:hev_battery",
+    "count": 4
+  }
+}

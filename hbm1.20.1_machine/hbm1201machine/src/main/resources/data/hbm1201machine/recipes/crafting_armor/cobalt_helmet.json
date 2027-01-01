@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ECE"
+  ],
+  "key": {
+    "E": {
+      "item": "hbm1201resource:billet_cobalt"
+    },
+    "C": {
+      "item": "hbm1201nuclear:steel_helmet"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:cobalt_helmet"
+  }
+}

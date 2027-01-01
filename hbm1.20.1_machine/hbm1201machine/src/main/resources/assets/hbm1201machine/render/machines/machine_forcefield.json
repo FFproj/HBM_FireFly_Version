@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_forcefield",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_forcefield.obj",
+  "materials": {
+    "base": {
+      "texture": "hbm1201machine:block/forcefield_base",
+      "render_type": "cutout",
+      "cull": true
+    },
+    "top": {
+      "texture": "hbm1201machine:block/forcefield_top",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Base"
+  ],
+  "animated_groups": [
+    {
+      "group": "Top",
+      "axis": "Y",
+      "mode": "CUSTOM",
+      "pivot": [0.5, 1.5, 0.5],
+      "controller": "hbm1201machine:forcefield_top"
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_forcefield.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

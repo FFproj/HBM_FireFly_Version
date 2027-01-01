@@ -1,0 +1,7 @@
+{
+  "type": "hbm1201machine:pyrooven",
+  "input_fluid": { "fluid": "hbm1201resource:hydrogen", "amount": 500 },
+  "input_item": { "ingredient": { "tag": "forge:dusts/coal" }, "count": 1 },
+  "output_fluid": { "fluid": "hbm1201resource:heavyoil", "amount": 1000 },
+  "duration": 100
+}

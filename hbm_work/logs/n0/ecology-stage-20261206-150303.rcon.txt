@@ -1,0 +1,18 @@
+Changed the block at 4, -60, 4
+
+Changed the block at 5, -60, 4
+
+[ecology] stage set to WITHERED
+
+[ecology] convert 4, -60, 4 stage=WITHERED changed=true
+
+[ecology] stage set to MYCELIUM
+
+[ecology] convert 5, -60, 4 stage=MYCELIUM changed=true
+
+[pollution] SOOT=0.0 POISON=40.0 HEAVYMETAL=0.0 FALLOUT=0.0
+
+[pollution] cleared
+
+Stopping the server
+

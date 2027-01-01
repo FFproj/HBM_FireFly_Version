@@ -1,0 +1,44 @@
+{
+  "type": "hbm1201machine:silex",
+  "fluid_input": "redmud",
+  "fluid_produced": 300,
+  "fluid_consumed": 50,
+  "laser": "VISIBLE",
+  "outputs": [
+    {
+      "item": "hbm1201resource:powder_aluminium",
+      "count": 1,
+      "weight": 10
+    },
+    {
+      "item": "hbm1201resource:powder_neodymium_tiny",
+      "count": 3,
+      "weight": 5
+    },
+    {
+      "item": "hbm1201resource:powder_boron_tiny",
+      "count": 3,
+      "weight": 5
+    },
+    {
+      "item": "hbm1201resource:nugget_zirconium",
+      "count": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm1201resource:powder_iron",
+      "count": 1,
+      "weight": 20
+    },
+    {
+      "item": "hbm1201resource:powder_titanium",
+      "count": 1,
+      "weight": 15
+    },
+    {
+      "item": "hbm1201resource:powder_sodium",
+      "count": 1,
+      "weight": 10
+    }
+  ]
+}

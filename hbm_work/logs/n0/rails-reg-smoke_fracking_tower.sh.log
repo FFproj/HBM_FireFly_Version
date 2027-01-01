@@ -1,0 +1,16 @@
+  PASS FrackingTowerBehavior.java present
+  PASS OilWellMenu.java present
+  PASS OilWellScreen.java present
+  PASS machine_fracking_tower.json present
+  PASS behavior registered
+  PASS block model uses the whole path
+  PASS third tank wired into the GUI
+  PASS no server/recipe exceptions
+  PASS deposit produced oil: 0, 40, 0 has the following block data: {FluidName: "hbm1201resource:oil", Amount: 12000}
+  PASS deposit produced gas: 0, 40, 0 has the following block data: {FluidName: "hbm1201resource:gas", Amount: 3271}
+  PASS fracksol consumed to 880 mB
+  PASS no fracksol reports indicator 3
+  PASS no-fracksol machine produced no oil
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/fracking-20261108-102149.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/fracking-20261108-102149.rcon.txt
+[fracking] PASS

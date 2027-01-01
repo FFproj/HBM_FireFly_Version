@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:anvil_smithing",
+  "tier": 3,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:powder_lapis"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "minecraft:lapis_lazuli",
+    "count": 1
+  }
+}

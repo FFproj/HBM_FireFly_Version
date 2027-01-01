@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hbm1201machine:block/conveyor", "y": 0 },
+    "facing=east":  { "model": "hbm1201machine:block/conveyor", "y": 90 },
+    "facing=south": { "model": "hbm1201machine:block/conveyor", "y": 180 },
+    "facing=west":  { "model": "hbm1201machine:block/conveyor", "y": 270 }
+  }
+}

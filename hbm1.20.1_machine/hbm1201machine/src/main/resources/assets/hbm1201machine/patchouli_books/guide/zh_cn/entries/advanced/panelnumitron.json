@@ -1,0 +1,12 @@
+{
+  "name": "无线红石数字显示器",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:rbmk_numitron",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "装饰性$(l:advanced/redstoneoverradio)无线红石$()接收设备，需要先用螺丝刀配置。可用七段数码管显示数值型无线红石信号。最多用红色按钮启用两个显示器，每个显示器通过自己的无线红石频道接收一个值。大数值会用 SI 后缀缩写显示。也适合显示$(l:advanced/rorcounter)无线红石物品计数器$()提供的物品数量。"
+    }
+  ]
+}

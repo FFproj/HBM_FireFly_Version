@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " L ",
+    "ICI",
+    " I "
+  ],
+  "key": {
+    "L": {
+      "item": "hbm1201resource:circuit_vacuum_tube"
+    },
+    "I": {
+      "item": "hbm1201resource:ingot_titanium"
+    },
+    "C": {
+      "item": "hbm1201machine:crate_steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:mass_storage_iron",
+    "count": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "121",
+    "1G1",
+    "121"
+  ],
+  "key": {
+    "1": {
+      "tag": "forge:plates/aluminium"
+    },
+    "2": {
+      "tag": "forge:plates/iron"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:fluid_tank_empty",
+    "count": 8
+  }
+}

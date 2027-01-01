@@ -1,0 +1,9 @@
+  PASS no server exceptions
+  PASS west port cell is a turbine part
+  PASS steam flowed through the WEST port into the turbine
+  PASS turbine generated FE (steam was consumed)
+  PASS spent steam left through the EAST port
+turbine: 4, -60, 4 has the following block data: {spent_p: 0s, steam_p: 0s, inventory: {Size: 7, Items: []}, steam_type: "hbm1201resource:steam", spent_type: "hbm1201resource:spentsteam"}
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/turbine-ports-20261108-130446.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/turbine-ports-20261108-130446.rcon.txt
+[turbine-ports] PASS

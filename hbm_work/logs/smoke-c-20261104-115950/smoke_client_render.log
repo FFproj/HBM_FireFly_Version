@@ -1,0 +1,26 @@
+  PASS no skipped descriptor
+  PASS no duplicate descriptor
+  PASS no model bake failure
+  PASS no controller error
+[12:11:15] [Worker-Main-12/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_intake.obj: static=hbm1201machine:models/machines/static/machine_intake.obj groups=[Fan]
+[12:11:15] [Worker-Main-6/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_large_turbine.obj: static=hbm1201machine:models/machines/static/machine_large_turbine.obj groups=[Blades]
+[12:11:15] [Worker-Main-10/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_microwave.obj: static=hbm1201machine:models/machines/static/machine_microwave.obj groups=[plate_Cylinder]
+[12:11:15] [Worker-Main-12/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_liquefactor.obj: static=hbm1201machine:models/machines/static/machine_liquefactor.obj groups=[Glass, Fluid]
+[12:11:15] [Worker-Main-6/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_mixer.obj: static=hbm1201machine:models/machines/static/machine_mixer.obj groups=[Mixer, Fluid]
+[12:11:15] [Worker-Main-10/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_orbus.obj: static=hbm1201machine:models/machines/static/machine_orbus.obj groups=[Fluid]
+[12:11:15] [Worker-Main-16/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_pumpjack.obj: static=hbm1201machine:models/machines/static/machine_pumpjack.obj groups=[Rotor, Carriage, Head]
+[12:11:15] [Worker-Main-10/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_press.obj: static=hbm1201machine:models/machines/static/machine_press.obj groups=[Head]
+[12:11:15] [Worker-Main-18/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_sawmill.obj: static=hbm1201machine:models/machines/static/machine_sawmill.obj groups=[GearRight, GearLeft, Blade]
+[12:11:15] [Worker-Main-16/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_solar_boiler.obj: static=hbm1201machine:models/machines/static/machine_solar_boiler.obj groups=[]
+[12:11:15] [Worker-Main-18/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_solidifier.obj: static=hbm1201machine:models/machines/static/machine_solidifier.obj groups=[Glass, Fluid]
+[12:11:15] [Worker-Main-18/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_stirling.obj: static=hbm1201machine:models/machines/static/machine_stirling.obj groups=[CogSmall, Piston, Cog]
+[12:11:15] [Worker-Main-16/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_steam_engine.obj: static=hbm1201machine:models/machines/static/machine_steam_engine.obj groups=[Flywheel, Piston, Shaft, Transmission]
+[12:11:15] [Worker-Main-18/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_stirling_creative.obj: static=hbm1201machine:models/machines/static/machine_stirling_creative.obj groups=[CogSmall, Piston, Cog]
+[12:11:15] [Worker-Main-16/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_stirling_steel.obj: static=hbm1201machine:models/machines/static/machine_stirling_steel.obj groups=[CogSmall, Piston, Cog]
+[12:11:15] [Worker-Main-6/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_turbinegas.obj: static=hbm1201machine:models/machines/static/machine_turbinegas.obj groups=[]
+[12:11:15] [Worker-Main-6/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_turbofan.obj: static=hbm1201machine:models/machines/static/machine_turbofan.obj groups=[Blades]
+[12:11:15] [Worker-Main-2/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/pump_electric.obj: static=hbm1201machine:models/machines/static/pump_electric.obj groups=[Rotor, Arms, Piston]
+[12:11:15] [Worker-Main-6/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/pump_steam.obj: static=hbm1201machine:models/machines/static/pump_steam.obj groups=[Rotor, Arms, Piston]
+[12:11:18] [Render thread/INFO] [or.ff.hb.cl.re.de.RenderDescriptorReloadListener/]: Loaded 44 machine render descriptors
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/client-render-20261104-121056.log
+[client-render] PASS

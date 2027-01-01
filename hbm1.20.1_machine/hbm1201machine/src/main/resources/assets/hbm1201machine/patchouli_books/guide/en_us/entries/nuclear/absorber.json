@@ -1,0 +1,12 @@
+{
+  "name": "RBMK Boron Neutron Absorber",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_absorber",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The absorber simply blocks neutrons from passing. Neutrons that leave the RBMK will cause radiation to leak out, and while this can be prevented by simply blocking off the entire side with solid blocks, the absorber has the small advantages of being able to transfer heat through it as well as generate heat from the neutron flux it absorbs. While it's rarely useful to use an absorber instead of a $(l:nuclear/reflector)reflector$(), some high-heat reactor designs with linear or exponential fuels may benefit from using absorbers to separate incompatible fuel rods."
+    }
+  ]
+}

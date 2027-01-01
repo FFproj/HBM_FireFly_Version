@@ -1,0 +1,27 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [6, 2] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+Changed the block at 24, -60, 4
+
+Modified block data of 24, -60, 4
+
+Changed the block at 44, -60, 4
+
+Modified block data of 44, -60, 4
+
+4, -60, 4 has the following block data: {in2_p: 0s, in0_p: 0s, in1_p: 0s, progress: 0.0d, in0: {FluidName: "hbm1201resource:kerosene", Amount: 500}, in1_type: "hbm1201resource:nitric_acid", inventory: {Size: 13, Items: []}, in0_type: "hbm1201resource:kerosene", out_p: 0s, in1: {FluidName: "hbm1201resource:nitric_acid", Amount: 250}}
+
+24, -60, 4 has the following block data: {in2_p: 0s, in0_p: 0s, in1_p: 0s, progress: 0.0d, inventory: {Size: 13, Items: [{Slot: 7, id: "hbm1201resource:billet_uzh", Count: 4b}]}, out_p: 0s}
+
+44, -60, 4 has the following block data: {in2_p: 0s, in0_p: 0s, in1_p: 0s, progress: 0.0d, in0: {FluidName: "hbm1201resource:kerosene", Amount: 500}, inventory: {Size: 13, Items: []}, in0_type: "hbm1201resource:kerosene", out_p: 0s}
+
+[gui] custom menu PurexMenu data=17:16960,15,0,0,500,0,43,250,0,163,0,0,-1,0,0,-1,0
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

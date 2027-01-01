@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:arc_furnace",
+  "ingredient": {
+    "tag": "forge:ingots/ilmenite"
+  },
+  "result": {
+    "item": "hbm1201resource:ingot_titanium",
+    "count": 3
+  },
+  "energy": 1000,
+  "processingTime": 400
+}

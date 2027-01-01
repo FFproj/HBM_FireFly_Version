@@ -1,0 +1,12 @@
+{
+  "name": "Polymer",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_polymer",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Polymer ('Teflon') is the first available type of plastic. Requires $(l:fluids/petroleum_gas)petroleum gas$() and therefore $(l:fluids/crude_oil)oil processing$().$(br2)Fully interchangable with $(l:materials/bakelite)Bakelite$(), which becomes available after $(l:machines/crackingtower)oil cracking$()."
+    }
+  ]
+}

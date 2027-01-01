@@ -1,0 +1,3 @@
+section	severity	subject	status	detail	file	path
+family-coverage	INFO	rgp_billet	no-tag-rule	billet_rgp has no tag shape (not tag-enforced)	-	-
+family-coverage	INFO	rga_billet	no-tag-rule	billet_rga has no tag shape (not tag-enforced)	-	-

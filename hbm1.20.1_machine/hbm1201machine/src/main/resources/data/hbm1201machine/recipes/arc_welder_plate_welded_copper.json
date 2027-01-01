@@ -1,0 +1,9 @@
+{
+  "type": "hbm1201machine:arc_welder",
+  "inputs": [
+    { "ingredient": { "tag": "forge:plates/cast_copper" }, "count": 2 }
+  ],
+  "result": { "item": "hbm1201resource:plate_welded_copper" },
+  "duration": 200,
+  "consumption": 1000
+}

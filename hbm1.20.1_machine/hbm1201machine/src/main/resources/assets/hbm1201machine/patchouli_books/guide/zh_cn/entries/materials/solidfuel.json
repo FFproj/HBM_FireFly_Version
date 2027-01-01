@@ -1,0 +1,12 @@
+{
+  "name": "固体燃料",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201machine:solid_fuel",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "方便处理的方块状固体油。具有煤炭两倍的燃烧时间，而且温度更高。通常在工业固化机或$(l:machines/pyrooven)热解炉$()中制作。"
+    }
+  ]
+}

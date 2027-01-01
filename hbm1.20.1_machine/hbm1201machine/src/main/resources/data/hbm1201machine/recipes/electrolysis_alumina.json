@@ -1,0 +1,20 @@
+{
+  "type": "hbm1201machine:electrolysis",
+  "input": "hbm1201resource:alumina",
+  "inputAmount": 200,
+  "duration": 40,
+  "output1": {
+    "fluid": "hbm1201resource:carbondioxide",
+    "amount": 100
+  },
+  "byproducts": [
+    {
+      "item": "hbm1201resource:powder_aluminium",
+      "count": 7
+    },
+    {
+      "item": "hbm1201resource:fluorite",
+      "count": 2
+    }
+  ]
+}

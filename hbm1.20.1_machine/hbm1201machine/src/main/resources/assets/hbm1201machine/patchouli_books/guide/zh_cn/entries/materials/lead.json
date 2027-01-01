@@ -1,0 +1,12 @@
+{
+  "name": "铅",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_lead",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "常见资源，主要用于涉及辐射的设备，也用于制作弹药，以及用作电路板的焊料。"
+    }
+  ]
+}

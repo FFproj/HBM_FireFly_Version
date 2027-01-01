@@ -1,0 +1,12 @@
+{
+  "name": "Redstone-over-Radio Indicator Lights",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:rbmk_indicator",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Aesthetic $(l:advanced/redstoneoverradio)redstone over radio$() receiving device, needs to be configured with a scredriver first. Indicator panels will light up, if a numeric RoR signal falls within the configured threshold (bounds are inclusive).If the minimum threshold is larger than the maximum, then the behavior is inverted, making the indicator light up outside of the configured threshold."
+    }
+  ]
+}

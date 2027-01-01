@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "hbm1201machine:block/meteor_power",
+    "side": "hbm1201machine:block/meteor_spawner_side"
+  }
+}

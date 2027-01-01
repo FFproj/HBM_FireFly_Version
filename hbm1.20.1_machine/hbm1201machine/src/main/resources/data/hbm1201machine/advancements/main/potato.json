@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "hbm1201resource:battery_potatos"
+    },
+    "title": {
+      "translate": "advancements.hbm1201machine.main.potato.title"
+    },
+    "description": {
+      "translate": "advancements.hbm1201machine.main.potato.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "hbm1201machine:main/root",
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "hbm1201resource:battery_potatos"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_item"
+    ]
+  ]
+}

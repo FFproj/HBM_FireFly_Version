@@ -1,0 +1,18 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [4, 4] to be force loaded
+
+Gamerule doMobSpawning is now set to: false
+
+Set the time to 18000
+
+Changed the block at 24, 60, 24
+
+Summoned new Zombie
+
+Summoned new Zombie
+
+[machine] broadcaster_pc behavior=BroadcasterBehavior energy=0/0 signal=0 status=§4DANGER§r — damages everything within 15 blocks
+
+Zombie has the following entity data: [{"forge:id": "minecraft:nausea", Ambient: 0b, CurativeItems: [{id: "minecraft:milk_bucket", Count: 1b}], ShowIcon: 1b, ShowParticles: 1b, Duration: 244, Id: 9, Amplifier: 0b}]
+
+Zombie has the following entity data: [{"forge:id": "minecraft:nausea", Ambient: 0b, CurativeItems: [{id: "minecraft:milk_bucket", Count: 1b}], ShowIcon: 1b, ShowParticles: 1b, Duration: 244, Id: 9, Amplifier: 0b}]
+

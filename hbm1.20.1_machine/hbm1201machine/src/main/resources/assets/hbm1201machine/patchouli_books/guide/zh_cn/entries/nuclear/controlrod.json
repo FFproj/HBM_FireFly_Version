@@ -1,0 +1,12 @@
+{
+  "name": "RBMK反应堆控制棒",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_control",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "控制棒可用于限制RBMK反应堆的功率，或者直接关停反应堆。 通过控制棒的中子会按照控制棒的插入比例减少，100%插入的控制棒会阻 挡所有进入的中子，而50%插入的控制棒只会阻挡一半中子。控制棒也可通过 $(l:nuclear/console)RBMK控制台$()远程控制。$(br2)慢化控制棒的工作方式与普通控制棒大体相同，但其会把快中子转换为慢中子， 类似$(l:nuclear/moderator)慢化剂$()。$(br2)$(l:nuclear/controlauto)自动控制棒$()的目的相同，但其会根据反应堆的温度自行调整插入比例。$(br2)由于尖端设计有一定缺陷，控制棒在从高处一次性插到底时可能会引起中子通 量尖峰，在使用AZ-5按钮时尤其需要注意。"
+    }
+  ]
+}

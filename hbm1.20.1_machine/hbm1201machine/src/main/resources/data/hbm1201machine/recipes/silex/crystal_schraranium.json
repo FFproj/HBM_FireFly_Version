@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:silex",
+  "input": { "item": "hbm1201resource:crystal_schraranium" },
+  "fluid_produced": 900,
+  "fluid_consumed": 100,
+  "laser": "UV",
+  "outputs": [
+    { "item": "hbm1201resource:nugget_schrabidium", "count": 1, "weight": 5 },
+    { "item": "hbm1201resource:nugget_uranium", "count": 1, "weight": 2 },
+    { "item": "hbm1201resource:nugget_neptunium", "count": 1, "weight": 2 }
+  ]
+}

@@ -1,0 +1,95 @@
+Compiled from "RenderPoleSatelliteReceiver.java"
+public class com.hbm.render.tileentity.RenderPoleSatelliteReceiver extends net.minecraft.client.renderer.tileentity.TileEntitySpecialRenderer {
+  private static final net.minecraft.util.ResourceLocation texture;
+
+  private com.hbm.render.model.ModelSatelliteReceiver model;
+
+  public com.hbm.render.tileentity.RenderPoleSatelliteReceiver();
+    Code:
+       0: aload_0
+       1: invokespecial #13                 // Method net/minecraft/client/renderer/tileentity/TileEntitySpecialRenderer."<init>":()V
+       4: aload_0
+       5: new           #15                 // class com/hbm/render/model/ModelSatelliteReceiver
+       8: dup
+       9: invokespecial #16                 // Method com/hbm/render/model/ModelSatelliteReceiver."<init>":()V
+      12: putfield      #18                 // Field model:Lcom/hbm/render/model/ModelSatelliteReceiver;
+      15: return
+
+  public void func_147500_a(net.minecraft.tileentity.TileEntity, double, double, double, float);
+    Code:
+       0: invokestatic  #27                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+       3: dload_2
+       4: d2f
+       5: ldc           #28                 // float 0.5f
+       7: fadd
+       8: dload         4
+      10: d2f
+      11: ldc           #29                 // float 1.5f
+      13: fadd
+      14: dload         6
+      16: d2f
+      17: ldc           #28                 // float 0.5f
+      19: fadd
+      20: invokestatic  #33                 // Method org/lwjgl/opengl/GL11.glTranslatef:(FFF)V
+      23: ldc           #34                 // float 180.0f
+      25: fconst_0
+      26: fconst_0
+      27: fconst_1
+      28: invokestatic  #38                 // Method org/lwjgl/opengl/GL11.glRotatef:(FFFF)V
+      31: aload_1
+      32: invokevirtual #44                 // Method net/minecraft/tileentity/TileEntity.func_145832_p:()I
+      35: tableswitch   { // 2 to 5
+
+                     2: 97
+
+                     3: 75
+
+                     4: 86
+
+                     5: 64
+               default: 104
+          }
+      64: ldc           #45                 // float 90.0f
+      66: fconst_0
+      67: fconst_1
+      68: fconst_0
+      69: invokestatic  #38                 // Method org/lwjgl/opengl/GL11.glRotatef:(FFFF)V
+      72: goto          104
+      75: ldc           #34                 // float 180.0f
+      77: fconst_0
+      78: fconst_1
+      79: fconst_0
+      80: invokestatic  #38                 // Method org/lwjgl/opengl/GL11.glRotatef:(FFFF)V
+      83: goto          104
+      86: ldc           #46                 // float 270.0f
+      88: fconst_0
+      89: fconst_1
+      90: fconst_0
+      91: invokestatic  #38                 // Method org/lwjgl/opengl/GL11.glRotatef:(FFFF)V
+      94: goto          104
+      97: fconst_0
+      98: fconst_0
+      99: fconst_1
+     100: fconst_0
+     101: invokestatic  #38                 // Method org/lwjgl/opengl/GL11.glRotatef:(FFFF)V
+     104: aload_0
+     105: getstatic     #48                 // Field texture:Lnet/minecraft/util/ResourceLocation;
+     108: invokevirtual #52                 // Method func_147499_a:(Lnet/minecraft/util/ResourceLocation;)V
+     111: invokestatic  #27                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+     114: aload_0
+     115: getfield      #18                 // Field model:Lcom/hbm/render/model/ModelSatelliteReceiver;
+     118: ldc           #53                 // float 0.0625f
+     120: invokevirtual #57                 // Method com/hbm/render/model/ModelSatelliteReceiver.renderModel:(F)V
+     123: invokestatic  #60                 // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     126: invokestatic  #60                 // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     129: return
+
+  static {};
+    Code:
+       0: new           #71                 // class net/minecraft/util/ResourceLocation
+       3: dup
+       4: ldc           #73                 // String hbm:textures/models/PoleSatelliteReceiver.png
+       6: invokespecial #76                 // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+       9: putstatic     #48                 // Field texture:Lnet/minecraft/util/ResourceLocation;
+      12: return
+}

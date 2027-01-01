@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "hbm1201resource:block/block_smore_top",
+    "side": "hbm1201resource:block/block_smore_side"
+  }
+}

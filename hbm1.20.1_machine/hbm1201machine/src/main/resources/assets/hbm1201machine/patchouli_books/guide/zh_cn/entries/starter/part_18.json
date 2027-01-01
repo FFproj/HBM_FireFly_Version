@@ -1,0 +1,12 @@
+{
+  "name": "关于作者",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201machine:guide_book",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "vær只是一个被困在“传声头像”的$(o)《一生一次》$()中的 灰色虚空中太久的人. 有一次, 他发现了一扇工作室的门, 但令他沮丧的是, 他发现那是一个纸板剪出来的"
+    }
+  ]
+}

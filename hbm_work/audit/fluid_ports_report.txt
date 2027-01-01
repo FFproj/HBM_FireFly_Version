@@ -1,0 +1,30 @@
+# 流体端口/角色审计（分析/214）
+已实现机器：167
+带流体端口：72
+有显式 fluidPortRole：82
+有 per-port fluidTypesForPort：73
+使用 FluidPortConfig：14
+自定义复合 handler：57
+
+风险机器：0
+
+允许例外（DYNAMIC_EXCEPTION，分析/215 S5 名单）：10
+  barrel_antimatter	BarrelBehavior
+  barrel_corroded	BarrelBehavior
+  barrel_iron	BarrelBehavior
+  barrel_plastic	BarrelBehavior
+  barrel_steel	BarrelBehavior
+  barrel_tcalloy	BarrelBehavior
+  machine_bat9000	BarrelBehavior
+  machine_drain	DrainBehavior
+  machine_orbus	BarrelBehavior
+  machine_turbofan	TurbofanBehavior
+
+说明：
+- NO_ROLE：没有 fluidPortRole 覆盖，网络按 handler 推导/回退探测。
+- CUSTOM_NO_ROLE：自定义复合 handler 且无显式角色，可能被当成双向端点。
+- MULTI_NO_PORT_FLUID：多流体机器未按端口拆分流体，两种流体图可能共享终端。
+- PORT_CONFIG_NO_PORT_FLUID：有每面配置，但未按端口声明流体。
+- DYNAMIC_EXCEPTION：桶/BAT9000/Orbus/排水机/涡轮喷气机按运行模式决定方向，
+  已显式声明动态角色；仅在名单内且无其它问题时算“允许例外”。
+risk=0 allowed=10

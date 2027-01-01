@@ -1,0 +1,19 @@
+{
+  "type": "hbm1201machine:electrolyser_metal",
+  "input": "hbm1201resource:crystal_rare",
+  "output1": [
+    "zirconium",
+    48
+  ],
+  "output2": [
+    "boron",
+    16
+  ],
+  "byproducts": [
+    {
+      "item": "hbm1201resource:powder_desh_mix",
+      "count": 3
+    }
+  ],
+  "duration": 600
+}

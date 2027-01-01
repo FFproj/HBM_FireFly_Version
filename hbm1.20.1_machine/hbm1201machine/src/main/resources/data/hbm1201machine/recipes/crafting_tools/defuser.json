@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " PS",
+    "P P",
+    " P "
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:ingot_polymer"
+    },
+    "S": {
+      "item": "hbm1201resource:plate_steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:defuser"
+  }
+}

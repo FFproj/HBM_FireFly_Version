@@ -1,0 +1,12 @@
+{
+  "name": "高炉",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_blast_furnace",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "一种能将两种物品结合为一种产物的简单熔炉，产物通常为一种合金。 是游戏前期必需的机器，也是$(l:materials/steel)钢$()、$(l:materials/mingrade)紫铜$()和高级合金的最初来源。高炉并不能接受所有熔炉燃料，只接受煤炭、焦炭和岩浆桶等高温 燃料。可以通过在顶部放置高炉烟道来加速，同时提升其效率。"
+    }
+  ]
+}

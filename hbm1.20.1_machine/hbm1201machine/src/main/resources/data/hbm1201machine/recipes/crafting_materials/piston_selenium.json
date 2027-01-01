@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "STS",
+    " D "
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:plates/steel"
+    },
+    "T": {
+      "tag": "forge:ingots/tungsten"
+    },
+    "D": {
+      "item": "hbm1201resource:bolt_dura"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:piston_selenium"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "聚变反应堆增殖仓",
+  "category": "hbm1201machine:power",
+  "icon": "hbm1201machine:fusion_breeder",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "利用反应堆$(l:power/torus)环形容器$()中的中子通量处理物品。可以运行RBMK辐照通道的所有配方， 以及一些包含流体输入的额外配方。中子通量输出不受端口分配规则的影响， 无论反应堆上连接了多少个组件，其中子通量输出都是固定的。"
+    }
+  ]
+}

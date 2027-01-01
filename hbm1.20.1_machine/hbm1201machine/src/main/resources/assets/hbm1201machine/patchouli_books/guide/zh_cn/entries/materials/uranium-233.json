@@ -1,0 +1,12 @@
+{
+  "name": "铀-233",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_u233",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "人工可裂变铀（可作反应堆燃料），通过后处理钍基燃料获得。高浓缩铀-233 燃料通常比由$(l:materials/uranium-235)铀-235$()制成的燃料更强。$(br2)中等放射性。"
+    }
+  ]
+}

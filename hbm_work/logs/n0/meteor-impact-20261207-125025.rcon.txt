@@ -1,0 +1,4 @@
+Placed "hbm1201machine:meteor_impact" at 4, -59, 4
+
+Stopping the server
+

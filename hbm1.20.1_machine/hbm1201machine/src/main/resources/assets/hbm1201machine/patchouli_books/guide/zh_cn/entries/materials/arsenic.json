@@ -1,0 +1,12 @@
+{
+  "name": "砷",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_arsenic",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在$(l:machines/acidizer)酸浸机$()中用$(l:fluids/high_performance_solvent)高性能溶剂$()处理油污废料可获得。油污废料可通过$(l:machines/shredder)粉碎$()由$(l:machines/fracker)压裂塔$()产生的污染方块得到。主要用于制造$(l:materials/arsenic_bronze)砷青铜$()。"
+    }
+  ]
+}

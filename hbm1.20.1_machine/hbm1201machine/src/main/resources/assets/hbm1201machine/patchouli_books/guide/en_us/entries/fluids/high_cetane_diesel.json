@@ -1,0 +1,12 @@
+{
+  "name": "High-Cetane Diesel",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "High-cetane diesel can first be obtained by mixing $(l:fluids/reformate)reformate$() and $(l:fluids/diesel)diesel$(). It is used as a combustible $(l:fluids/type_fuels)fuel$() source. It may also be obtained by $(l:machines/fractioning)fractioning$() $(l:fluids/desulfurized_naphtha)desulfurized naphtha$() or $(l:fluids/desulfurized_light_oil)desulfurized light oil$()."
+    }
+  ]
+}

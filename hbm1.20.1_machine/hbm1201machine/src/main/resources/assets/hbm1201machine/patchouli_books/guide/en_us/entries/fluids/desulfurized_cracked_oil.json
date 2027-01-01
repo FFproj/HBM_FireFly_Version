@@ -1,0 +1,12 @@
+{
+  "name": "Desulfurized Cracked Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Desulfurized cracked oil can be produced by hydrotreating $(l:fluids/cracked_oil)cracked oil$() with $(l:machines/compressor)pressurized$() liquid hydrogen. After $(l:machines/boiler)heating$(), it can be $(l:machines/refinery)refined$() to produce products such as: $(br)$(l:fluids/desulfurized_naphtha)Desulfurized Naphtha$() $(br)$(l:fluids/desulfurized_light_oil)Desulfurized Light Oil$() $(br)$(l:fluids/aromatic_hydrocarbons)Aromatic Hydrocarbons$() $(br)$(l:fluids/unsaturated_hydrocarbons)Unsaturated Hydrocarbons$() $(br)Paraffin Wax"
+    }
+  ]
+}

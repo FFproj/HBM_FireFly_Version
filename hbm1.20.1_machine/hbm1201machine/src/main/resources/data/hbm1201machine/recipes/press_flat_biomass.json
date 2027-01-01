@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:press",
+  "stamp": "FLAT",
+  "ingredient": {
+    "item": "hbm1201resource:biomass"
+  },
+  "result": {
+    "item": "hbm1201resource:biomass_compressed"
+  }
+}

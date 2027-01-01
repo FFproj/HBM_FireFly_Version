@@ -1,0 +1,32 @@
+{
+  "name": "Particle Accelerator Starter Guide",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:pa_detector",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Place a $(l:advanced/pa_source)particle source$() and connect the front end to a $(l:advanced/pa_beamline)beamline$(). The front of the source is the part that also looks like a beamline. Ensure that the beamline's orientation, indicated by the red arrows, points away from the source, as this is the direction the particle follows. Place a $(l:advanced/pa_dipole)dipole$() fitted with a $(l:advanced/pa_coil)large gold coil$(), and configure the top two options (below and above the threshold) to point away from the particle source."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In that direction, place another beamline connecting to the dipole, then an $(l:advanced/pa_rfc)RF cavity$(), another beamline, a $(l:advanced/pa_quadrupole)quadrupole$() fitted with another large gold coil, another beamline, and finally another dipole, again with gold coils. Configure the dipole to do a 90° turn. Not counting the initial source, you should now have one side of the accelerator ring, dipole -> RFC -> quadrupole -> dipole. In the direction that the second dipole turns, repeat that pattern three times, always doing another 90° turn, until the ring is complete."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Finally, in the dipole opposite to the source, the one at the end of the first side we built, change the direction of the second setting (direction if the particle meets the threshold) to go straight instead of doing a turn, then set the threshold to 2000. The particle will do five full circles, then the first side again, accumulating a total of 2100 momentum, which is less than the maximum of the gold coils, and then leave the accelerator. In the direction that the particle leaves in, place one last beamline and finally the detector."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Connect all parts to electricity and to a source of cold perfluoromethyl, pipe back the resulting warm perfluoromethyl into a $(l:machines/compressor)compressor$(), then pipe that into a second compressor, this should create cold PFM again, closing the cooling cycle."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "This setup should be able to perform some of the more basic recipes, and forms the basis on which all accelerators are built. Once you understand the system, it should be trivial to remove the detector and replace it with a larger secondary ring with stronger coils, which allows particles to go even faster. Single ring accelerators are still possible though, as particles that are slower than the coil minimum won't crash immediately, however this means that the accelerator is hit with a hefty penalty, requiring 10x more power, and the ring size needs to match the minimum of the coil, otherwise both penalties stack up and the particle crashes instantly."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Return to the $(l:advanced/pa_particleaccelerator)particle accelerator overview page$() and check out all the components individually, understanding the components is crucial in understanding the full accelerator."
+    }
+  ]
+}

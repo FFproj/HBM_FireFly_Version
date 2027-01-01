@@ -1,0 +1,16 @@
+{
+  "name": "间谍卫星",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "间谍卫星可以远程观察地表。由于目前还没有无线红石像素显示屏，地表绘图功能尚不可用。不过，它可以检测区块是否加载，并在小范围内发现玩家。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "* '$(e)targetloaded$()' 根据卫星指向的区块是否已加载，向 RX 写入 'TRUE' 或 'FALSE'。$(br)* '$(e)getsmog$()' 将当前目标位置烟尘污染数值（向上取整）写入 RX。$(br)* '$(e)spotplayers$()' 探测 250 格半径内的地表玩家，并将所有名字用分号分隔写入 RX。$(br)* '$(e)findplayer $(e)<name>$()' 尝试在 250 格半径内查找指定名字的玩家，并将其 x/z 坐标用分号分隔写入 RX。"
+    }
+  ]
+}

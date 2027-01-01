@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_sulfuric_washed_rare"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:fragment_boron",
+      "count": 5
+    },
+    {
+      "item": "hbm1201resource:fragment_lanthanium",
+      "count": 3
+    },
+    {
+      "item": "hbm1201resource:fragment_niobium",
+      "count": 4
+    },
+    {
+      "item": "hbm1201resource:bedrock_ore_crumbs_rare",
+      "count": 1
+    }
+  ]
+}

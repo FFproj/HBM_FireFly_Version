@@ -1,0 +1,27 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 400,
+  "power": 500,
+  "item_inputs": [],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:deuterium",
+      "amount": 500
+    },
+    {
+      "fluid": "hbm1201resource:reformgas",
+      "amount": 250
+    },
+    {
+      "fluid": "hbm1201resource:syngas",
+      "amount": 250
+    }
+  ],
+  "item_outputs": [],
+  "fluid_outputs": [
+    {
+      "fluid": "hbm1201resource:dhc",
+      "amount": 500
+    }
+  ]
+}

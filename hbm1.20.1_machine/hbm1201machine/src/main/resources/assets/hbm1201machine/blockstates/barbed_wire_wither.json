@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "hbm1201machine:block/barbed_wire_wither"
+    },
+    "facing=west": {
+      "model": "hbm1201machine:block/barbed_wire_wither",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "hbm1201machine:block/barbed_wire_wither",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "hbm1201machine:block/barbed_wire_wither",
+      "y": 270
+    }
+  }
+}

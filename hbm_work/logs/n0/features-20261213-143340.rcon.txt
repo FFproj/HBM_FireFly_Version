@@ -1,0 +1,61 @@
+[hbm] features (config/hbm1201machine-features.toml)
+  space.enabled=true soyuz=true satellites=true mining=true science=true strikes=true
+  effective: soyuz=true satellites=true mining=true science=true strikes=true
+  systems.gasHazards=true meteors=true
+  worldgen (config/hbm1201machine-worldgen.toml): ores=true meteorImpacts=true nmlBiome=true
+  modules: resource=true nuclear=true disabledMachines=0 disabledItems=0
+  core masters (config/fireflytechcore-common.toml): radiation=true pollution=true explosion=true
+
+Changed the block at 8, -60, 8
+
+Changed the block at 24, -60, 8
+
+Modified block data of 8, -60, 8
+
+Modified block data of 24, -60, 8
+
+[hbm] recipe hbm1201machine:crafting_tools/geiger_counter present=true
+
+[hbm] recipe hbm1201machine:anvil_construction/machine_rockmill present=true
+
+[hbm] recipe hbm1201machine:assembly_machines/ass_satdock present=true
+
+[hbm] recipe minecraft:crafting_table present=true
+
+[hbm] features (config/hbm1201machine-features.toml)
+  space.enabled=false soyuz=true satellites=true mining=true science=true strikes=true
+  effective: soyuz=false satellites=false mining=false science=false strikes=false
+  systems.gasHazards=false meteors=false
+  worldgen (config/hbm1201machine-worldgen.toml): ores=true meteorImpacts=true nmlBiome=true
+  modules: resource=false nuclear=false disabledMachines=1 disabledItems=1
+  core masters (config/fireflytechcore-common.toml): radiation=true pollution=true explosion=true
+
+[hbm] hbm1201machine:machine_rockmill visible=false
+
+[hbm] hbm1201machine:machine_silex visible=false
+
+[hbm] hbm1201resource:wrench visible=false
+
+[hbm] hbm1201nuclear:geiger_counter visible=false
+
+[hbm] hbm1201machine:sat_laser visible=false
+
+[hbm] minecraft:stone visible=true
+
+[hbm] recipe hbm1201machine:crafting_tools/geiger_counter present=false
+
+[hbm] recipe hbm1201machine:anvil_construction/machine_rockmill present=false
+
+[hbm] recipe hbm1201machine:assembly_machines/ass_satdock present=false
+
+[hbm] recipe minecraft:crafting_table present=true
+
+Modified block data of 8, -60, 8
+
+Modified block data of 24, -60, 8
+
+Meteors are disabled in the feature config
+
+Incorrect argument for command
+hbm satellite list<--[HERE]
+

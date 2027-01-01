@@ -1,0 +1,112 @@
+Compiled from "ItemMold.java"
+public class com.hbm.items.machine.ItemMold$MoldMulti extends com.hbm.items.machine.ItemMold$Mold {
+  public java.util.HashMap<com.hbm.inventory.material.NTMMaterial, net.minecraft.item.ItemStack> map;
+
+  public int amount;
+
+  public int stacksize;
+
+  final com.hbm.items.machine.ItemMold this$0;
+
+  public com.hbm.items.machine.ItemMold$MoldMulti(com.hbm.items.machine.ItemMold, int, int, java.lang.String, int, java.lang.Object...);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #21                 // Field this$0:Lcom/hbm/items/machine/ItemMold;
+       5: aload_0
+       6: aload_1
+       7: iload_2
+       8: iload_3
+       9: aload         4
+      11: invokespecial #24                 // Method com/hbm/items/machine/ItemMold$Mold."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;)V
+      14: aload_0
+      15: new           #26                 // class java/util/HashMap
+      18: dup
+      19: invokespecial #29                 // Method java/util/HashMap."<init>":()V
+      22: putfield      #31                 // Field map:Ljava/util/HashMap;
+      25: aload_0
+      26: iload         5
+      28: putfield      #33                 // Field amount:I
+      31: iconst_0
+      32: istore        7
+      34: iload         7
+      36: aload         6
+      38: arraylength
+      39: if_icmpge     96
+      42: aload_0
+      43: getfield      #31                 // Field map:Ljava/util/HashMap;
+      46: aload         6
+      48: iload         7
+      50: aaload
+      51: checkcast     #39                 // class com/hbm/inventory/material/NTMMaterial
+      54: aload         6
+      56: iload         7
+      58: iconst_1
+      59: iadd
+      60: aaload
+      61: checkcast     #41                 // class net/minecraft/item/ItemStack
+      64: invokevirtual #45                 // Method java/util/HashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      67: pop
+      68: iload         7
+      70: ifne          90
+      73: aload_0
+      74: aload         6
+      76: iload         7
+      78: iconst_1
+      79: iadd
+      80: aaload
+      81: checkcast     #41                 // class net/minecraft/item/ItemStack
+      84: getfield      #48                 // Field net/minecraft/item/ItemStack.field_77994_a:I
+      87: putfield      #50                 // Field stacksize:I
+      90: iinc          7, 2
+      93: goto          34
+      96: return
+
+  public net.minecraft.item.ItemStack getOutput(com.hbm.inventory.material.NTMMaterial);
+    Code:
+       0: aload_0
+       1: getfield      #31                 // Field map:Ljava/util/HashMap;
+       4: aload_1
+       5: invokevirtual #64                 // Method java/util/HashMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+       8: checkcast     #41                 // class net/minecraft/item/ItemStack
+      11: astore_2
+      12: aload_2
+      13: ifnull        21
+      16: aload_2
+      17: invokevirtual #68                 // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+      20: areturn
+      21: aload_2
+      22: areturn
+
+  public int getCost();
+    Code:
+       0: aload_0
+       1: getfield      #33                 // Field amount:I
+       4: ireturn
+
+  public java.lang.String getTitle();
+    Code:
+       0: new           #78                 // class java/lang/StringBuilder
+       3: dup
+       4: invokespecial #79                 // Method java/lang/StringBuilder."<init>":()V
+       7: new           #78                 // class java/lang/StringBuilder
+      10: dup
+      11: invokespecial #79                 // Method java/lang/StringBuilder."<init>":()V
+      14: ldc           #81                 // String shape.
+      16: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      19: aload_0
+      20: getfield      #87                 // Field name:Ljava/lang/String;
+      23: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      26: invokevirtual #90                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      29: iconst_0
+      30: anewarray     #92                 // class java/lang/Object
+      33: invokestatic  #98                 // Method com/hbm/util/i18n/I18nUtil.resolveKey:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      36: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      39: ldc           #100                // String  x
+      41: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      44: aload_0
+      45: getfield      #50                 // Field stacksize:I
+      48: invokevirtual #103                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      51: invokevirtual #90                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      54: areturn
+}

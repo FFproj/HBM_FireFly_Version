@@ -1,0 +1,53 @@
+{
+  "name": "Hadron Collider: Troubleshooting",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:pa_detector",
+  "sortnum": 100,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Error 0x01 [NC]",
+      "text": "$(l)Name:$() \"ERROR_NO_CHARGE\" $(l)Description:$() The particle has reached a segment with insufficient charge. $(l)Potential fix:$() Either replace one of the plugs that the particle successfully passes with higher-tier ones or add another plug slightly before the segment where the particle expires."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Error 0x02 [NA]",
+      "text": "$(l)Name:$() \"ERROR_NO_ANALYSIS\" $(l)Description:$() The particle has reached the core, despite not passing an analysis chamber. $(l)Potential fix:$() Make sure that your accelerator has an analysis chamber and double-check the operating mode (linear/circular)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Error 0x03 [OC]",
+      "text": "$(l)Name:$() \"ERROR_OBSTRUCTED_CHANNEL\" $(l)Description:$() The particle has collided with a block inside the collider's channel. $(l)Potential fix:$() Make sure that the inside of your particle collider is free of any obstructions, except for particle diodes and core blocks."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Error 0x04 [EC]",
+      "text": "$(l)Name:$() \"ERROR_EXPECTED_COIL\" $(l)Description:$() The particle has passed a segment that lacks one or multiple coils. $(l)Potential fix:$() Remove the plating of the collider in the offending area and check if all the coils are there. This error will also happen at T-crossings that are built without diodes."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Error 0x05 [MS]",
+      "text": "$(l)Name:$() \"ERROR_MALFORMED_SEGMENT\" $(l)Description:$() The particle has passed a segment that was built incorrectly (but neither obstructed nor missing coils). $(l)Potential fix:$() Make sure that the offending segment has platings in all the required spaces, leaving no coils exposed."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Error 0x06 [ATL]",
+      "text": "$(l)Name:$() \"ERROR_ANALYSIS_TOO_LONG\" $(l)Description:$() The particle has passed more than the three required valid analysis chamber segments. $(l)Potential fix:$() Make sure that the analysis chamber is exactly 3 blocks long for circular accelerator and at least 2 blocks long for linear ones. Also check if the particle doesn't pass multiple analysis chambers in a branching and/or looped accelerator."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Error 0x07 [ATS]",
+      "text": "$(l)Name:$() \"ERROR_ANALYSIS_TOO_SHORT\" $(l)Description:$() The particle has left the analysis chamber, despite not meeting the length requirement. $(l)Potential fix:$() Make sure that the analysis chamber on your circular accelerator is exactly 3 blocks long. Valid analysis segments have no coils and the plating is entirely composed of analysis chamber walls/windows. Analysis chambers with coils in them count as regular segments."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Error 0x08 [DC]",
+      "text": "$(l)Name:$() \"ERROR_DIODE_COLLISION\" $(l)Description:$() The particle collided with a non-input side of a schottky particle diode. $(l)Potential fix:$() Check if your diodes are configured correctly. Particles can only enter the diode from sides with green inward-pointing arrows."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Error 0x09 [BT]",
+      "text": "$(l)Name:$() \"ERROR_BRANCHING_TURN\" $(l)Description:$() The particle has reached a turn with multiple exits. $(l)Potential fix:$() If your turn is a normal one, check if all the required coils are present (i.e. no holes in the coil layer). If the turn is intended to be branched, it requires a schottky particle diode that is correctly configured."
+    }
+  ]
+}

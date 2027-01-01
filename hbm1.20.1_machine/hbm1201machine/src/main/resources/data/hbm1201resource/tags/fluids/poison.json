@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:schrabidic",
+    "hbm1201resource:mercury",
+    "hbm1201resource:pain",
+    "hbm1201resource:fracksol",
+    "hbm1201resource:death",
+    "hbm1201resource:sourgas"
+  ]
+}

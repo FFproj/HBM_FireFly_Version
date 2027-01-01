@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "PUP",
+    " C "
+  ],
+  "key": {
+    "C": {
+      "item": "hbm1201resource:plate_gold"
+    },
+    "P": {
+      "item": "hbm1201resource:motor"
+    },
+    "U": {
+      "item": "hbm1201resource:upgrade_ejector_1"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:upgrade_ejector_2"
+  }
+}

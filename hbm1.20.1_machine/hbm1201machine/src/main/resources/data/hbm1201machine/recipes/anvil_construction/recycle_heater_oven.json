@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 2,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:heater_oven"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201resource:ingot_firebrick",
+      "count": 16,
+      "chance": 1
+    },
+    {
+      "item": "hbm1201resource:ingot_copper",
+      "count": 8,
+      "chance": 1
+    }
+  ]
+}

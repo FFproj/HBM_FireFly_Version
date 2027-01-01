@@ -1,0 +1,12 @@
+{
+  "name": "Plutonium-239",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_pu239",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Primary fissile isotope of $(l:materials/plutonium)plutonium$(). Can be extracted from many spent fuels that use $(l:materials/uranium-238)uranium-238$() or directly from $(l:materials/plutonium-rg)reactor-grade plutonium$(). Usable in high enriched fuels for various reactors, mixed with other isotopes for lower enriched fuels, or as fissile material in many nuclear bombs.$(br2)Moderately radioactive."
+    }
+  ]
+}

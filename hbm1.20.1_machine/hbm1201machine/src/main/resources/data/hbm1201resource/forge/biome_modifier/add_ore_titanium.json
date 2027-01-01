@@ -1,0 +1,7 @@
+{
+  "type": "hbm1201machine:gated_add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "hbm1201resource:ore_titanium",
+  "step": "underground_ores",
+  "flag": "ores"
+}

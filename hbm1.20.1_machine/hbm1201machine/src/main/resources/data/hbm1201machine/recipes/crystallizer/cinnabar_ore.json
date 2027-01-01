@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "item": "hbm1201resource:ore_cinnebar"
+  },
+  "result": {
+    "item": "hbm1201resource:crystal_cinnebar",
+    "count": 1
+  },
+  "duration": 600,
+  "productivity": 0.05
+}

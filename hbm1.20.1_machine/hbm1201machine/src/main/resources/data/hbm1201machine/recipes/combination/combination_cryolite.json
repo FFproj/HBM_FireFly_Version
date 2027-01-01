@@ -1,0 +1,6 @@
+{
+  "type": "hbm1201machine:combination",
+  "input": { "item": "hbm1201resource:chunk_ore_cryolite" },
+  "output": { "item": "hbm1201resource:powder_aluminium", "count": 1 },
+  "fluid": { "fluid": "hbm1201resource:lye", "amount": 150 }
+}

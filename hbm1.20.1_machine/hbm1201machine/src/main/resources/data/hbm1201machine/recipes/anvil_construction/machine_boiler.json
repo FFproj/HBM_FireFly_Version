@@ -1,0 +1,31 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 2,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_steel"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_copper"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_polymer"
+      },
+      "count": 8
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201machine:machine_boiler",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

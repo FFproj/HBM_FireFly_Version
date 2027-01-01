@@ -1,0 +1,26 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 20,
+  "power": 400,
+  "item_inputs": [
+    {
+      "ingredient": {
+        "tag": "minecraft:coals"
+      },
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 8000
+    }
+  ],
+  "item_outputs": [],
+  "fluid_outputs": [
+    {
+      "fluid": "hbm1201resource:hydrogen",
+      "amount": 500
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "hbm1201resource:ingot_polymer"
+    },
+    "title": {
+      "translate": "advancements.hbm1201machine.main.polymer.title"
+    },
+    "description": {
+      "translate": "advancements.hbm1201machine.main.polymer.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "hbm1201resource:ingot_polymer"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_item"
+    ]
+  ],
+  "parent": "hbm1201machine:main/root"
+}

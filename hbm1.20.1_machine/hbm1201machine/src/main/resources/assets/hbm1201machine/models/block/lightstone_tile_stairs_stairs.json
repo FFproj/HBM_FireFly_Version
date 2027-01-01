@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "hbm1201machine:block/lightstone.tile",
+    "top": "hbm1201machine:block/lightstone.tile",
+    "side": "hbm1201machine:block/lightstone.tile"
+  }
+}

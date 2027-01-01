@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " GR",
+    " GR",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "R": {
+      "item": "hbm1201resource:ingot_rubber"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:siphon"
+  }
+}

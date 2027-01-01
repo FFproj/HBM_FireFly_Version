@@ -1,0 +1,70 @@
+Compiled from "ISatChip.java"
+public interface com.hbm.items.ISatChip {
+  public static int getFreqS(net.minecraft.item.ItemStack);
+    Code:
+       0: aload_0
+       1: ifnull        28
+       4: aload_0
+       5: invokevirtual #13                 // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+       8: instanceof    #2                  // class com/hbm/items/ISatChip
+      11: ifeq          28
+      14: aload_0
+      15: invokevirtual #13                 // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+      18: checkcast     #2                  // class com/hbm/items/ISatChip
+      21: aload_0
+      22: invokeinterface #16,  2           // InterfaceMethod getFreq:(Lnet/minecraft/item/ItemStack;)I
+      27: ireturn
+      28: iconst_0
+      29: ireturn
+
+  public static void setFreqS(net.minecraft.item.ItemStack, int);
+    Code:
+       0: aload_0
+       1: ifnull        28
+       4: aload_0
+       5: invokevirtual #13                 // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+       8: instanceof    #2                  // class com/hbm/items/ISatChip
+      11: ifeq          28
+      14: aload_0
+      15: invokevirtual #13                 // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+      18: checkcast     #2                  // class com/hbm/items/ISatChip
+      21: aload_0
+      22: iload_1
+      23: invokeinterface #23,  3           // InterfaceMethod setFreq:(Lnet/minecraft/item/ItemStack;I)V
+      28: return
+
+  public default int getFreq(net.minecraft.item.ItemStack);
+    Code:
+       0: aload_1
+       1: getfield      #29                 // Field net/minecraft/item/ItemStack.field_77990_d:Lnet/minecraft/nbt/NBTTagCompound;
+       4: ifnonnull     20
+       7: aload_1
+       8: new           #31                 // class net/minecraft/nbt/NBTTagCompound
+      11: dup
+      12: invokespecial #35                 // Method net/minecraft/nbt/NBTTagCompound."<init>":()V
+      15: putfield      #29                 // Field net/minecraft/item/ItemStack.field_77990_d:Lnet/minecraft/nbt/NBTTagCompound;
+      18: iconst_0
+      19: ireturn
+      20: aload_1
+      21: getfield      #29                 // Field net/minecraft/item/ItemStack.field_77990_d:Lnet/minecraft/nbt/NBTTagCompound;
+      24: ldc           #36                 // String freq
+      26: invokevirtual #40                 // Method net/minecraft/nbt/NBTTagCompound.func_74762_e:(Ljava/lang/String;)I
+      29: ireturn
+
+  public default void setFreq(net.minecraft.item.ItemStack, int);
+    Code:
+       0: aload_1
+       1: getfield      #29                 // Field net/minecraft/item/ItemStack.field_77990_d:Lnet/minecraft/nbt/NBTTagCompound;
+       4: ifnonnull     18
+       7: aload_1
+       8: new           #31                 // class net/minecraft/nbt/NBTTagCompound
+      11: dup
+      12: invokespecial #35                 // Method net/minecraft/nbt/NBTTagCompound."<init>":()V
+      15: putfield      #29                 // Field net/minecraft/item/ItemStack.field_77990_d:Lnet/minecraft/nbt/NBTTagCompound;
+      18: aload_1
+      19: getfield      #29                 // Field net/minecraft/item/ItemStack.field_77990_d:Lnet/minecraft/nbt/NBTTagCompound;
+      22: ldc           #36                 // String freq
+      24: iload_2
+      25: invokevirtual #46                 // Method net/minecraft/nbt/NBTTagCompound.func_74768_a:(Ljava/lang/String;I)V
+      28: return
+}

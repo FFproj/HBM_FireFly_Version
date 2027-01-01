@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SRS",
+    "RCR",
+    "SRS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:ingots/steel"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_basic"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:rbmk_control_auto",
+    "count": 1
+  }
+}

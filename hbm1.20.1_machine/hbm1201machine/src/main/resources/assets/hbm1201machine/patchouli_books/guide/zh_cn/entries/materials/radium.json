@@ -1,0 +1,12 @@
+{
+  "name": "镭-226",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_ra226",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "稀有的放射性物质，存在于$(l:materials/uranium)铀$()矿石和钍矿石中，可通过$(l:machines/centrifuge)离心机$()提取。可与铍混合得到启动$(l:nuclear/pile)芝加哥反应堆$()、RBMK、PWR、研究型反应堆必须的镭-226-铍中子源。是最早可获得的中子放射源，而且通常也是最便宜的。$(br2)放射性中等。"
+    }
+  ]
+}

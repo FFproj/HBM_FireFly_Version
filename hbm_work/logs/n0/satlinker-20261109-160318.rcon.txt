@@ -1,0 +1,12 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 1] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+4, -60, 4 has the following block data: {Size: 3, Items: [{Slot: 0, id: "hbm1201machine:sat_chip", Count: 1b, tag: {freq: 123}}, {Slot: 1, id: "hbm1201machine:sat_chip", Count: 1b, tag: {freq: 123}}]}
+
+Modified block data of 4, -60, 4
+
+4, -60, 4 has the following block data: {Size: 3, Items: [{Slot: 2, id: "hbm1201machine:sat_chip", Count: 1b, tag: {freq: 86817}}]}
+

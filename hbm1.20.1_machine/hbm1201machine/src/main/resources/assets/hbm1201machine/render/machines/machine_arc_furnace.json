@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_arc_furnace",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_arc_furnace.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_arc_furnace",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Furnace"
+  ],
+  "animated_groups": [
+    {
+      "group": "Lid",
+      "axis": "Y",
+      "mode": "lid",
+      "distance": 2.0,
+      "speed": 1.0
+    },
+    {
+      "group": "Ring1",
+      "axis": "Y",
+      "mode": "lid",
+      "distance": 2.0,
+      "speed": 1.0,
+      "visible_if": "electrode0!=0"
+    },
+    {
+      "group": "Ring2",
+      "axis": "Y",
+      "mode": "lid",
+      "distance": 2.0,
+      "speed": 1.0,
+      "visible_if": "electrode1!=0"
+    },
+    {
+      "group": "Ring3",
+      "axis": "Y",
+      "mode": "lid",
+      "distance": 2.0,
+      "speed": 1.0,
+      "visible_if": "electrode2!=0"
+    },
+    {
+      "group": "Electrode1",
+      "axis": "Y",
+      "mode": "lid",
+      "distance": 2.0,
+      "speed": 1.0,
+      "visible_if": "electrode0==1"
+    },
+    {
+      "group": "Electrode2",
+      "axis": "Y",
+      "mode": "lid",
+      "distance": 2.0,
+      "speed": 1.0,
+      "visible_if": "electrode1==1"
+    },
+    {
+      "group": "Electrode3",
+      "axis": "Y",
+      "mode": "lid",
+      "distance": 2.0,
+      "speed": 1.0,
+      "visible_if": "electrode2==1"
+    },
+    {
+      "group": "Electrode1Hot",
+      "axis": "Y",
+      "mode": "lid",
+      "distance": 2.0,
+      "speed": 1.0,
+      "visible_if": "electrode0==2"
+    },
+    {
+      "group": "Electrode2Hot",
+      "axis": "Y",
+      "mode": "lid",
+      "distance": 2.0,
+      "speed": 1.0,
+      "visible_if": "electrode1==2"
+    },
+    {
+      "group": "Electrode3Hot",
+      "axis": "Y",
+      "mode": "lid",
+      "distance": 2.0,
+      "speed": 1.0,
+      "visible_if": "electrode2==2"
+    },
+    {
+      "group": "Electrode1Short",
+      "axis": "Y",
+      "mode": "lid",
+      "distance": 2.0,
+      "speed": 1.0,
+      "visible_if": "electrode0==3"
+    },
+    {
+      "group": "Electrode2Short",
+      "axis": "Y",
+      "mode": "lid",
+      "distance": 2.0,
+      "speed": 1.0,
+      "visible_if": "electrode1==3"
+    },
+    {
+      "group": "Electrode3Short",
+      "axis": "Y",
+      "mode": "lid",
+      "distance": 2.0,
+      "speed": 1.0,
+      "visible_if": "electrode2==3"
+    },
+    {
+      "group": "Cable1",
+      "pivot": [0.0, 5.5, 0.5],
+      "axis": "Z",
+      "mode": "oscillate_rot",
+      "state": "working",
+      "speed": 0.5,
+      "distance": 30.0,
+      "visible_if": "electrode0!=0"
+    },
+    {
+      "group": "Cable2",
+      "pivot": [0.5, 5.5, 0.5],
+      "axis": "Z",
+      "mode": "oscillate_rot",
+      "state": "working",
+      "speed": 0.5,
+      "distance": 30.0,
+      "visible_if": "electrode1!=0"
+    },
+    {
+      "group": "Cable3",
+      "pivot": [1.0, 5.5, 0.5],
+      "axis": "Z",
+      "mode": "oscillate_rot",
+      "state": "working",
+      "speed": 0.5,
+      "distance": 30.0,
+      "visible_if": "electrode2!=0"
+    },
+    {
+      "group": "ContentsCold",
+      "mode": "conditional",
+      "visible_if": "has_material"
+    }
+  ],
+  "passes": [
+    {
+      "group": "Electrode1Hot",
+      "lighting": "fullbright",
+      "cull": false
+    },
+    {
+      "group": "Electrode2Hot",
+      "lighting": "fullbright",
+      "cull": false
+    },
+    {
+      "group": "Electrode3Hot",
+      "lighting": "fullbright",
+      "cull": false
+    },
+    {
+      "group": "Electrode1Short",
+      "lighting": "fullbright",
+      "cull": false
+    },
+    {
+      "group": "Electrode2Short",
+      "lighting": "fullbright",
+      "cull": false
+    },
+    {
+      "group": "Electrode3Short",
+      "lighting": "fullbright",
+      "cull": false
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_arc_furnace.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

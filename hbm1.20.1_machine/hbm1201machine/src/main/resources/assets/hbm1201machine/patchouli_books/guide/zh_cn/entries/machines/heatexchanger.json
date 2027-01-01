@@ -1,0 +1,12 @@
+{
+  "name": "换热加热器",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:heater_heatex",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "强力的$(l:machines/heatsource)外部热源$()，主要被使用某种形式的冷却剂，而完全不产生$(l:fluids/steam)蒸汽$()的核反应堆使用。通过接收热流体并将其冷却的过程产生可利用的热量。$(br2)GUI上方的输入框用于设定每个工作循环使用的热流体量，下方的输入框用于设定 每个工作循环之间的tick数，以进行精细调控。"
+    }
+  ]
+}

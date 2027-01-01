@@ -1,0 +1,12 @@
+{
+  "name": "Desulfurized Light Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Desulfurized light oil can be obtained by $(l:machines/refinery)refining$() hot desulfurized $(l:fluids/desulfurized_cracked_oil)cracked$() or $(l:fluids/desulfurized_hot_crude_oil)crude$() oil. It may be $(l:machines/fractioning)fractioned$() to produce $(l:fluids/high_cetane_diesel)high-cetane diesel$() and $(l:fluids/kerosene)kerosene$()."
+    }
+  ]
+}

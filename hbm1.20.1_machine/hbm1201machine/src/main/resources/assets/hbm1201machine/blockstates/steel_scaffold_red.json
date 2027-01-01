@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,vertical=true":  { "model": "hbm1201machine:block/steel_scaffold_red", "y": 90 },
+    "facing=south,vertical=true":  { "model": "hbm1201machine:block/steel_scaffold_red", "y": 90 },
+    "facing=east,vertical=true":   { "model": "hbm1201machine:block/steel_scaffold_red", "y": 0 },
+    "facing=west,vertical=true":   { "model": "hbm1201machine:block/steel_scaffold_red", "y": 0 },
+    "facing=north,vertical=false": { "model": "hbm1201machine:block/steel_scaffold_red", "x": 90, "y": 90 },
+    "facing=south,vertical=false": { "model": "hbm1201machine:block/steel_scaffold_red", "x": 90, "y": 270 },
+    "facing=east,vertical=false":  { "model": "hbm1201machine:block/steel_scaffold_red", "x": 90, "y": 0 },
+    "facing=west,vertical=false":  { "model": "hbm1201machine:block/steel_scaffold_red", "x": 90, "y": 180 }
+  }
+}

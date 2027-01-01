@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "SPS"
+  ],
+  "key": {
+    "G": {
+      "item": "hbm1201machine:steel_grate"
+    },
+    "P": {
+      "item": "hbm1201resource:part_generic_piston_hydraulic"
+    },
+    "S": {
+      "tag": "forge:ingots/steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:cargo_elevator",
+    "count": 3
+  }
+}

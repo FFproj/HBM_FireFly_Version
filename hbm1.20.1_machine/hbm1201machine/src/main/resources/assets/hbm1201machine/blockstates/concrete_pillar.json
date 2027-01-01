@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "hbm1201machine:block/concrete_pillar"
+    },
+    "axis=y": {
+      "model": "hbm1201machine:block/concrete_pillar"
+    },
+    "axis=z": {
+      "model": "hbm1201machine:block/concrete_pillar"
+    }
+  }
+}

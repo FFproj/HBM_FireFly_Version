@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GCG",
+    "GGG"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:ingots/graphite"
+    },
+    "C": {
+      "item": "hbm1201machine:rbmk_control"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:rbmk_control_mod",
+    "count": 1
+  }
+}

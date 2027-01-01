@@ -1,0 +1,12 @@
+{
+  "name": "High-Cetane Cracked Diesel",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "High-cetane cracked diesel is made by mixing $(l:fluids/reformate)reformate$() and $(l:fluids/cracked_diesel)cracked diesel$(). It is used as a combustible $(l:fluids/type_fuels)fuel$() source. It may also be hydrotreated to obtain $(l:fluids/high_cetane_diesel)high-cetane diesel$()."
+    }
+  ]
+}

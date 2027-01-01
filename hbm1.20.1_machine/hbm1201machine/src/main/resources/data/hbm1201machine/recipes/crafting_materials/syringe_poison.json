@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SLS",
+    "LCL",
+    "SLS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:spider_eye"
+    },
+    "L": {
+      "item": "hbm1201resource:powder_lead"
+    },
+    "C": {
+      "item": "hbm1201resource:syringe_empty"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:syringe_poison",
+    "count": 1
+  }
+}

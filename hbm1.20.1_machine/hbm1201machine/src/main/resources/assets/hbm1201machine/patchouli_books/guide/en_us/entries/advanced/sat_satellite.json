@@ -1,0 +1,24 @@
+{
+  "name": "Satellite",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Satellites can be launched into earth orbit using a Soyuz rocket. Satellites communicate with items and blocks on earth using frequencies, so in order to actually use one, it's necessary to set a random frequency in the satellite ID manager, and then copying that ID to another item, for example a satellite chip."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Some satellites can perform minor tasks when linked with certain items, like the $(l:advanced/sat_scansat)depth scanning satellite$() enabling the neutrino lens, or the $(l:advanced/sat_xenrelay)xenium resonator satellite$() connected to a satellite laser designator allowing for short range line of sight teleportation. Satellites however are the most powerful when paired with $(l:advanced/redstoneoverradio)Redstone over Radio$() by linking them to a $(l:advanced/sat_satlink)ground station$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "By using a $(l:advanced/rorreader)RoR reader$(), ground stations can receive the RX value, which is received from the connected satellite. Each satellite can only provide one RX value at a time, and the value persists until it changes. The contents of RX depend on what function the satellite has performed prior.$(br2)By using a ground station's TX command, commands can be relayed to the connected satellite. Most commands vary between satellite types, however all satellites have a ground target, i.e. the spot on the surface they are aiming at."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The common target commands are as follows:$(br)* '$(e)settarget $(e)<x> $(e)<z>$()' (Example RoR: '$(6)tx!settarget $(6)200 $(6)300$()')$(br)* '$(e)gettarget$()' (Example RoR: '$(6)tx!gettarget$()'), writes the current target X and Z separated by semicolon to the ground station's RX$(br)* '$(e)gettargetx$()'$(br)* '$(e)gettargetz$()'"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SCS",
+    "CRC",
+    "SCS"
+  ],
+  "key": {
+    "S": { "tag": "forge:ingots/steel" },
+    "C": { "item": "hbm1201resource:circuit_basic" },
+    "R": { "item": "hbm1201machine:rbmk_control" }
+  },
+  "result": { "item": "hbm1201machine:rbmk_control_reasim", "count": 1 }
+}

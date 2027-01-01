@@ -1,0 +1,12 @@
+{
+  "name": "高性能溶剂",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "可通过将$(l:fluids/reformate_gas)重整气$()与$(l:fluids/chlorine_gas)氯气$()混合，或通过增殖氯化石油蜡获得。两种生产方法都需要 RBMK，因为$(l:fluids/reformate_gas)重整气$()需要$(l:materials/bismuth)铋$()，或者需要使用辐照通道。高性能溶剂主要用于高级基岩矿处理，或生产用于结晶富勒石的富勒烯溶液。"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:stone"
+    },
+    {
+      "item": "minecraft:stone"
+    },
+    {
+      "item": "minecraft:stone"
+    },
+    {
+      "item": "hbm1201resource:powder_limestone"
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:lightstone_unrefined",
+    "count": 4
+  }
+}

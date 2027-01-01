@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:wires/dense_gold"
+      },
+      "count": 64
+    },
+    {
+      "ingredient": {
+        "tag": "forge:wires/dense_gold"
+      },
+      "count": 64
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:pa_coil_gold",
+    "count": 1
+  },
+  "duration": 400,
+  "power": 100
+}

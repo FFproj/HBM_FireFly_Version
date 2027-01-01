@@ -1,0 +1,12 @@
+{
+  "name": "Uranium-238",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_u238",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Depleted uranium, not fissile (i.e. not directly reactor-usable). Primarily a byproduct from enriching $(l:materials/uranium)uranium$(). Used in $(l:materials/ferrouranium)ferrouranium$(), for depleted uranium ammo and for certain low-enriched fuels. Fuels that contain uranium-238 typically yield useful $(l:materials/plutonium-239)plutonium-239$() when reprocessing.$(br2)Slightly radioactive."
+    }
+  ]
+}

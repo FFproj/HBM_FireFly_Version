@@ -1,0 +1,12 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "model": "hbm1201nuclear:models/mine_ap.obj",
+  "mtl_override": "hbm1201nuclear:models/mine_ap.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201nuclear:block/mine_ap_model"
+  },
+  "ambientocclusion": false,
+  "mode": "whole"
+}

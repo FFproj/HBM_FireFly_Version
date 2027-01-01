@@ -1,0 +1,8 @@
+Changed the block at 4, -59, 4
+
+Test passed
+
+[food] hbm1201resource:glowing_stew nutrition=6 saturation=0.6 alwaysEat=false effects=0
+
+Stopping the server
+

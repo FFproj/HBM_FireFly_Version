@@ -1,0 +1,5 @@
+{
+  "type": "hbm1201machine:combination",
+  "input": { "item": "minecraft:clay" },
+  "output": { "item": "minecraft:bricks", "count": 1 }
+}

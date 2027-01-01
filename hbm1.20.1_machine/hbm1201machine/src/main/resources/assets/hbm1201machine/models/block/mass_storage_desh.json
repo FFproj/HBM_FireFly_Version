@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "hbm1201machine:block/mass_storage_top_desh",
+    "bottom": "hbm1201machine:block/mass_storage_top_desh",
+    "side": "hbm1201machine:block/mass_storage_side_desh",
+    "front": "hbm1201machine:block/mass_storage_front_desh"
+  }
+}

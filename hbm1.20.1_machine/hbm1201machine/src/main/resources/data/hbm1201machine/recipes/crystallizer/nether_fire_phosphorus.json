@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "item": "hbm1201resource:ore_nether_fire"
+  },
+  "result": {
+    "item": "hbm1201resource:crystal_phosphorus",
+    "count": 1
+  },
+  "duration": 600,
+  "productivity": 0.05
+}

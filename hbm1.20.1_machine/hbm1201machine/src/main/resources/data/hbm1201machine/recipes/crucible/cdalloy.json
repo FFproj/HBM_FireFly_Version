@@ -1,0 +1,21 @@
+{
+  "type": "hbm1201machine:crucible",
+  "name": "crucible.cdalloy",
+  "frequency": 9,
+  "input": [
+    [
+      "steel",
+      64
+    ],
+    [
+      "cadmium",
+      8
+    ]
+  ],
+  "output": [
+    [
+      "cdalloy",
+      72
+    ]
+  ]
+}

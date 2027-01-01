@@ -1,0 +1,33 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "minecraft:glass_pane"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:cocoa_beans"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:milk_bucket"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:chocolate_milk",
+    "count": 1
+  },
+  "duration": 100,
+  "power": 100,
+  "fluid_input": {
+    "fluid": "hbm1201resource:nitroglycerin",
+    "amount": 1000
+  }
+}

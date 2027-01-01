@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "hbm1201machine:block/barbed_wire_ultradeath"
+    },
+    "facing=west": {
+      "model": "hbm1201machine:block/barbed_wire_ultradeath",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "hbm1201machine:block/barbed_wire_ultradeath",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "hbm1201machine:block/barbed_wire_ultradeath",
+      "y": 270
+    }
+  }
+}

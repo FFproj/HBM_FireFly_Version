@@ -1,0 +1,24 @@
+{
+  "name": "Graphitic Schist & Depth Rock",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201resource:stone_gneiss",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Graphitic Schist$() (`stone_gneiss`) generates in the overworld around y=20–40 and hosts its own ores: Schist Iron, Gold, Copper, Uranium, Asbestos and Lithium Ores, Schist Rare Earth Ore and Gas Shale. Mine these for early lithium, uranium and other resources."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Depth Rock$() (`stone_depth`) generates in small pockets near the world bottom (y=-64..-61 in the overworld, the old 1.7 y=0–3); Nether Depth Rock generates in the Nether near y=0–3 and y=125–127. It hosts Depth Zirconium Ore, Depth Borax Ore and Depth Cinnabar Ore (Nether Depth Neodymium Ore in the Nether), plus depth clusters of iron, titanium and tungsten.$(br2)Warning: Depth Rock itself is unbreakable in this port. The old depth-mining tool and explosive harvesting chain are not implemented; treat deep ores as rare/exposed-only or creative content for now."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Deepslate twins$() (y below 0): overworld ores that have a deepslate twin repeat their original height band measured from the bottom of the world (for example uranium at y=-59..-40, cobalt at y=-60..-53, lignite at y=-29..-5), with the same vein count. They are named Deepslate … Ore (`ore_<mat>_deepslate`), are 1.5x harder than the stone ores, and deepslate uranium ore needs at least an iron pickaxe. Lignite and asbestos have deepslate twins as well; coltan does not because its base deposit is not implemented yet."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Bedrock Ore$() is no longer a separate generated block: every vanilla bedrock block is a mineable bedrock deposit whose content is determined directly by its chunk and coordinates, so there is no special ore block to find. In the Overworld, the required drill tier and acid (none / water 1,000 mB / sulfuric acid 1,000 mB / solvent 2,000 mB) come from the average of the six density channels at that coordinate; in the Nether, bedrock yields glowstone dust, red phosphorus or quartz (4, tier 1, no acid) deterministically from the chunk coordinates. The ore density scanner in your inventory shows the six channels, average tier and bore fluid, and looking at bedrock shows its deposit readout. The Excavator treats bedrock as a 6,000-tick ore layer: with a drill bit of at least the required tier and the matching fluid in its tank, it consumes the required acid per extraction, leaves the bedrock in place, and yields a raw Bedrock Ore sample carrying the six densities (`bedrock_ore_base`) or the Nether mineral. The Ore Slopper consumes one sample + 1,000 mB water → 1,000 mB slop and accumulates all six types × (1 + 0.1×EFFECT), emitting base-grade Bedrock Ores (`bedrock_ore_base_<type>`), which feed the 26-grade chain (roasting, washing, acid/solvent/rad separation, centrifuge, arc furnace, electrolyser, shredder)."
+    }
+  ]
+}

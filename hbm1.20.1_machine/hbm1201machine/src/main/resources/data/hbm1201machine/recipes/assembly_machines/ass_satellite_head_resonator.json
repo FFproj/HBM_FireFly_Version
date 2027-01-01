@@ -1,0 +1,41 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:shell_steel"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/starmetal"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_pc"
+      },
+      "count": 48
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:crystal_xen"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_advanced"
+      },
+      "count": 16
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:sat_head_resonator",
+    "count": 1
+  },
+  "duration": 600,
+  "power": 100
+}

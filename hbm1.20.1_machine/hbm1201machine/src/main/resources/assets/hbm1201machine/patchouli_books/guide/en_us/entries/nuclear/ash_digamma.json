@@ -1,0 +1,16 @@
+{
+  "name": "Digamma Ash",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201resource:ash_digamma",
+  "sortnum": 101,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ash (ash_digamma) is a falling powder block. A DRX fuel meltdown in an RBMK scatters digamma ash over exposed surfaces around the crater. Ash can be smelted into ash glass (glass_ash)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Standing near ash builds a grey haze on your screen. It fades after you leave. Ashglasses reduce how fast it builds (cap 25%), helmets or masks with sand/light protection (gas masks, goggles, hazmat suits) hold it at 75%, and without protection it can reach 95%. The haze is only a visual warning here."
+    }
+  ]
+}

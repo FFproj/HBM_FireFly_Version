@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "hbm1201resource:apple_schrabidium"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:giant_apple_schrabidium",
+    "count": 1
+  }
+}

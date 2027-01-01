@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "hbm1201machine:machine_gascent"
+    },
+    "title": {
+      "translate": "advancements.hbm1201machine.main.gascent.title"
+    },
+    "description": {
+      "translate": "advancements.hbm1201machine.main.gascent.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "hbm1201machine:machine_gascent"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_item"
+    ]
+  ],
+  "parent": "hbm1201machine:main/root"
+}

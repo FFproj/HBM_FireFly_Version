@@ -1,0 +1,12 @@
+{
+  "name": "催化裂化塔",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_catalytic_cracker",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:oil/oil2)高级原油处理$()必不可少的部分。使用流体识别码右键单击已设定输入的流体种类。工作时需要$(l:fluids/steam)蒸汽$()，并同时输出石化产物和低压蒸汽。主要用于将$(l:fluids/crude_oil)原油$()裂化为$(l:fluids/cracked_oil)裂化油$()，但也可以转化多种其他的石油化学品。"
+    }
+  ]
+}

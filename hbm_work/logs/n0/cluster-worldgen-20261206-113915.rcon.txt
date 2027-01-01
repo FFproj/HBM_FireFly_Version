@@ -1,0 +1,18 @@
+Successfully filled 256 block(s)
+
+Failed to place feature
+
+Successfully filled 256 block(s)
+
+Placed "hbm1201resource:cluster_titanium" at 32, -61, 8
+
+Successfully filled 256 block(s)
+
+Placed "hbm1201resource:cluster_aluminium" at 48, -61, 8
+
+Successfully filled 256 block(s)
+
+Failed to place feature
+
+Stopping the server
+

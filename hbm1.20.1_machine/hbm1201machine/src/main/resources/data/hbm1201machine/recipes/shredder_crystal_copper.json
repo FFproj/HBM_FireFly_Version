@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:shredder",
+  "ingredient": {
+    "item": "hbm1201resource:crystal_copper"
+  },
+  "result": {
+    "item": "hbm1201resource:powder_copper",
+    "count": 3
+  }
+}

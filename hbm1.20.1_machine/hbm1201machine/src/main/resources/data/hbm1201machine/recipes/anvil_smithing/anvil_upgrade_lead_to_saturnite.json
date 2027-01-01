@@ -1,0 +1,22 @@
+{
+  "type": "hbm1201machine:anvil_smithing",
+  "tier": 1,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201nuclear:anvil_lead"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_saturnite"
+      },
+      "count": 10
+    }
+  ],
+  "result": {
+    "item": "hbm1201nuclear:anvil_saturnite",
+    "count": 1
+  }
+}

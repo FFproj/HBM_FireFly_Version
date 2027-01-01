@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_chemical_factory",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_chemical_factory.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_chemical_factory",
+      "render_type": "cutout",
+      "cull": false
+    }
+  },
+  "static_groups": [
+    "Base",
+    "Frame"
+  ],
+  "animated_groups": [
+    {
+      "group": "Fan1",
+      "pivot": [0.422, 2.094, 1.5],
+      "axis": "Y",
+      "mode": "continuous",
+      "state": "working",
+      "speed": -7.5
+    },
+    {
+      "group": "Fan2",
+      "pivot": [0.422, 2.094, -0.5],
+      "axis": "Y",
+      "mode": "continuous",
+      "state": "working",
+      "speed": -7.5
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_chemical_factory.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

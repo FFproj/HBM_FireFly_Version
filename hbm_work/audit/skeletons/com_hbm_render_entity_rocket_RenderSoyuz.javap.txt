@@ -1,0 +1,32 @@
+Compiled from "RenderSoyuz.java"
+public class com.hbm.render.entity.rocket.RenderSoyuz extends net.minecraft.client.renderer.entity.Render {
+  public com.hbm.render.entity.rocket.RenderSoyuz();
+    Code:
+       0: aload_0
+       1: invokespecial #9                  // Method net/minecraft/client/renderer/entity/Render."<init>":()V
+       4: return
+
+  public void func_76986_a(net.minecraft.entity.Entity, double, double, double, float, float);
+    Code:
+       0: invokestatic  #18                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+       3: dload_2
+       4: dload         4
+       6: dload         6
+       8: invokestatic  #22                 // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+      11: sipush        2884
+      14: invokestatic  #26                 // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+      17: aload_1
+      18: invokevirtual #32                 // Method net/minecraft/entity/Entity.func_70096_w:()Lnet/minecraft/entity/DataWatcher;
+      21: bipush        8
+      23: invokevirtual #38                 // Method net/minecraft/entity/DataWatcher.func_75679_c:(I)I
+      26: istore        10
+      28: iload         10
+      30: invokestatic  #43                 // Method com/hbm/render/util/SoyuzPronter.prontSoyuz:(I)V
+      33: invokestatic  #46                 // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+      36: return
+
+  protected net.minecraft.util.ResourceLocation func_110775_a(net.minecraft.entity.Entity);
+    Code:
+       0: getstatic     #65                 // Field com/hbm/main/ResourceManager.soyuz_payload:Lnet/minecraft/util/ResourceLocation;
+       3: areturn
+}

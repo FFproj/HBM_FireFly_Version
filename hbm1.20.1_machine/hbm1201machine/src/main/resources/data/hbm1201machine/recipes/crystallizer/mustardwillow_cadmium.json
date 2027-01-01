@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "item": "hbm1201resource:plant_item_mustardwillow",
+    "count": 10
+  },
+  "fluid": {
+    "id": "radiosolvent",
+    "amount": 250
+  },
+  "result": {
+    "item": "hbm1201resource:powder_cadmium",
+    "count": 1
+  },
+  "duration": 100
+}

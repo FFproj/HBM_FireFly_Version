@@ -1,0 +1,24 @@
+{
+  "name": "Advanced Oil Processing",
+  "category": "hbm1201machine:oil",
+  "icon": "hbm1201machine:machine_catalytic_cracker",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Advanced oil processing (\"Oil 2\") involves turning $(l:fluids/crude_oil)crude oil$() into $(l:fluids/cracked_oil)cracked oil$() using a $(l:machines/crackingtower)catalytic cracking tower$() and separating it using a $(l:machines/refinery)refinery$().$(br2)For this you will need:$(br)$(l:machines/boiler)Boiler$()$(br)$(l:machines/heatsource)External Heat Source$()$(br)$(l:machines/condenser)Condenser$()$(br)$(l:machines/refinery)Oil Refinery$()$(br)$(l:machines/crackingtower)Catalytic Cracking Tower$()$(br)$(l:machines/fractioning)Fractioning Tower$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Connect your source of crude oil to the cracking tower. Also supply the cracking tower with $(l:fluids/steam)steam$(), produced by a boiler. Pipe the resulting $(l:fluids/steam)low-pressure steam$() into a condenser, and loop the water back into the boiler (closed loop steam cycle). The cracking tower also creates petroleum gas, ready for use, and cracked oil. Heat the cracked oil in a boiler and pipe it into the refinery. Two of the resulting fluids can be separated further using the fractioning towers."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "This process will yield the following fluids:$(br)$(l:fluids/heating_oil)Heating Oil$() (for burning)$(br)$(l:fluids/cracked_diesel)Cracked Diesel$() (a lower power form of $(l:fluids/diesel)diesel$())$(br)$(l:fluids/kerosene)Kerosene$() (powerful $(l:fluids/type_fuels)fuel$())$(br)$(l:fluids/petroleum_gas)Petroleum Gas$() (for plastics)$(br)$(l:fluids/aromatic_hydrocarbons)Aromatic Hydrocarbons$() (for plastics and explosives)$(br)$(l:fluids/unsaturated_hydrocarbons)Unsaturated Hydrocarbons$() (for plastics, burns incredibly hot)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "These resources enable the creation of some new materials:$(br)$(l:materials/rubber)Rubber$() made from unsaturateds and $(l:materials/sulfur)sulfur$()$(br)$(l:materials/bakelite)Bakelite$() as a cheap $(l:materials/polymer)polymer$() substitute$(br)TNT from aromatics$(br)C4 from unsaturateds$(br2)The $(l:machines/coker)coker unit$() (\"Oil 2.5\") can turn many oil products into $(l:materials/coke)petroleum coke$() with a byproduct, these byproducts can often be processed into cracked oil derivatives."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 1] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+4, -60, 4 has the following block data: {output: 0b, inventory: {Size: 3, Items: [{Slot: 1, id: "minecraft:iron_ingot", Count: 1b}]}, stock: 64}
+
+Modified block data of 4, -60, 4
+
+4, -60, 4 has the following block data: {output: 1b, inventory: {Size: 3, Items: [{Slot: 1, id: "minecraft:iron_ingot", Count: 1b}, {Slot: 2, id: "minecraft:iron_ingot", Count: 64b}]}, stock: 0}
+
+Changed the block at 6, -60, 4
+
+Modified block data of 6, -60, 4
+
+Modified block data of 6, -60, 4
+
+6, -60, 4 has the following block data: {output: 0b, inventory: {Size: 3, Items: [{Slot: 0, id: "minecraft:iron_ingot", Count: 28b}, {Slot: 1, id: "minecraft:iron_ingot", Count: 1b}]}, stock: 100}
+
+Changed the block at 8, -60, 4
+
+Modified block data of 8, -60, 4
+
+8, -60, 4 has the following block data: {output: 0b, inventory: {Size: 3, Items: [{Slot: 0, id: "minecraft:gold_ingot", Count: 64b}, {Slot: 1, id: "minecraft:iron_ingot", Count: 1b}]}, stock: 0}
+

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_orbus",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_orbus.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_orbus",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Sphere.002"
+  ],
+  "animated_groups": [
+    {
+      "group": "Fluid",
+      "mode": "CUSTOM",
+      "controller": "hbm1201machine:fluid_sphere"
+    }
+  ]
+}

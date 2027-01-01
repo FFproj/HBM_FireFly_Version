@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PSP",
+    "SMS",
+    "PSP"
+  ],
+  "key": {
+    "P": { "tag": "forge:plates/steel" },
+    "S": { "tag": "forge:ingots/steel" },
+    "M": { "item": "hbm1201resource:motor" }
+  },
+  "result": { "item": "hbm1201machine:crusher" }
+}

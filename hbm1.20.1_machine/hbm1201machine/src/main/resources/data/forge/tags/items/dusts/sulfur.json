@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:powder_sulfur",
+    "hbm1201resource:sulfur"
+  ]
+}

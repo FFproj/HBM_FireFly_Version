@@ -1,0 +1,24 @@
+{
+  "name": "RBMK Console",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_console",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The RBMK console allows monitoring and control over an RBMK over a 15x15 block area. While technically optional, it is usually an important part in most successful RBMKs. To use the console, shift-click the central position of the RBMK with an RBMK linker, then shift-click the console."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The console has a display that shows fuel status and component heat as part of its model, this alone allows the reactor's status to be determined easily from afar, even without using the GUI. In addition, the console has six displays which can be configured to show various infos. To configure, open the GUI, select the columns that should be monitored, click the \"Assign selected columns\" button, and then click on the monitor type button until it shows the desired info."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "On the bottom, the console's GUI also shows a graph of the total neutron flux that is being detected by the $(l:nuclear/rod)fuel channels$(), making it easy to detect changes such as a drop in the reaction due to fuel depletion or a hazardous reaction spike."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In the center, there are colored buttons which can quickly select all $(l:nuclear/controlrod)control rods$() in that color group with left click, or assign all selected control rods a color group with right click. In addition, there is a small text field that can set the extraction level of all selected control rods. Finally, there is a small white/red gradient button which cycles through the compression settings on selected $(l:nuclear/boiler)steam channels$()."
+    }
+  ]
+}

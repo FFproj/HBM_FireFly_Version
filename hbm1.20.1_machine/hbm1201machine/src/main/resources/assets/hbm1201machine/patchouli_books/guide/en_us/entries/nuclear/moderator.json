@@ -1,0 +1,12 @@
+{
+  "name": "RBMK Graphite Moderator",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_moderator",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The graphite moderator converts all passing neutrons into slow neutrons. Most RBMK fuels split more effectively with slow neutrons, meaning that most RBMK designs either require dedicated graphite moderators between the $(l:nuclear/rod)fuel channels$(), or moderated fuel channels directly."
+    }
+  ]
+}

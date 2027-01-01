@@ -1,0 +1,18 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [2, 2] to be force loaded
+
+Changed the block at 8, -60, 8
+
+Changed the block at 16, -60, 8
+
+Changed the block at 20, -60, 8
+
+Modified block data of 8, -60, 8
+
+8, -60, 8 has the following block data: 123456789L
+
+Test passed
+
+16, -60, 8 has the following block data: {x: 16, FilterSlot: {Size: 1, Items: []}, y: -60, z: 8, id: "hbm1201machine:machine", behavior: {}, formed: 1b, energy: 0L, energyPriority: 2b}
+
+20, -60, 8 has the following block data: {x: 20, FilterSlot: {Size: 1, Items: []}, y: -60, z: 8, id: "hbm1201machine:machine", behavior: {}, formed: 0b}
+

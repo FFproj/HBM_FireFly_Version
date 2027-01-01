@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:shredder",
+  "ingredient": {
+    "tag": "forge:raw_materials/schrabidium"
+  },
+  "result": {
+    "item": "hbm1201resource:powder_schrabidium",
+    "count": 2
+  }
+}

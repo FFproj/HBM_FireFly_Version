@@ -1,0 +1,5 @@
+newmtl base
+map_Kd hbmaddontemplate:block/demo_machine
+
+newmtl rotor
+map_Kd hbmaddontemplate:block/demo_machine_rotor

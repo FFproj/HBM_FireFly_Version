@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:billet_silicon"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:nugget_silicon",
+    "count": 6
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "hbm1201machine:soldering",
+  "toppings": [
+    { "ingredient": { "item": "hbm1201resource:circuit_chip" }, "count": 4 }
+  ],
+  "pcb": [
+    { "ingredient": { "item": "hbm1201resource:circuit_pcb" }, "count": 4 }
+  ],
+  "solder": [
+    { "ingredient": { "tag": "forge:wires/lead" }, "count": 4 }
+  ],
+  "result": { "item": "hbm1201resource:circuit_basic" },
+  "duration": 200,
+  "consumption": 250
+}

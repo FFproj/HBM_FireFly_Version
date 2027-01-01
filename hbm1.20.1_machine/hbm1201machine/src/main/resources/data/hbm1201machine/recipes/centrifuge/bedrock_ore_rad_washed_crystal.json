@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_rad_washed_crystal"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:fragment_borax",
+      "count": 3
+    },
+    {
+      "item": "hbm1201resource:fragment_molysite",
+      "count": 3
+    },
+    {
+      "item": "hbm1201resource:fragment_sodalite",
+      "count": 9
+    },
+    {
+      "item": "hbm1201resource:bedrock_ore_crumbs_crystal",
+      "count": 1
+    }
+  ]
+}

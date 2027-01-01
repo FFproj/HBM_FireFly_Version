@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hbm1201machine:block/turret_friendly" },
+    "facing=east": { "model": "hbm1201machine:block/turret_friendly" },
+    "facing=south": { "model": "hbm1201machine:block/turret_friendly" },
+    "facing=west": { "model": "hbm1201machine:block/turret_friendly" }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "铀浓缩",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201machine:machine_gascent",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "核反应堆的燃料有几个简单的选择; 例如，$(l)天然铀$()或$(l)钍燃料$()。 然而, 如果你寻找更强力的东西，你可以设置两台$(l)气体离心机$() 的浓缩级联，用剩余的$(l)铀-238$()生产$(l)铀燃料$(). 你必须将天然铀转化为$(l)黄饼$()，然后是$(l)六氟化$(l)铀$()."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TCT",
+    "TGT",
+    "RRR"
+  ],
+  "key": {
+    "T": {
+      "item": "hbm1201resource:plate_titanium"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_chip"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "R": {
+      "item": "hbm1201resource:ingot_rubber"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:envsuit_helmet"
+  }
+}

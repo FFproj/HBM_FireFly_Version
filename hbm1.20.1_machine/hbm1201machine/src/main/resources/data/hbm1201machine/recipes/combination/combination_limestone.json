@@ -1,0 +1,6 @@
+{
+  "type": "hbm1201machine:combination",
+  "input": { "tag": "forge:dusts/limestone" },
+  "output": { "item": "hbm1201resource:powder_calcium", "count": 1 },
+  "fluid": { "fluid": "hbm1201resource:carbondioxide", "amount": 50 }
+}

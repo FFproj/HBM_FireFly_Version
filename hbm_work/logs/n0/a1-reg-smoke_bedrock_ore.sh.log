@@ -1,0 +1,8 @@
+4, -60, 4 has the following block data: "crystal"
+4, -60, 4 has the following block data: 2
+  PASS no server exceptions
+  PASS bedrock ore type round-trip (crystal)
+  PASS bedrock ore tier round-trip (2)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/bedrock-ore-20261107-172535.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/bedrock-ore-20261107-172535.rcon.txt
+[bedrock-ore] PASS

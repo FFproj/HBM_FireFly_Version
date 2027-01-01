@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WRW",
+    "RIR",
+    "WRW"
+  ],
+  "key": {
+    "W": {
+      "tag": "forge:plates/steel"
+    },
+    "I": {
+      "tag": "forge:ingots/red_copper"
+    },
+    "R": {
+      "item": "hbm1201resource:wiring_red_copper"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:red_cable_paintable",
+    "count": 16
+  }
+}

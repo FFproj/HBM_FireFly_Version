@@ -1,0 +1,16 @@
+{
+  "name": "book.hbm1201machine.guide",
+  "landing_text": "book.hbm1201machine.guide.landing",
+  "subtitle": "book.hbm1201machine.guide.subtitle",
+  "version": "0",
+  "use_resource_pack": true,
+  "dont_generate_book": true,
+  "custom_book_item": "hbm1201machine:guide_book",
+  "show_progress": false,
+  "show_toasts": false,
+  "pause_game": false,
+  "text_overflow_mode": "resize",
+  "i18n": false,
+  "book_texture": "patchouli:textures/gui/book_brown.png",
+  "model": "patchouli:book_brown"
+}

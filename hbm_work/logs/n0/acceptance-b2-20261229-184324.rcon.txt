@@ -1,0 +1,122 @@
+Marked [-3, -2] chunks in minecraft:overworld from [-3, -2] to [3, 3] to be force loaded
+
+Changed the block at 0, -60, 8
+
+Test passed
+
+Test passed
+
+Test passed
+
+Changed the block at 6, -60, 8
+
+Test passed
+
+Changed the block at 10, -60, 8
+
+Test passed
+
+Changed the block at 14, -60, 8
+
+Test passed
+
+Changed the block at 18, -60, 8
+
+Test passed
+
+Changed the block at 24, -60, 8
+
+Test passed
+
+Changed the block at 24, -60, 4
+
+Test passed
+
+Changed the block at 28, -60, 8
+
+Test passed
+
+Changed the block at 28, -60, 4
+
+Test passed
+
+Changed the block at 32, -60, 8
+
+Test passed
+
+Changed the block at 32, -60, 4
+
+Test passed
+
+Changed the block at 36, -60, 8
+
+Test passed
+
+Changed the block at 36, -60, 4
+
+Test passed
+
+Changed the block at 40, -60, 8
+
+Test passed
+
+Changed the block at 40, -60, 4
+
+Test passed
+
+Changed the block at 44, -60, 8
+
+Test passed
+
+Changed the block at 44, -60, 4
+
+Test passed
+
+Changed the block at 0, -60, 20
+
+Test passed
+
+Changed the block at 0, -60, 16
+
+Test passed
+
+Changed the block at 12, -60, 20
+
+Test passed
+
+Changed the block at 12, -60, 16
+
+Test passed
+
+Changed the block at 28, -60, 20
+
+Test passed
+
+Changed the block at 28, -60, 16
+
+Test passed
+
+Changed the block at 32, -60, 20
+
+Test passed
+
+Changed the block at 32, -60, 16
+
+Test passed
+
+Changed the block at 36, -60, 20
+
+Test passed
+
+Changed the block at 36, -60, 16
+
+Test passed
+
+[shape] 0, -60, 20 Steel Grate shape=[0.000,0.000,0.000..1.000,0.125,1.000] collision=[0.000,0.000,0.000..1.000,0.125,1.000]
+
+[shape] 32, -60, 20 Steel Grate shape=[0.000,1.000,0.000..1.000,1.125,1.000] collision=[0.000,1.000,0.000..1.000,1.125,1.000]
+
+[shape] 36, -60, 20 Steel Grate shape=[0.000,-0.125,0.000..1.000,0.000,1.000] collision=[0.000,-0.125,0.000..1.000,0.000,1.000]
+
+Stopping the server
+

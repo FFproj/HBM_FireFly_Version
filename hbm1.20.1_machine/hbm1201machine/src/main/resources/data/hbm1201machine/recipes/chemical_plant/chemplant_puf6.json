@@ -1,0 +1,28 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 200,
+  "power": 500,
+  "item_inputs": [
+    {
+      "item": "hbm1201resource:powder_plutonium",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:powder_fluorite",
+      "count": 3
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 1000
+    }
+  ],
+  "item_outputs": [],
+  "fluid_outputs": [
+    {
+      "fluid": "hbm1201resource:puf6",
+      "amount": 900
+    }
+  ]
+}

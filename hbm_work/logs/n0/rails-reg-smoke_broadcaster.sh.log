@@ -1,0 +1,8 @@
+  PASS broadcaster behaviour registered
+  PASS broadcaster reports its danger line
+  PASS broadcast damaged the close zombie (health 951.66656)
+  PASS 20-block zombie took no damage (health 1000.0)
+  PASS close zombie has nausea
+  PASS nausea duration is about 300 ticks
+  PASS 20-block zombie has nausea too
+===== broadcaster smoke: 0 failure(s) =====

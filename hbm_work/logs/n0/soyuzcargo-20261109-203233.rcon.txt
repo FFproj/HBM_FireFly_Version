@@ -1,0 +1,12 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [2, 2] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+Teleported entity.hbm1201machine.soyuz to 4.500000, 598.000000, 4.500000
+
+Teleported entity.hbm1201machine.soyuz_capsule_entity to 20.500000, -55.000000, 20.500000
+
+20, -60, 20 has the following block data: {Size: 19, Items: [{Slot: 0, id: "minecraft:iron_ingot", Count: 2b}, {Slot: 18, id: "hbm1201machine:missile_soyuz", Count: 1b, tag: {CustomModelData: 1, skin: 1}}]}
+

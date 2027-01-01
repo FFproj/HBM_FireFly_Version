@@ -1,0 +1,45 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:drive_klaus"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_pc"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_advanced"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:orange_dye"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:black_dye"
+      },
+      "count": 1
+    }
+  ],
+  "fluid_input": {
+    "fluid": "hbm1201resource:slop",
+    "amount": 1000
+  },
+  "result": {
+    "item": "hbm1201resource:bobblehead_clawd",
+    "count": 1
+  },
+  "duration": 200,
+  "power": 100
+}

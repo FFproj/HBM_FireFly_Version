@@ -1,0 +1,46 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_tcalloy"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_pc"
+      },
+      "count": 64
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:wire_dense_gold"
+      },
+      "count": 32
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:pipe_copper"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_basic"
+      },
+      "count": 32
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_bismoid"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:machine_supercomputer"
+  },
+  "duration": 400,
+  "power": 100
+}

@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "facing=east,open=false": {
+      "model": "hbm1201machine:block/sliding_seal_door"
+    },
+    "facing=east,open=true": {
+      "model": "hbm1201machine:block/sliding_seal_door"
+    },
+    "facing=south,open=false": {
+      "model": "hbm1201machine:block/sliding_seal_door"
+    },
+    "facing=south,open=true": {
+      "model": "hbm1201machine:block/sliding_seal_door"
+    },
+    "facing=west,open=false": {
+      "model": "hbm1201machine:block/sliding_seal_door"
+    },
+    "facing=west,open=true": {
+      "model": "hbm1201machine:block/sliding_seal_door"
+    },
+    "facing=north,open=false": {
+      "model": "hbm1201machine:block/sliding_seal_door"
+    },
+    "facing=north,open=true": {
+      "model": "hbm1201machine:block/sliding_seal_door"
+    }
+  }
+}

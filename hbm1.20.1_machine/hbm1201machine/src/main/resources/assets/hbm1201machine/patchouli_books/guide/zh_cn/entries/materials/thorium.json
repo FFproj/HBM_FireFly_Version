@@ -1,0 +1,12 @@
+{
+  "name": "钍-232",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_th232",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "可增殖同位素，可转化为$(l:materials/uranium-233)铀-233$()。可在 RBMK 中辐照以生产钍燃料，或与铀-233 混合。钍基燃料通常性价比高，但功率不算强。也可用于液态钍盐——一种强力的 PWR 冷却剂（使其变为熔盐反应堆），能快速产出大量铀-233。$(br2)轻微放射性。"
+    }
+  ]
+}

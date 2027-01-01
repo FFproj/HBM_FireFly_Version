@@ -1,0 +1,18 @@
+  PASS GUI texture, descriptor and 10 pre-split groups present
+Modified block data of 10, -60, 0
+
+  PASS no server/recipe exceptions
+  PASS iron ingot assembled into plate_iron (auto recipe)
+  PASS three shuffled inputs assembled into circuit_basic (order-independent)
+  PASS unrelated item inserted into the input grid (no slot filter)
+  PASS empty buffer reports NO_ENERGY (status 4)
+  PASS creative battery sustains the 20k FE/t basic-circuit recipe
+  PASS SPEED III finished the next plate (fast path)
+  PASS input tank was seeded with 1,000 mB oxygen
+  PASS fluid recipe consumed the diamond and produced its item
+  PASS fluid output tank holds 500 mB hydrogen
+  WARN input tank: Found no elements matching behavior.in
+  PASS cable on a port cell charged the assembly machine
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/assembly-20261104-133205.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/assembly-20261104-133205.rcon.txt
+[assembly] PASS

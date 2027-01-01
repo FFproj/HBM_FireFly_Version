@@ -1,0 +1,37 @@
+{
+  "missile_test": { "model": "missile_micro", "texture": "missile_test", "height": 5.0 },
+  "missile_taint": { "model": "missile_micro", "texture": "missile_micro_taint", "height": 5.0 },
+  "missile_micro": { "model": "missile_micro", "texture": "missile_micro", "height": 5.0 },
+  "missile_bhole": { "model": "missile_micro", "texture": "missile_micro_bhole", "height": 5.0 },
+  "missile_schrabidium": { "model": "missile_micro", "texture": "missile_micro_schrab", "height": 5.0 },
+  "missile_emp": { "model": "missile_micro", "texture": "missile_micro_emp", "height": 5.0 },
+
+  "missile_stealth": { "model": "missile_stealth", "texture": "missile_stealth", "height": 11.0 },
+
+  "missile_generic": { "model": "missile_v2", "texture": "missile_v2", "height": 7.0 },
+  "missile_incendiary": { "model": "missile_v2", "texture": "missile_v2_inc", "height": 7.0 },
+  "missile_cluster": { "model": "missile_v2", "texture": "missile_v2_cl", "height": 7.0 },
+  "missile_buster": { "model": "missile_v2", "texture": "missile_v2_bu", "height": 7.0 },
+  "missile_decoy": { "model": "missile_v2", "texture": "missile_v2_decoy", "height": 7.0 },
+
+  "missile_anti_ballistic": { "model": "missile_abm", "texture": "missile_abm", "height": 8.5 },
+
+  "missile_strong": { "model": "missile_strong", "texture": "missile_strong", "height": 6.0 },
+  "missile_incendiary_strong": { "model": "missile_strong", "texture": "missile_strong_inc", "height": 6.0 },
+  "missile_cluster_strong": { "model": "missile_strong", "texture": "missile_strong_cl", "height": 6.0 },
+  "missile_buster_strong": { "model": "missile_strong", "texture": "missile_strong_bu", "height": 6.0 },
+  "missile_emp_strong": { "model": "missile_strong", "texture": "missile_strong_emp", "height": 6.0 },
+
+  "missile_burst": { "model": "missile_huge", "texture": "missile_huge", "height": 13.5 },
+  "missile_inferno": { "model": "missile_huge", "texture": "missile_huge_inc", "height": 13.5 },
+  "missile_rain": { "model": "missile_huge", "texture": "missile_huge_cl", "height": 13.5 },
+  "missile_drill": { "model": "missile_huge", "texture": "missile_huge_bu", "height": 13.5 },
+
+  "missile_nuclear": { "model": "missile_atlas", "texture": "missile_atlas_nuclear", "height": 14.44 },
+  "missile_nuclear_cluster": { "model": "missile_atlas", "texture": "missile_atlas_thermo", "height": 14.44 },
+  "missile_volcano": { "model": "missile_atlas", "texture": "missile_atlas_tectonic", "height": 14.44 },
+  "missile_doomsday": { "model": "missile_atlas", "texture": "missile_atlas_doomsday", "height": 14.44 },
+  "missile_doomsday_rusted": { "model": "missile_atlas", "texture": "missile_atlas_doomsday_weathered", "height": 14.44 },
+
+  "missile_shuttle": { "model": "missile_shuttle", "texture": "missile_shuttle", "height": 12.7 }
+}

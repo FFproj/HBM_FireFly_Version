@@ -1,0 +1,12 @@
+{
+  "name": "钢炉",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:furnace_steel",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "由$(l:machines/heatsource)外部热源$()驱动的熔炉，可一次性处理三个配方。特定的配方（如烧炼矿物和原木的配方）会有额外输出，其进度由烧炼进度条 下方的小进度条指示。由于热量传输速率限制，其速度不是特别快，但仍然用 途广泛。"
+    }
+  ]
+}

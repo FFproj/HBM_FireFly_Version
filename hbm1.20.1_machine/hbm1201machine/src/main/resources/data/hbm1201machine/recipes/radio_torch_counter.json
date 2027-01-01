@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["G", "R", "I"],
+  "key": {
+    "G": { "item": "minecraft:glowstone_dust" },
+    "R": { "item": "minecraft:redstone_torch" },
+    "I": { "item": "hbm1201resource:circuit_basic" }
+  },
+  "result": { "item": "hbm1201machine:radio_torch_counter", "count": 4 }
+}

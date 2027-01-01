@@ -1,0 +1,33 @@
+Marked chunk [0, 0] in minecraft:overworld to be force loaded
+
+Changed the block at 4, -60, 4
+
+Changed the block at 1, -60, 5
+
+Changed the block at 2, -60, 5
+
+Changed the block at 6, -60, 5
+
+Changed the block at 7, -60, 5
+
+Modified block data of 1, -60, 5
+
+Modified block data of 7, -60, 5
+
+Modified block data of 4, -60, 4
+
+1, -60, 5 has the following block data: {FluidName: "hbm1201resource:steam", Amount: 12000}
+
+4, -60, 4 has the following block data: {"-1,0,1": {role: "OUTPUT"}}
+
+Modified block data of 4, -60, 4
+
+Found no elements matching behavior.tank
+
+7, -60, 5 has the following block data: {FluidName: "hbm1201resource:spentsteam", Amount: 160}
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

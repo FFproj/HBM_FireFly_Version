@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:pipe_steel"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/copper"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:pwr_channel",
+    "count": 4
+  },
+  "duration": 200,
+  "power": 500
+}

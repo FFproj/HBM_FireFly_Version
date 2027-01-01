@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_titanium"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_polymer"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:fluid_pack_empty",
+    "count": 1
+  },
+  "duration": 40,
+  "power": 100
+}

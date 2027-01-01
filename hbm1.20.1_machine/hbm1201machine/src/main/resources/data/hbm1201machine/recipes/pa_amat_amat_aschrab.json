@@ -1,0 +1,6 @@
+{
+  "type": "hbm1201machine:particle_accelerator",
+  "inputs": [ { "item": "hbm1201machine:particle_amat" }, { "item": "hbm1201machine:particle_amat" } ],
+  "momentum": 400,
+  "outputs": [ { "item": "hbm1201machine:particle_aschrab" } ]
+}

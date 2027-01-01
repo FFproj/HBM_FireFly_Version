@@ -1,0 +1,20 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [4, 4] to be force loaded
+
+Changed the block at 8, 60, 8
+
+Changed the block at 9, 60, 8
+
+Test passed
+
+Summoned new entity.hbmaddontemplate.demo_drone
+
+Test passed
+
+Killed entity.hbmaddontemplate.demo_drone
+
+Test passed
+
+Summoned new entity.hbmaddontemplate.demo_drone
+
+Test passed
+

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_compressor",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_compressor.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_compressor",
+      "render_type": "cutout",
+      "cull": false
+    }
+  },
+  "static_groups": [
+    "Compressor"
+  ],
+  "animated_groups": [
+    {
+      "group": "Pump",
+      "pivot": [0.0, 0.0, 0.0],
+      "axis": "Y",
+      "mode": "progress",
+      "state": "progress",
+      "distance": -3.0
+    },
+    {
+      "group": "Fan",
+      "pivot": [0.5, 1.5, 2.83],
+      "axis": "Z",
+      "mode": "continuous",
+      "state": "working",
+      "speed": 1.0
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_compressor.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

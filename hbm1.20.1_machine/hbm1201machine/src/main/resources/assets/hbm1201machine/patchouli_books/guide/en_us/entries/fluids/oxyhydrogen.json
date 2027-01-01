@@ -1,0 +1,12 @@
+{
+  "name": "Oxyhydrogen",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Oxyhydrogen can be made by mixing liquid hydrogen with liquid oxygen or compressed air. It may be used as a $(l:fluids/type_fuels)fuel$() source for supplemental power, although minimal."
+    }
+  ]
+}

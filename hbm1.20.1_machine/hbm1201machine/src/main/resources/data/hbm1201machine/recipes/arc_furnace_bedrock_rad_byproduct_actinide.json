@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:arc_furnace",
+  "ingredient": {
+    "item": "hbm1201resource:bedrock_ore_rad_byproduct_actinide"
+  },
+  "result": {
+    "item": "hbm1201resource:bedrock_ore_rad_arc_actinide",
+    "count": 2
+  },
+  "energy": 1000,
+  "processingTime": 400
+}

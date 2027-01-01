@@ -1,0 +1,16 @@
+{
+  "name": "Coal Dust & Masks",
+  "category": "hbm1201machine:starter",
+  "icon": "minecraft:coal",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Coal dust and toxic gases can hurt your lungs. A cheap early stopgap is the $(l)Crude Protective Mask$() (`mask_rag`): craft it from three pieces of $(l)Damp Cloth$() (`rag_damp`). It only filters coarse dust, not fine particles or blistering gas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cloth handling: right-click a piece of $(l)Cloth$() (`rag`) to turn it into $(l)Piss-Soaked Rag$() (`rag_piss`); right-click while standing in water to make Damp Cloth instead. Three rags of the same kind make the matching mask. Damp or soaked cloth can also be dried back into Cloth in a furnace.$(br2)The $(l)Trench Mask$() (`mask_piss`) also protects the lungs from gas. For full protection, craft a $(l)Gas Mask$() from steel plates, glass panes and an iron plate and install a filter."
+    }
+  ]
+}

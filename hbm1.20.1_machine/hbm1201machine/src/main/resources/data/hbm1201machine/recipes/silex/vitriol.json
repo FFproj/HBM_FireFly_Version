@@ -1,0 +1,29 @@
+{
+  "type": "hbm1201machine:silex",
+  "fluid_input": "vitriol",
+  "fluid_produced": 1000,
+  "fluid_consumed": 300,
+  "laser": "IR",
+  "outputs": [
+    {
+      "item": "hbm1201resource:powder_bromine",
+      "count": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm1201resource:powder_iodine",
+      "count": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm1201resource:powder_iron",
+      "count": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm1201resource:sulfur",
+      "count": 1,
+      "weight": 15
+    }
+  ]
+}

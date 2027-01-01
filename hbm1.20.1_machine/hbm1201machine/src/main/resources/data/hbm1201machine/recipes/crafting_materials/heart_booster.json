@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GHG",
+    "MCM",
+    "GHG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "H": {
+      "item": "hbm1201nuclear:heart_container"
+    },
+    "M": {
+      "item": "hbm1201nuclear:morning_glory"
+    },
+    "C": {
+      "item": "hbm1201resource:coin_maskman"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:heart_booster",
+    "count": 1
+  }
+}

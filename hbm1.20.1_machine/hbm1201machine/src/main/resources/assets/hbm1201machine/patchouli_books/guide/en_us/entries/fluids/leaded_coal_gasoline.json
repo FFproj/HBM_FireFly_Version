@@ -1,0 +1,12 @@
+{
+  "name": "Leaded Coal Gasoline",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Leaded coal gasoline can be obtained by mixing tetraethyllead antiknock agent with $(l:fluids/coal_gasoline)coal gasoline$(). It can be used as a combustible $(l:fluids/type_fuels)fuel$().$(br2)See also:$(br)$(l:oil/oil1)Basic Oil Processing$()"
+    }
+  ]
+}

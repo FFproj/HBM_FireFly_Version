@@ -1,0 +1,22 @@
+{
+  "type": "hbm1201machine:anvil_smithing",
+  "tier": 1,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:stamp_obsidian_flat"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:mold_base"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:mold_stamp",
+    "count": 1
+  }
+}

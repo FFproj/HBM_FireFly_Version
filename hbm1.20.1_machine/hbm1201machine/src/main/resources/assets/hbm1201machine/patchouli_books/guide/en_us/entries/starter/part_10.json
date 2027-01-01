@@ -1,0 +1,12 @@
+{
+  "name": "Advanced Machinery",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201machine:machine_centrifuge",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "With oil processing running, you can build the $(l)Centrifuge$() to boost ore yields, the $(l)Ore Acidizer$() to crystallize ores for even more output, and $(l)SILEX$() + $(l)FEL$() to separate isotopes. These machines need more power, such as a $(l)Diesel Generator$() or an $(l)Industrial Generator$()."
+    }
+  ]
+}

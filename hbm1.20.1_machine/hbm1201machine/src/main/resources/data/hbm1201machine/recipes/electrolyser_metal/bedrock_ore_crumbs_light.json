@@ -1,0 +1,14 @@
+{
+  "type": "hbm1201machine:electrolyser_metal",
+  "input": "hbm1201resource:bedrock_ore_crumbs_light",
+  "byproducts": [],
+  "duration": 20,
+  "output1": [
+    "iron",
+    144
+  ],
+  "output2": [
+    "copper",
+    144
+  ]
+}

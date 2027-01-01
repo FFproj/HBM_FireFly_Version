@@ -1,0 +1,12 @@
+{
+  "name": "钚-238",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_pu238",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "放射性同位素，主要用于 RTG。来自$(l:materials/plutonium)钚$()六氟化物，或来自各种核燃料（主要是使用$(l:materials/uranium-235)铀-235$()的燃料）。可与铍一起作为 RBMK 的 Pu238Be 中子源。$(br2)中等放射性，非常热。"
+    }
+  ]
+}

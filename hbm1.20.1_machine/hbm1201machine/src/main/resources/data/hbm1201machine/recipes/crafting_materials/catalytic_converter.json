@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCP",
+    "PBP",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:ingot_polymer"
+    },
+    "C": {
+      "tag": "forge:dusts/cobalt"
+    },
+    "B": {
+      "tag": "forge:ingots/bismuth_bronze"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:catalytic_converter"
+  }
+}

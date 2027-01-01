@@ -1,0 +1,12 @@
+{
+  "name": "Arc Welder",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_arc_welder",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Mainly used for producing welded plates as well as assembling missiles. Power demand changes heavily based on recipe. Important for making $(l:materials/densewire)dense copper or gold wires$() before being able to cast them using the crucible, as one sample is required beforehand to make a foundry mold."
+    }
+  ]
+}

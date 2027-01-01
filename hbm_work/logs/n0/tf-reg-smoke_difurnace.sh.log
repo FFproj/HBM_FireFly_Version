@@ -1,0 +1,10 @@
+  PASS GUI texture present: gui_difurnace.png
+  PASS no server/recipe exceptions
+  PASS extension speed produced a steel ingot
+  PASS inputs consumed
+  PASS no fuel left the inputs untouched
+  PASS lava bucket charged the buffer and left an empty bucket
+  PASS blast furnace menu uses MenuDataBuilder (data=3:0,12666,0)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/difurnace-20261108-124615.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/difurnace-20261108-124615.rcon.txt
+[difurnace] PASS

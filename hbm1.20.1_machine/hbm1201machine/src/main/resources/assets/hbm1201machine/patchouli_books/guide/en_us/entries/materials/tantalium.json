@@ -1,0 +1,12 @@
+{
+  "name": "Tantalium",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_tantalium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Tantalium ('Tantalum') can be ectracted out of coltan which is only found within one specific area in the world. Used mainly for tantalium capacitors, which are crucial for the control units used by most nuclear bombs."
+    }
+  ]
+}

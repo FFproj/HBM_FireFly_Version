@@ -1,0 +1,39 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 2,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:deco_crt_bsod"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201resource:crt_display",
+      "count": 1,
+      "chance": 1
+    },
+    {
+      "item": "hbm1201resource:scrap",
+      "count": 2,
+      "chance": 1
+    },
+    {
+      "item": "hbm1201resource:wire_copper",
+      "count": 2,
+      "chance": 1
+    },
+    {
+      "item": "hbm1201resource:wire_gold",
+      "count": 2,
+      "chance": 0.25
+    },
+    {
+      "item": "hbm1201resource:circuit_vacuum_tube",
+      "count": 1,
+      "chance": 0.25
+    }
+  ]
+}

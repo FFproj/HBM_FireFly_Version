@@ -1,0 +1,20 @@
+{
+  "name": "蒸汽",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对水进行$(l:machines/boiler)加热$()可获得蒸汽，可通过$(l:nuclear/boiler)RBMK 蒸汽通道$()或$(l:machines/boiler)锅炉$()完成。根据温度不同，蒸汽有多种变体：超浓密蒸汽最热，其次是超热蒸汽、热蒸汽、蒸汽，最后是低压蒸汽。除低压蒸汽外的等级都可以在$(l:nuclear/boiler)RBMK 蒸汽通道$()中由水直接产生。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "蒸汽的密度和等级无法提高，因此必须直接生产所需等级。可以使用蒸汽轮机降低蒸汽等级，每台汽轮机降低一级，因此超浓密蒸汽需要经过四台汽轮机才能降到低压蒸汽。$(br2)低压蒸汽可通过$(l:machines/condenser)冷凝$()变回水，从而形成完整冷却循环。$(l:machines/crackingtower)裂化塔$()所需的蒸汽输入也会产生低压蒸汽作为副产物。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "有些机器只会输出特定等级的蒸汽，例如 ZIRNOX 和$(l:power/boiler)聚变反应堆锅炉$()只产生超热蒸汽。"
+    }
+  ]
+}

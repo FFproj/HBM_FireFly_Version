@@ -1,0 +1,6 @@
+{
+  "type": "hbm1201machine:particle_accelerator",
+  "inputs": [ { "item": "hbm1201machine:particle_hydrogen" }, { "item": "hbm1201machine:particle_copper" } ],
+  "momentum": 300,
+  "outputs": [ { "item": "hbm1201machine:particle_amat" } ]
+}

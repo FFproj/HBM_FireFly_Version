@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "hbm1201machine:ammo_rocket_he" },
+    { "item": "hbm1201resource:powder_phosphorus" }
+  ],
+  "result": { "item": "hbm1201machine:ammo_rocket_phosphorus", "count": 4 }
+}

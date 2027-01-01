@@ -1,0 +1,63 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/rubber"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:shell_titanium"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:thruster_large"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:part_generic_low_density_element"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_desh"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:photo_panel"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_basic"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:battery_lithium"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:sat_base",
+    "count": 1
+  },
+  "duration": 600,
+  "power": 100,
+  "fluid_input": {
+    "fluid": "hbm1201resource:kerosene",
+    "amount": 1000
+  }
+}

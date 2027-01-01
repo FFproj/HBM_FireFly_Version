@@ -1,0 +1,38 @@
+id	file	pattern	result
+API-behavior	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/machine/MachineBehavior.java	interface MachineBehavior	PASS
+API-host	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/machine/MachineHost.java	interface MachineHost	PASS
+API-role	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/machine/MachineRole.java	enum MachineRole	PASS
+API-shape	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/machine/MachineShapeProvider.java	interface MachineShapeProvider	PASS
+BASE-be	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/machine/AbstractMachineBlockEntity.java	class AbstractMachineBlockEntity	PASS
+BASE-block	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/machine/AbstractMachineBlock.java	class AbstractMachineBlock	PASS
+BASE-no-content-be	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/machine/AbstractMachineBlockEntity.java	MachinePorts|SliceManifests|MachineFootprints|hbm1201machine	PASS
+MACHINE-be-extends	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/MachineBlockEntity.java	extends AbstractMachineBlockEntity	PASS
+MACHINE-block-extends	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/MachineBlock.java	extends AbstractMachineBlock	PASS
+MACHINE-shape-provider	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachineShapes.java	MachineShapeProvider	PASS
+RENDER-geometry	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/client/machine/MultiblockSliceGeometry.java	class MultiblockSliceGeometry	PASS
+RENDER-baked	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/client/machine/MultiblockSliceBakedModel.java	class MultiblockSliceBakedModel	PASS
+RENDER-loader	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/client/machine/MultiblockSliceLoader.java	class MultiblockSliceLoader	PASS
+RENDER-registry	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/client/machine/SliceManifestRegistry.java	class SliceManifestRegistry	PASS
+RENDER-offset	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/client/machine/MachinePartModelData.java	ModelProperty<BlockPos> OFFSET	PASS
+RENDER-no-machine-import	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/client/machine/MultiblockSliceBakedModel.java	org\.ffp\.hbm1201machine	PASS
+RENDER-loader-default-ns	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/client/machine/MultiblockSliceLoader.java	namespace	PASS
+MACHINE-alias	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/model/MultiblockSliceLoader.java	hbm1201core.client.machine.MultiblockSliceLoader	PASS
+MACHINE-registry-populate	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/ClientSetupEvents.java	SliceManifestRegistry.register	PASS
+MACHINE-part-offset	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/SlicedMachinePartBlockEntity.java	MachinePartModelData.OFFSET	PASS
+MACHINE-core-setup	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/client/CoreClientSetupEvents.java	event.register\("slice"	PASS
+SIZE-MachineBehavior	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/machine/MachineBehavior.java	lines=70	PASS
+SIZE-MachineHost	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/machine/MachineHost.java	lines=27	PASS
+SIZE-MachineRole	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/machine/MachineRole.java	lines=20	PASS
+SIZE-MachineShapeProvider	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/machine/MachineShapeProvider.java	lines=16	PASS
+SIZE-AbstractMachineBlockEntity	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/machine/AbstractMachineBlockEntity.java	lines=260	PASS
+SIZE-AbstractMachineBlock	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/machine/AbstractMachineBlock.java	lines=98	PASS
+SIZE-MultiblockSliceBakedModel	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/client/machine/MultiblockSliceBakedModel.java	lines=123	PASS
+SIZE-MultiblockSliceLoader	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/client/machine/MultiblockSliceLoader.java	lines=70	PASS
+SIZE-MachineBlock	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/MachineBlock.java	lines=172	PASS
+SIZE-MachineBlockEntity	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/MachineBlockEntity.java	lines=129	PASS
+LOG-n5e-core-publish.log	hbm_work/logs/n0/n5e-core-publish.log	BUILD SUCCESSFUL	PASS
+LOG-n5e-machine-compile.log	hbm_work/logs/n0/n5e-machine-compile.log	BUILD SUCCESSFUL	PASS
+LOG-n5e-machine-publish.log	hbm_work/logs/n0/n5e-machine-publish.log	BUILD SUCCESSFUL	PASS
+LOG-n5e-nuclear-compile.log	hbm_work/logs/n0/n5e-nuclear-compile.log	BUILD SUCCESSFUL	PASS
+LOG-n5e-client-smoke.log	hbm_work/logs/n0/n5e-client-smoke.log	BUILD SUCCESSFUL	PASS
+LOG-server-smoke	hbm_work/logs/n0/n5e-server-smoke.log	Done (startup)	PASS

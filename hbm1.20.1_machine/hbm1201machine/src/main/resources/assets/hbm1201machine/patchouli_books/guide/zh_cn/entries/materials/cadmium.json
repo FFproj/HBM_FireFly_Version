@@ -1,0 +1,12 @@
+{
+  "name": "镉",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_cadmium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "用$(l:fluids/high_performance_solvent)高性能溶剂$()处理芥末柳叶可制得。用于 PVC（后期$(l:materials/rubber)橡胶$()的替代配方），以及$(l:materials/cadmium_steel)镉钢$()；镉钢可作为$(l:materials/technetium_steel)锝钢$()的替代品。"
+    }
+  ]
+}

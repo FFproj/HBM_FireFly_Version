@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:shredder",
+  "ingredient": {
+    "item": "minecraft:anvil"
+  },
+  "result": {
+    "item": "hbm1201resource:powder_iron",
+    "count": 31
+  }
+}

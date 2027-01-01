@@ -1,0 +1,12 @@
+{
+  "name": "芳香烃",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对$(l:machines/boiler)加热$()后的裂化原油进行$(l:machines/refinery)精炼$()可获得。芳香烃主要用于生产$(l:materials/bakelite)电木$()和$(l:fluids/solvent)有机溶剂$()。"
+    }
+  ]
+}

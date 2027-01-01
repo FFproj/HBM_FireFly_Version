@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:schrabidic",
+    "hbm1201resource:watz",
+    "hbm1201resource:death",
+    "hbm1201resource:nitric_acid",
+    "hbm1201resource:redmud",
+    "hbm1201resource:chlorocalcite_solution",
+    "hbm1201resource:chlorocalcite_mix",
+    "hbm1201resource:chlorocalcite_cleaned",
+    "hbm1201resource:potassium_chloride",
+    "hbm1201resource:calcium_chloride",
+    "hbm1201resource:calcium_solution",
+    "hbm1201resource:thorium_salt",
+    "hbm1201resource:thorium_salt_hot",
+    "hbm1201resource:thorium_salt_depleted",
+    "hbm1201resource:fullerene"
+  ]
+}

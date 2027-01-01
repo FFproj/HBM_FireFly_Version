@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_pumpjack",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_pumpjack.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_pumpjack",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Base"
+  ],
+  "animated_groups": [
+    {
+      "group": "Rotor",
+      "pivot": [6.0, 1.5, 0.5],
+      "axis": "Z",
+      "mode": "CUSTOM",
+      "state": "working",
+      "speed": 1,
+      "controller": "hbm1201machine:pumpjack_rotor"
+    },
+    {
+      "group": "Head",
+      "pivot": [4.0, 3.5, 0.5],
+      "axis": "Z",
+      "mode": "CUSTOM",
+      "state": "working",
+      "speed": 1,
+      "controller": "hbm1201machine:pumpjack_head"
+    },
+    {
+      "group": "Carriage",
+      "pivot": [0.5, 1.875, 0.5],
+      "axis": "Y",
+      "mode": "CUSTOM",
+      "state": "working",
+      "speed": 1,
+      "controller": "hbm1201machine:pumpjack_carriage"
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_pumpjack.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

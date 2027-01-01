@@ -1,0 +1,151 @@
+Compiled from "MassStorageMEInventory.java"
+public class com.hbm.handler.ae2.MassStorageMEInventory implements appeng.api.storage.IMEInventory<appeng.api.storage.data.IAEItemStack> {
+  private com.hbm.tileentity.machine.storage.TileEntityMassStorage tile;
+
+  public com.hbm.handler.ae2.MassStorageMEInventory(com.hbm.tileentity.machine.storage.TileEntityMassStorage);
+    Code:
+       0: aload_0
+       1: invokespecial #30                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #32                 // Field tile:Lcom/hbm/tileentity/machine/storage/TileEntityMassStorage;
+       9: return
+
+  public appeng.api.storage.data.IAEItemStack injectItems(appeng.api.storage.data.IAEItemStack, appeng.api.config.Actionable, appeng.api.networking.security.BaseActionSource);
+    Code:
+       0: aload_0
+       1: getfield      #32                 // Field tile:Lcom/hbm/tileentity/machine/storage/TileEntityMassStorage;
+       4: invokevirtual #42                 // Method com/hbm/tileentity/machine/storage/TileEntityMassStorage.getType:()Lnet/minecraft/item/ItemStack;
+       7: astore        4
+       9: aload         4
+      11: ifnull        28
+      14: aload_1
+      15: invokeinterface #47,  1           // InterfaceMethod appeng/api/storage/data/IAEItemStack.getItemStack:()Lnet/minecraft/item/ItemStack;
+      20: aload         4
+      22: invokestatic  #53                 // Method com/hbm/util/ItemStackUtil.areStacksCompatible:(Lnet/minecraft/item/ItemStack;Lnet/minecraft/item/ItemStack;)Z
+      25: ifne          30
+      28: aload_1
+      29: areturn
+      30: aload_0
+      31: getfield      #32                 // Field tile:Lcom/hbm/tileentity/machine/storage/TileEntityMassStorage;
+      34: aload_1
+      35: invokeinterface #59,  1           // InterfaceMethod appeng/api/storage/data/IAEItemStack.getStackSize:()J
+      40: l2i
+      41: aload_2
+      42: getstatic     #65                 // Field appeng/api/config/Actionable.MODULATE:Lappeng/api/config/Actionable;
+      45: if_acmpne     52
+      48: iconst_1
+      49: goto          53
+      52: iconst_0
+      53: invokevirtual #71                 // Method com/hbm/tileentity/machine/storage/TileEntityMassStorage.increaseTotalStockpile:(IZ)I
+      56: istore        5
+      58: iload         5
+      60: ifne          65
+      63: aconst_null
+      64: areturn
+      65: invokestatic  #77                 // Method appeng/api/AEApi.instance:()Lappeng/api/IAppEngApi;
+      68: invokeinterface #83,  1           // InterfaceMethod appeng/api/IAppEngApi.storage:()Lappeng/api/storage/IStorageHelper;
+      73: aload         4
+      75: invokeinterface #89,  2           // InterfaceMethod appeng/api/storage/IStorageHelper.createItemStack:(Lnet/minecraft/item/ItemStack;)Lappeng/api/storage/data/IAEItemStack;
+      80: iload         5
+      82: i2l
+      83: invokeinterface #93,  3           // InterfaceMethod appeng/api/storage/data/IAEItemStack.setStackSize:(J)Lappeng/api/storage/data/IAEStack;
+      88: checkcast     #44                 // class appeng/api/storage/data/IAEItemStack
+      91: areturn
+
+  public appeng.api.storage.data.IAEItemStack extractItems(appeng.api.storage.data.IAEItemStack, appeng.api.config.Actionable, appeng.api.networking.security.BaseActionSource);
+    Code:
+       0: aload_0
+       1: getfield      #32                 // Field tile:Lcom/hbm/tileentity/machine/storage/TileEntityMassStorage;
+       4: invokevirtual #42                 // Method com/hbm/tileentity/machine/storage/TileEntityMassStorage.getType:()Lnet/minecraft/item/ItemStack;
+       7: astore        4
+       9: aload         4
+      11: ifnull        28
+      14: aload_1
+      15: invokeinterface #47,  1           // InterfaceMethod appeng/api/storage/data/IAEItemStack.getItemStack:()Lnet/minecraft/item/ItemStack;
+      20: aload         4
+      22: invokestatic  #53                 // Method com/hbm/util/ItemStackUtil.areStacksCompatible:(Lnet/minecraft/item/ItemStack;Lnet/minecraft/item/ItemStack;)Z
+      25: ifne          30
+      28: aconst_null
+      29: areturn
+      30: aload_0
+      31: getfield      #32                 // Field tile:Lcom/hbm/tileentity/machine/storage/TileEntityMassStorage;
+      34: aload_1
+      35: invokeinterface #59,  1           // InterfaceMethod appeng/api/storage/data/IAEItemStack.getStackSize:()J
+      40: l2i
+      41: aload_2
+      42: getstatic     #65                 // Field appeng/api/config/Actionable.MODULATE:Lappeng/api/config/Actionable;
+      45: if_acmpne     52
+      48: iconst_1
+      49: goto          53
+      52: iconst_0
+      53: invokevirtual #106                // Method com/hbm/tileentity/machine/storage/TileEntityMassStorage.decreaseTotalStockpile:(IZ)I
+      56: istore        5
+      58: aload_1
+      59: invokeinterface #59,  1           // InterfaceMethod appeng/api/storage/data/IAEItemStack.getStackSize:()J
+      64: iload         5
+      66: i2l
+      67: lsub
+      68: lstore        6
+      70: lload         6
+      72: lconst_0
+      73: lcmp
+      74: ifne          79
+      77: aconst_null
+      78: areturn
+      79: invokestatic  #77                 // Method appeng/api/AEApi.instance:()Lappeng/api/IAppEngApi;
+      82: invokeinterface #83,  1           // InterfaceMethod appeng/api/IAppEngApi.storage:()Lappeng/api/storage/IStorageHelper;
+      87: aload         4
+      89: invokeinterface #89,  2           // InterfaceMethod appeng/api/storage/IStorageHelper.createItemStack:(Lnet/minecraft/item/ItemStack;)Lappeng/api/storage/data/IAEItemStack;
+      94: lload         6
+      96: invokeinterface #93,  3           // InterfaceMethod appeng/api/storage/data/IAEItemStack.setStackSize:(J)Lappeng/api/storage/data/IAEStack;
+     101: checkcast     #44                 // class appeng/api/storage/data/IAEItemStack
+     104: areturn
+
+  public appeng.api.storage.data.IItemList<appeng.api.storage.data.IAEItemStack> getAvailableItems(appeng.api.storage.data.IItemList<appeng.api.storage.data.IAEItemStack>);
+    Code:
+       0: aload_0
+       1: getfield      #32                 // Field tile:Lcom/hbm/tileentity/machine/storage/TileEntityMassStorage;
+       4: invokevirtual #42                 // Method com/hbm/tileentity/machine/storage/TileEntityMassStorage.getType:()Lnet/minecraft/item/ItemStack;
+       7: astore_2
+       8: aload_2
+       9: ifnull        45
+      12: aload_1
+      13: invokestatic  #77                 // Method appeng/api/AEApi.instance:()Lappeng/api/IAppEngApi;
+      16: invokeinterface #83,  1           // InterfaceMethod appeng/api/IAppEngApi.storage:()Lappeng/api/storage/IStorageHelper;
+      21: aload_2
+      22: invokeinterface #89,  2           // InterfaceMethod appeng/api/storage/IStorageHelper.createItemStack:(Lnet/minecraft/item/ItemStack;)Lappeng/api/storage/data/IAEItemStack;
+      27: aload_0
+      28: getfield      #32                 // Field tile:Lcom/hbm/tileentity/machine/storage/TileEntityMassStorage;
+      31: invokevirtual #118                // Method com/hbm/tileentity/machine/storage/TileEntityMassStorage.getTotalStockpile:()I
+      34: i2l
+      35: invokeinterface #93,  3           // InterfaceMethod appeng/api/storage/data/IAEItemStack.setStackSize:(J)Lappeng/api/storage/data/IAEStack;
+      40: invokeinterface #124,  2          // InterfaceMethod appeng/api/storage/data/IItemList.add:(Lappeng/api/storage/data/IAEStack;)V
+      45: aload_1
+      46: areturn
+
+  public appeng.api.storage.StorageChannel getChannel();
+    Code:
+       0: getstatic     #135                // Field appeng/api/storage/StorageChannel.ITEMS:Lappeng/api/storage/StorageChannel;
+       3: areturn
+
+  public appeng.api.storage.data.IAEStack extractItems(appeng.api.storage.data.IAEStack, appeng.api.config.Actionable, appeng.api.networking.security.BaseActionSource);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #44                 // class appeng/api/storage/data/IAEItemStack
+       5: aload_2
+       6: aload_3
+       7: invokevirtual #138                // Method extractItems:(Lappeng/api/storage/data/IAEItemStack;Lappeng/api/config/Actionable;Lappeng/api/networking/security/BaseActionSource;)Lappeng/api/storage/data/IAEItemStack;
+      10: areturn
+
+  public appeng.api.storage.data.IAEStack injectItems(appeng.api.storage.data.IAEStack, appeng.api.config.Actionable, appeng.api.networking.security.BaseActionSource);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #44                 // class appeng/api/storage/data/IAEItemStack
+       5: aload_2
+       6: aload_3
+       7: invokevirtual #140                // Method injectItems:(Lappeng/api/storage/data/IAEItemStack;Lappeng/api/config/Actionable;Lappeng/api/networking/security/BaseActionSource;)Lappeng/api/storage/data/IAEItemStack;
+      10: areturn
+}

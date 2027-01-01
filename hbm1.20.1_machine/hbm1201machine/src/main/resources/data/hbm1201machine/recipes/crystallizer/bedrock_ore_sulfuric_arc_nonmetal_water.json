@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_sulfuric_arc_nonmetal",
+    "count": 4
+  },
+  "fluid": {
+    "id": "water",
+    "amount": 250
+  },
+  "result": {
+    "item": "hbm1201resource:bedrock_ore_sulfuric_washed_nonmetal",
+    "count": 1
+  },
+  "duration": 100
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:billet_schrabidium_fuel"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:nugget_schrabidium_fuel",
+    "count": 6
+  }
+}

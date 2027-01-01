@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:shredder",
+  "ingredient": {
+    "item": "hbm1201resource:crystal_diamond"
+  },
+  "result": {
+    "item": "hbm1201resource:powder_diamond",
+    "count": 3
+  }
+}

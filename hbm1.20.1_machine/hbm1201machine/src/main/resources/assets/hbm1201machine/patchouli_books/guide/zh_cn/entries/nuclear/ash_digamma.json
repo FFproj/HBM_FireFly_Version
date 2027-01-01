@@ -1,0 +1,16 @@
+{
+  "name": "迪伽马灰烬",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201resource:ash_digamma",
+  "sortnum": 101,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "灰烬（ash_digamma）是一种会下落的粉末方块。RBMK 中 DRX 燃料熔毁时，会在弹坑周围的暴露表面撒下迪伽马灰烬。灰烬可以烧炼成灰烬玻璃（glass_ash）。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "站在灰烬附近时屏幕会逐渐蒙上灰色灰霾，离开后会慢慢散去。灰烬护目镜会减慢累积（上限 25%），具有沙尘/光照防护的头盔或面具（防毒面具、护目镜、防化服）可限制在 75%，无防护时可达到 95%。本端口的灰霾只是视觉效果。"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_primary_sulfuric_rare"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:bedrock_ore_primary_nosulfuric_rare",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:bedrock_ore_sulfuric_byproduct_rare",
+      "count": 2
+    }
+  ]
+}

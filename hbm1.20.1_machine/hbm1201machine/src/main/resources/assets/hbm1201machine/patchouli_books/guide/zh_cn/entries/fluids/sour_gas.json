@@ -1,0 +1,12 @@
+{
+  "name": "高硫天然气",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对$(l:machines/compressor)加压$()后的$(l:fluids/crude_oil)原油$()进行真空精炼可首次获得高硫天然气。用途广泛，包括生产 TATB，以及$(l:machines/acidizer)将$(l:materials/latex)乳胶$()转化为$(l:materials/rubber)橡胶$()。也可通过对各种$(l:fluids/crude_oil)油$()和$(l:fluids/diesel)柴油$()变体进行加氢处理获得。"
+    }
+  ]
+}

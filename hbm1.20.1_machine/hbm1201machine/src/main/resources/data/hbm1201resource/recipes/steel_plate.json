@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "tag": "forge:ingots/steel" }
+  ],
+  "result": { "item": "hbm1201resource:steel_plate", "count": 1 }
+}

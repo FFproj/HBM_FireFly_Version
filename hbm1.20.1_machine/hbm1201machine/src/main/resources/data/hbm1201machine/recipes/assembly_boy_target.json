@@ -1,0 +1,9 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    { "ingredient": { "tag": "forge:nuggets/u235" }, "count": 18 }
+  ],
+  "result": { "item": "hbm1201nuclear:boy_target", "count": 1 },
+  "duration": 200,
+  "power": 100
+}

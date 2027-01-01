@@ -1,0 +1,16 @@
+  PASS gui_funnel.png present
+  PASS FunnelBehavior.java present
+  PASS FunnelMenu.java present
+  PASS FunnelScreen.java present
+  PASS behavior registered
+  PASS screen registered
+  PASS no server/recipe exceptions
+  PASS nine iron ingots compressed into iron_block
+  PASS four oak planks compressed into crafting_table
+  PASS 3x3-only mode ignores the 2x2 recipe
+  PASS 2x2-only mode ignores the 3x3 recipe
+  PASS compressed output merged into the existing stack
+  PASS funnel menu uses MenuDataBuilder (mode=1)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/funnel-20261104-164417.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/funnel-20261104-164417.rcon.txt
+[funnel] PASS

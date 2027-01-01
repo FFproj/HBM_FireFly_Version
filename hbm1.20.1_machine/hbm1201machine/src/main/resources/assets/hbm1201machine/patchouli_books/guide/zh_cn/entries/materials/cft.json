@@ -1,0 +1,12 @@
+{
+  "name": "富勒烯",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_cft",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "昂贵的后期材料，是细烟灰的衍生产品；要制造富勒烯，首先要通过工业烟囱和$(l:machines/ashpit)储灰槽$()收集细烟灰，再经过若干步处理，最终再用$(l:oil/oil3)真空炼油$()的产品之一$(l:fluids/btx)BTX$()进行$(l:machines/acidizer)酸化$()即可。"
+    }
+  ]
+}

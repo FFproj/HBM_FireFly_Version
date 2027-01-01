@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " SD",
+    "APS",
+    "FA "
+  ],
+  "key": {
+    "S": {
+      "item": "hbm1201resource:blades_desh"
+    },
+    "D": {
+      "item": "hbm1201resource:powder_dineutronium"
+    },
+    "A": {
+      "tag": "forge:plates/paa"
+    },
+    "P": {
+      "item": "hbm1201machine:chlorophyte_axe"
+    },
+    "F": {
+      "item": "hbm1201resource:ingot_desh"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:mese_axe",
+    "count": 1
+  }
+}

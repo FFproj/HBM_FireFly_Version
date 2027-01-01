@@ -1,0 +1,50 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [2, 2] to be force loaded
+
+No blocks were filled
+
+Changed the block at 8, 60, 8
+
+[launch-pad-rusted] loaded=true code=false key=false designator=false canLaunch=false output=false
+
+Modified block data of 8, 60, 8
+
+[launch-pad-rusted] loaded=true code=true key=true designator=true canLaunch=true output=false
+
+Changed the block at 8, 60, 6
+
+Test passed, count: 1
+
+[launch-pad-rusted] loaded=false code=false key=true designator=true canLaunch=false output=false
+
+Changed the block at 8, 60, 6
+
+Killed Missile
+
+Changed the block at 8, 60, 8
+
+Changed the block at 8, 60, 8
+
+[launch-pad-rusted] released=true
+
+[launch-pad-rusted] loaded=false code=false key=false designator=false canLaunch=false output=true
+
+[launch-pad-rusted] released=false
+
+Changed the block at 8, 60, 8
+
+Changed the block at 8, 60, 8
+
+Modified block data of 8, 60, 8
+
+Changed the block at 24, 60, 8
+
+Modified block data of 24, 60, 8
+
+[radar] linker slot 0 -> 8, 60, 7
+
+[radar] spawned blip id=5 at 40,160,32
+
+[radar] fired=true slot=0 entity=5 target=40,687,32
+
+Changed the block at 8, 60, 8
+

@@ -1,0 +1,12 @@
+{
+  "name": "Industrial Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Industrial Oil can be obtained through $(l:machines/fractioning)fractioning$() $(l:fluids/heavy_oil)heavy oil$(). It is primarily used to obtain $(l:fluids/engine_lubricant)engine lubricant$() and $(l:fluids/heating_oil)heating oil$() through $(l:machines/fractioning)fractioning$(). It may also be used to produce additional $(l:fluids/naphtha)naphtha$() or $(l:fluids/reclaimed_industrial_oil)reclaimed industrial oil$()."
+    }
+  ]
+}

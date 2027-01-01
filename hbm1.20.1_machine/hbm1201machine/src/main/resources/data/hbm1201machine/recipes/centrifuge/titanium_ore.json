@@ -1,0 +1,9 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": { "tag": "forge:ores/titanium" },
+  "results": [
+    { "item": "hbm1201resource:powder_titanium", "count": 1 },
+    { "item": "hbm1201resource:powder_iron", "count": 1 },
+    { "item": "minecraft:gravel", "count": 1 }
+  ]
+}

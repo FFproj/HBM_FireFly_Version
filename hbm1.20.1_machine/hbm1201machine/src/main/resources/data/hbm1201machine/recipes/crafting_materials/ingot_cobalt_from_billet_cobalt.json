@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:billet_cobalt"
+    },
+    {
+      "item": "hbm1201resource:billet_cobalt"
+    },
+    {
+      "item": "hbm1201resource:billet_cobalt"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:ingot_cobalt",
+    "count": 2
+  }
+}

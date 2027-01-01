@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "hbm1201machine:block/graphite/block_graphite_drilled"
+    }
+  }
+}

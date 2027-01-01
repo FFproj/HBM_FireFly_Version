@@ -1,0 +1,21 @@
+Compiled from "SatelliteRadar.java"
+public class com.hbm.saveddata.satellites.SatelliteRadar extends com.hbm.saveddata.satellites.Satellite {
+  public com.hbm.saveddata.satellites.SatelliteRadar();
+    Code:
+       0: aload_0
+       1: invokespecial #15                 // Method com/hbm/saveddata/satellites/Satellite."<init>":()V
+       4: aload_0
+       5: getfield      #19                 // Field ifaceAcs:Ljava/util/List;
+       8: getstatic     #23                 // Field com/hbm/saveddata/satellites/Satellite$InterfaceActions.HAS_MAP:Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;
+      11: invokeinterface #29,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      16: pop
+      17: aload_0
+      18: getfield      #19                 // Field ifaceAcs:Ljava/util/List;
+      21: getstatic     #32                 // Field com/hbm/saveddata/satellites/Satellite$InterfaceActions.HAS_RADAR:Lcom/hbm/saveddata/satellites/Satellite$InterfaceActions;
+      24: invokeinterface #29,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      29: pop
+      30: aload_0
+      31: getstatic     #36                 // Field com/hbm/saveddata/satellites/Satellite$Interfaces.SAT_PANEL:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+      34: putfield      #39                 // Field satIface:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+      37: return
+}

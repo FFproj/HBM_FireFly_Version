@@ -1,0 +1,12 @@
+{
+  "name": "Desh",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_desh",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在$(l:machines/chemplant)化工厂$()中制成的高强度工作合金，需要基础$(l:fluids/crude_oil)原油$()精炼的产物$(l:fluids/light_oil)轻油$()、$(l:machines/centrifuge)离心$()红石矿石得到的副产物$(l:fluids/mercury)水银$()以及$(l:machines/shredder)粉碎$()$(l:materials/rareearth)稀土矿石块$()得到的Desh混合物制作。$(br2)用于制作多种物品，特别是工具和武器。Desh制工具挖掘速度较慢且挖掘等级 只相当于铁制工具，但其是最早可获得的无法破坏的工具之一，而且具有多个工具 能力。"
+    }
+  ]
+}

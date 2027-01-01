@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:shredder",
+  "ingredient": {
+    "item": "hbm1201resource:bedrock_ore_solvent_byproduct_heavy"
+  },
+  "result": {
+    "item": "minecraft:gravel",
+    "count": 1
+  }
+}

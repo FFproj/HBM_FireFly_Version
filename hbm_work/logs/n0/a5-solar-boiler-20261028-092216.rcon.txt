@@ -1,0 +1,83 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [0, 0] to be force loaded
+
+Set the time to 6000
+
+Set the weather to clear
+
+Changed the block at 0, -54, 0
+
+Modified block data of 0, -54, 0
+
+Changed the block at -5, -60, -4
+
+Modified block data of -5, -60, -4
+
+Changed the block at -5, -60, -3
+
+Modified block data of -5, -60, -3
+
+Changed the block at -5, -60, -2
+
+Modified block data of -5, -60, -2
+
+Changed the block at -5, -60, 2
+
+Modified block data of -5, -60, 2
+
+Changed the block at -5, -60, 3
+
+Modified block data of -5, -60, 3
+
+Changed the block at -5, -60, 4
+
+Modified block data of -5, -60, 4
+
+Changed the block at -4, -60, -5
+
+Modified block data of -4, -60, -5
+
+Changed the block at -4, -60, -4
+
+Modified block data of -4, -60, -4
+
+Changed the block at -4, -60, -3
+
+Modified block data of -4, -60, -3
+
+Changed the block at -4, -60, -2
+
+Modified block data of -4, -60, -2
+
+Changed the block at -4, -60, 2
+
+Modified block data of -4, -60, 2
+
+Changed the block at -4, -60, 3
+
+Modified block data of -4, -60, 3
+
+Changed the block at -4, -60, 4
+
+Modified block data of -4, -60, 4
+
+Changed the block at -4, -60, 5
+
+Modified block data of -4, -60, 5
+
+Changed the block at -3, -60, -5
+
+Modified block data of -3, -60, -5
+
+Changed the block at -3, -60, -4
+
+Modified block data of -3, -60, -4
+
+0, -54, 0 has the following block data: {water_p: 0s, steam_p: 0s, steam: {FluidName: "hbm1201resource:steam", Amount: 10000}, water_type: "minecraft:water", steam_type: "hbm1201resource:steam"}
+
+[renderstate] no machine at/near 0, -54, 0
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

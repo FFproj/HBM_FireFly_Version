@@ -1,0 +1,12 @@
+{
+  "name": "Electric Heater",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:heater_electric",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "An $(l:machines/heatsource)external heat source$() powered by electricity. Needs to be configured with a screwdriver.$(br2)Due to the first law of thermodynamics, boiling water with an electric heater will produce less energy than is used to create it."
+    }
+  ]
+}

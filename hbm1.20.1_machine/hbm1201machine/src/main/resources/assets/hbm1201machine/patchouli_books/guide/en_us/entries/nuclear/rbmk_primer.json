@@ -1,0 +1,88 @@
+{
+  "name": "My first RBMK: Basics of building a reactor",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_rod",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Introduction",
+      "text": "$(l)RBMK$() is fully modular nuclear reactor. Unlike most other reactors, there is no \"core\" and no size restrictions, rather behavior and efficiency of reactor depends on how it is built and how various parts interact with each other."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Heat",
+      "text": "As reactor runs, it will generate $(l)heat$(). Heat will spread between parts, slowly decreasing in the process. The goal is to generate as much heat as possible without melting the reactor, and to transfer heat into steam passages that cool reactor and produce steam."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fuel Rod",
+      "text": "The $(l)fuel rod$() will capture neutron flux, causing fuel inside the rod to react, releasing neutrons in the process. Neutrons are released in all four main directions with a maximum range of 5 blocks. The amount of released neutrons depends on fuel used."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Regulating Rod",
+      "text": "The $(l)control rod$() will reduce number of neutrons passing through. Fully inserted, it will block all neutrons; when inserted halfway, it will only block half. Control rods are used to regulate activity of the reactor and shut it down."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Regulating Rods - Usage",
+      "text": "The current bar insertion will be displayed in the center of GUI. The colored buttons on left will add the control bar to the color group, which is useful for quickly selecting grouped bars on $(l)RBMK$() console. The buttons on right allow you to manually insert in 25% increments."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Automatic Control Rods",
+      "text": "$(l)Automatic control rods$() are almost identical to regular control rods, but they cannot be manually adjusted, instead they will adjust position of the rod based on current temperature. Which function to use and how deep to insert and at what temperature must be determined first."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Steam Channel",
+      "text": "The $(l)steam channel$() is only part that will actively reduce reactor heat level. If a component is above the boiling point of a given type of steam, it will try to consume as much water and produce as much steam as needed to cool below boiling point."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Neutron Reflector",
+      "text": "The $(l)neutron reflector$() will block passage of neutrons, instead neutrons will be reflected back onto the fuel rod they came from. This is useful for using neutrons that would otherwise be wasted simply by leaving reactor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Neutron Absorber",
+      "text": "$(l)Neutron absorber$() simply blocks neutrons. The absorbed neutrons will not generate heat and will be effectively destroyed. This is useful for preventing fuel rods from reacting that would otherwise be within reach."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Graphite Retarder",
+      "text": "$(l)Graphite moderator$() converts fast neutrons passing through it into slow neutrons. Most fuels are split into fast neutrons, while slow neutrons are required for fission, so use of moderators is highly recommended."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Structural Column",
+      "text": "$(l)Structural column$() does not affect neutrons in any way and has no special application. It is recommended to fill the reactor with structured pillars where there are no other parts, since the structured pillars are capable of transferring heat."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Console",
+      "text": "$(l)RBMK console$() allows you to control the reactor from afar. Using the $(l)device to connect the console RBMK$() on the RBMK part and then on the console will connect the reactor and the console. The console can only control 15x15 parts, for large reactors you can use multiple consoles."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Using the console",
+      "text": "Clicking on parts will select and deselect them. With the colored buttons, you can quickly select all the control rods in that color group. Button \"A\" will select all control rods, \"X\" will deselect all."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Page 14",
+      "text": "Entering a number between 0 and 100 in green box and then pressing button next to it will set all selected control rods to that position. Button \"AZ-5\" will lead to full insertion of all control rods."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fuel",
+      "text": "The $(l)fuel$() response depends on many factors. The main ones are $(l)fortification$(), $(l)xenon poisoning$() and number of incoming $(l)neutrons$(). Xenon builds up when fuel is low in neutrons and burns out during normal operation. The efficiency of neutrons depends on the type, most fuels $(l)are best split by$() $(l)slow neutrons$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Melting",
+      "text": "$(4)$(l)AVOID."
+    }
+  ]
+}

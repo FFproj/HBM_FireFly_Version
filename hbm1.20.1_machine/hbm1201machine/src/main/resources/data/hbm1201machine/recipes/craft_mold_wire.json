@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:mold_base"
+    },
+    {
+      "item": "hbm1201resource:wire_copper"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:mold_wire",
+    "count": 1
+  }
+}

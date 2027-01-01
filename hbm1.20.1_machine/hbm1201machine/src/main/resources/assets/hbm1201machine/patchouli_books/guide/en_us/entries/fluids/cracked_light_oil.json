@@ -1,0 +1,12 @@
+{
+  "name": "Cracked Light Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Obtained after $(l:machines/refinery)refining$() $(l:machines/boiler)heated$() cracked crude oil. Cracked light oil has a variety of uses, it may be reformed or $(l:power/breeder)bred$() to obtain $(l:fluids/reformate_gas)reformate gas$() and other byproducts. It may also be used as an alternate to $(l:fluids/light_oil)light oil$() in the production of $(l:materials/desh)desh$(). It can also be $(l:machines/fractioning)fractioned$()."
+    }
+  ]
+}

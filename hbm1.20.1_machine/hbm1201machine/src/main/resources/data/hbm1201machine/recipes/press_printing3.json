@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:press",
+  "stamp": "PRINTING3",
+  "ingredient": {
+    "item": "minecraft:paper"
+  },
+  "result": {
+    "item": "hbm1201resource:page_of_3",
+    "count": 1
+  }
+}

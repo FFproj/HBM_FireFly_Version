@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DPD",
+    "PSP",
+    "DPD"
+  ],
+  "key": {
+    "D": {
+      "item": "hbm1201resource:ducttape"
+    },
+    "P": {
+      "tag": "forge:ingots/gh336"
+    },
+    "S": {
+      "tag": "forge:ingots/u238"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:insert_ghiorsium"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:powder_cmb",
+    "hbm1201resource:powder_combine_steel"
+  ]
+}

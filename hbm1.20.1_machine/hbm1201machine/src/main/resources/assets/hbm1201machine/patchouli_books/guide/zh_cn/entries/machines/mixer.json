@@ -1,0 +1,12 @@
+{
+  "name": "工业搅拌机",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_mixer",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "可将两种流体和一种物品混合为一种新流体，可通过用流体识别码设定输出的 流体来决定该机器执行的配方。若某种流体有多种可能的配方，则可通过“C”按钮 切换使用的配方。"
+    }
+  ]
+}

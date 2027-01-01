@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TB",
+    "TB",
+    "TT"
+  ],
+  "key": {
+    "T": {
+      "item": "hbm1201resource:ingot_tungsten"
+    },
+    "B": {
+      "item": "hbm1201resource:bolt_tungsten"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:blade_tungsten",
+    "count": 2
+  }
+}

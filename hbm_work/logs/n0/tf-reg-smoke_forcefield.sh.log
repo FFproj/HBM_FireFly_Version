@@ -1,0 +1,9 @@
+  PASS forcefield behaviour registered
+  PASS field reports ON
+  PASS field drains FE (974000 -> 950000)
+  PASS entity was pushed back outside the field (8.5,43.5,8.5)
+  PASS impact damaged the field (health=0)
+  PASS field off does not drain (1000000)
+  PASS radius upgrades applied (48)
+  PASS custom ForceFieldMenu builds
+===== forcefield smoke: 0 failure(s) =====

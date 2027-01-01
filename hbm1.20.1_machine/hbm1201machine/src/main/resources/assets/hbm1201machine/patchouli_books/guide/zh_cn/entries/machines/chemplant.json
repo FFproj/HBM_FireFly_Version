@@ -1,0 +1,12 @@
+{
+  "name": "化工厂",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_chemical_plant",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "通用的化学反应器，在制作了$(l:machines/assembler)装配机$()之后即可制造。用途广泛，而前期最重要的几个用途是制造$(l:materials/desh)Desh$()、$(l:materials/polymer)聚合物$()、$(l:fluids/hydrogen_peroxide)过氧化氢$()以及$(l:fluids/sulfuric_acid)硫酸$()。"
+    }
+  ]
+}

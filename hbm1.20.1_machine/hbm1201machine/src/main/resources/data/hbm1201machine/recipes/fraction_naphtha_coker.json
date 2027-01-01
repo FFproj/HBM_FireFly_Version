@@ -1,0 +1,15 @@
+{
+  "type": "hbm1201machine:fraction",
+  "input": "hbm1201resource:naphtha_coker",
+  "inputAmount": 100,
+  "outputs": [
+    {
+      "fluid": "hbm1201resource:naphtha_crack",
+      "amount": 75
+    },
+    {
+      "fluid": "hbm1201resource:lightoil_crack",
+      "amount": 25
+    }
+  ]
+}

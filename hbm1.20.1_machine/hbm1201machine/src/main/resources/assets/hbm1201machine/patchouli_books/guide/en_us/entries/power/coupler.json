@@ -1,0 +1,12 @@
+{
+  "name": "Fusion Reactor Coupler",
+  "category": "hbm1201machine:power",
+  "icon": "hbm1201machine:fusion_coupler",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Small and unassuming, yet the most powerful part of a $(l:power/fusionreactor)fusion reactor$() setup, the coupler turns outgoing plasma energy from a $(l:power/torus)torus$() into usable klystron energy which can be used as the power source for another torus. Some fuel combinations require this, as the minimum klystron energy needed to ignite the plasma exceeds what four $(l:power/klystron)klystrons$() could deliver.$(br2)Affected by port sharing rules, keep in mind that the coupler's output will be affected when using $(l:power/boiler)boilers$() or $(l:power/mhdt)MHDTs$() on the torus it draws power from."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "流体燃烧器",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:heater_oilburner",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "一种由可燃流体供能的$(l:machines/heatsource)外部热源$()，常燃烧来自$(l:fluids/crude_oil)原油$()的流体。需要在GUI中开机才会工作。可使用螺丝刀调整内部流体的燃烧速率， 范围从1mB/t到10mB/t."
+    }
+  ]
+}

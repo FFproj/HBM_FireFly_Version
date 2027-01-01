@@ -1,0 +1,12 @@
+{
+  "name": "裂化轻油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对$(l:machines/boiler)加热$()后的裂化原油进行$(l:machines/refinery)精炼$()获得。裂化轻油用途广泛：可经重整或$(l:power/breeder)增殖$()得到$(l:fluids/reformate_gas)重整气$()及其他副产物；也可在生产$(l:materials/desh)Desh$()时替代$(l:fluids/light_oil)轻油$()。此外还可进行$(l:machines/fractioning)分馏$()。"
+    }
+  ]
+}

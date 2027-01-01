@@ -1,0 +1,10 @@
+  PASS GUI texture present: processing/gui_furnace_brick.png
+  PASS no server/recipe exceptions
+  PASS iron ore smelted into an iron ingot
+  PASS input consumed
+  PASS fuel was consumed
+  PASS brick furnace menu uses MenuDataBuilder (data=4:0,1293,1600,0)
+  PASS missing fuel left the input untouched
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/furnace-brick-20261107-213822.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/furnace-brick-20261107-213822.rcon.txt
+[furnace-brick] PASS

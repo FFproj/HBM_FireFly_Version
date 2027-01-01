@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "hbm1201machine:mush"
+    },
+    {
+      "item": "hbm1201machine:mush"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:glowing_stew"
+  }
+}

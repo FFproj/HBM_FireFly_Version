@@ -1,0 +1,19 @@
+{
+  "type": "hbm1201machine:electrolyser_metal",
+  "input": "hbm1201resource:bedrock_ore_primary_second_heavy",
+  "byproducts": [
+    {
+      "item": "hbm1201resource:bedrock_ore_crumbs_heavy",
+      "count": 1
+    }
+  ],
+  "duration": 20,
+  "output1": [
+    "tungsten",
+    288
+  ],
+  "output2": [
+    "lead",
+    576
+  ]
+}

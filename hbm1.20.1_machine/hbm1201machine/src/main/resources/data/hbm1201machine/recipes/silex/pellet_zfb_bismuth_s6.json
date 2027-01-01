@@ -1,0 +1,37 @@
+{
+  "type": "hbm1201machine:silex",
+  "input": {
+    "item": "hbm1201machine:rbmk_pellet_zfb_bismuth"
+  },
+  "pellet_stage": 6,
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser": "VISIBLE",
+  "outputs": [
+    {
+      "item": "hbm1201resource:powder_xe135_tiny",
+      "count": 1,
+      "weight": 3
+    },
+    {
+      "item": "hbm1201resource:nugget_uranium",
+      "count": 1,
+      "weight": 40
+    },
+    {
+      "item": "hbm1201resource:nugget_pu241",
+      "count": 1,
+      "weight": 40
+    },
+    {
+      "item": "hbm1201resource:nugget_bismuth",
+      "count": 1,
+      "weight": 70
+    },
+    {
+      "item": "hbm1201resource:nugget_zirconium",
+      "count": 1,
+      "weight": 147
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+Compiled from "SatelliteHorizons.java"
+public class com.hbm.saveddata.satellites.SatelliteHorizons extends com.hbm.saveddata.satellites.Satellite {
+  boolean used;
+
+  public com.hbm.saveddata.satellites.SatelliteHorizons();
+    Code:
+       0: aload_0
+       1: invokespecial #14                 // Method com/hbm/saveddata/satellites/Satellite."<init>":()V
+       4: aload_0
+       5: iconst_0
+       6: putfield      #16                 // Field used:Z
+       9: aload_0
+      10: getstatic     #20                 // Field com/hbm/saveddata/satellites/Satellite$Interfaces.SAT_COORD:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+      13: putfield      #23                 // Field satIface:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+      16: return
+
+  public void onOrbit(net.minecraft.world.World, double, double, double);
+    Code:
+       0: aload_1
+       1: getfield      #33                 // Field net/minecraft/world/World.field_73010_i:Ljava/util/List;
+       4: invokeinterface #39,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+       9: astore        8
+      11: aload         8
+      13: invokeinterface #45,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      18: ifeq          44
+      21: aload         8
+      23: invokeinterface #49,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      28: astore        9
+      30: aload         9
+      32: checkcast     #51                 // class net/minecraft/entity/player/EntityPlayer
+      35: getstatic     #57                 // Field com/hbm/main/MainRegistry.horizonsStart:Lnet/minecraft/stats/Achievement;
+      38: invokevirtual #61                 // Method net/minecraft/entity/player/EntityPlayer.func_71029_a:(Lnet/minecraft/stats/StatBase;)V
+      41: goto          11
+      44: return
+
+  public void writeToNBT(net.minecraft.nbt.NBTTagCompound);
+    Code:
+       0: aload_1
+       1: ldc           #72                 // String used
+       3: aload_0
+       4: getfield      #16                 // Field used:Z
+       7: invokevirtual #78                 // Method net/minecraft/nbt/NBTTagCompound.func_74757_a:(Ljava/lang/String;Z)V
+      10: return
+
+  public void readFromNBT(net.minecraft.nbt.NBTTagCompound);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: ldc           #72                 // String used
+       4: invokevirtual #85                 // Method net/minecraft/nbt/NBTTagCompound.func_74767_n:(Ljava/lang/String;)Z
+       7: putfield      #16                 // Field used:Z
+      10: return
+
+  public void onCoordAction(net.minecraft.world.World, net.minecraft.entity.player.EntityPlayer, int, int, int);
+    Code:
+       0: aload_0
+       1: getfield      #16                 // Field used:Z
+       4: ifeq          8
+       7: return
+       8: aload_0
+       9: iconst_1
+      10: putfield      #16                 // Field used:Z
+      13: aload_1
+      14: invokestatic  #93                 // Method com/hbm/saveddata/SatelliteSavedData.getData:(Lnet/minecraft/world/World;)Lcom/hbm/saveddata/SatelliteSavedData;
+      17: invokevirtual #96                 // Method com/hbm/saveddata/SatelliteSavedData.func_76185_a:()V
+      20: new           #98                 // class com/hbm/entity/projectile/EntityTom
+      23: dup
+      24: aload_1
+      25: invokespecial #101                // Method com/hbm/entity/projectile/EntityTom."<init>":(Lnet/minecraft/world/World;)V
+      28: astore        6
+      30: aload         6
+      32: iload_3
+      33: i2d
+      34: ldc2_w        #102                // double 0.5d
+      37: dadd
+      38: ldc2_w        #104                // double 600.0d
+      41: iload         5
+      43: i2d
+      44: ldc2_w        #102                // double 0.5d
+      47: dadd
+      48: invokevirtual #109                // Method com/hbm/entity/projectile/EntityTom.func_70107_b:(DDD)V
+      51: aload_1
+      52: invokevirtual #113                // Method net/minecraft/world/World.func_72863_F:()Lnet/minecraft/world/chunk/IChunkProvider;
+      55: astore        7
+      57: aload         7
+      59: iload_3
+      60: iconst_4
+      61: ishr
+      62: iload         5
+      64: iconst_4
+      65: ishr
+      66: invokeinterface #119,  3          // InterfaceMethod net/minecraft/world/chunk/IChunkProvider.func_73158_c:(II)Lnet/minecraft/world/chunk/Chunk;
+      71: pop
+      72: aload_1
+      73: aload         6
+      75: invokevirtual #123                // Method net/minecraft/world/World.func_72838_d:(Lnet/minecraft/entity/Entity;)Z
+      78: pop
+      79: aload_1
+      80: getfield      #33                 // Field net/minecraft/world/World.field_73010_i:Ljava/util/List;
+      83: invokeinterface #39,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      88: astore        8
+      90: aload         8
+      92: invokeinterface #45,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      97: ifeq          123
+     100: aload         8
+     102: invokeinterface #49,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     107: astore        9
+     109: aload         9
+     111: checkcast     #51                 // class net/minecraft/entity/player/EntityPlayer
+     114: getstatic     #126                // Field com/hbm/main/MainRegistry.horizonsEnd:Lnet/minecraft/stats/Achievement;
+     117: invokevirtual #61                 // Method net/minecraft/entity/player/EntityPlayer.func_71029_a:(Lnet/minecraft/stats/StatBase;)V
+     120: goto          90
+     123: aload_1
+     124: getfield      #129                // Field net/minecraft/world/World.field_72995_K:Z
+     127: ifne          167
+     130: invokestatic  #135                // Method net/minecraft/server/MinecraftServer.func_71276_C:()Lnet/minecraft/server/MinecraftServer;
+     133: invokevirtual #139                // Method net/minecraft/server/MinecraftServer.func_71203_ab:()Lnet/minecraft/server/management/ServerConfigurationManager;
+     136: new           #141                // class net/minecraft/util/ChatComponentText
+     139: dup
+     140: new           #143                // class java/lang/StringBuilder
+     143: dup
+     144: invokespecial #144                // Method java/lang/StringBuilder."<init>":()V
+     147: getstatic     #150                // Field net/minecraft/util/EnumChatFormatting.RED:Lnet/minecraft/util/EnumChatFormatting;
+     150: invokevirtual #154                // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     153: ldc           #156                // String Horizons has been activated.
+     155: invokevirtual #159                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     158: invokevirtual #163                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     161: invokespecial #166                // Method net/minecraft/util/ChatComponentText."<init>":(Ljava/lang/String;)V
+     164: invokevirtual #172                // Method net/minecraft/server/management/ServerConfigurationManager.func_148539_a:(Lnet/minecraft/util/IChatComponent;)V
+     167: return
+}

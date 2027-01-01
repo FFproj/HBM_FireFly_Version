@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P P",
+    "PBP"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:plate_armor_titanium"
+    },
+    "B": {
+      "item": "hbm1201nuclear:titanium_boots"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:t51_boots"
+  }
+}

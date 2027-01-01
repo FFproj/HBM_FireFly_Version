@@ -1,0 +1,45 @@
+Marked [1, 1] chunks in minecraft:overworld from [1, 1] to [2, 2] to be force loaded
+
+Changed the block at 20, 150, 20
+
+Modified block data of 20, 150, 20
+
+Found no elements matching behavior.inventory.Items[{Slot:1b}]
+
+20, 150, 20 has the following block data: 97500L
+
+20, 150, 20 has the following block data: {duration: 0, progress: 27, version: 1, status: "WORKING"}
+
+Modified block data of 20, 150, 20
+
+20, 150, 20 has the following block data: "NO_OUTPUT_SPACE"
+
+Modified block data of 20, 150, 20
+
+20, 150, 20 has the following block data: "NO_INPUT"
+
+Modified block data of 20, 150, 20
+
+Changed the block at 21, 150, 20
+
+20, 150, 20 has the following block data: "PAUSED"
+
+Changed the block at 21, 150, 20
+
+20, 150, 20 has the following block data: "WORKING"
+
+Changed the block at 24, 150, 20
+
+Modified block data of 24, 150, 20
+
+24, 150, 20 has the following block data: "NO_ENERGY"
+
+Modified block data of 24, 150, 20
+
+24, 150, 20 has the following block data: "WORKING"
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "item": "hbm1201resource:oil_tar"
+  },
+  "fluid": {
+    "id": "hbm1201resource:iongel",
+    "amount": 500
+  },
+  "result": {
+    "item": "hbm1201resource:pellet_charged",
+    "count": 1
+  },
+  "duration": 200,
+  "productivity": 0
+}

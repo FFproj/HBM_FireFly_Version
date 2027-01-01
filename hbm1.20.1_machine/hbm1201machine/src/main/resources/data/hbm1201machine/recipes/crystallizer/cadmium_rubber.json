@@ -1,0 +1,15 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "tag": "forge:dusts/cadmium"
+  },
+  "fluid": {
+    "id": "fishoil",
+    "amount": 4000
+  },
+  "result": {
+    "item": "hbm1201resource:ingot_rubber",
+    "count": 16
+  },
+  "duration": 100
+}

@@ -1,0 +1,20 @@
+  PASS no server exceptions
+  PASS microwave smelted potato -> baked_potato
+  PASS autocrafter produced oak_planks
+  PASS microwave menu uses MenuDataBuilder (power=33150)
+  PASS autocrafter menu uses MenuDataBuilder (power=9600, recipes=1)
+  PASS arc-welder menu uses MenuDataBuilder (power=1251000, recipes=6)
+  PASS arc welder produced motor
+  PASS arc welder accepts a split ingredient stack (1+1 steel)
+  PASS arc welder footprint parts exist (west lower cell)
+  PASS arc welder charges through a part-side cable
+  PASS welder tag matches the explicit steel_plate id
+  PASS welder mingrade-wire variant produced motor
+  PASS welder status: wrong item -> NO_RECIPE(2)
+  PASS welder status: empty -> IDLE(0)
+  PASS welder status: matching items -> RUNNING(1)
+  PASS welder recipes loaded (>=5)
+  PASS arc welder serialises its processing state
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/processing-batch-20261104-173040.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/processing-batch-20261104-173040.rcon.txt
+[processing-batch] PASS

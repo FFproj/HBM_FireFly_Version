@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PHP",
+    "CUC",
+    "DTD"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:fluid_barrel_full"
+    },
+    "H": {
+      "item": "hbm1201resource:circuit_advanced"
+    },
+    "C": {
+      "item": "hbm1201machine:barrel_steel"
+    },
+    "U": {
+      "item": "hbm1201resource:upgrade_centrifuge"
+    },
+    "D": {
+      "item": "hbm1201resource:motor"
+    },
+    "T": {
+      "item": "hbm1201machine:machine_transformer"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:upgrade_crystallizer"
+  }
+}

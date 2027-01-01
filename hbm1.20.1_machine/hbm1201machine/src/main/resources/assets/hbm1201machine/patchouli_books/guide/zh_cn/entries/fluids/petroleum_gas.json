@@ -1,0 +1,12 @@
+{
+  "name": "石油气",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对$(l:machines/boiler)加热$()后的$(l:fluids/crude_oil)原油$()进行$(l:machines/refinery)精炼$()获得。石油气是生产$(l:materials/polymer)聚合物$()、$(l:materials/bakelite)电木$()和四氟甲烷的主要原料，因此是游戏各阶段进程的关键。它也是压裂液使用的主要流体。"
+    }
+  ]
+}

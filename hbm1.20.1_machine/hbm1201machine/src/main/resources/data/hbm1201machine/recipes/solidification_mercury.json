@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:solidification",
+  "input": {
+    "fluid": "hbm1201resource:mercury",
+    "amount": 125
+  },
+  "output": {
+    "item": "hbm1201resource:ingot_mercury",
+    "count": 1
+  }
+}

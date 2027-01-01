@@ -1,0 +1,16 @@
+{
+  "name": "Shredder & Chemical Plant",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201machine:machine_chemical_plant",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The $(l)Shredder$(), with a pair of $(l)Shredder Blades$(), doubles most ore output by turning ore into smeltable dust. Those dusts are also the starting point for circuits such as the $(l)Integrated Circuit Board$() and later the $(l)Military Grade Circuit Board$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "With your first machines built, make the $(l)Chemical Plant$() for circuit production, concrete, and petrochemical processing."
+    }
+  ]
+}

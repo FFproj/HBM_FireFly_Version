@@ -1,0 +1,45 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 1] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+Changed the block at 8, -60, 4
+
+Modified block data of 8, -60, 4
+
+Changed the block at 12, -60, 4
+
+Modified block data of 12, -60, 4
+
+Changed the block at 16, -60, 4
+
+Modified block data of 16, -60, 4
+
+4, -60, 4 has the following block data: {Size: 30, Items: [{Slot: 9, id: "hbm1201resource:powder_iron", Count: 6b}, {Slot: 27, id: "hbm1201resource:blades_steel", Count: 1b, tag: {Damage: 3}}, {Slot: 28, id: "hbm1201resource:blades_steel", Count: 1b, tag: {Damage: 3}}]}
+
+4, -60, 4 has the following block data: 9100L
+
+8, -60, 4 has the following block data: {Size: 30, Items: [{Slot: 0, id: "minecraft:iron_ore", Count: 2b}]}
+
+12, -60, 4 has the following block data: {Size: 30, Items: [{Slot: 9, id: "hbm1201resource:scrap", Count: 1b}, {Slot: 27, id: "hbm1201resource:blades_steel", Count: 1b, tag: {Damage: 1}}, {Slot: 28, id: "hbm1201resource:blades_steel", Count: 1b, tag: {Damage: 1}}]}
+
+16, -60, 4 has the following block data: {Size: 30, Items: [{Slot: 9, id: "hbm1201resource:powder_iron", Count: 4b}, {Slot: 27, id: "hbm1201resource:blades_steel", Count: 1b, tag: {Damage: 2}}, {Slot: 28, id: "hbm1201resource:blades_titanium", Count: 1b, tag: {Damage: 2}}]}
+
+Changed the block at 4, -60, 10
+
+Modified block data of 4, -60, 10
+
+Changed the block at 1, -60, 10
+
+Changed the block at 2, -60, 10
+
+Changed the block at 3, -60, 10
+
+4, -60, 10 has the following block data: 10000L
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

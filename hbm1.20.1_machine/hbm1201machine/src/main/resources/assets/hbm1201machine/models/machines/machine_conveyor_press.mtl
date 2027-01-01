@@ -1,0 +1,4 @@
+newmtl hbm
+map_Kd hbm1201machine:block/machine_conveyor_press
+newmtl belt
+map_Kd hbm1201machine:block/machine_conveyor_press_belt

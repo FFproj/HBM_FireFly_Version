@@ -1,0 +1,12 @@
+{
+  "name": "Reclaimed Industrial Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Reclaimed industrial oil can be obtained through $(l:machines/chemplant)processing$() $(l:fluids/industrial_oil)industrial oil$(). It can be used as an ingredient in $(l:fluids/petroil)petroil$() or as a $(l:fluids/type_fuels)fuel$() source for supplemental power."
+    }
+  ]
+}

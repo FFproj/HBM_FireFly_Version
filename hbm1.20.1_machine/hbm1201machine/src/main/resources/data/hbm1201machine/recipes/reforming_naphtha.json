@@ -1,0 +1,17 @@
+{
+  "type": "hbm1201machine:reforming",
+  "input": "hbm1201resource:naphtha",
+  "inputAmount": 100,
+  "output1": {
+    "fluid": "hbm1201resource:reformate",
+    "amount": 50
+  },
+  "output2": {
+    "fluid": "hbm1201resource:petroleum",
+    "amount": 15
+  },
+  "output3": {
+    "fluid": "hbm1201resource:hydrogen",
+    "amount": 10
+  }
+}

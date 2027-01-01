@@ -1,0 +1,47 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/steel"
+      },
+      "count": 32
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/dura_steel"
+      },
+      "count": 32
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_lead"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/rubber"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:bolt_dura"
+      },
+      "count": 32
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:motor"
+      },
+      "count": 3
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:vault_door",
+    "count": 1
+  },
+  "duration": 600,
+  "power": 100
+}

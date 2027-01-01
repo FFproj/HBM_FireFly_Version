@@ -1,0 +1,6 @@
+{
+  "parent": "hbm1201resource:block/template_chain",
+  "textures": {
+    "chain": "hbm1201resource:block/chain_end"
+  }
+}

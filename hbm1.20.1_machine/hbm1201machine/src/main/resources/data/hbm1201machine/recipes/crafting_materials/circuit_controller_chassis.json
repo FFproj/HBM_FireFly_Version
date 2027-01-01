@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "CBB",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:ingot_pc"
+    },
+    "C": {
+      "item": "hbm1201resource:crt_display"
+    },
+    "B": {
+      "item": "hbm1201resource:circuit_pcb"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:circuit_controller_chassis"
+  }
+}

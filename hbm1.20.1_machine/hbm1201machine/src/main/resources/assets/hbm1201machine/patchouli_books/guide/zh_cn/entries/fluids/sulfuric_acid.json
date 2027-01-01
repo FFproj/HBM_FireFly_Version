@@ -1,0 +1,12 @@
+{
+  "name": "硫酸",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "将$(l:fluids/hydrogen_peroxide)过氧化氢$()与水、硫磺混合可首次获得硫酸。它是游戏各阶段最关键流体之一。$(br)最早用于在$(l:machines/acidizer)酸浸机$()中把矿石酸浸成晶体，也是基岩矿处理的关键。此外，它可在 PUREX 中溶解某些放射性燃料，还用于生产军用级电路板。最后，可混合制造压裂液或硝酸，用于基岩矿和基岩油处理。也可通过$(l:machines/coker)焦化$()或电解硫酸盐溶液获得。"
+    }
+  ]
+}

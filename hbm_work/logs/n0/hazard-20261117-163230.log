@@ -1,0 +1,1780 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :buildSrc:compileJava UP-TO-DATE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+
+> Configure project :
+Java: 17.0.20.1, JVM: 17.0.20.1+1-LTS (Microsoft), Arch: amd64
+
+> Task :compileJava UP-TO-DATE
+> Task :processResources
+> Task :classes
+> Task :downloadMcpConfig
+> Task :extractSrg UP-TO-DATE
+> Task :createSrgToMcp UP-TO-DATE
+> Task :downloadMCMeta UP-TO-DATE
+> Task :downloadAssets UP-TO-DATE
+> Task :extractNatives UP-TO-DATE
+> Task :makeSrcDirs
+> Task :prepareRuns
+> Task :prepareRunServer
+> Task :prepareRunServerCompile
+
+> Task :runServer
+[0.363s][info][jfr,startup] Started recording 1. No limit specified, using maxsize=250MB as default.
+[0.363s][info][jfr,startup] 
+[0.363s][info][jfr,startup] Use jcmd 24824 JFR.dump name=1 to copy recording data to file.
+2026-11-17 16:33:35,101 main WARN Advanced terminal features are not available in this environment
+[16:33:35] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--universe, hazard-universe, --world, smoke, --launchTarget, forgeserveruserdev, --gameDir, ., --fml.forgeVersion, 47.3.10, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --nogui]
+[16:33:35] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.20.1 by Microsoft; OS Windows 11 arch amd64 version 10.0
+[16:33:35] [main/DEBUG] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Found launch services [fmlclientdev,forgeclient,minecraft,forgegametestserverdev,fmlserveruserdev,fmlclient,fmldatauserdev,forgeserverdev,forgeserveruserdev,forgeclientdev,forgeclientuserdev,forgeserver,forgedatadev,fmlserver,fmlclientuserdev,fmlserverdev,forgedatauserdev,testharness,forgegametestserveruserdev]
+[16:33:35] [main/DEBUG] [cp.mo.mo.NameMappingServiceHandler/MODLAUNCHER]: Found naming services : [srgtomcp]
+[16:33:35] [main/DEBUG] [cp.mo.mo.LaunchPluginHandler/MODLAUNCHER]: Found launch plugins: [mixin,eventbus,slf4jfixer,object_holder_definalize,runtime_enum_extender,capability_token_subclass,accesstransformer,runtimedistcleaner]
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Discovering transformation services
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path GAMEDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path MODSDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\mods
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path CONFIGDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path FMLCONFIG is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config\fml.toml
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Found additional transformation services from discovery services: 
+[16:33:35] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserveruserdev
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Found transformer services : [mixin,fml]
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Transformation services loading
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Loading service mixin
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Loaded service mixin
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Loading service fml
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.LauncherVersion/CORE]: Found FMLLauncher version 1.0
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML 1.0 loading
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML found ModLauncher version : 10.0.9+10.0.9+main.dcd20f30
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML found AccessTransformer version : 8.0.4+66+master.c09db6d7
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML found EventBus version : 6.0.5+6.0.5+master.eb8e549b
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Found Runtime Dist Cleaner
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: FML found CoreMod version : 5.1.6
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Found ForgeSPI package implementation version 7.0.1+7.0.1+master.d2b38bf6
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Found ForgeSPI package specification 5
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Loaded service fml
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Configuring option handling for services
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Transformation services initializing
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformation service mixin
+[16:33:35] [main/DEBUG] [mixin/]: MixinService [ModLauncher] was successfully booted in cpw.mods.cl.ModuleClassLoader@2fba3fc4
+[16:33:35] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/Administrator/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=SERVER
+[16:33:35] [main/DEBUG] [mixin/]: Initialising Mixin Platform Manager
+[16:33:35] [main/DEBUG] [mixin/]: Adding mixin platform agents for container ModLauncher Root Container(ModLauncher:4f56a0a2)
+[16:33:35] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for ModLauncher Root Container(ModLauncher:4f56a0a2)
+[16:33:35] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container ModLauncher Root Container(ModLauncher:4f56a0a2)
+[16:33:35] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for ModLauncher Root Container(ModLauncher:4f56a0a2)
+[16:33:35] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container ModLauncher Root Container(ModLauncher:4f56a0a2)
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformation service mixin
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformation service fml
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Setting up basic FML game directories
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path GAMEDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path MODSDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\mods
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path CONFIGDIR is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLPaths/CORE]: Path FMLCONFIG is C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config\fml.toml
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Loading configuration
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Preparing ModFile
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Preparing launch handler
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Using forgeserveruserdev as launch service
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLLoader/CORE]: Received command line version data  : VersionInfo[forgeVersion=47.3.10, mcVersion=1.20.1, mcpVersion=20230612.114412, forgeGroup=net.minecraftforge]
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformation service fml
+[16:33:35] [main/DEBUG] [cp.mo.mo.NameMappingServiceHandler/MODLAUNCHER]: Current naming domain is 'mcp'
+[16:33:35] [main/DEBUG] [cp.mo.mo.NameMappingServiceHandler/MODLAUNCHER]: Identified name mapping providers {srg=srgtomcp:1234}
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Transformation services begin scanning
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Beginning scan trigger - transformation service mixin
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: End scan trigger - transformation service mixin
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Beginning scan trigger - transformation service fml
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Initiating mod scan
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModListHandler/CORE]: Found mod coordinates from lists: []
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModDiscoverer/CORE]: Found Mod Locators : (mods folder:null),(maven libs:null),(exploded directory:null),(minecraft:null),(userdev classpath:null)
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModDiscoverer/CORE]: Found Dependency Locators : (JarInJar:null)
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.ta.CommonLaunchHandler/CORE]: Got mod coordinates hbm1201machine%%C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\resources\main;hbm1201machine%%C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\classes\java\main from env
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.ta.CommonLaunchHandler/CORE]: Found supplied mod coordinates [{hbm1201machine=[C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\resources\main, C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\classes\java\main]}]
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar with {minecraft} mods - versions {1.20.1}
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.3.10\7a15037366722893d76a3d0b2e9d1fd13a63a22d\javafmllanguage-1.20.1-47.3.10.jar
+[16:33:35] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.3.10\7a15037366722893d76a3d0b2e9d1fd13a63a22d\javafmllanguage-1.20.1-47.3.10.jar is missing mods.toml file
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.3.10\e67d9b3451d64ccc812cbbd33c066bd3ebbf2167\lowcodelanguage-1.20.1-47.3.10.jar
+[16:33:35] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.3.10\e67d9b3451d64ccc812cbbd33c066bd3ebbf2167\lowcodelanguage-1.20.1-47.3.10.jar is missing mods.toml file
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.3.10\2023f9726a509c5ba5a925cac934944066093de8\mclanguage-1.20.1-47.3.10.jar
+[16:33:35] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.3.10\2023f9726a509c5ba5a925cac934944066093de8\mclanguage-1.20.1-47.3.10.jar is missing mods.toml file
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.3.10\523aa0cd9a773b2b56268d8689b2fb5c1f072941\fmlcore-1.20.1-47.3.10.jar
+[16:33:35] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.3.10\523aa0cd9a773b2b56268d8689b2fb5c1f072941\fmlcore-1.20.1-47.3.10.jar is missing mods.toml file
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\resources\main
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file main with {hbm1201machine,devmonitor} mods - versions {0.1.0,1.0.0}
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file  with {forge} mods - versions {47.3.10}
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file hbm1201core-0.1.0_mapped_official_1.20.1.jar with {hbm1201core} mods - versions {0.1.0}
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file hbm1201core-0.1.0_mapped_official_1.20.1.jar with {hbm1201core} mods - versions {0.1.0}
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.UniqueModListBuilder/]: Found 2 mods for first modid hbm1201core, selecting most recent based on version data
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.UniqueModListBuilder/]: Selected file hbm1201core-0.1.0_mapped_official_1.20.1.jar for modid hbm1201core with version 0.1.0
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from hbm1201core-0.1.0_mapped_official_1.20.1.jar, it does not contain dependency information.
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar, it does not contain dependency information.
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from main, it does not contain dependency information.
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from , it does not contain dependency information.
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from mclanguage-1.20.1-47.3.10.jar, it does not contain dependency information.
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from javafmllanguage-1.20.1-47.3.10.jar, it does not contain dependency information.
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from fmlcore-1.20.1-47.3.10.jar, it does not contain dependency information.
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from lowcodelanguage-1.20.1-47.3.10.jar, it does not contain dependency information.
+[16:33:35] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar with {minecraft} mods - versions {1.20.1}
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Loading mod file C:\Users\Administrator\.gradle\caches\forge_gradle\minecraft_user_repo\net\minecraftforge\forge\1.20.1-47.3.10_mapped_official_1.20.1\forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar with languages [LanguageSpec[languageName=minecraft, acceptedVersions=1]]
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file hbm1201core-0.1.0_mapped_official_1.20.1.jar with {hbm1201core} mods - versions {0.1.0}
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Loading mod file C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=[47,)]]
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\resources\main
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file main with {hbm1201machine,devmonitor} mods - versions {0.1.0,1.0.0}
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Loading mod file C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\resources\main with languages [LanguageSpec[languageName=javafml, acceptedVersions=[47,)]]
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file  with {forge} mods - versions {47.3.10}
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Loading mod file / with languages [LanguageSpec[languageName=javafml, acceptedVersions=[24,]]]
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Found coremod field_to_method with Javascript path coremods/field_to_method.js
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Found coremod field_to_instanceof with Javascript path coremods/field_to_instanceof.js
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Found coremod add_bouncer_method with Javascript path coremods/add_bouncer_method.js
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Found coremod method_redirector with Javascript path coremods/method_redirector.js
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Found coremod coremods/field_to_method.js
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Found coremod coremods/field_to_instanceof.js
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Found coremod coremods/add_bouncer_method.js
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.mo.ModFile/LOADING]: Found coremod coremods/method_redirector.js
+[16:33:35] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: End scan trigger - transformation service fml
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.LanguageLoadingProvider/CORE]: Found 3 language providers
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.LanguageLoadingProvider/CORE]: Found language provider minecraft, version 1.0
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.LanguageLoadingProvider/CORE]: Found language provider lowcodefml, version 47
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.LanguageLoadingProvider/CORE]: Found language provider javafml, version 47
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.ModSorter/]: Configured system mods: [minecraft, forge]
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.ModSorter/]: Found system mod: minecraft
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.ModSorter/]: Found system mod: forge
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.ModSorter/LOADING]: Found 6 mod requirements (6 mandatory, 0 optional)
+[16:33:35] [main/DEBUG] [ne.mi.fm.lo.ModSorter/LOADING]: Found 0 mod requirements missing (0 mandatory, 0 optional)
+[16:33:36] [main/DEBUG] [ne.mi.fm.lo.MCPNamingService/CORE]: Loaded 33222 method mappings from methods.csv
+[16:33:36] [main/DEBUG] [ne.mi.fm.lo.MCPNamingService/CORE]: Loaded 31003 field mappings from fields.csv
+[16:33:36] [main/DEBUG] [cp.mo.mo.TransformationServicesHandler/MODLAUNCHER]: Transformation services loading transformers
+[16:33:36] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformers for transformation service mixin
+[16:33:36] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformers for transformation service mixin
+[16:33:36] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformers for transformation service fml
+[16:33:36] [main/DEBUG] [ne.mi.fm.lo.FMLServiceProvider/CORE]: Loading coremod transformers
+[16:33:36] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: Loading CoreMod from coremods/field_to_method.js
+[16:33:37] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[16:33:37] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: Loading CoreMod from coremods/field_to_instanceof.js
+[16:33:38] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[16:33:38] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: Loading CoreMod from coremods/add_bouncer_method.js
+[16:33:38] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[16:33:38] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: Loading CoreMod from coremods/method_redirector.js
+[16:33:38] [main/DEBUG] [ne.mi.co.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@ca8ef3a to Target : CLASS {Lnet/minecraft/world/level/biome/Biome;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@1ba467c2 to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/Structure;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@63f6bed1 to Target : CLASS {Lnet/minecraft/world/effect/MobEffectInstance;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@7ef8eda7 to Target : CLASS {Lnet/minecraft/world/level/block/LiquidBlock;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@115ca7de to Target : CLASS {Lnet/minecraft/world/item/BucketItem;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@29fe4840 to Target : CLASS {Lnet/minecraft/world/level/block/StairBlock;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@7f287b98 to Target : CLASS {Lnet/minecraft/world/level/block/FlowerPotBlock;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@4684240f to Target : CLASS {Lnet/minecraft/world/item/ItemStack;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@32120956 to Target : CLASS {Lnet/minecraft/network/play/client/CClientSettingsPacket;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/entity/EntityType;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/entity/animal/horse/SkeletonTrapGoal;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/entity/monster/ZombieVillager;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/entity/monster/Evoker$EvokerSummonSpellGoal;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/entity/monster/Zombie;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/level/levelgen/PatrolSpawner;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/OceanRuinPieces$OceanRuinPiece;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/WoodlandMansionPieces$WoodlandMansionPiece;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/server/commands/SummonCommand;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/server/commands/RaidCommand;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/entity/raid/Raid;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/level/levelgen/PhantomSpawner;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/entity/npc/Villager;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/SwampHutPiece;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/entity/ai/village/VillageSiege;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/entity/monster/Strider;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/level/NaturalSpawner;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/OceanMonumentPieces$OceanMonumentPiece;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/entity/monster/Spider;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/entity/npc/CatSpawner;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6975fb1c to Target : CLASS {Lnet/minecraft/world/entity/animal/frog/Tadpole;} {} {V}
+[16:33:38] [main/DEBUG] [cp.mo.mo.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformers for transformation service fml
+[16:33:43] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:ModLauncher Root Container(ModLauncher:4f56a0a2)]
+[16:33:43] [main/DEBUG] [mixin/]: Processing launch tasks for PlatformAgent[MixinPlatformAgentDefault:ModLauncher Root Container(ModLauncher:4f56a0a2)]
+[16:33:43] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(hbm1201core)
+[16:33:43] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(hbm1201core)
+[16:33:43] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(hbm1201core)
+[16:33:43] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(hbm1201core)
+[16:33:43] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(hbm1201core)
+[16:33:43] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbm1201core)]
+[16:33:43] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(minecraft)
+[16:33:43] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(minecraft)
+[16:33:43] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(minecraft)
+[16:33:43] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(minecraft)
+[16:33:43] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(minecraft)
+[16:33:43] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(minecraft)]
+[16:33:43] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(hbm1201machine)
+[16:33:43] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(hbm1201machine)
+[16:33:43] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(hbm1201machine)
+[16:33:43] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(hbm1201machine)
+[16:33:43] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(hbm1201machine)
+[16:33:43] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbm1201machine)]
+[16:33:43] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(forge)
+[16:33:43] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(forge)
+[16:33:43] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(forge)
+[16:33:43] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(forge)
+[16:33:43] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(forge)
+[16:33:43] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(forge)]
+[16:33:43] [main/DEBUG] [mixin/]: inject() running with 5 agents
+[16:33:43] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:ModLauncher Root Container(ModLauncher:4f56a0a2)]
+[16:33:43] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbm1201core)]
+[16:33:43] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(minecraft)]
+[16:33:43] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(hbm1201machine)]
+[16:33:43] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(forge)]
+[16:33:43] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserveruserdev' with arguments [--gameDir, ., --universe, hazard-universe, --world, smoke, --nogui]
+[16:33:43] [main/DEBUG] [mixin/]: Error cleaning class output directory: .mixin.out
+[16:33:43] [main/DEBUG] [mixin/]: Preparing mixins for MixinEnvironment[DEFAULT]
+[16:33:44] [main/DEBUG] [io.ne.ut.in.lo.InternalLoggerFactory/]: Using SLF4J as the default logging framework
+[16:33:44] [main/DEBUG] [io.ne.ut.ResourceLeakDetector/]: -Dio.netty.leakDetection.level: simple
+[16:33:44] [main/DEBUG] [io.ne.ut.ResourceLeakDetector/]: -Dio.netty.leakDetection.targetRecords: 4
+[16:33:44] [main/DEBUG] [os.ut.FileUtil/]: No oshi.properties file found from ClassLoader cpw.mods.modlauncher.TransformingClassLoader@5d152bcd
+[16:33:45] [main/DEBUG] [os.ut.FileUtil/]: No oshi.architecture.properties file found from ClassLoader cpw.mods.modlauncher.TransformingClassLoader@5d152bcd
+[16:33:46] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/EntityType
+[16:33:50] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/block/LiquidBlock
+[16:33:50] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/block/StairBlock
+[16:33:50] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/block/FlowerPotBlock
+[16:33:52] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/item/ItemStack
+[16:33:53] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/animal/frog/Tadpole
+[16:33:53] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/item/BucketItem
+[16:33:54] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/Spider
+[16:33:55] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/Zombie
+[16:33:55] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/ZombieVillager
+[16:33:55] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/Evoker$EvokerSummonSpellGoal
+[16:33:55] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/animal/horse/SkeletonTrapGoal
+[16:33:55] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/Strider
+[16:33:56] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/npc/Villager
+[16:33:57] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/effect/MobEffectInstance
+[16:33:58] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/Structure
+[16:33:58] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/structures/OceanRuinPieces$OceanRuinPiece
+[16:33:58] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/structures/SwampHutPiece
+[16:33:58] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/structures/OceanMonumentPieces$OceanMonumentPiece
+[16:33:58] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/structures/WoodlandMansionPieces$WoodlandMansionPiece
+[16:33:58] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/biome/Biome
+[16:33:58] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Creating vanilla freeze snapshot
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:fluid Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:mob_effect Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:potion Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:enchantment Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:entity_type Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block_entity_type Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:particle_type Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:menu Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:painting_variant Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:recipe_type Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:recipe_serializer Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:attribute Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:stat_type Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:command_argument_type Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:villager_profession Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:point_of_interest_type Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:memory_module_type Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sensor_type Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:schedule Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:activity Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/carver Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/feature Sync: VANILLA -> ACTIVE
+[16:33:58] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:chunk_status Sync: VANILLA -> ACTIVE
+[16:33:59] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/block_state_provider_type Sync: VANILLA -> ACTIVE
+[16:33:59] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/foliage_placer_type Sync: VANILLA -> ACTIVE
+[16:33:59] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/tree_decorator_type Sync: VANILLA -> ACTIVE
+[16:33:59] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/biome Sync: VANILLA -> ACTIVE
+[16:33:59] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Vanilla freeze snapshot created
+[16:33:59] [main/DEBUG] [ne.mi.co.ForgeI18n/CORE]: Loading I18N data entries: 6430
+[16:33:59] [main/DEBUG] [ne.mi.fm.ModWorkManager/LOADING]: Using 20 threads for parallel mod-loading
+[16:33:59] [main/DEBUG] [ne.mi.fm.ja.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@5d152bcd - got cpw.mods.cl.ModuleClassLoader@2015b2cd
+[16:33:59] [main/DEBUG] [ne.mi.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for org.ffp.hbm1201core.Hbm1201core
+[16:33:59] [main/DEBUG] [ne.mi.fm.ja.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@5d152bcd - got cpw.mods.cl.ModuleClassLoader@2015b2cd
+[16:33:59] [main/DEBUG] [ne.mi.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for org.ffp.hbm1201machine.Hbm1201machine
+[16:33:59] [main/DEBUG] [ne.mi.fm.ja.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@5d152bcd - got cpw.mods.cl.ModuleClassLoader@2015b2cd
+[16:33:59] [main/DEBUG] [ne.mi.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for devmonitor.DevMonitor
+[16:33:59] [main/DEBUG] [ne.mi.fm.ja.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@5d152bcd - got cpw.mods.cl.ModuleClassLoader@2015b2cd
+[16:33:59] [main/DEBUG] [ne.mi.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for net.minecraftforge.common.ForgeMod
+[16:33:59] [modloading-worker-0/WARN] [de.DevMonitor/]: [devmonitor] 开发监视已启用（dev-only，生产发布前请移除本包）
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.ve.fo.ForgeVersion/CORE]: Forge Version package package net.minecraftforge.versions.forge, Forge, version 47.3 from cpw.mods.modlauncher.TransformingClassLoader@5d152bcd
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.ve.fo.ForgeVersion/CORE]: Found Forge version 47.3.10
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.ve.fo.ForgeVersion/CORE]: Found Forge spec 47.3
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.ve.fo.ForgeVersion/CORE]: Found Forge group net.minecraftforge
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.ve.mc.MCPVersion/CORE]: MCP Version package package net.minecraftforge.versions.mcp, Minecraft, version 1.20.1 from cpw.mods.modlauncher.TransformingClassLoader@5d152bcd
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.ve.mc.MCPVersion/CORE]: Found MC version information 1.20.1
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.ve.mc.MCPVersion/CORE]: Found MCP version information 20230612.114412
+[16:33:59] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.3.10, for MC 1.20.1 with MCP 20230612.114412
+[16:33:59] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.3.10 Initialized
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Config file hbm1201core-common.toml for hbm1201core tracking
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Config file hbm1201machine-server.toml for hbm1201machine tracking
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for hbm1201core
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for devmonitor
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.common.event.WorldUnloadEvents to FORGE
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.common.event.ServerTickEvents to FORGE
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.common.event.MachineStatusOverlayEvents to FORGE
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.common.event.GuiCommandEvents to FORGE
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.common.event.CommonSetupEvents to MOD
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.common.event.CommandEvents to FORGE
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201core.common.config.Config to MOD
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: -Dio.netty.noUnsafe: false
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: Java version: 17
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: sun.misc.Unsafe.theUnsafe: available
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: sun.misc.Unsafe.copyMemory: available
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: sun.misc.Unsafe.storeFence: available
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: java.nio.Buffer.address: available
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: direct buffer constructor: unavailable
+java.lang.UnsupportedOperationException: Reflective setAccessible(true) disabled
+	at io.netty.util.internal.ReflectionUtil.trySetAccessible(ReflectionUtil.java:31) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.internal.PlatformDependent0$5.run(PlatformDependent0.java:288) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at java.security.AccessController.doPrivileged(AccessController.java:318) ~[?:?] {}
+	at io.netty.util.internal.PlatformDependent0.<clinit>(PlatformDependent0.java:282) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.internal.PlatformDependent.isAndroid(PlatformDependent.java:333) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.internal.PlatformDependent.<clinit>(PlatformDependent.java:88) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.ConstantPool.<init>(ConstantPool.java:34) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.AttributeKey$1.<init>(AttributeKey.java:27) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.AttributeKey.<clinit>(AttributeKey.java:27) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at net.minecraftforge.network.NetworkConstants.<clinit>(NetworkConstants.java:34) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23190%23197!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeMod.<init>(ForgeMod.java:429) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23190%23197!/:?] {re:classloading}
+	at jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?] {}
+	at jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[?:?] {}
+	at jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?] {}
+	at java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500) ~[?:?] {}
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:481) ~[?:?] {}
+	at net.minecraftforge.fml.javafmlmod.FMLModContainer.constructMod(FMLModContainer.java:77) ~[javafmllanguage-1.20.1-47.3.10.jar%23192!/:?] {}
+	at net.minecraftforge.fml.ModContainer.lambda$buildTransitionHandler$4(ModContainer.java:124) ~[fmlcore-1.20.1-47.3.10.jar%23195!/:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796) ~[?:?] {}
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?] {}
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?] {}
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: java.nio.Bits.unaligned: available, true
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: jdk.internal.misc.Unsafe.allocateUninitializedArray(int): unavailable
+java.lang.IllegalAccessException: class io.netty.util.internal.PlatformDependent0$7 (in module io.netty.common) cannot access class jdk.internal.misc.Unsafe (in module java.base) because module java.base does not export jdk.internal.misc to module io.netty.common
+	at jdk.internal.reflect.Reflection.newIllegalAccessException(Reflection.java:392) ~[?:?] {}
+	at java.lang.reflect.AccessibleObject.checkAccess(AccessibleObject.java:674) ~[?:?] {}
+	at java.lang.reflect.Method.invoke(Method.java:561) ~[?:?] {}
+	at io.netty.util.internal.PlatformDependent0$7.run(PlatformDependent0.java:410) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at java.security.AccessController.doPrivileged(AccessController.java:318) ~[?:?] {}
+	at io.netty.util.internal.PlatformDependent0.<clinit>(PlatformDependent0.java:401) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.internal.PlatformDependent.isAndroid(PlatformDependent.java:333) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.internal.PlatformDependent.<clinit>(PlatformDependent.java:88) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.ConstantPool.<init>(ConstantPool.java:34) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.AttributeKey$1.<init>(AttributeKey.java:27) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at io.netty.util.AttributeKey.<clinit>(AttributeKey.java:27) ~[netty-common-4.1.82.Final.jar%23151!/:4.1.82.Final] {}
+	at net.minecraftforge.network.NetworkConstants.<clinit>(NetworkConstants.java:34) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23190%23197!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeMod.<init>(ForgeMod.java:429) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23190%23197!/:?] {re:classloading}
+	at jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?] {}
+	at jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[?:?] {}
+	at jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?] {}
+	at java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500) ~[?:?] {}
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:481) ~[?:?] {}
+	at net.minecraftforge.fml.javafmlmod.FMLModContainer.constructMod(FMLModContainer.java:77) ~[javafmllanguage-1.20.1-47.3.10.jar%23192!/:?] {}
+	at net.minecraftforge.fml.ModContainer.lambda$buildTransitionHandler$4(ModContainer.java:124) ~[fmlcore-1.20.1-47.3.10.jar%23195!/:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796) ~[?:?] {}
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?] {}
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?] {}
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: java.nio.DirectByteBuffer.<init>(long, int): unavailable
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: sun.misc.Unsafe: available
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: maxDirectMemory: 4250927104 bytes (maybe)
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.tmpdir: C:\Users\ADMINI~1\AppData\Local\Temp (java.io.tmpdir)
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.bitMode: 64 (sun.arch.data.model)
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: Platform: Windows
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.maxDirectMemory: -1 bytes
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.uninitializedArrayAllocationThreshold: -1
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.CleanerJava9/]: java.nio.ByteBuffer.cleaner(): available
+[16:33:59] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.noPreferDirect: false
+[16:33:59] [modloading-worker-0/DEBUG] [ne.mi.co.ForgeMod/FORGEMOD]: Loading Network data for FML net version: FML3
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Config file forge-client.toml for forge tracking
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Config file forge-server.toml for forge tracking
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ModLoadingContext/]: Attempted to register an empty config for type COMMON on mod forge
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for forge
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing net.minecraftforge.common.ForgeSpawnEggItem$CommonHandler to MOD
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for hbm1201machine
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201machine.common.event.CommonSetupEvents to MOD
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201machine.common.event.FaceConfigCommandEvents to FORGE
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201machine.common.event.MachineChunkEvents to FORGE
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201machine.common.event.MachineProbeCommandEvents to FORGE
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201machine.common.event.RadarCommandEvents to FORGE
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201machine.common.event.RadioTickEvents to FORGE
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201machine.common.event.SatelliteCommandEvents to FORGE
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201machine.common.event.StressCommandEvents to FORGE
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201nuclear.common.config.NuclearConfig to MOD
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201nuclear.common.event.ChunkRadiationEvents to FORGE
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201nuclear.common.event.CommonSetupEvents to MOD
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201nuclear.common.event.ExplosionCommandEvents to FORGE
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201nuclear.common.event.FalloutBlockEvents to FORGE
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201nuclear.common.event.HazardCommandEvents to FORGE
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201nuclear.common.event.ModEntityAttributes to MOD
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201nuclear.common.event.NuclearBlastFreezeEvents to FORGE
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201nuclear.common.event.NukeTickEvents to FORGE
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201nuclear.common.event.PollutionCommandEvents to FORGE
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201nuclear.common.event.PollutionTickEvents to FORGE
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201nuclear.common.event.RadiationCommandEvents to FORGE
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201nuclear.common.event.ServerTickEvents to FORGE
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201nuclear.common.event.ZirnoxCommandEvents to FORGE
+[16:34:00] [modloading-worker-0/DEBUG] [ne.mi.fm.ja.AutomaticEventSubscriber/LOADING]: Auto-subscribing org.ffp.hbm1201resource.common.event.CommonSetupEvents to MOD
+[16:34:00] [main/DEBUG] [ne.mi.re.ObjectHolderRegistry/REGISTRIES]: Processing ObjectHolder annotations
+[16:34:00] [main/DEBUG] [ne.mi.re.ObjectHolderRegistry/REGISTRIES]: Found 6602 ObjectHolder annotations
+[16:34:00] [main/DEBUG] [ne.mi.co.ca.CapabilityManager/CAPABILITIES]: Attempting to automatically register: Lnet/minecraftforge/energy/IEnergyStorage;
+[16:34:00] [main/DEBUG] [ne.mi.co.ca.CapabilityManager/CAPABILITIES]: Attempting to automatically register: Lnet/minecraftforge/fluids/capability/IFluidHandler;
+[16:34:00] [main/DEBUG] [ne.mi.co.ca.CapabilityManager/CAPABILITIES]: Attempting to automatically register: Lnet/minecraftforge/fluids/capability/IFluidHandlerItem;
+[16:34:00] [main/DEBUG] [ne.mi.co.ca.CapabilityManager/CAPABILITIES]: Attempting to automatically register: Lnet/minecraftforge/items/IItemHandler;
+[16:34:00] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Unfreezing vanilla registries
+[16:34:02] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:sound_event
+[16:34:02] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:sound_event
+[16:34:03] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:fluid
+[16:34:03] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:fluid
+[16:34:03] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:block
+[16:34:03] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:block
+[16:34:03] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:attribute
+[16:34:03] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:attribute
+[16:34:03] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:mob_effect
+[16:34:03] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:mob_effect
+[16:34:03] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:particle_type
+[16:34:03] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:particle_type
+[16:34:03] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:item
+[16:34:03] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:item
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:entity_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:entity_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:sensor_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:sensor_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:memory_module_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:memory_module_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:potion
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:potion
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:game_event
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:game_event
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:enchantment
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:enchantment
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:block_entity_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:block_entity_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:painting_variant
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:painting_variant
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:stat_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:stat_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:custom_stat
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:custom_stat
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:chunk_status
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:chunk_status
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:rule_test
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:rule_test
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:rule_block_entity_modifier
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:rule_block_entity_modifier
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:pos_rule_test
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:pos_rule_test
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:menu
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:menu
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:recipe_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:recipe_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:recipe_serializer
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:recipe_serializer
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:position_source_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:position_source_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:command_argument_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:command_argument_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:villager_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:villager_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:villager_profession
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:villager_profession
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:point_of_interest_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:point_of_interest_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:schedule
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:schedule
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:activity
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:activity
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_pool_entry_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_pool_entry_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_function_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_function_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_condition_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_condition_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_number_provider_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_number_provider_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_nbt_provider_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_nbt_provider_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_score_provider_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_score_provider_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:float_provider_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:float_provider_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:int_provider_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:int_provider_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:height_provider_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:height_provider_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:block_predicate_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:block_predicate_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/carver
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/carver
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/feature
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/feature
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_processor
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_processor
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_placement
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_placement
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_piece
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_piece
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/placement_modifier_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/placement_modifier_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/block_state_provider_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/block_state_provider_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/foliage_placer_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/foliage_placer_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/trunk_placer_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/trunk_placer_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/root_placer_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/root_placer_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/tree_decorator_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/tree_decorator_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/feature_size_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/feature_size_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/biome_source
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/biome_source
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/chunk_generator
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/chunk_generator
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/material_condition
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/material_condition
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/material_rule
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/material_rule
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/density_function_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/density_function_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_pool_element
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_pool_element
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:cat_variant
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:cat_variant
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:frog_variant
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:frog_variant
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:banner_pattern
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:banner_pattern
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:instrument
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:instrument
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:decorated_pot_patterns
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:decorated_pot_patterns
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:creative_mode_tab
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:creative_mode_tab
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:biome_modifier_serializers
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:biome_modifier_serializers
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:display_contexts
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:display_contexts
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:entity_data_serializers
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:entity_data_serializers
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:fluid_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:fluid_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:global_loot_modifier_serializers
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:global_loot_modifier_serializers
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:holder_set_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:holder_set_type
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: forge:structure_modifier_serializers
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: forge:structure_modifier_serializers
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/biome
+[16:34:04] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/biome
+[16:34:04] [main/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Loading configs type COMMON
+[16:34:04] [main/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Built TOML config for C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config\hbm1201core-common.toml
+[16:34:04] [main/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Loaded TOML config file C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config\hbm1201core-common.toml
+[16:34:04] [main/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Watching TOML config file C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\config\hbm1201core-common.toml for changes
+[16:34:04] [Thread-1/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Config file hbm1201core-common.toml changed, sending notifies
+[16:34:04] [main/DEBUG] [ne.mi.fm.DeferredWorkQueue/LOADING]: Dispatching synchronous work for work queue COMMON_SETUP: 3 jobs
+[16:34:05] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[16:34:05] [main/INFO] [or.ff.hb.Hbm1201resource/]: [hbm-foundry] registered 110 molten materials
+[16:34:05] [main/DEBUG] [ne.mi.fm.DeferredWorkQueue/LOADING]: Synchronous work queue completed in 654.5 ms
+[16:34:05] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: Freezing registries
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:fluid Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:mob_effect Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:potion Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:enchantment Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:entity_type Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block_entity_type Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:particle_type Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:menu Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:painting_variant Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:recipe_type Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:recipe_serializer Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:attribute Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:stat_type Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:command_argument_type Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:villager_profession Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:point_of_interest_type Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:memory_module_type Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:sensor_type Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:schedule Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:activity Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/carver Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/feature Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:chunk_status Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/block_state_provider_type Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/foliage_placer_type Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/tree_decorator_type Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/biome Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:entity_data_serializers Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:global_loot_modifier_serializers Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:biome_modifier_serializers Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:fluid_type Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:structure_modifier_serializers Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:holder_set_type Sync: FROZEN -> ACTIVE
+[16:34:05] [main/DEBUG] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry forge:display_contexts Sync: FROZEN -> ACTIVE
+[16:34:07] [Forge Version Check/DEBUG] [ne.mi.fm.VersionChecker/]: [forge] Received version check data:
+{
+  "homepage": "https://files.minecraftforge.net/net/minecraftforge/forge/",
+  "promos": {
+    "1.1-latest": "1.3.4.29",
+    "1.2.3-latest": "1.4.1.64",
+    "1.2.4-latest": "2.0.0.68",
+    "1.2.5-latest": "3.4.9.171",
+    "1.3.2-latest": "4.3.5.318",
+    "1.4.0-latest": "5.0.0.326",
+    "1.4.1-latest": "6.0.0.329",
+    "1.4.2-latest": "6.0.1.355",
+    "1.4.3-latest": "6.2.1.358",
+    "1.4.4-latest": "6.3.0.378",
+    "1.4.5-latest": "6.4.2.448",
+    "1.4.6-latest": "6.5.0.489",
+    "1.4.7-latest": "6.6.2.534",
+    "1.5-latest": "7.7.0.598",
+    "1.5.1-latest": "7.7.2.682",
+    "1.5.2-latest": "7.8.1.738",
+    "1.5.2-recommended": "7.8.1.738",
+    "1.6.1-latest": "8.9.0.775",
+    "1.6.2-latest": "9.10.1.871",
+    "1.6.2-recommended": "9.10.1.871",
+    "1.6.3-latest": "9.11.0.878",
+    "1.6.4-latest": "9.11.1.1345",
+    "1.6.4-recommended": "9.11.1.1345",
+    "1.7.2-latest": "10.12.2.1161",
+    "1.7.2-recommended": "10.12.2.1161",
+    "1.7.10-latest": "10.13.4.1614",
+    "1.7.10-recommended": "10.13.4.1614",
+    "1.8-latest": "11.14.4.1577",
+    "1.8-recommended": "11.14.4.1563",
+    "1.8.8-latest": "11.15.0.1655",
+    "1.8.9-latest": "11.15.1.2318",
+    "1.8.9-recommended": "11.15.1.2318",
+    "1.9-latest": "12.16.1.1938",
+    "1.9-recommended": "12.16.1.1887",
+    "1.9.4-latest": "12.17.0.2317",
+    "1.9.4-recommended": "12.17.0.2317",
+    "1.10-latest": "12.18.0.2000",
+    "1.10.2-latest": "12.18.3.2511",
+    "1.10.2-recommended": "12.18.3.2511",
+    "1.11-latest": "13.19.1.2199",
+    "1.11-recommended": "13.19.1.2189",
+    "1.11.2-latest": "13.20.1.2588",
+    "1.11.2-recommended": "13.20.1.2588",
+    "1.12-latest": "14.21.1.2443",
+    "1.12-recommended": "14.21.1.2387",
+    "1.12.1-latest": "14.22.1.2485",
+    "1.12.1-recommended": "14.22.1.2478",
+    "1.12.2-latest": "14.23.5.2864",
+    "1.12.2-recommended": "14.23.5.2859",
+    "1.13.2-latest": "25.0.223",
+    "1.14.2-latest": "26.0.63",
+    "1.14.3-latest": "27.0.60",
+    "1.14.4-latest": "28.2.30",
+    "1.14.4-recommended": "28.2.26",
+    "1.15-latest": "29.0.4",
+    "1.15.1-latest": "30.0.51",
+    "1.15.2-latest": "31.2.62",
+    "1.15.2-recommended": "31.2.57",
+    "1.16.1-latest": "32.0.108",
+    "1.16.2-latest": "33.0.61",
+    "1.16.3-latest": "34.1.42",
+    "1.16.3-recommended": "34.1.0",
+    "1.16.4-latest": "35.1.37",
+    "1.16.4-recommended": "35.1.4",
+    "1.16.5-latest": "36.2.42",
+    "1.16.5-recommended": "36.2.34",
+    "1.17.1-latest": "37.1.1",
+    "1.17.1-recommended": "37.1.1",
+    "1.18-latest": "38.0.17",
+    "1.18.1-latest": "39.1.2",
+    "1.18.1-recommended": "39.1.0",
+    "1.18.2-recommended": "40.3.0",
+    "1.18.2-latest": "40.3.12",
+    "1.19-latest": "41.1.0",
+    "1.19-recommended": "41.1.0",
+    "1.19.1-latest": "42.0.9",
+    "1.19.2-recommended": "43.5.0",
+    "1.19.2-latest": "43.5.2",
+    "1.19.3-latest": "44.1.23",
+    "1.19.3-recommended": "44.1.0",
+    "1.19.4-recommended": "45.4.0",
+    "1.19.4-latest": "45.4.5",
+    "1.20-latest": "46.0.14",
+    "1.20.1-recommended": "47.4.28",
+    "1.20.1-latest": "47.4.29",
+    "1.20.2-latest": "48.1.0",
+    "1.20.2-recommended": "48.1.0",
+    "1.20.3-latest": "49.0.2",
+    "1.20.4-latest": "49.2.13",
+    "1.20.4-recommended": "49.2.13",
+    "1.20.6-latest": "50.2.15",
+    "1.20.6-recommended": "50.2.14",
+    "1.21-latest": "51.0.33",
+    "1.21.1-latest": "52.1.21",
+    "1.21.1-recommended": "52.1.20",
+    "1.21.3-latest": "53.1.16",
+    "1.21.3-recommended": "53.1.16",
+    "1.21.4-latest": "54.1.22",
+    "1.21.4-recommended": "54.1.22",
+    "1.21.5-latest": "55.1.18",
+    "1.21.5-recommended": "55.1.18",
+    "1.21.6-latest": "56.0.9",
+    "1.21.7-latest": "57.0.3",
+    "1.21.8-latest": "58.1.26",
+    "1.21.8-recommended": "58.1.26",
+    "1.21.9-latest": "59.0.5",
+    "1.21.10-latest": "60.1.18",
+    "1.21.10-recommended": "60.1.18",
+    "1.21.11-latest": "61.2.5",
+    "1.21.11-recommended": "61.2.4",
+    "26.1-latest": "62.0.9",
+    "26.1.1-latest": "63.0.2",
+    "26.1.2-latest": "64.1.6",
+    "26.1.2-recommended": "64.1.5",
+    "26.2-latest": "65.1.6",
+    "26.2-recommended": "65.1.5",
+    "26.3-latest": "66.1.8",
+    "26.3-recommended": "66.1.8"
+  }
+}
+[16:34:07] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.3.10 Target: 47.4.28
+[16:34:07] [main/DEBUG] [ne.mi.re.GameData/REGISTRIES]: All registries frozen
+[16:34:07] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[16:34:08] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/Administrator/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.3.10_mapped_official_1.20.1/forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[16:34:08] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/Administrator/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.3.10_mapped_official_1.20.1/forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[16:34:08] [main/DEBUG] [ne.mi.se.ServerLifecycleHooks/CORE]: Generating PackInfo named mod:hbm1201core for mod file C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\org\ffp\hbm1201core\0.1.0_mapped_official_1.20.1\hbm1201core-0.1.0_mapped_official_1.20.1.jar
+[16:34:08] [main/DEBUG] [ne.mi.se.ServerLifecycleHooks/CORE]: Generating PackInfo named mod:hbm1201machine for mod file C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\build\resources\main
+[16:34:08] [main/DEBUG] [ne.mi.se.ServerLifecycleHooks/CORE]: Generating PackInfo named mod:forge for mod file /
+[16:34:09] [main/ERROR] [minecraft/DedicatedServerProperties]: No key layers in MapLike[{}]
+[16:34:09] [devmonitor-profiler-report/DEBUG] [de.DevMonitor/]: ==========================================
+[devmonitor] 模组方法采样 Top-20（近 10s，采样 29 次；heap used=369MB / max=4054MB；GC 次数=41 累计耗时=348ms）
+   17.2%       5  org.ffp.hbm1201machine.common.event.CommonSetupEvents.lambda$onCommonSetup$6
+    6.9%       2  net.minecraftforge.fluids.ForgeFlowingFluid.<init>
+    3.4%       1  org.ffp.hbm1201machine.common.init.ModMenus.lambda$static$10
+    3.4%       1  org.ffp.hbm1201machine.common.init.ModBlocks.lambda$registerMachines$15
+    3.4%       1  net.minecraftforge.event.entity.EntityAttributeCreationEvent.put
+    3.4%       1  org.ffp.hbm1201resource.common.init.ModFluids.lambda$static$2
+    3.4%       1  org.joml.MemUtil$MemUtilUnsafe.class$
+    3.4%       1  net.minecrell.terminalconsole.TerminalConsoleAppender.append
+    3.4%       1  org.ffp.hbm1201resource.common.init.ModBlocks.lambda$static$2
+    3.4%       1  org.ffp.hbm1201machine.common.init.ModBlocks.registerSlicedParts
+    3.4%       1  org.ffp.hbm1201nuclear.Hbm1201nuclear.init
+    3.4%       1  org.ffp.hbm1201resource.Hbm1201resource.init
+    3.4%       1  org.ffp.hbm1201nuclear.common.item.RadXItem.properties
+    3.4%       1  net.minecraftforge.accesstransformer.parser.AccessTransformerList.containsClassTarget
+    3.4%       1  org.ffp.hbm1201machine.common.init.ModBlocks.<clinit>
+    3.4%       1  org.ffp.hbm1201nuclear.common.init.LegacyNukePlaceholders.registerBlocks
+    3.4%       1  org.ffp.hbm1201resource.common.item.LegacyStampData.<clinit>
+    3.4%       1  org.ffp.hbm1201nuclear.common.hazard.NuclearHazardSink.install
+    3.4%       1  org.ffp.hbm1201machine.common.satellite.SatelliteTypes.<clinit>
+    3.4%       1  org.ffp.hbm1201resource.common.init.ModBlocks.<clinit>
+==========================================
+[16:34:09] [main/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/server/commands/SummonCommand
+[16:34:11] [Worker-Main-9/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/raid/Raid
+[16:34:12] [main/INFO] [or.ff.hb.Hbm1201machine/]: Loaded arc welder recipe hbm1201machine:arc_welder_motor (2 inputs, result=motor)
+[16:34:12] [main/INFO] [or.ff.hb.Hbm1201machine/]: Loaded arc welder recipe hbm1201machine:arc_welder_plate_welded_iron (1 inputs, result=plate_welded_iron)
+[16:34:12] [main/INFO] [or.ff.hb.Hbm1201machine/]: Loaded arc welder recipe hbm1201machine:arc_welder_plate_welded_titanium (1 inputs, result=plate_welded_titanium)
+[16:34:12] [main/INFO] [or.ff.hb.Hbm1201machine/]: Loaded arc welder recipe hbm1201machine:arc_welder_plate_welded_copper (1 inputs, result=plate_welded_copper)
+[16:34:12] [main/INFO] [or.ff.hb.Hbm1201machine/]: Loaded arc welder recipe hbm1201machine:arc_welder_plate_welded_steel (1 inputs, result=plate_welded_steel)
+[16:34:12] [main/INFO] [or.ff.hb.Hbm1201machine/]: Loaded arc welder recipe hbm1201machine:arc_welder_motor_copper (2 inputs, result=motor)
+[16:34:12] [main/INFO] [minecraft/RecipeManager]: Loaded 33 recipes
+[16:34:12] [main/INFO] [minecraft/AdvancementList]: Loaded 1271 advancements
+[16:34:13] [main/DEBUG] [ne.mi.co.ForgeHooks/WP]: Gathering id map for writing to world save world
+[16:34:13] [main/DEBUG] [ne.mi.co.ForgeHooks/WP]: ID Map collection complete world
+[16:34:13] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.20.1
+[16:34:13] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[16:34:13] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[16:34:13] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[16:34:13] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on *:25565
+[16:34:13] [Server thread/DEBUG] [ne.mi.ne.DualStackUtils/]: Detected IPv6 address: "0:0:0:0:0:0:0:0"
+[16:34:13] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using default channel type
+[16:34:13] [Server thread/DEBUG] [io.ne.ch.MultithreadEventLoopGroup/]: -Dio.netty.eventLoopThreads: 40
+[16:34:13] [Server thread/DEBUG] [io.ne.ut.in.InternalThreadLocalMap/]: -Dio.netty.threadLocalMap.stringBuilder.initialSize: 1024
+[16:34:13] [Server thread/DEBUG] [io.ne.ut.in.InternalThreadLocalMap/]: -Dio.netty.threadLocalMap.stringBuilder.maxSize: 4096
+[16:34:13] [Server thread/DEBUG] [io.ne.ch.ni.NioEventLoop/]: -Dio.netty.noKeySetOptimization: false
+[16:34:13] [Server thread/DEBUG] [io.ne.ch.ni.NioEventLoop/]: -Dio.netty.selectorAutoRebuildThreshold: 512
+[16:34:13] [Server thread/DEBUG] [io.ne.ut.in.PlatformDependent/]: org.jctools-core.MpscChunkedArrayQueue: available
+[16:34:13] [Server thread/DEBUG] [io.ne.ch.DefaultChannelId/]: -Dio.netty.processId: 24824 (auto-detected)
+[16:34:13] [Server thread/DEBUG] [io.ne.ut.NetUtil/]: -Djava.net.preferIPv4Stack: false
+[16:34:13] [Server thread/DEBUG] [io.ne.ut.NetUtil/]: -Djava.net.preferIPv6Addresses: true
+[16:34:13] [Server thread/DEBUG] [io.ne.ut.NetUtilInitializations/]: Loopback interface: lo (Software Loopback Interface 1, 127.0.0.1)
+[16:34:13] [Server thread/DEBUG] [io.ne.ut.NetUtil/]: Failed to get SOMAXCONN from sysctl and file \proc\sys\net\core\somaxconn. Default: 200
+[16:34:13] [Server thread/DEBUG] [io.ne.ch.DefaultChannelId/]: -Dio.netty.machineId: 00:e0:4c:ff:fe:71:96:c1 (auto-detected)
+[16:34:14] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.numHeapArenas: 40
+[16:34:14] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.numDirectArenas: 40
+[16:34:14] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.pageSize: 8192
+[16:34:14] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.maxOrder: 9
+[16:34:14] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.chunkSize: 4194304
+[16:34:14] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.smallCacheSize: 256
+[16:34:14] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.normalCacheSize: 64
+[16:34:14] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.maxCachedBufferCapacity: 32768
+[16:34:14] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.cacheTrimInterval: 8192
+[16:34:14] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.cacheTrimIntervalMillis: 0
+[16:34:14] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.useCacheForAllThreads: false
+[16:34:14] [Server thread/DEBUG] [io.ne.bu.PooledByteBufAllocator/]: -Dio.netty.allocator.maxCachedByteBuffersPerChunk: 1023
+[16:34:14] [Server thread/DEBUG] [io.ne.bu.ByteBufUtil/]: -Dio.netty.allocator.type: pooled
+[16:34:14] [Server thread/DEBUG] [io.ne.bu.ByteBufUtil/]: -Dio.netty.threadLocalDirectBufferSize: 0
+[16:34:14] [Server thread/DEBUG] [io.ne.bu.ByteBufUtil/]: -Dio.netty.maxThreadLocalCharBufferSize: 16384
+[16:34:14] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[16:34:14] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
+[16:34:14] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[16:34:14] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
+[16:34:14] [Server thread/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Loading configs type SERVER
+[16:34:14] [Server thread/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Built TOML config for hazard-universe\smoke\serverconfig\hbm1201machine-server.toml
+[16:34:14] [Server thread/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Loaded TOML config file hazard-universe\smoke\serverconfig\hbm1201machine-server.toml
+[16:34:14] [Server thread/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Watching TOML config file hazard-universe\smoke\serverconfig\hbm1201machine-server.toml for changes
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file hazard-universe\smoke\serverconfig\hbm1201machine-server.toml is not correct. Correcting
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key radiation was corrected from null to its default, SimpleCommentedConfig:{}. 
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key radiation.enableChunkRads was corrected from null to its default, true. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key radiation.enableChunkRads does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key radiation.fogThreshold was corrected from null to its default, 100. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key radiation.fogThreshold does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key radiation.fogChance was corrected from null to its default, 20. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key radiation.fogChance does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key radiation.worldDestruction was corrected from null to its default, true. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key radiation.worldDestruction does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key radiation.netherAmbient was corrected from null to its default, 0.1. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key radiation.netherAmbient does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key radiation.cleanupDeadDirt was corrected from null to its default, false. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key radiation.cleanupDeadDirt does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key radiation.enableContamination was corrected from null to its default, true. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key radiation.enableContamination does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key pollution was corrected from null to its default, SimpleCommentedConfig:{}. 
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key pollution.enable was corrected from null to its default, true. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key pollution.enable does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key pollution.mult was corrected from null to its default, 3.0. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key pollution.mult does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key pollution.mobThreshold was corrected from null to its default, 15.0. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key pollution.mobThreshold does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke was corrected from null to its default, SimpleCommentedConfig:{}. 
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.cloudStyle was corrected from null to its default, MUKE. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.cloudStyle does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.rayMode was corrected from null to its default, PARALLEL. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.rayMode does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.scheduledRadiusThreshold was corrected from null to its default, 24. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.scheduledRadiusThreshold does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.tsarManRadius was corrected from null to its default, 175. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.tsarManRadius does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.tsarRadius was corrected from null to its default, 500. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.tsarRadius does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.n2Radius was corrected from null to its default, 200. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.n2Radius does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.balefireRadius was corrected from null to its default, 250. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.balefireRadius does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.balefireCloudStyle was corrected from null to its default, MK4. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.balefireCloudStyle does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.cloudLifetime was corrected from null to its default, 1200. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.cloudLifetime does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.balefireSpreads was corrected from null to its default, true. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.balefireSpreads does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.balefireCountdown was corrected from null to its default, 18000. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.balefireCountdown does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.workers was corrected from null to its default, 0. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.workers does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.freezeBlastArea was corrected from null to its default, true. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.freezeBlastArea does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.msPerTick was corrected from null to its default, 50. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.msPerTick does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.sphericalCrater was corrected from null to its default, false. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.sphericalCrater does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.hudFlash was corrected from null to its default, true. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.hudFlash does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.falloutRain was corrected from null to its default, true. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.falloutRain does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.falloutUnderground was corrected from null to its default, true. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.falloutUnderground does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.falloutWater was corrected from null to its default, true. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.falloutWater does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.falloutWaterLevel was corrected from null to its default, 0. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.falloutWaterLevel does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.craterBiomes was corrected from null to its default, true. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.craterBiomes does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.balefireFallout was corrected from null to its default, true. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.balefireFallout does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.falloutWeather was corrected from null to its default, true. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.falloutWeather does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.falloutWeatherTicks was corrected from null to its default, 12000. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.falloutWeatherTicks does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.chunkFallout was corrected from null to its default, true. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.chunkFallout does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.balefireRadiation was corrected from null to its default, 10.0. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.balefireRadiation does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.particleQuality was corrected from null to its default, false. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.particleQuality does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.falloutRange was corrected from null to its default, 100. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.falloutRange does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.falloutDelay was corrected from null to its default, 4. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.falloutDelay does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.falloutConvert was corrected from null to its default, true. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.falloutConvert does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.falloutCollapse was corrected from null to its default, 100. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.falloutCollapse does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.sellafieldCooling was corrected from null to its default, true. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.sellafieldCooling does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.shockwaveFragile was corrected from null to its default, true. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.shockwaveFragile does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.shockwaveChance was corrected from null to its default, 80. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.shockwaveChance does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.shockwaveRange was corrected from null to its default, 0. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.shockwaveRange does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.shockwaveFallbackHardness was corrected from null to its default, false. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.shockwaveFallbackHardness does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.cloudletBudget was corrected from null to its default, 0. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.cloudletBudget does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key nuke.shockPuffs was corrected from null to its default, 745. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key nuke.shockPuffs does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key hazard was corrected from null to its default, SimpleCommentedConfig:{}. 
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key hazard.disableAsbestos was corrected from null to its default, false. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key hazard.disableAsbestos does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key hazard.disableCoal was corrected from null to its default, false. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key hazard.disableCoal does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key hazard.disableHot was corrected from null to its default, false. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key hazard.disableHot does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key hazard.disableExplosive was corrected from null to its default, false. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key hazard.disableExplosive does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key hazard.disableHydroactive was corrected from null to its default, false. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key hazard.disableHydroactive does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key hazard.disableBlinding was corrected from null to its default, false. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key hazard.disableBlinding does not match the spec. This may create a backup.
+[16:34:14] [Server thread/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Built TOML config for hazard-universe\smoke\serverconfig\forge-server.toml
+[16:34:14] [Server thread/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Loaded TOML config file hazard-universe\smoke\serverconfig\forge-server.toml
+[16:34:14] [Server thread/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Watching TOML config file hazard-universe\smoke\serverconfig\forge-server.toml for changes
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file hazard-universe\smoke\serverconfig\forge-server.toml is not correct. Correcting
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server was corrected from null to its default, SimpleCommentedConfig:{}. 
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.removeErroringBlockEntities was corrected from null to its default, false. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key server.removeErroringBlockEntities does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.removeErroringEntities was corrected from null to its default, false. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key server.removeErroringEntities does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.fullBoundingBoxLadders was corrected from null to its default, false. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key server.fullBoundingBoxLadders does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.zombieBaseSummonChance was corrected from null to its default, 0.1. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key server.zombieBaseSummonChance does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.zombieBabyChance was corrected from null to its default, 0.05. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key server.zombieBabyChance does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.permissionHandler was corrected from null to its default, forge:default_handler. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key server.permissionHandler does not match the spec. This may create a backup.
+[16:34:14] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.advertiseDedicatedServerToLan was corrected from null to its default, true. 
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key server.advertiseDedicatedServerToLan does not match the spec. This may create a backup.
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfigSpec/CORE]: The comment on key server does not match the spec. This may create a backup.
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.ForgeConfig/FORGEMOD]: Loaded forge config file forge-server.toml
+[16:34:14] [Thread-1/DEBUG] [ne.mi.fm.co.ConfigFileTypeHandler/CONFIG]: Config file hbm1201machine-server.toml changed, sending notifies
+[16:34:14] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "smoke"
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/PhantomSpawner
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/PatrolSpawner
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/npc/CatSpawner
+[16:34:14] [Server thread/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/ai/village/VillageSiege
+[16:34:15] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[16:34:16] [Worker-Main-4/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:34:16] [Worker-Main-4/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:34:16] [Worker-Main-12/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[16:34:17] [Worker-Main-12/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[16:34:17] [Worker-Main-13/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 23%
+[16:34:18] [Worker-Main-13/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 23%
+[16:34:19] [Worker-Main-20/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 23%
+[16:34:19] [Worker-Main-20/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 23%
+[16:34:19] [Worker-Main-4/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 23%
+[16:34:19] [devmonitor-profiler-report/DEBUG] [de.DevMonitor/]: ==========================================
+[devmonitor] 模组方法采样 Top-20（近 10s，采样 21 次；heap used=472MB / max=4054MB；GC 次数=45 累计耗时=647ms）
+   71.4%      15  net.minecraftforge.resource.PathPackResources.lambda$listResources$0
+    9.5%       2  net.minecraftforge.resource.PathPackResources.getRootResource
+    4.8%       1  net.minecraftforge.event.ForgeEventFactory.onResourceReload
+    4.8%       1  org.openjdk.nashorn.internal.scripts.Script$Recompilation$13$882AAA$\^eval\_.search
+    4.8%       1  org.ffp.hbm1201machine.common.recipe.CrucibleRecipe$Serializer.fromJson
+    4.8%       1  org.ffp.hbm1201machine.common.recipe.ChemicalPlantRecipe$Serializer.fluid
+==========================================
+[16:34:19] [Worker-Main-11/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 32%
+[16:34:20] [Worker-Main-13/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 64%
+[16:34:20] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 5323 ms
+[16:34:20] [Server thread/INFO] [minecraft/DedicatedServer]: Done (6.586s)! For help, type "help"
+[16:34:20] [Server thread/INFO] [minecraft/DedicatedServer]: Starting remote control listener
+[16:34:20] [Server thread/INFO] [minecraft/GenericThread]: Thread RCON Listener started
+[16:34:20] [Server thread/INFO] [minecraft/RconThread]: RCON running on 0.0.0.0:25626
+[16:34:20] [Server thread/DEBUG] [ne.mi.ne.DualStackUtils/]: Detected IPv6 address: "0:0:0:0:0:0:0:0"
+[16:34:20] [Server thread/DEBUG] [ne.mi.co.ForgeI18n/CORE]: Loading I18N data entries: 2188
+[16:34:20] [Server thread/INFO] [ne.mi.ga.ForgeGameTestHooks/]: Enabled Gametest Namespaces: [hbm1201machine]
+[16:34:20] [Server thread/INFO] [ne.mi.se.pe.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[16:34:20] [Server thread/DEBUG] [io.ne.bu.AbstractByteBuf/]: -Dio.netty.buffer.checkAccessible: true
+[16:34:20] [Server thread/DEBUG] [io.ne.bu.AbstractByteBuf/]: -Dio.netty.buffer.checkBounds: true
+[16:34:20] [Server thread/DEBUG] [io.ne.ut.ResourceLeakDetectorFactory/]: Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@49b0945f
+[16:34:20] [Server thread/DEBUG] [ne.mi.co.tr.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/NaturalSpawner
+[16:34:24] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:24] [RCON Client /127.0.0.1 #2/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:25] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:25] [RCON Client /127.0.0.1 #3/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:25] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:25] [RCON Client /127.0.0.1 #4/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:25] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:25] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] start R=30 strength=60 rays=3600 speed=1667 mode=COLUMN
+[16:34:25] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] start R=120 strength=240 rays=57600 speed=417 mode=COLUMN
+[16:34:25] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] start R=8 strength=16 rays=256 speed=6250 mode=COLUMN
+[16:34:25] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] workers=19 cpus=20
+[16:34:25] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] workers=19 cpus=20 work=620ms traceClosedAt=42ms
+[16:34:25] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] start R=175 strength=350 rays=122500 speed=286 mode=COLUMN
+[16:34:25] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] start R=500 strength=1000 rays=1000000 speed=100 mode=COLUMN
+[16:34:26] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] start R=32 strength=64 rays=4096 speed=1563 mode=COLUMN
+[16:34:27] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] R=32 rays=3205 chunks=0 blocks=7930 collect=90t/252ms (snap=0ms trace=0ms) destroy=0t/0ms max=2ms
+[16:34:27] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] profile mode=COLUMN R=32 wall=1493ms ticks=90 firstBlock=5ms/1t collect=252ms destroy=0ms maxTick=2ms blocks=7930 reads=0 columns=3205 speed=91 maxDepth=18 placed=304
+[16:34:27] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] start R=200 strength=400 rays=160000 speed=250 mode=COLUMN
+[16:34:27] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] start R=24 strength=48 rays=2304 speed=2084 mode=BALEFIRE
+[16:34:29] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] R=24 rays=1789 chunks=0 blocks=7161 collect=67t/90ms (snap=0ms trace=0ms) destroy=0t/0ms max=1ms
+[16:34:29] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] profile mode=BALEFIRE R=24 wall=1438ms ticks=67 firstBlock=1ms/1t collect=90ms destroy=0ms maxTick=1ms blocks=7161 reads=0 columns=1789 speed=68 maxDepth=16 placed=4388
+[16:34:29] [devmonitor-profiler-report/DEBUG] [de.DevMonitor/]: ==========================================
+[devmonitor] 模组方法采样 Top-20（近 10s，采样 33 次；heap used=549MB / max=4054MB；GC 次数=50 累计耗时=716ms）
+   81.8%      27  org.ffp.hbm1201nuclear.common.event.ExplosionCommandEvents.test
+    3.0%       1  org.ffp.hbm1201nuclear.common.explosion.NukeExplosionSavedData.peek
+    3.0%       1  org.ffp.hbm1201nuclear.common.block.SellafieldBlock.onPlace
+    3.0%       1  org.ffp.hbm1201nuclear.common.event.RadiationCommandEvents.transformationChecks
+    3.0%       1  org.ffp.hbm1201nuclear.common.event.RadiationCommandEvents.selftest
+    3.0%       1  net.minecraftforge.accesstransformer.parser.AccessTransformerList.containsClassTarget
+    3.0%       1  org.ffp.hbm1201nuclear.common.block.NukeBoyBlock.explode
+==========================================
+[16:34:29] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] start R=12 strength=24 rays=576 speed=4167 mode=COLUMN
+[16:34:30] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] R=12 rays=437 chunks=0 blocks=1806 collect=33t/14ms (snap=0ms trace=0ms) destroy=0t/0ms max=0ms
+[16:34:30] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] profile mode=COLUMN R=12 wall=493ms ticks=33 firstBlock=5ms/1t collect=14ms destroy=0ms maxTick=0ms blocks=1806 reads=0 columns=437 speed=34 maxDepth=13 placed=1982
+[16:34:30] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] start R=12 strength=24 rays=576 speed=4167 mode=BALEFIRE
+[16:34:31] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] R=12 rays=437 chunks=0 blocks=1806 collect=33t/11ms (snap=0ms trace=0ms) destroy=0t/0ms max=0ms
+[16:34:31] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] profile mode=BALEFIRE R=12 wall=504ms ticks=33 firstBlock=2ms/1t collect=11ms destroy=0ms maxTick=0ms blocks=1806 reads=0 columns=437 speed=34 maxDepth=13 placed=1978
+[16:34:33] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] start R=32 strength=64 rays=4096 speed=1563 mode=COLUMN
+[16:34:33] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 8275ms or 165 ticks behind
+[16:34:33] [RCON Client /127.0.0.1 #5/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:34] [devmonitor-tick-watchdog/WARN] [de.DevMonitor/]: ==========================================
+[devmonitor] 单个 server tick 已耗时 107ms（阈值 100ms），主线程栈如下：
+    devmonitor.runtime.Profiler.exit(Profiler.java:137)
+ >> org.ffp.hbm1201nuclear.common.block.SellafieldBlock.onPlace(SellafieldBlock.java:57)
+    net.minecraft.world.level.block.state.BlockBehaviour$BlockStateBase.onPlace(BlockBehaviour.java:750)
+    net.minecraft.world.level.chunk.LevelChunk.setBlockState(LevelChunk.java:257)
+    net.minecraft.world.level.Level.setBlock(Level.java:219)
+    net.minecraft.world.level.Level.setBlock(Level.java:196)
+ >> org.ffp.hbm1201nuclear.common.world.FalloutStomp.set(FalloutStomp.java:297)
+ >> org.ffp.hbm1201nuclear.common.world.FalloutStomp.convert(FalloutStomp.java:192)
+ >> org.ffp.hbm1201nuclear.common.world.FalloutStomp.stompColumn(FalloutStomp.java:112)
+ >> org.ffp.hbm1201nuclear.common.entity.FalloutRainEntity.processChunk(FalloutRainEntity.java:306)
+ >> org.ffp.hbm1201nuclear.common.entity.FalloutRainEntity.tick(FalloutRainEntity.java:235)
+    net.minecraft.server.level.ServerLevel.tickNonPassenger(ServerLevel.java:693)
+    net.minecraft.server.level.ServerLevel$$Lambda$7983/0x000001feb7009208.accept(null:-1)
+    net.minecraft.world.level.Level.guardEntityTick(Level.java:479)
+    net.minecraft.server.level.ServerLevel.lambda$tick$6(ServerLevel.java:343)
+    net.minecraft.server.level.ServerLevel$$Lambda$7662/0x000001feb6f83d28.accept(null:-1)
+    net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:53)
+    net.minecraft.server.level.ServerLevel.tick(ServerLevel.java:323)
+    net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:893)
+    net.minecraft.server.dedicated.DedicatedServer.tickChildren(DedicatedServer.java:283)
+    net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:814)
+    net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:661)
+    net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251)
+    net.minecraft.server.MinecraftServer$$Lambda$7255/0x000001feb6e9c468.run(null:-1)
+    java.lang.Thread.run(Thread.java:840)
+==========================================
+[16:34:34] [devmonitor-tick-watchdog/WARN] [de.DevMonitor/]: ==========================================
+[devmonitor] 单个 server tick 已耗时 105ms（阈值 100ms），主线程栈如下：
+    java.util.ImmutableCollections$SetN.probe(ImmutableCollections.java:1007)
+    java.util.ImmutableCollections$SetN.contains(ImmutableCollections.java:938)
+    net.minecraft.core.Holder$Reference.is(Holder.java:162)
+    net.minecraft.world.level.block.state.BlockBehaviour$BlockStateBase.is(BlockBehaviour.java:827)
+ >> org.ffp.hbm1201nuclear.common.world.FalloutRules.oreTarget(FalloutRules.java:141)
+ >> org.ffp.hbm1201nuclear.common.world.FalloutStomp.convert(FalloutStomp.java:171)
+ >> org.ffp.hbm1201nuclear.common.world.FalloutStomp.stompColumn(FalloutStomp.java:112)
+ >> org.ffp.hbm1201nuclear.common.entity.FalloutRainEntity.processChunk(FalloutRainEntity.java:306)
+ >> org.ffp.hbm1201nuclear.common.entity.FalloutRainEntity.tick(FalloutRainEntity.java:235)
+    net.minecraft.server.level.ServerLevel.tickNonPassenger(ServerLevel.java:693)
+    net.minecraft.server.level.ServerLevel$$Lambda$7983/0x000001feb7009208.accept(null:-1)
+    net.minecraft.world.level.Level.guardEntityTick(Level.java:479)
+    net.minecraft.server.level.ServerLevel.lambda$tick$6(ServerLevel.java:343)
+    net.minecraft.server.level.ServerLevel$$Lambda$7662/0x000001feb6f83d28.accept(null:-1)
+    net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:53)
+    net.minecraft.server.level.ServerLevel.tick(ServerLevel.java:323)
+    net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:893)
+    net.minecraft.server.dedicated.DedicatedServer.tickChildren(DedicatedServer.java:283)
+    net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:814)
+    net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:661)
+    net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251)
+    net.minecraft.server.MinecraftServer$$Lambda$7255/0x000001feb6e9c468.run(null:-1)
+    java.lang.Thread.run(Thread.java:840)
+==========================================
+[16:34:35] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:35] [RCON Client /127.0.0.1 #6/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:36] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Changed the block at 34, -61, 32]
+[16:34:36] [RCON Client /127.0.0.1 #7/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:36] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:36] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] start R=32 strength=64 rays=4096 speed=1563 mode=COLUMN
+[16:34:36] [RCON Client /127.0.0.1 #8/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:37] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:37] [RCON Client /127.0.0.1 #9/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:37] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:37] [RCON Client /127.0.0.1 #10/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:38] [Server thread/INFO] [de.DevMonitor/]: [devmonitor] heap used=577MB max=4054MB | GC次数=55 耗时=774ms | 玩家=0 实体=25 已加载区块=3135
+[16:34:39] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:39] [RCON Client /127.0.0.1 #11/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:39] [devmonitor-profiler-report/DEBUG] [de.DevMonitor/]: ==========================================
+[devmonitor] 模组方法采样 Top-20（近 10s，采样 35 次；heap used=596MB / max=4054MB；GC 次数=55 累计耗时=774ms）
+   54.3%      19  org.ffp.hbm1201nuclear.common.event.ExplosionCommandEvents.test
+    8.6%       3  org.ffp.hbm1201nuclear.common.block.BalefireBlock.spread
+    8.6%       3  org.ffp.hbm1201nuclear.common.event.ServerTickEvents.chunkFog
+    8.6%       3  org.ffp.hbm1201nuclear.common.event.ServerTickEvents.worldDestruction
+    5.7%       2  org.ffp.hbm1201nuclear.common.radiation.RadiationSavedData.get
+    2.9%       1  org.ffp.hbm1201nuclear.common.world.FalloutStomp.collapse
+    2.9%       1  org.ffp.hbm1201nuclear.common.explosion.LegacyNukeRay.collectTick
+    2.9%       1  org.ffp.hbm1201nuclear.common.entity.NukeCloudMk4Entity.tick
+    2.9%       1  org.ffp.hbm1201nuclear.common.world.FalloutRules.isDeepslateFamily
+    2.9%       1  org.ffp.hbm1201nuclear.common.radiation.RadiationSavedData.add
+==========================================
+[16:34:40] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] R=32 rays=3205 chunks=0 blocks=7777 collect=90t/39ms (snap=0ms trace=0ms) destroy=0t/0ms max=0ms
+[16:34:40] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] profile mode=COLUMN R=32 wall=4471ms ticks=90 firstBlock=63ms/1t collect=39ms destroy=0ms maxTick=0ms blocks=7777 reads=0 columns=3205 speed=91 maxDepth=18 placed=350
+[16:34:41] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:41] [RCON Client /127.0.0.1 #12/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:41] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:41] [RCON Client /127.0.0.1 #13/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:41] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:41] [RCON Client /127.0.0.1 #14/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:42] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:42] [RCON Client /127.0.0.1 #15/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:42] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:42] [RCON Client /127.0.0.1 #16/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:42] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Changed the block at 60, -60, 4]
+[16:34:42] [RCON Client /127.0.0.1 #17/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:42] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Changed the block at 61, -60, 4]
+[16:34:42] [RCON Client /127.0.0.1 #18/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:43] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:43] [RCON Client /127.0.0.1 #19/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:43] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Changed the block at 61, -60, 4]
+[16:34:43] [RCON Client /127.0.0.1 #20/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:43] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Changed the block at 64, -60, 4]
+[16:34:43] [RCON Client /127.0.0.1 #21/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:43] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Modified block data of 64, -60, 4]
+[16:34:43] [RCON Client /127.0.0.1 #22/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:43] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:43] [Server thread/INFO] [or.ff.hb.Hbm1201machine/]: [nuke] start R=120 strength=240 rays=57600 speed=417 mode=COLUMN
+[16:34:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Changed the block at 65, -60, 4]
+[16:34:43] [RCON Client /127.0.0.1 #23/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:43] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:43] [RCON Client /127.0.0.1 #24/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:43] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:43] [RCON Client /127.0.0.1 #25/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:43] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:43] [RCON Client /127.0.0.1 #26/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:43] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Changed the block at 96, 200, 96]
+[16:34:43] [RCON Client /127.0.0.1 #27/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:48] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:48] [RCON Client /127.0.0.1 #28/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:48] [Server thread/INFO] [de.DevMonitor/]: [devmonitor] heap used=610MB max=4054MB | GC次数=56 耗时=780ms | 玩家=0 实体=22 已加载区块=3135
+[16:34:49] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Changed the block at 96, 200, 96]
+[16:34:49] [RCON Client /127.0.0.1 #29/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:49] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:49] [RCON Client /127.0.0.1 #30/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:49] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Marked chunk [50, 50] in minecraft:overworld to be force loaded]
+[16:34:49] [RCON Client /127.0.0.1 #31/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:49] [devmonitor-profiler-report/DEBUG] [de.DevMonitor/]: ==========================================
+[devmonitor] 模组方法采样 Top-20（近 10s，采样 9 次；heap used=550MB / max=4054MB；GC 次数=57 累计耗时=791ms）
+   11.1%       1  org.ffp.hbm1201nuclear.common.explosion.NuclearBlastFreeze.isFrozen
+   11.1%       1  org.ffp.hbm1201nuclear.common.block.BalefireBlock.spread
+   11.1%       1  org.ffp.hbm1201nuclear.common.explosion.ScheduledNukeExplosion.advanceShockwave
+   11.1%       1  org.ffp.hbm1201machine.common.radio.RttySystem.publish
+   11.1%       1  org.ffp.hbm1201nuclear.common.radiation.RadiationSavedData.get
+   11.1%       1  org.ffp.hbm1201nuclear.common.radiation.RadiationSavedData.lambda$add$1
+   11.1%       1  org.ffp.hbm1201machine.common.radio.NoteBuilder.start
+   11.1%       1  org.ffp.hbm1201nuclear.common.radiation.RadiationSavedData.hotChunks
+   11.1%       1  org.ffp.hbm1201machine.common.radio.RttySystem$Channel.<init>
+==========================================
+[16:34:49] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:34:49] [RCON Client /127.0.0.1 #32/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:49] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:49] [RCON Client /127.0.0.1 #33/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:51] [devmonitor-tick-watchdog/WARN] [de.DevMonitor/]: ==========================================
+[devmonitor] 单个 server tick 已耗时 122ms（阈值 100ms），主线程栈如下：
+    java.lang.ThreadLocal$ThreadLocalMap.getEntryAfterMiss(ThreadLocal.java:462)
+    java.lang.ThreadLocal$ThreadLocalMap.getEntry(ThreadLocal.java:439)
+    java.lang.ThreadLocal.get(ThreadLocal.java:165)
+    devmonitor.runtime.Profiler.enter(Profiler.java:112)
+ >> org.ffp.hbm1201nuclear.common.block.SellafieldBlock.tick(SellafieldBlock.java:-1)
+    net.minecraft.world.level.block.state.BlockBehaviour$BlockStateBase.tick(BlockBehaviour.java:758)
+    net.minecraft.server.level.ServerLevel.tickBlock(ServerLevel.java:680)
+    net.minecraft.server.level.ServerLevel$$Lambda$7650/0x000001feb6f80de8.accept(null:-1)
+    net.minecraft.world.ticks.LevelTicks.runCollectedTicks(LevelTicks.java:196)
+    net.minecraft.world.ticks.LevelTicks.tick(LevelTicks.java:93)
+    net.minecraft.server.level.ServerLevel.tick(ServerLevel.java:296)
+    net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:893)
+    net.minecraft.server.dedicated.DedicatedServer.tickChildren(DedicatedServer.java:283)
+    net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:814)
+    net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:661)
+    net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251)
+    net.minecraft.server.MinecraftServer$$Lambda$7255/0x000001feb6e9c468.run(null:-1)
+    java.lang.Thread.run(Thread.java:840)
+==========================================
+[16:34:52] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:52] [RCON Client /127.0.0.1 #34/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:53] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Killed Sheep]
+[16:34:53] [RCON Client /127.0.0.1 #35/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:53] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:53] [RCON Client /127.0.0.1 #36/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:53] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:34:53] [RCON Client /127.0.0.1 #37/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:53] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:34:53] [RCON Client /127.0.0.1 #38/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:56] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:56] [RCON Client /127.0.0.1 #39/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:56] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:56] [RCON Client /127.0.0.1 #40/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:56] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Killed Sheep]
+[16:34:56] [RCON Client /127.0.0.1 #41/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:56] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Killed Sheep]
+[16:34:56] [RCON Client /127.0.0.1 #42/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:56] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:56] [RCON Client /127.0.0.1 #43/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:57] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:57] [RCON Client /127.0.0.1 #44/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:57] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:34:57] [RCON Client /127.0.0.1 #45/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:57] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:34:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Applied effect Radiation to Sheep]
+[16:34:57] [RCON Client /127.0.0.1 #46/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:34:58] [Server thread/INFO] [de.DevMonitor/]: [devmonitor] heap used=542MB max=4054MB | GC次数=58 耗时=803ms | 玩家=0 实体=26 已加载区块=3960
+[devmonitor] 剖析报告已写入: C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\devmonitor-profile.json
+[16:34:59] [devmonitor-profiler-report/DEBUG] [de.DevMonitor/]: ==========================================
+[devmonitor] 模组方法采样 Top-20（近 10s，采样 11 次；heap used=559MB / max=4054MB；GC 次数=58 累计耗时=803ms）
+   27.3%       3  org.ffp.hbm1201nuclear.common.entity.NukeCloudMk4Entity.tick
+   18.2%       2  org.ffp.hbm1201nuclear.common.block.BalefireBlock.spread
+   18.2%       2  org.ffp.hbm1201nuclear.common.entity.FalloutDryingEntity.dry
+    9.1%       1  org.ffp.hbm1201nuclear.common.block.BalefireBlock.tick
+    9.1%       1  org.ffp.hbm1201nuclear.common.radiation.RadiationSavedData.add
+    9.1%       1  org.ffp.hbm1201nuclear.common.event.ServerTickEvents.worldDestruction
+    9.1%       1  org.ffp.hbm1201nuclear.common.block.BalefireBlock.getFireTickDelay
+==========================================
+[16:35:00] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:00] [RCON Client /127.0.0.1 #47/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:00] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Killed Sheep]
+[16:35:00] [RCON Client /127.0.0.1 #48/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:00] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: The difficulty has been set to Easy]
+[16:35:00] [RCON Client /127.0.0.1 #49/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:00] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Nuclear Creeper]
+[16:35:00] [RCON Client /127.0.0.1 #50/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:00] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:00] [RCON Client /127.0.0.1 #51/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:03] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:03] [RCON Client /127.0.0.1 #52/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:03] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Killed Nuclear Creeper]
+[16:35:03] [RCON Client /127.0.0.1 #53/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:04] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Killed Sheep]
+[16:35:04] [RCON Client /127.0.0.1 #54/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:04] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: The difficulty has been set to Peaceful]
+[16:35:04] [RCON Client /127.0.0.1 #55/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:04] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Marked chunk [2, 2] in minecraft:overworld to be force loaded]
+[16:35:04] [RCON Client /127.0.0.1 #56/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:04] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Changed the block at 32, 200, 32]
+[16:35:04] [RCON Client /127.0.0.1 #57/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:04] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:04] [RCON Client /127.0.0.1 #58/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:04] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Modified block data of 32, 200, 32]
+[16:35:04] [RCON Client /127.0.0.1 #59/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:05] [devmonitor-tick-watchdog/WARN] [de.DevMonitor/]: ==========================================
+[devmonitor] 单个 server tick 已耗时 106ms（阈值 100ms），主线程栈如下：
+>>> 疑似卡顿原因：同步区块加载（访问了未加载区块，getBlockState/getChunk 触发阻塞）
+    it.unimi.dsi.fastutil.longs.LongOpenHashSet.contains(LongOpenHashSet.java:475)
+    net.minecraft.server.level.ChunkMap$DistanceManager.isChunkToRemove(ChunkMap.java:1316)
+    net.minecraft.server.level.DistanceManager$ChunkTicketTracker.getLevel(DistanceManager.java:380)
+    net.minecraft.server.level.ChunkTracker.getComputedLevel(ChunkTracker.java:47)
+    net.minecraft.world.level.lighting.DynamicGraphMinFixedPoint.checkEdge(DynamicGraphMinFixedPoint.java:83)
+    net.minecraft.world.level.lighting.DynamicGraphMinFixedPoint.checkNeighbor(DynamicGraphMinFixedPoint.java:118)
+    net.minecraft.server.level.ChunkTracker.checkNeighborsAfterUpdate(ChunkTracker.java:25)
+    net.minecraft.world.level.lighting.DynamicGraphMinFixedPoint.runUpdates(DynamicGraphMinFixedPoint.java:147)
+    net.minecraft.server.level.DistanceManager$ChunkTicketTracker.runDistanceUpdates(DistanceManager.java:403)
+    net.minecraft.server.level.DistanceManager.runAllUpdates(DistanceManager.java:113)
+    net.minecraft.server.level.ServerChunkCache.runDistanceManagerUpdates(ServerChunkCache.java:273)
+    net.minecraft.server.level.ServerChunkCache.tick(ServerChunkCache.java:309)
+    net.minecraft.server.level.ServerLevel.tick(ServerLevel.java:305)
+    net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:893)
+    net.minecraft.server.dedicated.DedicatedServer.tickChildren(DedicatedServer.java:283)
+    net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:814)
+    net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:661)
+    net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251)
+    net.minecraft.server.MinecraftServer$$Lambda$7255/0x000001feb6e9c468.run(null:-1)
+    java.lang.Thread.run(Thread.java:840)
+==========================================
+[16:35:07] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:07] [RCON Client /127.0.0.1 #60/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:07] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:07] [RCON Client /127.0.0.1 #61/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:08] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:08] [RCON Client /127.0.0.1 #62/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:08] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Marked chunk [-100, -100] in minecraft:overworld to be force loaded]
+[16:35:08] [RCON Client /127.0.0.1 #63/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:08] [Server thread/INFO] [de.DevMonitor/]: [devmonitor] heap used=583MB max=4054MB | GC次数=62 耗时=853ms | 玩家=0 实体=87 已加载区块=3891
+[16:35:09] [devmonitor-profiler-report/DEBUG] [de.DevMonitor/]: ==========================================
+[devmonitor] 模组方法采样 Top-20（近 10s，采样 12 次；heap used=591MB / max=4054MB；GC 次数=62 累计耗时=853ms）
+   16.7%       2  org.ffp.hbm1201nuclear.common.radiation.RadiationSavedData.spreadTick
+   16.7%       2  org.ffp.hbm1201nuclear.common.entity.NukeCloudMk4Entity.tick
+   16.7%       2  org.ffp.hbm1201nuclear.common.event.ServerTickEvents.worldDestruction
+    8.3%       1  org.ffp.hbm1201nuclear.common.machine.ZirnoxBehavior$1.isItemValid
+    8.3%       1  net.minecraftforge.event.ForgeEventFactory.onPostServerTick
+    8.3%       1  org.ffp.hbm1201nuclear.common.entity.NuclearCreeper.tick
+    8.3%       1  org.ffp.hbm1201nuclear.common.block.SellafieldBlock.cooledBlock
+    8.3%       1  org.ffp.hbm1201nuclear.common.entity.FalloutRainEntity.tick
+    8.3%       1  org.ffp.hbm1201nuclear.common.entity.EntityZirnoxDebris.tick
+==========================================
+[16:35:09] [devmonitor-tick-watchdog/WARN] [de.DevMonitor/]: ==========================================
+[devmonitor] 单个 server tick 已耗时 129ms（阈值 100ms），主线程栈如下：
+    net.minecraft.world.level.SignalGetter.getDirectSignal(SignalGetter.java:14)
+    net.minecraft.world.level.SignalGetter.getDirectSignalTo(SignalGetter.java:27)
+    net.minecraft.world.level.SignalGetter.getSignal(SignalGetter.java:68)
+    net.minecraft.world.level.SignalGetter.hasNeighborSignal(SignalGetter.java:78)
+ >> org.ffp.hbm1201nuclear.common.machine.ZirnoxBehavior.shellPowered(ZirnoxBehavior.java:220)
+ >> org.ffp.hbm1201nuclear.common.machine.ZirnoxBehavior.serverTick(ZirnoxBehavior.java:162)
+ >> org.ffp.hbm1201core.common.machine.AbstractMachineBlockEntity.tick(AbstractMachineBlockEntity.java:234)
+ >> org.ffp.hbm1201machine.common.blockentity.MachineBlockEntity.tick(MachineBlockEntity.java:139)
+ >> org.ffp.hbm1201machine.common.blockentity.MachineBlockEntity.tick(MachineBlockEntity.java:125)
+ >> org.ffp.hbm1201machine.common.block.MachineBlock$$Lambda$8163/0x000001feb703bc90.tick(null:-1)
+    net.minecraft.world.level.chunk.LevelChunk$BoundTickingBlockEntity.tick(LevelChunk.java:689)
+    net.minecraft.world.level.chunk.LevelChunk$RebindableTickingBlockEntityWrapper.tick(LevelChunk.java:782)
+    net.minecraft.world.level.Level.tickBlockEntities(Level.java:468)
+    net.minecraft.server.level.ServerLevel.tick(ServerLevel.java:351)
+    net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:893)
+    net.minecraft.server.dedicated.DedicatedServer.tickChildren(DedicatedServer.java:283)
+    net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:814)
+    net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:661)
+    net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251)
+    net.minecraft.server.MinecraftServer$$Lambda$7255/0x000001feb6e9c468.run(null:-1)
+    java.lang.Thread.run(Thread.java:840)
+==========================================
+[16:35:10] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:10] [RCON Client /127.0.0.1 #64/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:10] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:10] [RCON Client /127.0.0.1 #65/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:10] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:10] [RCON Client /127.0.0.1 #66/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:10] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:10] [RCON Client /127.0.0.1 #67/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:10] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:10] [RCON Client /127.0.0.1 #68/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:11] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:11] [RCON Client /127.0.0.1 #69/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:11] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:11] [RCON Client /127.0.0.1 #70/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:11] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:11] [RCON Client /127.0.0.1 #71/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:11] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:11] [RCON Client /127.0.0.1 #72/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:11] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:11] [RCON Client /127.0.0.1 #73/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:11] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:11] [RCON Client /127.0.0.1 #74/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:11] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:11] [RCON Client /127.0.0.1 #75/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:11] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:11] [RCON Client /127.0.0.1 #76/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:11] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:11] [RCON Client /127.0.0.1 #77/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:11] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:11] [RCON Client /127.0.0.1 #78/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:11] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:11] [RCON Client /127.0.0.1 #79/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:11] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:11] [RCON Client /127.0.0.1 #80/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:12] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:12] [RCON Client /127.0.0.1 #81/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:12] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:12] [RCON Client /127.0.0.1 #82/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:12] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:12] [RCON Client /127.0.0.1 #83/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:12] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:12] [RCON Client /127.0.0.1 #84/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:12] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:12] [RCON Client /127.0.0.1 #85/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:12] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:12] [RCON Client /127.0.0.1 #86/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:12] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:12] [RCON Client /127.0.0.1 #87/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:12] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:12] [RCON Client /127.0.0.1 #88/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:12] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:12] [RCON Client /127.0.0.1 #89/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:12] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:12] [RCON Client /127.0.0.1 #90/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:12] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:12] [RCON Client /127.0.0.1 #91/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:13] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:13] [RCON Client /127.0.0.1 #92/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:13] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:13] [RCON Client /127.0.0.1 #93/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:13] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:13] [RCON Client /127.0.0.1 #94/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:13] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:13] [RCON Client /127.0.0.1 #95/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:13] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:13] [RCON Client /127.0.0.1 #96/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:13] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:13] [RCON Client /127.0.0.1 #97/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:13] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:13] [RCON Client /127.0.0.1 #98/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:13] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:13] [RCON Client /127.0.0.1 #99/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:13] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:13] [RCON Client /127.0.0.1 #100/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:13] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:13] [RCON Client /127.0.0.1 #101/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:13] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:13] [RCON Client /127.0.0.1 #102/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:13] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:13] [RCON Client /127.0.0.1 #103/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:14] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:14] [RCON Client /127.0.0.1 #104/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:14] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:14] [RCON Client /127.0.0.1 #105/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:14] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:14] [RCON Client /127.0.0.1 #106/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:14] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:14] [RCON Client /127.0.0.1 #107/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:14] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:14] [RCON Client /127.0.0.1 #108/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:14] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:14] [RCON Client /127.0.0.1 #109/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:14] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:15] [RCON Client /127.0.0.1 #110/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:15] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:15] [RCON Client /127.0.0.1 #111/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:15] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:15] [RCON Client /127.0.0.1 #112/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:15] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:15] [RCON Client /127.0.0.1 #113/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:15] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:15] [RCON Client /127.0.0.1 #114/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:15] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:15] [RCON Client /127.0.0.1 #115/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:15] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:15] [RCON Client /127.0.0.1 #116/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:15] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:15] [RCON Client /127.0.0.1 #117/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:15] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:15] [RCON Client /127.0.0.1 #118/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:15] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:15] [RCON Client /127.0.0.1 #119/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:15] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:15] [RCON Client /127.0.0.1 #120/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:15] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:15] [RCON Client /127.0.0.1 #121/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:16] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:16] [RCON Client /127.0.0.1 #122/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:16] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Sheep]
+[16:35:16] [RCON Client /127.0.0.1 #123/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:16] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:16] [RCON Client /127.0.0.1 #124/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:16] [devmonitor-tick-watchdog/WARN] [de.DevMonitor/]: ==========================================
+[devmonitor] 单个 server tick 已耗时 115ms（阈值 100ms），主线程栈如下：
+>>> 疑似卡顿原因：同步区块加载（访问了未加载区块，getBlockState/getChunk 触发阻塞）
+    net.minecraft.server.level.ServerChunkCache.getChunkFutureMainThread(ServerChunkCache.java:226)
+    net.minecraft.server.level.ServerChunkCache.getChunk(ServerChunkCache.java:130)
+    net.minecraft.world.level.Level.getChunk(Level.java:187)
+    net.minecraft.world.level.LevelReader.getChunk(LevelReader.java:129)
+    net.minecraft.world.level.Level.getChunk(Level.java:182)
+    net.minecraft.world.level.Level.getChunkAt(Level.java:178)
+    net.minecraft.world.level.Level.getFluidState(Level.java:364)
+    net.minecraft.world.entity.Entity.updateFluidHeightAndDoFluidPushing(Entity.java:3070)
+    net.minecraft.world.entity.Entity.updateFluidHeightAndDoFluidPushing(Entity.java:3044)
+    net.minecraft.world.entity.Entity.updateFluidHeightAndDoFluidPushing(Entity.java:3036)
+    net.minecraft.world.entity.Entity.lambda$updateInWaterStateAndDoWaterCurrentPushing$8(Entity.java:1210)
+    net.minecraft.world.entity.Entity$$Lambda$7966/0x000001feb7006488.getAsBoolean(null:-1)
+    net.minecraft.world.entity.Entity.updateInWaterStateAndDoWaterCurrentPushing(Entity.java:1221)
+    net.minecraft.world.entity.Entity.updateInWaterStateAndDoFluidPushing(Entity.java:1200)
+    net.minecraft.world.entity.Entity.baseTick(Entity.java:446)
+    net.minecraft.world.entity.Entity.tick(Entity.java:422)
+ >> org.ffp.hbm1201nuclear.common.entity.EntityZirnoxDebris.tick(EntityZirnoxDebris.java:109)
+    net.minecraft.server.level.ServerLevel.tickNonPassenger(ServerLevel.java:693)
+    net.minecraft.server.level.ServerLevel$$Lambda$7983/0x000001feb7009208.accept(null:-1)
+    net.minecraft.world.level.Level.guardEntityTick(Level.java:479)
+    net.minecraft.server.level.ServerLevel.lambda$tick$6(ServerLevel.java:343)
+    net.minecraft.server.level.ServerLevel$$Lambda$7662/0x000001feb6f83d28.accept(null:-1)
+    net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:53)
+    net.minecraft.server.level.ServerLevel.tick(ServerLevel.java:323)
+    net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:893)
+    net.minecraft.server.dedicated.DedicatedServer.tickChildren(DedicatedServer.java:283)
+    net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:814)
+    net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:661)
+    net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251)
+    net.minecraft.server.MinecraftServer$$Lambda$7255/0x000001feb6e9c468.run(null:-1)
+    java.lang.Thread.run(Thread.java:840)
+==========================================
+[16:35:17] [devmonitor-tick-watchdog/WARN] [de.DevMonitor/]: ==========================================
+[devmonitor] 单个 server tick 已耗时 120ms（阈值 100ms），主线程栈如下：
+    sun.management.ThreadImpl.getThreadAllocatedMemory0(ThreadImpl.java:-2)
+    sun.management.ThreadImpl.getThreadAllocatedBytes(ThreadImpl.java:375)
+    com.sun.management.internal.HotSpotThreadImpl.getThreadAllocatedBytes(HotSpotThreadImpl.java:72)
+    devmonitor.runtime.Profiler.getAllocatedBytes(Profiler.java:99)
+    devmonitor.runtime.Profiler.exit(Profiler.java:131)
+ >> org.ffp.hbm1201nuclear.common.machine.ZirnoxBehavior.isShellCell(ZirnoxBehavior.java:204)
+ >> org.ffp.hbm1201nuclear.common.machine.ZirnoxBehavior.isShellSurface(ZirnoxBehavior.java:210)
+ >> org.ffp.hbm1201nuclear.common.machine.ZirnoxBehavior.shellPowered(ZirnoxBehavior.java:219)
+ >> org.ffp.hbm1201nuclear.common.machine.ZirnoxBehavior.serverTick(ZirnoxBehavior.java:162)
+ >> org.ffp.hbm1201core.common.machine.AbstractMachineBlockEntity.tick(AbstractMachineBlockEntity.java:234)
+ >> org.ffp.hbm1201machine.common.blockentity.MachineBlockEntity.tick(MachineBlockEntity.java:139)
+ >> org.ffp.hbm1201machine.common.blockentity.MachineBlockEntity.tick(MachineBlockEntity.java:125)
+ >> org.ffp.hbm1201machine.common.block.MachineBlock$$Lambda$8163/0x000001feb703bc90.tick(null:-1)
+    net.minecraft.world.level.chunk.LevelChunk$BoundTickingBlockEntity.tick(LevelChunk.java:689)
+    net.minecraft.world.level.chunk.LevelChunk$RebindableTickingBlockEntityWrapper.tick(LevelChunk.java:782)
+    net.minecraft.world.level.Level.tickBlockEntities(Level.java:468)
+    net.minecraft.server.level.ServerLevel.tick(ServerLevel.java:351)
+    net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:893)
+    net.minecraft.server.dedicated.DedicatedServer.tickChildren(DedicatedServer.java:283)
+    net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:814)
+    net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:661)
+    net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251)
+    net.minecraft.server.MinecraftServer$$Lambda$7255/0x000001feb6e9c468.run(null:-1)
+    java.lang.Thread.run(Thread.java:840)
+==========================================
+[16:35:18] [devmonitor-tick-watchdog/WARN] [de.DevMonitor/]: ==========================================
+[devmonitor] 单个 server tick 已耗时 415ms（阈值 100ms），主线程栈如下：
+>>> 疑似卡顿原因：同步区块加载（访问了未加载区块，getBlockState/getChunk 触发阻塞）
+    net.minecraft.server.level.ServerChunkCache.getChunkFutureMainThread(ServerChunkCache.java:226)
+    net.minecraft.server.level.ServerChunkCache.getChunk(ServerChunkCache.java:130)
+    net.minecraft.world.level.Level.getChunk(Level.java:187)
+    net.minecraft.world.level.Level.getChunkForCollisions(Level.java:635)
+    net.minecraft.world.level.BlockCollisions.getChunk(BlockCollisions.java:57)
+    net.minecraft.world.level.BlockCollisions.computeNext(BlockCollisions.java:75)
+    com.google.common.collect.AbstractIterator.tryToComputeNext(AbstractIterator.java:146)
+    com.google.common.collect.AbstractIterator.hasNext(AbstractIterator.java:141)
+    com.google.common.collect.ImmutableCollection$Builder.addAll(ImmutableCollection.java:464)
+    com.google.common.collect.ImmutableList$Builder.addAll(ImmutableList.java:868)
+    net.minecraft.world.entity.Entity.collideBoundingBox(Entity.java:927)
+    net.minecraft.world.entity.Entity.collide(Entity.java:891)
+    net.minecraft.world.entity.Entity.move(Entity.java:632)
+ >> org.ffp.hbm1201nuclear.common.entity.EntityZirnoxDebris.tick(EntityZirnoxDebris.java:122)
+    net.minecraft.server.level.ServerLevel.tickNonPassenger(ServerLevel.java:693)
+    net.minecraft.server.level.ServerLevel$$Lambda$7983/0x000001feb7009208.accept(null:-1)
+    net.minecraft.world.level.Level.guardEntityTick(Level.java:479)
+    net.minecraft.server.level.ServerLevel.lambda$tick$6(ServerLevel.java:343)
+    net.minecraft.server.level.ServerLevel$$Lambda$7662/0x000001feb6f83d28.accept(null:-1)
+    net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:53)
+    net.minecraft.server.level.ServerLevel.tick(ServerLevel.java:323)
+    net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:893)
+    net.minecraft.server.dedicated.DedicatedServer.tickChildren(DedicatedServer.java:283)
+    net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:814)
+    net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:661)
+    net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251)
+    net.minecraft.server.MinecraftServer$$Lambda$7255/0x000001feb6e9c468.run(null:-1)
+    java.lang.Thread.run(Thread.java:840)
+==========================================
+[16:35:18] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:18] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:18] [RCON Client /127.0.0.1 #125/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:18] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:18] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:18] [RCON Client /127.0.0.1 #126/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:18] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:18] [devmonitor-tick-watchdog/WARN] [de.DevMonitor/]: ==========================================
+[devmonitor] 单个 server tick 已耗时 140ms（阈值 100ms），主线程栈如下：
+    java.lang.ThreadLocal$ThreadLocalMap.getEntryAfterMiss(ThreadLocal.java:462)
+    java.lang.ThreadLocal$ThreadLocalMap.getEntry(ThreadLocal.java:439)
+    java.lang.ThreadLocal.get(ThreadLocal.java:165)
+    devmonitor.runtime.Profiler.enter(Profiler.java:112)
+ >> org.ffp.hbm1201nuclear.common.entity.EntityZirnoxDebris.getDebrisType(EntityZirnoxDebris.java:-1)
+ >> org.ffp.hbm1201nuclear.common.entity.EntityZirnoxDebris.handleSpecial(EntityZirnoxDebris.java:141)
+ >> org.ffp.hbm1201nuclear.common.entity.EntityZirnoxDebris.tick(EntityZirnoxDebris.java:133)
+    net.minecraft.server.level.ServerLevel.tickNonPassenger(ServerLevel.java:693)
+    net.minecraft.server.level.ServerLevel$$Lambda$7983/0x000001feb7009208.accept(null:-1)
+    net.minecraft.world.level.Level.guardEntityTick(Level.java:479)
+    net.minecraft.server.level.ServerLevel.lambda$tick$6(ServerLevel.java:343)
+    net.minecraft.server.level.ServerLevel$$Lambda$7662/0x000001feb6f83d28.accept(null:-1)
+    net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:53)
+    net.minecraft.server.level.ServerLevel.tick(ServerLevel.java:323)
+    net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:893)
+    net.minecraft.server.dedicated.DedicatedServer.tickChildren(DedicatedServer.java:283)
+    net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:814)
+    net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:661)
+    net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251)
+    net.minecraft.server.MinecraftServer$$Lambda$7255/0x000001feb6e9c468.run(null:-1)
+    java.lang.Thread.run(Thread.java:840)
+==========================================
+[16:35:18] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:18] [RCON Client /127.0.0.1 #127/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:19] [Server thread/INFO] [de.DevMonitor/]: [devmonitor] heap used=586MB max=4054MB | GC次数=63 耗时=863ms | 玩家=0 实体=145 已加载区块=3891
+[16:35:19] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:19] [RCON Client /127.0.0.1 #128/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:19] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:19] [RCON Client /127.0.0.1 #129/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:19] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:19] [RCON Client /127.0.0.1 #130/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:19] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:19] [RCON Client /127.0.0.1 #131/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:19] [devmonitor-profiler-report/DEBUG] [de.DevMonitor/]: ==========================================
+[devmonitor] 模组方法采样 Top-20（近 10s，采样 12 次；heap used=599MB / max=4054MB；GC 次数=63 累计耗时=863ms）
+   16.7%       2  org.ffp.hbm1201nuclear.common.entity.EntityZirnoxDebris$DebrisType.values
+   16.7%       2  org.ffp.hbm1201nuclear.common.machine.ZirnoxBehavior.shellPowered
+   16.7%       2  org.ffp.hbm1201nuclear.common.entity.EntityZirnoxDebris.tick
+    8.3%       1  org.ffp.hbm1201nuclear.common.machine.ZirnoxBehavior.isShellSurface
+    8.3%       1  org.ffp.hbm1201machine.common.blockentity.SlicedMachinePartBlockEntity.getOffset
+    8.3%       1  org.ffp.hbm1201nuclear.common.event.NukeTickEvents.onServerTick
+    8.3%       1  org.ffp.hbm1201machine.common.block.SlicedMachinePartBlock.getCollisionShape
+    8.3%       1  org.ffp.hbm1201nuclear.common.event.ServerTickEvents.worldDestruction
+    8.3%       1  org.ffp.hbm1201machine.common.blockentity.MachinePlacementQueue.drain
+==========================================
+[16:35:19] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:19] [RCON Client /127.0.0.1 #132/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:19] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:19] [RCON Client /127.0.0.1 #133/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:19] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:19] [RCON Client /127.0.0.1 #134/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:19] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:19] [RCON Client /127.0.0.1 #135/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:19] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:19] [RCON Client /127.0.0.1 #136/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:19] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:19] [RCON Client /127.0.0.1 #137/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:20] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:20] [RCON Client /127.0.0.1 #138/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:20] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:20] [RCON Client /127.0.0.1 #139/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:20] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:20] [RCON Client /127.0.0.1 #140/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:20] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:20] [RCON Client /127.0.0.1 #141/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:20] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:20] [RCON Client /127.0.0.1 #142/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:20] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new TNT]
+[16:35:20] [RCON Client /127.0.0.1 #143/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:20] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:20] [RCON Client /127.0.0.1 #144/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:20] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:20] [RCON Client /127.0.0.1 #145/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:25] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:25] [RCON Client /127.0.0.1 #146/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:25] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:25] [RCON Client /127.0.0.1 #147/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:26] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[16:35:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Stopping the server]
+[16:35:26] [RCON Client /127.0.0.1 #148/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[16:35:26] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[16:35:26] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[16:35:26] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[16:35:27] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[16:35:28] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[16:35:28] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[16:35:28] [Server thread/DEBUG] [ne.mi.co.ForgeHooks/WP]: Gathering id map for writing to world save world
+[16:35:28] [Server thread/DEBUG] [ne.mi.co.ForgeHooks/WP]: ID Map collection complete world
+[16:35:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (smoke): All chunks are saved
+[16:35:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[16:35:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[16:35:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[16:35:28] [Server thread/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Unloading configs type SERVER
+[16:35:28] [Server thread/INFO] [minecraft/GenericThread]: Thread RCON Listener stopped
+[devmonitor] 剖析报告已写入: C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\devmonitor-profile.json
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 2m 58s
+12 actionable tasks: 4 executed, 8 up-to-date

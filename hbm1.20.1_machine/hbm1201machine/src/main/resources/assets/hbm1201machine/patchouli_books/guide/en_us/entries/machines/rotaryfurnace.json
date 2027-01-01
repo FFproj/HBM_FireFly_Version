@@ -1,0 +1,16 @@
+{
+  "name": "Rotary Furnace",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_rotary_furnace",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A type of alloying furnace that can accept multiple item inputs and a fluid and output the result as liquid metal which needs to be cast. Used to make $(l:materials/weaponsteel)weapon steel$() and saturnite, and features alternate recipes for $(l:materials/gunmetal)gunmetal$() and $(l:materials/steel)steel$(). Requires both a solid fuel and $(l:fluids/steam)steam$() to function, creating low-pressure steam in the process."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Items can be inserted from the color-coded access points in the back. The input fluid can only be connected to one of the two grey ports on the output side. Steam and low-pressure steam ducts need to be connected to the steam engine on the left. Solid fuel can be inserted through the iron bars at the front. Exhaust smoke can be extracted from the opening at the top, the furnace will emit a smoke plume if not connected to a smoke stack."
+    }
+  ]
+}

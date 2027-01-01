@@ -1,0 +1,32 @@
+Changed the block at 2, -59, 5
+
+Changed the block at 2, -59, 4
+
+Test passed
+
+Changed the block at 6, -59, 5
+
+Changed the block at 6, -59, 4
+
+Test passed
+
+Changed the block at 10, -59, 5
+
+Changed the block at 10, -59, 4
+
+Test passed
+
+Changed the block at 14, -59, 5
+
+Changed the block at 14, -59, 4
+
+Test passed
+
+Changed the block at 18, -59, 5
+
+Changed the block at 18, -59, 4
+
+Test passed
+
+Stopping the server
+

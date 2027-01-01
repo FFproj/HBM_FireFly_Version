@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "STS",
+    "SPS",
+    " P "
+  ],
+  "key": {
+    "S": {
+      "item": "hbm1201resource:block_steel"
+    },
+    "T": {
+      "item": "hbm1201resource:block_tungsten"
+    },
+    "P": {
+      "item": "hbm1201resource:ingot_polymer"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:smashing_hammer"
+  }
+}

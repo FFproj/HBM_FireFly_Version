@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "type=bottom,waterlogged=false": {
+      "model": "hbm1201machine:block/concrete_asbestos_slab_slab"
+    },
+    "type=bottom,waterlogged=true": {
+      "model": "hbm1201machine:block/concrete_asbestos_slab_slab"
+    },
+    "type=top,waterlogged=false": {
+      "model": "hbm1201machine:block/concrete_asbestos_slab_slab_top"
+    },
+    "type=top,waterlogged=true": {
+      "model": "hbm1201machine:block/concrete_asbestos_slab_slab_top"
+    },
+    "type=double,waterlogged=false": {
+      "model": "hbm1201machine:block/concrete_asbestos_slab_double"
+    },
+    "type=double,waterlogged=true": {
+      "model": "hbm1201machine:block/concrete_asbestos_slab_double"
+    }
+  }
+}

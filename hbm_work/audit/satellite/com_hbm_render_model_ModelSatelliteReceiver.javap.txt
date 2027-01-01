@@ -1,0 +1,452 @@
+Compiled from "ModelSatelliteReceiver.java"
+public class com.hbm.render.model.ModelSatelliteReceiver extends net.minecraft.client.model.ModelBase {
+  net.minecraft.client.model.ModelRenderer Shape1;
+
+  net.minecraft.client.model.ModelRenderer Shape2;
+
+  net.minecraft.client.model.ModelRenderer Shape3;
+
+  net.minecraft.client.model.ModelRenderer Shape4;
+
+  net.minecraft.client.model.ModelRenderer Shape5;
+
+  net.minecraft.client.model.ModelRenderer Shape6;
+
+  net.minecraft.client.model.ModelRenderer Shape7;
+
+  net.minecraft.client.model.ModelRenderer Shape8;
+
+  net.minecraft.client.model.ModelRenderer Shape9;
+
+  public com.hbm.render.model.ModelSatelliteReceiver();
+    Code:
+       0: aload_0
+       1: invokespecial #19                 // Method net/minecraft/client/model/ModelBase."<init>":()V
+       4: aload_0
+       5: bipush        64
+       7: putfield      #23                 // Field field_78090_t:I
+      10: aload_0
+      11: bipush        64
+      13: putfield      #26                 // Field field_78089_u:I
+      16: aload_0
+      17: new           #28                 // class net/minecraft/client/model/ModelRenderer
+      20: dup
+      21: aload_0
+      22: iconst_0
+      23: iconst_0
+      24: invokespecial #31                 // Method net/minecraft/client/model/ModelRenderer."<init>":(Lnet/minecraft/client/model/ModelBase;II)V
+      27: putfield      #33                 // Field Shape1:Lnet/minecraft/client/model/ModelRenderer;
+      30: aload_0
+      31: getfield      #33                 // Field Shape1:Lnet/minecraft/client/model/ModelRenderer;
+      34: fconst_0
+      35: fconst_0
+      36: fconst_0
+      37: bipush        12
+      39: bipush        16
+      41: bipush        12
+      43: invokevirtual #37                 // Method net/minecraft/client/model/ModelRenderer.func_78789_a:(FFFIII)Lnet/minecraft/client/model/ModelRenderer;
+      46: pop
+      47: aload_0
+      48: getfield      #33                 // Field Shape1:Lnet/minecraft/client/model/ModelRenderer;
+      51: ldc           #38                 // float -6.0f
+      53: ldc           #39                 // float 8.0f
+      55: ldc           #38                 // float -6.0f
+      57: invokevirtual #43                 // Method net/minecraft/client/model/ModelRenderer.func_78793_a:(FFF)V
+      60: aload_0
+      61: getfield      #33                 // Field Shape1:Lnet/minecraft/client/model/ModelRenderer;
+      64: bipush        64
+      66: bipush        64
+      68: invokevirtual #47                 // Method net/minecraft/client/model/ModelRenderer.func_78787_b:(II)Lnet/minecraft/client/model/ModelRenderer;
+      71: pop
+      72: aload_0
+      73: getfield      #33                 // Field Shape1:Lnet/minecraft/client/model/ModelRenderer;
+      76: iconst_1
+      77: putfield      #51                 // Field net/minecraft/client/model/ModelRenderer.field_78809_i:Z
+      80: aload_0
+      81: getfield      #33                 // Field Shape1:Lnet/minecraft/client/model/ModelRenderer;
+      84: fconst_0
+      85: fconst_0
+      86: fconst_0
+      87: invokestatic  #55                 // Method setRotation:(Lnet/minecraft/client/model/ModelRenderer;FFF)V
+      90: aload_0
+      91: new           #28                 // class net/minecraft/client/model/ModelRenderer
+      94: dup
+      95: aload_0
+      96: bipush        10
+      98: bipush        28
+     100: invokespecial #31                 // Method net/minecraft/client/model/ModelRenderer."<init>":(Lnet/minecraft/client/model/ModelBase;II)V
+     103: putfield      #57                 // Field Shape2:Lnet/minecraft/client/model/ModelRenderer;
+     106: aload_0
+     107: getfield      #57                 // Field Shape2:Lnet/minecraft/client/model/ModelRenderer;
+     110: ldc           #58                 // float 3.0f
+     112: ldc           #59                 // float 9.0f
+     114: ldc           #60                 // float -8.0f
+     116: bipush        8
+     118: bipush        8
+     120: iconst_2
+     121: invokevirtual #37                 // Method net/minecraft/client/model/ModelRenderer.func_78789_a:(FFFIII)Lnet/minecraft/client/model/ModelRenderer;
+     124: pop
+     125: aload_0
+     126: getfield      #57                 // Field Shape2:Lnet/minecraft/client/model/ModelRenderer;
+     129: ldc           #61                 // float -3.0f
+     131: ldc           #62                 // float 6.0f
+     133: fconst_0
+     134: invokevirtual #43                 // Method net/minecraft/client/model/ModelRenderer.func_78793_a:(FFF)V
+     137: aload_0
+     138: getfield      #57                 // Field Shape2:Lnet/minecraft/client/model/ModelRenderer;
+     141: bipush        64
+     143: bipush        64
+     145: invokevirtual #47                 // Method net/minecraft/client/model/ModelRenderer.func_78787_b:(II)Lnet/minecraft/client/model/ModelRenderer;
+     148: pop
+     149: aload_0
+     150: getfield      #57                 // Field Shape2:Lnet/minecraft/client/model/ModelRenderer;
+     153: iconst_1
+     154: putfield      #51                 // Field net/minecraft/client/model/ModelRenderer.field_78809_i:Z
+     157: aload_0
+     158: getfield      #57                 // Field Shape2:Lnet/minecraft/client/model/ModelRenderer;
+     161: ldc           #63                 // float -0.2617994f
+     163: ldc           #64                 // float -0.4363323f
+     165: fconst_0
+     166: invokestatic  #55                 // Method setRotation:(Lnet/minecraft/client/model/ModelRenderer;FFF)V
+     169: aload_0
+     170: new           #28                 // class net/minecraft/client/model/ModelRenderer
+     173: dup
+     174: aload_0
+     175: iconst_0
+     176: bipush        39
+     178: invokespecial #31                 // Method net/minecraft/client/model/ModelRenderer."<init>":(Lnet/minecraft/client/model/ModelBase;II)V
+     181: putfield      #66                 // Field Shape3:Lnet/minecraft/client/model/ModelRenderer;
+     184: aload_0
+     185: getfield      #66                 // Field Shape3:Lnet/minecraft/client/model/ModelRenderer;
+     188: ldc           #58                 // float 3.0f
+     190: ldc           #67                 // float 7.0f
+     192: ldc           #68                 // float -10.0f
+     194: bipush        8
+     196: iconst_2
+     197: iconst_3
+     198: invokevirtual #37                 // Method net/minecraft/client/model/ModelRenderer.func_78789_a:(FFFIII)Lnet/minecraft/client/model/ModelRenderer;
+     201: pop
+     202: aload_0
+     203: getfield      #66                 // Field Shape3:Lnet/minecraft/client/model/ModelRenderer;
+     206: ldc           #61                 // float -3.0f
+     208: ldc           #62                 // float 6.0f
+     210: fconst_0
+     211: invokevirtual #43                 // Method net/minecraft/client/model/ModelRenderer.func_78793_a:(FFF)V
+     214: aload_0
+     215: getfield      #66                 // Field Shape3:Lnet/minecraft/client/model/ModelRenderer;
+     218: bipush        64
+     220: bipush        64
+     222: invokevirtual #47                 // Method net/minecraft/client/model/ModelRenderer.func_78787_b:(II)Lnet/minecraft/client/model/ModelRenderer;
+     225: pop
+     226: aload_0
+     227: getfield      #66                 // Field Shape3:Lnet/minecraft/client/model/ModelRenderer;
+     230: iconst_1
+     231: putfield      #51                 // Field net/minecraft/client/model/ModelRenderer.field_78809_i:Z
+     234: aload_0
+     235: getfield      #66                 // Field Shape3:Lnet/minecraft/client/model/ModelRenderer;
+     238: ldc           #63                 // float -0.2617994f
+     240: ldc           #64                 // float -0.4363323f
+     242: fconst_0
+     243: invokestatic  #55                 // Method setRotation:(Lnet/minecraft/client/model/ModelRenderer;FFF)V
+     246: aload_0
+     247: new           #28                 // class net/minecraft/client/model/ModelRenderer
+     250: dup
+     251: aload_0
+     252: iconst_0
+     253: bipush        28
+     255: invokespecial #31                 // Method net/minecraft/client/model/ModelRenderer."<init>":(Lnet/minecraft/client/model/ModelBase;II)V
+     258: putfield      #70                 // Field Shape4:Lnet/minecraft/client/model/ModelRenderer;
+     261: aload_0
+     262: getfield      #70                 // Field Shape4:Lnet/minecraft/client/model/ModelRenderer;
+     265: fconst_1
+     266: ldc           #59                 // float 9.0f
+     268: ldc           #68                 // float -10.0f
+     270: iconst_2
+     271: bipush        8
+     273: iconst_3
+     274: invokevirtual #37                 // Method net/minecraft/client/model/ModelRenderer.func_78789_a:(FFFIII)Lnet/minecraft/client/model/ModelRenderer;
+     277: pop
+     278: aload_0
+     279: getfield      #70                 // Field Shape4:Lnet/minecraft/client/model/ModelRenderer;
+     282: ldc           #61                 // float -3.0f
+     284: ldc           #62                 // float 6.0f
+     286: fconst_0
+     287: invokevirtual #43                 // Method net/minecraft/client/model/ModelRenderer.func_78793_a:(FFF)V
+     290: aload_0
+     291: getfield      #70                 // Field Shape4:Lnet/minecraft/client/model/ModelRenderer;
+     294: bipush        64
+     296: bipush        64
+     298: invokevirtual #47                 // Method net/minecraft/client/model/ModelRenderer.func_78787_b:(II)Lnet/minecraft/client/model/ModelRenderer;
+     301: pop
+     302: aload_0
+     303: getfield      #70                 // Field Shape4:Lnet/minecraft/client/model/ModelRenderer;
+     306: iconst_1
+     307: putfield      #51                 // Field net/minecraft/client/model/ModelRenderer.field_78809_i:Z
+     310: aload_0
+     311: getfield      #70                 // Field Shape4:Lnet/minecraft/client/model/ModelRenderer;
+     314: ldc           #63                 // float -0.2617994f
+     316: ldc           #64                 // float -0.4363323f
+     318: fconst_0
+     319: invokestatic  #55                 // Method setRotation:(Lnet/minecraft/client/model/ModelRenderer;FFF)V
+     322: aload_0
+     323: new           #28                 // class net/minecraft/client/model/ModelRenderer
+     326: dup
+     327: aload_0
+     328: iconst_0
+     329: bipush        28
+     331: invokespecial #31                 // Method net/minecraft/client/model/ModelRenderer."<init>":(Lnet/minecraft/client/model/ModelBase;II)V
+     334: putfield      #72                 // Field Shape5:Lnet/minecraft/client/model/ModelRenderer;
+     337: aload_0
+     338: getfield      #72                 // Field Shape5:Lnet/minecraft/client/model/ModelRenderer;
+     341: ldc           #73                 // float 11.0f
+     343: ldc           #59                 // float 9.0f
+     345: ldc           #68                 // float -10.0f
+     347: iconst_2
+     348: bipush        8
+     350: iconst_3
+     351: invokevirtual #37                 // Method net/minecraft/client/model/ModelRenderer.func_78789_a:(FFFIII)Lnet/minecraft/client/model/ModelRenderer;
+     354: pop
+     355: aload_0
+     356: getfield      #72                 // Field Shape5:Lnet/minecraft/client/model/ModelRenderer;
+     359: ldc           #61                 // float -3.0f
+     361: ldc           #62                 // float 6.0f
+     363: fconst_0
+     364: invokevirtual #43                 // Method net/minecraft/client/model/ModelRenderer.func_78793_a:(FFF)V
+     367: aload_0
+     368: getfield      #72                 // Field Shape5:Lnet/minecraft/client/model/ModelRenderer;
+     371: bipush        64
+     373: bipush        64
+     375: invokevirtual #47                 // Method net/minecraft/client/model/ModelRenderer.func_78787_b:(II)Lnet/minecraft/client/model/ModelRenderer;
+     378: pop
+     379: aload_0
+     380: getfield      #72                 // Field Shape5:Lnet/minecraft/client/model/ModelRenderer;
+     383: iconst_1
+     384: putfield      #51                 // Field net/minecraft/client/model/ModelRenderer.field_78809_i:Z
+     387: aload_0
+     388: getfield      #72                 // Field Shape5:Lnet/minecraft/client/model/ModelRenderer;
+     391: ldc           #63                 // float -0.2617994f
+     393: ldc           #64                 // float -0.4363323f
+     395: fconst_0
+     396: invokestatic  #55                 // Method setRotation:(Lnet/minecraft/client/model/ModelRenderer;FFF)V
+     399: aload_0
+     400: new           #28                 // class net/minecraft/client/model/ModelRenderer
+     403: dup
+     404: aload_0
+     405: iconst_0
+     406: bipush        39
+     408: invokespecial #31                 // Method net/minecraft/client/model/ModelRenderer."<init>":(Lnet/minecraft/client/model/ModelBase;II)V
+     411: putfield      #75                 // Field Shape6:Lnet/minecraft/client/model/ModelRenderer;
+     414: aload_0
+     415: getfield      #75                 // Field Shape6:Lnet/minecraft/client/model/ModelRenderer;
+     418: ldc           #58                 // float 3.0f
+     420: ldc           #76                 // float 17.0f
+     422: ldc           #68                 // float -10.0f
+     424: bipush        8
+     426: iconst_2
+     427: iconst_3
+     428: invokevirtual #37                 // Method net/minecraft/client/model/ModelRenderer.func_78789_a:(FFFIII)Lnet/minecraft/client/model/ModelRenderer;
+     431: pop
+     432: aload_0
+     433: getfield      #75                 // Field Shape6:Lnet/minecraft/client/model/ModelRenderer;
+     436: ldc           #61                 // float -3.0f
+     438: ldc           #62                 // float 6.0f
+     440: fconst_0
+     441: invokevirtual #43                 // Method net/minecraft/client/model/ModelRenderer.func_78793_a:(FFF)V
+     444: aload_0
+     445: getfield      #75                 // Field Shape6:Lnet/minecraft/client/model/ModelRenderer;
+     448: bipush        64
+     450: bipush        64
+     452: invokevirtual #47                 // Method net/minecraft/client/model/ModelRenderer.func_78787_b:(II)Lnet/minecraft/client/model/ModelRenderer;
+     455: pop
+     456: aload_0
+     457: getfield      #75                 // Field Shape6:Lnet/minecraft/client/model/ModelRenderer;
+     460: iconst_1
+     461: putfield      #51                 // Field net/minecraft/client/model/ModelRenderer.field_78809_i:Z
+     464: aload_0
+     465: getfield      #75                 // Field Shape6:Lnet/minecraft/client/model/ModelRenderer;
+     468: ldc           #63                 // float -0.2617994f
+     470: ldc           #64                 // float -0.4363323f
+     472: fconst_0
+     473: invokestatic  #55                 // Method setRotation:(Lnet/minecraft/client/model/ModelRenderer;FFF)V
+     476: aload_0
+     477: new           #28                 // class net/minecraft/client/model/ModelRenderer
+     480: dup
+     481: aload_0
+     482: iconst_0
+     483: bipush        44
+     485: invokespecial #31                 // Method net/minecraft/client/model/ModelRenderer."<init>":(Lnet/minecraft/client/model/ModelBase;II)V
+     488: putfield      #78                 // Field Shape7:Lnet/minecraft/client/model/ModelRenderer;
+     491: aload_0
+     492: getfield      #78                 // Field Shape7:Lnet/minecraft/client/model/ModelRenderer;
+     495: ldc           #62                 // float 6.0f
+     497: ldc           #79                 // float 12.0f
+     499: ldc           #80                 // float -11.0f
+     501: iconst_2
+     502: iconst_2
+     503: iconst_3
+     504: invokevirtual #37                 // Method net/minecraft/client/model/ModelRenderer.func_78789_a:(FFFIII)Lnet/minecraft/client/model/ModelRenderer;
+     507: pop
+     508: aload_0
+     509: getfield      #78                 // Field Shape7:Lnet/minecraft/client/model/ModelRenderer;
+     512: ldc           #61                 // float -3.0f
+     514: ldc           #62                 // float 6.0f
+     516: fconst_0
+     517: invokevirtual #43                 // Method net/minecraft/client/model/ModelRenderer.func_78793_a:(FFF)V
+     520: aload_0
+     521: getfield      #78                 // Field Shape7:Lnet/minecraft/client/model/ModelRenderer;
+     524: bipush        64
+     526: bipush        64
+     528: invokevirtual #47                 // Method net/minecraft/client/model/ModelRenderer.func_78787_b:(II)Lnet/minecraft/client/model/ModelRenderer;
+     531: pop
+     532: aload_0
+     533: getfield      #78                 // Field Shape7:Lnet/minecraft/client/model/ModelRenderer;
+     536: iconst_1
+     537: putfield      #51                 // Field net/minecraft/client/model/ModelRenderer.field_78809_i:Z
+     540: aload_0
+     541: getfield      #78                 // Field Shape7:Lnet/minecraft/client/model/ModelRenderer;
+     544: ldc           #63                 // float -0.2617994f
+     546: ldc           #64                 // float -0.4363323f
+     548: fconst_0
+     549: invokestatic  #55                 // Method setRotation:(Lnet/minecraft/client/model/ModelRenderer;FFF)V
+     552: aload_0
+     553: new           #28                 // class net/minecraft/client/model/ModelRenderer
+     556: dup
+     557: aload_0
+     558: iconst_0
+     559: bipush        49
+     561: invokespecial #31                 // Method net/minecraft/client/model/ModelRenderer."<init>":(Lnet/minecraft/client/model/ModelBase;II)V
+     564: putfield      #82                 // Field Shape8:Lnet/minecraft/client/model/ModelRenderer;
+     567: aload_0
+     568: getfield      #82                 // Field Shape8:Lnet/minecraft/client/model/ModelRenderer;
+     571: ldc           #83                 // float 6.5f
+     573: ldc           #84                 // float 12.5f
+     575: ldc           #85                 // float -14.0f
+     577: iconst_1
+     578: iconst_1
+     579: iconst_3
+     580: invokevirtual #37                 // Method net/minecraft/client/model/ModelRenderer.func_78789_a:(FFFIII)Lnet/minecraft/client/model/ModelRenderer;
+     583: pop
+     584: aload_0
+     585: getfield      #82                 // Field Shape8:Lnet/minecraft/client/model/ModelRenderer;
+     588: ldc           #61                 // float -3.0f
+     590: ldc           #62                 // float 6.0f
+     592: fconst_0
+     593: invokevirtual #43                 // Method net/minecraft/client/model/ModelRenderer.func_78793_a:(FFF)V
+     596: aload_0
+     597: getfield      #82                 // Field Shape8:Lnet/minecraft/client/model/ModelRenderer;
+     600: bipush        64
+     602: bipush        64
+     604: invokevirtual #47                 // Method net/minecraft/client/model/ModelRenderer.func_78787_b:(II)Lnet/minecraft/client/model/ModelRenderer;
+     607: pop
+     608: aload_0
+     609: getfield      #82                 // Field Shape8:Lnet/minecraft/client/model/ModelRenderer;
+     612: iconst_1
+     613: putfield      #51                 // Field net/minecraft/client/model/ModelRenderer.field_78809_i:Z
+     616: aload_0
+     617: getfield      #82                 // Field Shape8:Lnet/minecraft/client/model/ModelRenderer;
+     620: ldc           #63                 // float -0.2617994f
+     622: ldc           #64                 // float -0.4363323f
+     624: fconst_0
+     625: invokestatic  #55                 // Method setRotation:(Lnet/minecraft/client/model/ModelRenderer;FFF)V
+     628: aload_0
+     629: new           #28                 // class net/minecraft/client/model/ModelRenderer
+     632: dup
+     633: aload_0
+     634: iconst_0
+     635: bipush        53
+     637: invokespecial #31                 // Method net/minecraft/client/model/ModelRenderer."<init>":(Lnet/minecraft/client/model/ModelBase;II)V
+     640: putfield      #87                 // Field Shape9:Lnet/minecraft/client/model/ModelRenderer;
+     643: aload_0
+     644: getfield      #87                 // Field Shape9:Lnet/minecraft/client/model/ModelRenderer;
+     647: ldc           #62                 // float 6.0f
+     649: ldc           #79                 // float 12.0f
+     651: ldc           #88                 // float -16.0f
+     653: iconst_2
+     654: iconst_2
+     655: iconst_2
+     656: invokevirtual #37                 // Method net/minecraft/client/model/ModelRenderer.func_78789_a:(FFFIII)Lnet/minecraft/client/model/ModelRenderer;
+     659: pop
+     660: aload_0
+     661: getfield      #87                 // Field Shape9:Lnet/minecraft/client/model/ModelRenderer;
+     664: ldc           #61                 // float -3.0f
+     666: ldc           #62                 // float 6.0f
+     668: fconst_0
+     669: invokevirtual #43                 // Method net/minecraft/client/model/ModelRenderer.func_78793_a:(FFF)V
+     672: aload_0
+     673: getfield      #87                 // Field Shape9:Lnet/minecraft/client/model/ModelRenderer;
+     676: bipush        64
+     678: bipush        64
+     680: invokevirtual #47                 // Method net/minecraft/client/model/ModelRenderer.func_78787_b:(II)Lnet/minecraft/client/model/ModelRenderer;
+     683: pop
+     684: aload_0
+     685: getfield      #87                 // Field Shape9:Lnet/minecraft/client/model/ModelRenderer;
+     688: iconst_1
+     689: putfield      #51                 // Field net/minecraft/client/model/ModelRenderer.field_78809_i:Z
+     692: aload_0
+     693: getfield      #87                 // Field Shape9:Lnet/minecraft/client/model/ModelRenderer;
+     696: ldc           #63                 // float -0.2617994f
+     698: ldc           #64                 // float -0.4363323f
+     700: fconst_0
+     701: invokestatic  #55                 // Method setRotation:(Lnet/minecraft/client/model/ModelRenderer;FFF)V
+     704: return
+
+  public void func_78088_a(net.minecraft.entity.Entity, float, float, float, float, float, float);
+    Code:
+       0: aload_0
+       1: fload         7
+       3: invokevirtual #96                 // Method renderModel:(F)V
+       6: return
+
+  public void renderModel(float);
+    Code:
+       0: aload_0
+       1: getfield      #33                 // Field Shape1:Lnet/minecraft/client/model/ModelRenderer;
+       4: fload_1
+       5: invokevirtual #108                // Method net/minecraft/client/model/ModelRenderer.func_78785_a:(F)V
+       8: aload_0
+       9: getfield      #57                 // Field Shape2:Lnet/minecraft/client/model/ModelRenderer;
+      12: fload_1
+      13: invokevirtual #108                // Method net/minecraft/client/model/ModelRenderer.func_78785_a:(F)V
+      16: aload_0
+      17: getfield      #66                 // Field Shape3:Lnet/minecraft/client/model/ModelRenderer;
+      20: fload_1
+      21: invokevirtual #108                // Method net/minecraft/client/model/ModelRenderer.func_78785_a:(F)V
+      24: aload_0
+      25: getfield      #70                 // Field Shape4:Lnet/minecraft/client/model/ModelRenderer;
+      28: fload_1
+      29: invokevirtual #108                // Method net/minecraft/client/model/ModelRenderer.func_78785_a:(F)V
+      32: aload_0
+      33: getfield      #72                 // Field Shape5:Lnet/minecraft/client/model/ModelRenderer;
+      36: fload_1
+      37: invokevirtual #108                // Method net/minecraft/client/model/ModelRenderer.func_78785_a:(F)V
+      40: aload_0
+      41: getfield      #75                 // Field Shape6:Lnet/minecraft/client/model/ModelRenderer;
+      44: fload_1
+      45: invokevirtual #108                // Method net/minecraft/client/model/ModelRenderer.func_78785_a:(F)V
+      48: aload_0
+      49: getfield      #78                 // Field Shape7:Lnet/minecraft/client/model/ModelRenderer;
+      52: fload_1
+      53: invokevirtual #108                // Method net/minecraft/client/model/ModelRenderer.func_78785_a:(F)V
+      56: aload_0
+      57: getfield      #82                 // Field Shape8:Lnet/minecraft/client/model/ModelRenderer;
+      60: fload_1
+      61: invokevirtual #108                // Method net/minecraft/client/model/ModelRenderer.func_78785_a:(F)V
+      64: aload_0
+      65: getfield      #87                 // Field Shape9:Lnet/minecraft/client/model/ModelRenderer;
+      68: fload_1
+      69: invokevirtual #108                // Method net/minecraft/client/model/ModelRenderer.func_78785_a:(F)V
+      72: return
+
+  private static void setRotation(net.minecraft.client.model.ModelRenderer, float, float, float);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: putfield      #111                // Field net/minecraft/client/model/ModelRenderer.field_78795_f:F
+       5: aload_0
+       6: fload_2
+       7: putfield      #114                // Field net/minecraft/client/model/ModelRenderer.field_78796_g:F
+      10: aload_0
+      11: fload_3
+      12: putfield      #117                // Field net/minecraft/client/model/ModelRenderer.field_78808_h:F
+      15: return
+}

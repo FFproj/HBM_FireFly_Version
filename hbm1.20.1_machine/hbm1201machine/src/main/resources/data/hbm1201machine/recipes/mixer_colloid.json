@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:mixer",
+  "output": {
+    "fluid": "hbm1201resource:colloid",
+    "amount": 500,
+    "duration": 20
+  },
+  "input1": {
+    "fluid": "minecraft:water",
+    "amount": 500
+  },
+  "solid": {
+    "item": "hbm1201resource:dust"
+  },
+  "solidCount": 1
+}

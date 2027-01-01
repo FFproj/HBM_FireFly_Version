@@ -1,0 +1,12 @@
+{
+  "name": "Petroil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Petroil can be obtained through mixing $(l:fluids/engine_lubricant)engine lubricant$() and $(l:fluids/reclaimed_industrial_oil)reclaimed industrial oil$(). It is primarily used as $(l:fluids/type_fuels)fuel$() source, or as an ingredient in $(l:fluids/leaded_petroil)leaded petroil$().$(br2)See also:$(br)$(l:oil/oil1)Basic Oil Processing$()"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+Compiled from "BlockConveyorTriple.java"
+public class com.hbm.blocks.network.BlockConveyorTriple extends com.hbm.blocks.network.BlockConveyorBendable {
+  public com.hbm.blocks.network.BlockConveyorTriple();
+    Code:
+       0: aload_0
+       1: invokespecial #9                  // Method com/hbm/blocks/network/BlockConveyorBendable."<init>":()V
+       4: return
+
+  public net.minecraft.util.Vec3 getClosestSnappingPosition(net.minecraft.world.World, int, int, int, net.minecraft.util.Vec3);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: iload_3
+       4: iload         4
+       6: aload         5
+       8: invokevirtual #17                 // Method getTravelDirection:(Lnet/minecraft/world/World;IIILnet/minecraft/util/Vec3;)Lnet/minecraftforge/common/util/ForgeDirection;
+      11: astore        6
+      13: aload         5
+      15: aload         5
+      17: getfield      #23                 // Field net/minecraft/util/Vec3.field_72450_a:D
+      20: iload_2
+      21: i2d
+      22: iload_2
+      23: iconst_1
+      24: iadd
+      25: i2d
+      26: invokestatic  #29                 // Method net/minecraft/util/MathHelper.func_151237_a:(DDD)D
+      29: putfield      #23                 // Field net/minecraft/util/Vec3.field_72450_a:D
+      32: aload         5
+      34: aload         5
+      36: getfield      #32                 // Field net/minecraft/util/Vec3.field_72449_c:D
+      39: iload         4
+      41: i2d
+      42: iload         4
+      44: iconst_1
+      45: iadd
+      46: i2d
+      47: invokestatic  #29                 // Method net/minecraft/util/MathHelper.func_151237_a:(DDD)D
+      50: putfield      #32                 // Field net/minecraft/util/Vec3.field_72449_c:D
+      53: iload_2
+      54: i2d
+      55: ldc2_w        #33                 // double 0.5d
+      58: dadd
+      59: dstore        7
+      61: iload         4
+      63: i2d
+      64: ldc2_w        #33                 // double 0.5d
+      67: dadd
+      68: dstore        9
+      70: aload         6
+      72: getfield      #40                 // Field net/minecraftforge/common/util/ForgeDirection.offsetX:I
+      75: ifeq          133
+      78: aload         5
+      80: getfield      #23                 // Field net/minecraft/util/Vec3.field_72450_a:D
+      83: dstore        7
+      85: dload         9
+      87: aload         5
+      89: getfield      #32                 // Field net/minecraft/util/Vec3.field_72449_c:D
+      92: dload         9
+      94: ldc2_w        #41                 // double 0.15d
+      97: dadd
+      98: dcmpl
+      99: ifle          108
+     102: ldc2_w        #43                 // double 0.3125d
+     105: goto          130
+     108: aload         5
+     110: getfield      #32                 // Field net/minecraft/util/Vec3.field_72449_c:D
+     113: dload         9
+     115: ldc2_w        #41                 // double 0.15d
+     118: dsub
+     119: dcmpg
+     120: ifge          129
+     123: ldc2_w        #47                 // double -0.3125d
+     126: goto          130
+     129: dconst_0
+     130: dadd
+     131: dstore        9
+     133: aload         6
+     135: getfield      #51                 // Field net/minecraftforge/common/util/ForgeDirection.offsetZ:I
+     138: ifeq          196
+     141: aload         5
+     143: getfield      #32                 // Field net/minecraft/util/Vec3.field_72449_c:D
+     146: dstore        9
+     148: dload         7
+     150: aload         5
+     152: getfield      #23                 // Field net/minecraft/util/Vec3.field_72450_a:D
+     155: dload         7
+     157: ldc2_w        #41                 // double 0.15d
+     160: dadd
+     161: dcmpl
+     162: ifle          171
+     165: ldc2_w        #43                 // double 0.3125d
+     168: goto          193
+     171: aload         5
+     173: getfield      #23                 // Field net/minecraft/util/Vec3.field_72450_a:D
+     176: dload         7
+     178: ldc2_w        #41                 // double 0.15d
+     181: dsub
+     182: dcmpg
+     183: ifge          192
+     186: ldc2_w        #47                 // double -0.3125d
+     189: goto          193
+     192: dconst_0
+     193: dadd
+     194: dstore        7
+     196: dload         7
+     198: iload_3
+     199: i2d
+     200: ldc2_w        #52                 // double 0.25d
+     203: dadd
+     204: dload         9
+     206: invokestatic  #57                 // Method net/minecraft/util/Vec3.func_72443_a:(DDD)Lnet/minecraft/util/Vec3;
+     209: areturn
+
+  public net.minecraft.item.Item func_149650_a(int, java.util.Random, int);
+    Code:
+       0: getstatic     #76                 // Field com/hbm/items/ModItems.conveyor_wand:Lnet/minecraft/item/Item;
+       3: areturn
+
+  public int func_149692_a(int);
+    Code:
+       0: iconst_3
+       1: ireturn
+}

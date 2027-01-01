@@ -1,0 +1,12 @@
+{
+  "name": "Heating Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Heating oil can first be obtained by $(l:machines/fractioning)fractioning$() $(l:fluids/naphtha)naphtha$() or $(l:fluids/industrial_oil)industrial oil$(). It is primarily used as an ingredient in $(l:fluids/engine_lubricant)engine lubricant$() or as an early $(l:fluids/type_fuels)fuel$() source."
+    }
+  ]
+}

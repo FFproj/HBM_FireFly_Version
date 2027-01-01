@@ -1,0 +1,4 @@
+newmtl hbm
+map_Kd hbm1201machine:block/annihilator
+newmtl belt
+map_Kd hbm1201machine:block/annihilator_belt

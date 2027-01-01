@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:press",
+  "stamp": "PLATE",
+  "ingredient": {
+    "tag": "forge:ingots/aluminium"
+  },
+  "result": {
+    "item": "hbm1201resource:plate_aluminium"
+  }
+}

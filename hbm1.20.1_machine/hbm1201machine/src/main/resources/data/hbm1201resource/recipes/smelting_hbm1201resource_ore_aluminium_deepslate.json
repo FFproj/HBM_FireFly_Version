@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "hbm1201resource:ore_aluminium_deepslate"
+  },
+  "result": "hbm1201resource:chunk_ore_cryolite",
+  "experience": 2.5,
+  "cookingtime": 200
+}

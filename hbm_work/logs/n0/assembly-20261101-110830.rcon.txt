@@ -1,0 +1,44 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 1] to be force loaded
+
+Changed the block at 0, -60, 0
+
+Modified block data of 0, -60, 0
+
+Changed the block at 5, -60, 0
+
+Modified block data of 5, -60, 0
+
+Changed the block at 10, -60, 0
+
+Expected whitespace to end one argument, but found trailing data
+...:oxygen"}},energy:25000000}<--[HERE]
+
+0, -60, 0 has the following block data: {Size: 17, Items: [{Slot: 16, id: "hbm1201resource:plate_iron", Count: 1b}]}
+
+5, -60, 0 has the following block data: {Size: 17, Items: [{Slot: 4, id: "hbm1201resource:ingot_rubber", Count: 2b}, {Slot: 5, id: "hbm1201resource:plate_iron", Count: 4b}, {Slot: 6, id: "hbm1201resource:wire_copper", Count: 8b}]}
+
+Modified block data of 0, -60, 0
+
+0, -60, 0 has the following block data: {Size: 17, Items: [{Slot: 2, id: "hbm1201resource:upgrade_speed_3", Count: 1b}, {Slot: 16, id: "hbm1201resource:plate_iron", Count: 1b}]}
+
+10, -60, 0 has the following block data: {Size: 17, Items: []}
+
+Found no elements matching behavior.out
+
+Found no elements matching behavior.out_type
+
+Found no elements matching behavior.in
+
+Modified block data of 10, -60, 0
+
+Changed the block at 13, -60, 0
+
+Changed the block at 12, -60, 0
+
+10, -60, 0 has the following block data: 122000L
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

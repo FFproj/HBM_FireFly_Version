@@ -1,0 +1,12 @@
+{
+  "name": "BSCCO",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_bscco",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "强超导体，用于高级电路以及$(l:advanced/pa_particleaccelerator)粒子加速器$()的线圈。需要$(l:materials/bismuth)铋$()，因此只有建成 RBMK 后才能获得。"
+    }
+  ]
+}

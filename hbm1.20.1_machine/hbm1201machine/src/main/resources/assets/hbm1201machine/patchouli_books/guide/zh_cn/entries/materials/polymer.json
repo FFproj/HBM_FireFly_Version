@@ -1,0 +1,12 @@
+{
+  "name": "聚合物",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_polymer",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "聚合物（“特氟龙”）是最早可获得的塑料类型。需要$(l:fluids/petroleum_gas)石油气$()，因此需要先进行$(l:fluids/crude_oil)石油处理$()。$(br2)与$(l:materials/bakelite)电木$()完全可互换；电木在$(l:machines/crackingtower)石油裂化$()后可用。"
+    }
+  ]
+}

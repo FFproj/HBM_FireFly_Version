@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:foundry_mold",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/foundry_mold.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "foundry_mold_top": {
+      "texture": "hbm1201machine:block/foundry_mold_top",
+      "render_type": "cutout",
+      "cull": false
+    },
+    "foundry_mold_bottom": {
+      "texture": "hbm1201machine:block/foundry_mold_bottom",
+      "render_type": "cutout",
+      "cull": false
+    },
+    "foundry_mold_side": {
+      "texture": "hbm1201machine:block/foundry_mold_side",
+      "render_type": "cutout",
+      "cull": false
+    },
+    "foundry_mold_inner": {
+      "texture": "hbm1201machine:block/foundry_mold_inner",
+      "render_type": "cutout",
+      "cull": false
+    }
+  },
+  "static_groups": [
+    "Main"
+  ],
+  "animated_groups": [
+    {
+      "group": "Molten",
+      "mode": "CUSTOM",
+      "controller": "hbm1201machine:foundry_molten_mold"
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/foundry_mold.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

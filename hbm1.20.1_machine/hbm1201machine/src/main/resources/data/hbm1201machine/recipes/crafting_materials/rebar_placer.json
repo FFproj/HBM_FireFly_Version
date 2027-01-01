@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RDR",
+    "DWD",
+    "RDR"
+  ],
+  "key": {
+    "R": {
+      "item": "hbm1201resource:rebar"
+    },
+    "D": {
+      "item": "hbm1201resource:ducttape"
+    },
+    "W": {
+      "item": "hbm1201resource:wrench"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:rebar_placer",
+    "count": 1
+  }
+}

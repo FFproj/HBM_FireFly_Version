@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "hbm1201machine:block/pwr/pwr_neutron_source"
+    }
+  }
+}

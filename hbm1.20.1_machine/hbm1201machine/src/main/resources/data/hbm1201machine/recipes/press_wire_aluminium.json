@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:press",
+  "stamp": "WIRE",
+  "ingredient": {
+    "tag": "forge:ingots/aluminium"
+  },
+  "result": {
+    "item": "hbm1201resource:wire_aluminium",
+    "count": 8
+  }
+}

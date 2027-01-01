@@ -1,0 +1,28 @@
+[hbm] features (config/hbm1201machine-features.toml)
+  space.enabled=true soyuz=true satellites=true mining=true science=true strikes=true
+  effective: soyuz=true satellites=true mining=true science=true strikes=true
+  systems.gasHazards=true meteors=true
+  worldgen: ores=true meteorImpacts=true nmlBiome=true
+  modules: resource=true nuclear=true disabledMachines=0 disabledItems=0
+  core masters (config/fireflytechcore-common.toml): radiation=true pollution=true explosion=true
+
+feature hbm1201resource:ore_uranium in minecraft:plains: true
+
+feature hbm1201machine:meteor_impact in minecraft:plains: true
+
+nml at 240 82 640 biome=true surface=hbm1201nuclear:waste_earth
+
+[hbm] features (config/hbm1201machine-features.toml)
+  space.enabled=true soyuz=true satellites=true mining=true science=true strikes=true
+  effective: soyuz=true satellites=true mining=true science=true strikes=true
+  systems.gasHazards=true meteors=true
+  worldgen: ores=false meteorImpacts=false nmlBiome=false
+  modules: resource=true nuclear=true disabledMachines=0 disabledItems=0
+  core masters (config/fireflytechcore-common.toml): radiation=true pollution=true explosion=true
+
+feature hbm1201resource:ore_uranium in minecraft:plains: false
+
+feature hbm1201machine:meteor_impact in minecraft:plains: false
+
+nml at -336 82 -256 biome=true surface=hbm1201nuclear:waste_earth
+

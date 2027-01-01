@@ -1,0 +1,24 @@
+{
+  "name": "Satellite Ground Station",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:machine_satlink",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The satellite ground station is an advanced $(l:advanced/redstoneoverradio)Redstone over Radio$() component that allows indirect connection of traditional RoR components and $(l:advanced/sat_satellite)satellites$(). It doesn't send or receive RoR signals directly, instead, it needs an external $(l:advanced/rorcontroller)receiver$() or $(l:advanced/rorreader)transmitter$() to interface with RoR.$(br2)The ground station can only connect to one satellite at a time. The frequency can be set either by using a configured satellite ID chip on the ground station, or via RoR command."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The two most important RoR functions the ground station has are RX and TX.$(br2)RX is a readable value that is relayed from the satellite. The contents of that value depend on the satellite, and is usually set in response to a command. For example, on the $(l:advanced/sat_orbitallaser)orbital precision laser$(), the function 'canfire' will set the RX value to either 'TRUE' or 'FALSE' depending on whether the laser is ready to fire."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "TX is a function that allows commands to be relayed from the ground station to the satellite to control it or to request data. For example, the RoR command 'tx!settarget 200 300' will relay the command 'settarget 200 300' to the connected satellite. Do note that satellite commands do not use parameter separators like RoR commands do, since the satellite command is technically just one big RoR parameter."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In conjunction with the AUTOCAL, the ground station becomes incredibly powerful, as it allows for automated targeting of satellites, data processing and more. For example, a $(l:advanced/sat_radarsat)radar satellite$() could survey the airspace for airborne missiles, relay that data to the AUTOCAL which then sends a signal to a precision laser which intercepts the missile."
+    }
+  ]
+}

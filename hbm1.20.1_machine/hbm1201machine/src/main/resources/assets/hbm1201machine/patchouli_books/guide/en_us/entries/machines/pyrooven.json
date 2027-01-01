@@ -1,0 +1,12 @@
+{
+  "name": "Pyrolysis Oven",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_pyrooven",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A machine available after $(l:oil/oil3)vacuum oil processing$() which plays a similar role as the $(l:machines/coker)coker unit$(). Instead of $(l:materials/coke)petroleum coke$(), it makes the more powerful $(l:materials/solidfuel)solid fuel$(). Also has several recipes for bedrock ore processing shared with the $(l:machines/comboven)combination oven$(), for making syngas, and for making $(l:machines/ashpit)fine soot$()."
+    }
+  ]
+}

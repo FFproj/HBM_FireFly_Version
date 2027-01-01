@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:ore_schrabidium",
+    "hbm1201resource:ore_nether_schrabidium",
+    "hbm1201resource:ore_gneiss_schrabidium"
+  ]
+}

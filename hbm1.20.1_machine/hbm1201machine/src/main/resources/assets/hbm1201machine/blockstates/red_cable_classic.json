@@ -1,0 +1,196 @@
+{
+  "variants": {
+    "north=false,east=false,south=false,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_0"
+    },
+    "north=true,east=false,south=false,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_1"
+    },
+    "north=false,east=false,south=true,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_2"
+    },
+    "north=true,east=false,south=true,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_3"
+    },
+    "north=false,east=false,south=false,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_4"
+    },
+    "north=true,east=false,south=false,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_5"
+    },
+    "north=false,east=false,south=true,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_6"
+    },
+    "north=true,east=false,south=true,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_7"
+    },
+    "north=false,east=false,south=false,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_8"
+    },
+    "north=true,east=false,south=false,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_9"
+    },
+    "north=false,east=false,south=true,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_10"
+    },
+    "north=true,east=false,south=true,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_11"
+    },
+    "north=false,east=false,south=false,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_12"
+    },
+    "north=true,east=false,south=false,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_13"
+    },
+    "north=false,east=false,south=true,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_14"
+    },
+    "north=true,east=false,south=true,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_15"
+    },
+    "north=false,east=false,south=false,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_16"
+    },
+    "north=true,east=false,south=false,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_17"
+    },
+    "north=false,east=false,south=true,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_18"
+    },
+    "north=true,east=false,south=true,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_19"
+    },
+    "north=false,east=false,south=false,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_20"
+    },
+    "north=true,east=false,south=false,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_21"
+    },
+    "north=false,east=false,south=true,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_22"
+    },
+    "north=true,east=false,south=true,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_23"
+    },
+    "north=false,east=false,south=false,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_24"
+    },
+    "north=true,east=false,south=false,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_25"
+    },
+    "north=false,east=false,south=true,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_26"
+    },
+    "north=true,east=false,south=true,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_27"
+    },
+    "north=false,east=false,south=false,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_28"
+    },
+    "north=true,east=false,south=false,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_29"
+    },
+    "north=false,east=false,south=true,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_30"
+    },
+    "north=true,east=false,south=true,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_31"
+    },
+    "north=false,east=true,south=false,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_32"
+    },
+    "north=true,east=true,south=false,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_33"
+    },
+    "north=false,east=true,south=true,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_34"
+    },
+    "north=true,east=true,south=true,west=false,up=false,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_35"
+    },
+    "north=false,east=true,south=false,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_36"
+    },
+    "north=true,east=true,south=false,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_37"
+    },
+    "north=false,east=true,south=true,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_38"
+    },
+    "north=true,east=true,south=true,west=false,up=false,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_39"
+    },
+    "north=false,east=true,south=false,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_40"
+    },
+    "north=true,east=true,south=false,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_41"
+    },
+    "north=false,east=true,south=true,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_42"
+    },
+    "north=true,east=true,south=true,west=false,up=true,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_43"
+    },
+    "north=false,east=true,south=false,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_44"
+    },
+    "north=true,east=true,south=false,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_45"
+    },
+    "north=false,east=true,south=true,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_46"
+    },
+    "north=true,east=true,south=true,west=false,up=true,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_47"
+    },
+    "north=false,east=true,south=false,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_48"
+    },
+    "north=true,east=true,south=false,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_49"
+    },
+    "north=false,east=true,south=true,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_50"
+    },
+    "north=true,east=true,south=true,west=true,up=false,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_51"
+    },
+    "north=false,east=true,south=false,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_52"
+    },
+    "north=true,east=true,south=false,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_53"
+    },
+    "north=false,east=true,south=true,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_54"
+    },
+    "north=true,east=true,south=true,west=true,up=false,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_55"
+    },
+    "north=false,east=true,south=false,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_56"
+    },
+    "north=true,east=true,south=false,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_57"
+    },
+    "north=false,east=true,south=true,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_58"
+    },
+    "north=true,east=true,south=true,west=true,up=true,down=false": {
+      "model": "hbm1201machine:block/red_cable_classic_59"
+    },
+    "north=false,east=true,south=false,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_60"
+    },
+    "north=true,east=true,south=false,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_61"
+    },
+    "north=false,east=true,south=true,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_62"
+    },
+    "north=true,east=true,south=true,west=true,up=true,down=true": {
+      "model": "hbm1201machine:block/red_cable_classic_63"
+    }
+  }
+}

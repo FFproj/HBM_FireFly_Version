@@ -1,0 +1,12 @@
+{
+  "name": "电木",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_bakelite",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:materials/polymer)聚合物$()的替代品，由裂化油产品经$(l:machines/crackingtower)裂化$()得到的$(l:fluids/aromatic_hydrocarbons)芳香烃$()制成。在所有配方中完全可互换。"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:large_vehicle_door",
+  "backend": "BER",
+  "model": "hbm1201machine:models/machines/large_vehicle_door.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/legacy_large_vehicle_door",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [],
+  "animated_groups": [
+    {
+      "group": "Right",
+      "axis": "Y",
+      "mode": "PROGRESS",
+      "state": "progress",
+      "distance": 0
+    },
+    {
+      "group": "Frame",
+      "axis": "Y",
+      "mode": "PROGRESS",
+      "state": "progress",
+      "distance": 0
+    },
+    {
+      "group": "Left",
+      "axis": "Y",
+      "mode": "PROGRESS",
+      "state": "progress",
+      "distance": 0
+    }
+  ],
+  "item_pose": "static"
+}

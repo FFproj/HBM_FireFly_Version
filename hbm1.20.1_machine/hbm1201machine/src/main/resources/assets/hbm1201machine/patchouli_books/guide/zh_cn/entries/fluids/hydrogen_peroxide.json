@@ -1,0 +1,12 @@
+{
+  "name": "过氧化氢",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在$(l:machines/chemplant)化工厂$()中加工水可获得过氧化氢。它是游戏进程每个阶段都会用到的最关键流体之一。最早用于在$(l:machines/acidizer)矿石酸浸机$()中处理材料；也用于生产$(l:fluids/sulfuric_acid)硫酸$()、钶钽矿处理和铁酸铁生产。还可用于生产电容板。"
+    }
+  ]
+}

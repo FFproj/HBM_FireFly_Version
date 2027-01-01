@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_autosaw",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_autosaw.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_autosaw",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Base"
+  ],
+  "animated_groups": [
+    {
+      "group": "Main",
+      "mode": "CUSTOM",
+      "controller": "hbm1201machine:autosaw_arm"
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_autosaw.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

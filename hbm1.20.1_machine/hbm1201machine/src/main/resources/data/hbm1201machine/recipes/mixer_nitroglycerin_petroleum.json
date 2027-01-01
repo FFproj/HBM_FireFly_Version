@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:mixer",
+  "output": {
+    "fluid": "hbm1201resource:nitroglycerin",
+    "amount": 1000,
+    "duration": 20
+  },
+  "input1": {
+    "fluid": "hbm1201resource:petroleum",
+    "amount": 1000
+  },
+  "input2": {
+    "fluid": "hbm1201resource:nitric_acid",
+    "amount": 1000
+  }
+}

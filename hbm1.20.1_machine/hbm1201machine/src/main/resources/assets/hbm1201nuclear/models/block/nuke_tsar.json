@@ -1,0 +1,12 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "model": "hbm1201nuclear:models/tsar.obj",
+  "mtl_override": "hbm1201nuclear:models/tsar.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201nuclear:block/tsar_bomba"
+  },
+  "ambientocclusion": false,
+  "mode": "whole"
+}

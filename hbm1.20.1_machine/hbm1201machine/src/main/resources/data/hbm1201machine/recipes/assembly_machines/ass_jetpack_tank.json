@@ -1,0 +1,27 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/steel"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "tag": "forge:bolts/steel"
+      },
+      "count": 2
+    }
+  ],
+  "fluid_input": {
+    "fluid": "hbm1201resource:kerosene",
+    "amount": 1000
+  },
+  "result": {
+    "item": "hbm1201resource:jetpack_tank",
+    "count": 1
+  },
+  "duration": 100,
+  "power": 100
+}

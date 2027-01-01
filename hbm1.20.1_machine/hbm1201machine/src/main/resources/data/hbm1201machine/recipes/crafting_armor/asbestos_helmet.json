@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EEE",
+    "EIE"
+  ],
+  "key": {
+    "E": {
+      "item": "hbm1201resource:asbestos_cloth"
+    },
+    "I": {
+      "item": "hbm1201resource:plate_gold"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:asbestos_helmet",
+    "count": 1
+  }
+}

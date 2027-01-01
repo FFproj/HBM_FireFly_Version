@@ -1,0 +1,31 @@
+{
+  "variants": {
+    "variant=casing": {
+      "model": "hbm1201machine:block/pwr/pwr_casing"
+    },
+    "variant=reflector": {
+      "model": "hbm1201machine:block/pwr/pwr_reflector"
+    },
+    "variant=port": {
+      "model": "hbm1201machine:block/pwr/pwr_port"
+    },
+    "variant=fuel": {
+      "model": "hbm1201machine:block/pwr/pwr_fuel"
+    },
+    "variant=control": {
+      "model": "hbm1201machine:block/pwr/pwr_control"
+    },
+    "variant=channel": {
+      "model": "hbm1201machine:block/pwr/pwr_channel"
+    },
+    "variant=heatex": {
+      "model": "hbm1201machine:block/pwr/pwr_heatex"
+    },
+    "variant=heatsink": {
+      "model": "hbm1201machine:block/pwr/pwr_heatsink"
+    },
+    "variant=neutron_source": {
+      "model": "hbm1201machine:block/pwr/pwr_neutron_source"
+    }
+  }
+}

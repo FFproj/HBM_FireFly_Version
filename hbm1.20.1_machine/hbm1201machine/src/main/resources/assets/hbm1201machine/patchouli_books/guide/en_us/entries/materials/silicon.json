@@ -1,0 +1,12 @@
+{
+  "name": "Silicon",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_silicon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Important material for producing integrated circuits, and any electronics more sophisticated than an analog circuit. Created in an electric arc furnace using things that contain silicon dioxide, like regular sand, nether quartz, fiberglass, flint or asbestos. Used primarily as wafers (i.e. billets) which are pressed using a circuit stamp, and then crafted into different types of microchips. Due to requiring an arc furnace, silicon is available after obtaining $(l:materials/polymer)polymer$(), requiring $(l:fluids/crude_oil)oil$() processing."
+    }
+  ]
+}

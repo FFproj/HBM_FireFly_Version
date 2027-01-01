@@ -1,0 +1,18 @@
+{
+  "type": "hbm1201machine:arc_furnace",
+  "ingredient": {
+    "item": "hbm1201resource:bedrock_ore_primary_first_light"
+  },
+  "molten_outputs": [
+    {
+      "material": "iron",
+      "amount": 360
+    },
+    {
+      "material": "copper",
+      "amount": 144
+    }
+  ],
+  "energy": 1000,
+  "processingTime": 400
+}

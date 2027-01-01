@@ -1,0 +1,20 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:powder_ash_coal"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:powder_coal_tiny",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:powder_boron_tiny",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:dust_tiny",
+      "count": 6
+    }
+  ]
+}

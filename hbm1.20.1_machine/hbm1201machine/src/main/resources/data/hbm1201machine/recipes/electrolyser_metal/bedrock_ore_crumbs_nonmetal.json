@@ -1,0 +1,19 @@
+{
+  "type": "hbm1201machine:electrolyser_metal",
+  "input": "hbm1201resource:bedrock_ore_crumbs_nonmetal",
+  "byproducts": [
+    {
+      "item": "hbm1201resource:fragment_coal",
+      "count": 18
+    },
+    {
+      "item": "hbm1201resource:fragment_sulfur",
+      "count": 18
+    }
+  ],
+  "duration": 20,
+  "output1": [
+    "slag",
+    144
+  ]
+}

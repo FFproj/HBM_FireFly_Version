@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C",
+    "T",
+    "C"
+  ],
+  "key": {
+    "C": {
+      "tag": "forge:ingots/saturnite"
+    },
+    "T": {
+      "tag": "forge:ingots/niobium"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:arc_electrode_saturnite"
+  }
+}

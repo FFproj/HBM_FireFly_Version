@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 40,
+  "power": 100,
+  "item_inputs": [
+    {
+      "item": "hbm1201resource:biomass_compressed",
+      "count": 2
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:heatingoil",
+      "amount": 100
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201machine:solid_fuel",
+      "count": 1
+    }
+  ],
+  "fluid_outputs": []
+}

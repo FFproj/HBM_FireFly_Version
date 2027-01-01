@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "hbm1201machine:block/machine_schrabidium_battery_side",
+    "up": "hbm1201machine:block/machine_schrabidium_battery_top",
+    "north": "hbm1201machine:block/machine_schrabidium_battery_side",
+    "south": "hbm1201machine:block/machine_schrabidium_battery_front",
+    "west": "hbm1201machine:block/machine_schrabidium_battery_side",
+    "east": "hbm1201machine:block/machine_schrabidium_battery_side",
+    "particle": "hbm1201machine:block/machine_schrabidium_battery_side"
+  }
+}

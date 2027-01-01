@@ -1,0 +1,12 @@
+{
+  "name": "裂化柴油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对$(l:fluids/cracked_naphtha)裂化石脑油$()进行$(l:machines/fractioning)分馏$()可获得裂化柴油。主要通过$(l:machines/crackingtower)裂化$()或辐解获取额外的$(l:fluids/kerosene)煤油$()和$(l:fluids/petroleum_gas)石油气$()。也可混合制成$(l:fluids/high_cetane_cracked_diesel)高十六烷值裂化柴油$()，是一种更强的可燃$(l:fluids/type_fuels)燃料$()。"
+    }
+  ]
+}

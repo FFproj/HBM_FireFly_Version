@@ -1,0 +1,382 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 1] to be force loaded
+
+recipe=hbm1201machine:machine_missile_assembly result=hbm1201machine:machine_missile_assembly count=1
+
+recipe=hbm1201machine:machine_keyforge result=hbm1201machine:machine_keyforge count=1
+
+recipe=hbm1201machine:key result=hbm1201machine:key count=1
+
+recipe=hbm1201machine:key_kit result=hbm1201machine:key_kit count=1
+
+recipe=hbm1201machine:key_red result=hbm1201machine:key_red count=1
+
+recipe=hbm1201machine:launch_code result=hbm1201machine:launch_code count=1
+
+No entity was found
+
+Dropped 9 items
+
+Dropped 8 items
+
+Dropped 7 items
+
+Dropped 8 items
+
+Dropped 5 items
+
+Dropped 6 items
+
+Dropped 5 items
+
+Dropped 7 items
+
+Dropped 10 items
+
+Dropped 10 items
+
+Dropped 7 items
+
+Dropped 8 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 10 items
+
+Dropped 9 items
+
+Dropped 7 items
+
+Dropped 6 items
+
+Dropped 5 items
+
+Dropped 8 items
+
+Dropped 7 items
+
+Dropped 9 items
+
+Dropped 5 items
+
+Dropped 7 items
+
+Dropped 6 items
+
+Dropped 7 items
+
+Dropped 7 items
+
+Dropped 5 items
+
+Dropped 5 items
+
+Dropped 9 items
+
+Dropped 7 items
+
+Dropped 10 items
+
+Dropped 7 items
+
+Dropped 10 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 6 items
+
+Dropped 9 items
+
+Dropped 5 items
+
+Dropped 9 items
+
+Dropped 8 items
+
+Dropped 8 items
+
+Dropped 10 items
+
+Dropped 7 items
+
+Dropped 8 items
+
+Dropped 9 items
+
+Dropped 6 items
+
+Dropped 7 items
+
+Dropped 9 items
+
+Dropped 8 items
+
+Dropped 6 items
+
+Dropped 7 items
+
+Dropped 10 items
+
+Dropped 8 items
+
+Dropped 8 items
+
+Dropped 8 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 8 items
+
+Dropped 7 items
+
+Dropped 8 items
+
+Dropped 7 items
+
+Dropped 7 items
+
+Dropped 10 items
+
+Dropped 6 items
+
+Dropped 6 items
+
+Dropped 8 items
+
+Dropped 8 items
+
+Dropped 8 items
+
+Dropped 7 items
+
+Dropped 7 items
+
+Dropped 8 items
+
+Dropped 9 items
+
+Dropped 8 items
+
+Dropped 5 items
+
+Dropped 9 items
+
+Dropped 11 items
+
+Dropped 8 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 6 items
+
+Dropped 9 items
+
+Dropped 8 items
+
+Dropped 9 items
+
+Dropped 8 items
+
+Dropped 8 items
+
+Dropped 7 items
+
+Dropped 8 items
+
+Dropped 11 items
+
+Dropped 8 items
+
+Dropped 9 items
+
+Dropped 6 items
+
+Dropped 10 items
+
+Dropped 7 items
+
+Dropped 7 items
+
+Dropped 8 items
+
+Dropped 8 items
+
+Dropped 9 items
+
+Dropped 10 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 8 items
+
+Dropped 8 items
+
+Dropped 5 items
+
+Dropped 6 items
+
+Dropped 8 items
+
+Dropped 6 items
+
+Dropped 9 items
+
+Dropped 8 items
+
+Dropped 7 items
+
+Dropped 7 items
+
+Dropped 8 items
+
+Dropped 8 items
+
+Dropped 6 items
+
+Dropped 9 items
+
+Dropped 8 items
+
+Dropped 5 items
+
+Dropped 6 items
+
+Dropped 7 items
+
+Dropped 6 items
+
+Dropped 7 items
+
+Dropped 8 items
+
+Dropped 6 items
+
+Dropped 8 items
+
+Dropped 9 items
+
+Dropped 11 items
+
+Dropped 8 items
+
+Dropped 10 items
+
+Dropped 7 items
+
+Dropped 9 items
+
+Dropped 6 items
+
+Dropped 8 items
+
+Dropped 6 items
+
+Dropped 11 items
+
+Dropped 10 items
+
+Dropped 7 items
+
+Dropped 7 items
+
+Dropped 7 items
+
+Dropped 8 items
+
+Dropped 9 items
+
+Dropped 8 items
+
+Dropped 7 items
+
+Dropped 7 items
+
+Dropped 8 items
+
+Dropped 7 items
+
+Dropped 6 items
+
+Dropped 6 items
+
+Dropped 10 items
+
+Dropped 8 items
+
+Test passed, count: 36
+
+Test passed, count: 5
+
+Killed 684 entities
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+
+Dropped 9 items
+

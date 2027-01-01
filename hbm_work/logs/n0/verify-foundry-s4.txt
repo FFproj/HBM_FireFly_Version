@@ -1,0 +1,49 @@
+================ git ================
+63a87b35 docs(satellite): MVP S0-S3 acceptance checklist + handoff card 60
+## foundry-refactor
+ M hbm1.20.1_core/hbm1201core/src/main/java/org/ffp/hbm1201core/api/satellite/Satellite.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/CommonSetupEvents.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/SatelliteCommandEvents.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/ModCreativeTabs.java
+================ dev_status ================
+== git
+branch: foundry-refactor
+head:   63a87b35
+ M hbm1.20.1_core/hbm1201core/src/main/java/org/ffp/hbm1201core/api/satellite/Satellite.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/CommonSetupEvents.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/SatelliteCommandEvents.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/ModCreativeTabs.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/ModItems.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/item/SatChipItem.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/satellite/MinerSatellite.java
+ M hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/lang/en_us.json
+ M hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/lang/zh_cn.json
+================ dev_gate ================
+
+[dev-gate] PASS
+================ api alignment ================
+[api-align] CHECK PASS
+================ resource paths ================
+resource paths: checked=211 FAIL=0
+report: hbm_work\audit\resource_paths.tsv
+================ smokes ================
+----- smoke_foundry_core
+===== foundry core smoke: 0 failure(s) =====
+----- smoke_foundry
+===== foundry smoke: 0 failure(s) =====
+----- smoke_foundry_recipes
+===== foundry recipe smoke: 0 failure(s) =====
+----- smoke_foundry_golden
+===== foundry golden smoke: 0 failure(s) =====
+----- smoke_forcefield
+===== forcefield smoke: 0 failure(s) =====
+----- smoke_radar_api
+===== radar-api smoke: 0 failure(s) =====
+----- smoke_radar
+===== radar smoke: 0 failure(s) =====
+----- smoke_teleporter
+===== teleporter smoke: 0 failure(s) =====
+----- smoke_client_render
+[client-render] PASS
+================ summary ================
+ALL PASS

@@ -1,0 +1,12 @@
+{
+  "name": "Cadmium",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_cadmium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Made by treating mustard willow leaves with $(l:fluids/high_performance_solvent)high-performance solvent$(). Used in PVC, a lategame alternate recipe for $(l:materials/rubber)rubber$() and for $(l:materials/cadmium_steel)cadmium steel$(), which acts as a $(l:materials/technetium_steel)technetium steel$() substitute."
+    }
+  ]
+}

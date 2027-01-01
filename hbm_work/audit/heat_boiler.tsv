@@ -1,0 +1,42 @@
+id	file	pattern	result
+BEHAVIOR	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/HeatBoilerBehavior.java	class HeatBoilerBehavior	PASS
+HEATABLE	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/HeatBoilerBehavior.java	water.*steam	PASS
+OIL-STEP	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/HeatBoilerBehavior.java	hotoil	PASS
+DIFFUSION	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/HeatBoilerBehavior.java	0\.1D	PASS
+IDENTIFIER	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/HeatBoilerBehavior.java	onFluidIdentifier	PASS
+WATER-VANILLA	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/HeatBoilerBehavior.java	Fluids\.WATER	PASS
+WATER-MIGRATE	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/HeatBoilerBehavior.java	input\.setFluid\(Fluids\.WATER\)	PASS
+WATER-DIRECT	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/HeatBoilerBehavior.java	input\.setFluid\(Fluids\.WATER\)	PASS
+FLUID-LOOKUP	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/FluidIds.java	containsKey	PASS
+STEAM-DIRECT	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/HeatBoilerBehavior.java	output\.setFluid\(fluid\("steam"\)\)	PASS
+DIR-SIDE	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachinePortDirections.java	machine_boiler".*1,0,0=EAST.*-1,0,0=WEST	PASS
+PORT-SIDE	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachinePorts.java	machine_boiler", List.of\(new BlockPos\(1, 0, 0\), new BlockPos\(-1, 0, 0\)	PASS
+HUD-PROVIDER	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/HeatBoilerBehavior.java	statusLines	PASS
+HUD-SERVER	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/MachineStatusOverlayEvents.java	StatusLineProvider	PASS
+HUD-CLIENT	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/network/MachineStatusClientHandler.java	public static void render	PASS
+PORT-CONFIG	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/HeatBoilerBehavior.java	FluidPortConfig	PASS
+STATUS-LINE	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/machine/behavior/HeatBoilerBehavior.java	statusLine	PASS
+SKELETON-MSG	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/MachineBlock.java	reportUnimplemented	PASS
+BEH-REG	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/CommonSetupEvents.java	HeatBoilerBehavior.BOILER	PASS
+BEH-REG-IND	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/CommonSetupEvents.java	HeatBoilerBehavior.INDUSTRIAL_BOILER	PASS
+ROLE-BOILER	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachineRegistry.java	machine_boiler", MachineRole.PASSIVE	PASS
+ROLE-IND	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachineRegistry.java	machine_industrial_boiler", MachineRole.PASSIVE	PASS
+PORTS	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachinePorts.java	machine_boiler	PASS
+PORTS-IND	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/MachinePorts.java	machine_industrial_boiler	PASS
+SLICE	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/SliceManifests.java	machine_boiler	PASS
+SLICE-IND	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/init/SliceManifests.java	machine_industrial_boiler	PASS
+LOG-boiler-compile.log	hbm_work/logs/n0/boiler-compile.log	BUILD SUCCESSFUL	PASS
+LOG-boiler-machine-publish.log	hbm_work/logs/n0/boiler-machine-publish.log	BUILD SUCCESSFUL	PASS
+LOG-boiler-nuclear-compile.log	hbm_work/logs/n0/boiler-nuclear-compile.log	BUILD SUCCESSFUL	PASS
+LOG-boiler-client-smoke.log	hbm_work/logs/n0/boiler-client-smoke.log	BUILD SUCCESSFUL	PASS
+LOG-boiler-verifyfix2-compile.log	hbm_work/logs/n0/boiler-verifyfix2-compile.log	BUILD SUCCESSFUL	PASS
+LOG-boiler-verifyfix2-machine-publish.log	hbm_work/logs/n0/boiler-verifyfix2-machine-publish.log	BUILD SUCCESSFUL	PASS
+LOG-boiler-verifyfix2-nuclear-compile.log	hbm_work/logs/n0/boiler-verifyfix2-nuclear-compile.log	BUILD SUCCESSFUL	PASS
+LOG-boiler-usability-compile.log	hbm_work/logs/n0/boiler-usability-compile.log	BUILD SUCCESSFUL	PASS
+LOG-boiler-usability-machine-publish.log	hbm_work/logs/n0/boiler-usability-machine-publish.log	BUILD SUCCESSFUL	PASS
+LOG-verifyfix-client	hbm_work/logs/n0/boiler-verifyfix2-client.log	BUILD SUCCESSFUL; no VerifyError	PASS
+LOG-usability-client	hbm_work/logs/n0/boiler-usability-client.log	BUILD SUCCESSFUL; no VerifyError	PASS
+LOG-server-smoke	hbm_work/logs/n0/boiler-server-smoke.log	Done (startup)	PASS
+LOG-recipe-parse	hbm_work/logs/n0/boiler-server-smoke.log	parse_errors=0	PASS
+LOG-client-assets	hbm_work/logs/n0/boiler-client-smoke.log	asset_missing=0	PASS
+DEVMONITOR	hbm1.20.1_machine/hbm1201machine/run/devmonitor-profile.json	0,0,0,0	PASS

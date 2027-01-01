@@ -1,0 +1,15 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "namespace": "hbm1201machine",
+  "model": "hbm1201machine:models/blocks/cable_neo_55.obj",
+  "mtl_override": "hbm1201machine:models/blocks/red_cable_classic.mtl",
+  "automatic_culling": false,
+  "ambientocclusion": false,
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201machine:block/red_cable_classic"
+  },
+  "render_type": "cutout",
+  "mode": "whole"
+}

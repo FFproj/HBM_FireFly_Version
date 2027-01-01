@@ -1,0 +1,63 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hbm1201machine:item/rbmk_pellet_heu235",
+    "layer1": "hbm1201machine:item/rbmk_pellet_overlay_e0"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "hbm1201machine:item/rbmk_pellet_heu235_s1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "hbm1201machine:item/rbmk_pellet_heu235_s2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "hbm1201machine:item/rbmk_pellet_heu235_s3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "hbm1201machine:item/rbmk_pellet_heu235_s4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "hbm1201machine:item/rbmk_pellet_heu235_s5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "hbm1201machine:item/rbmk_pellet_heu235_s6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "hbm1201machine:item/rbmk_pellet_heu235_s7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "hbm1201machine:item/rbmk_pellet_heu235_s8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "hbm1201machine:item/rbmk_pellet_heu235_s9"
+    }
+  ]
+}

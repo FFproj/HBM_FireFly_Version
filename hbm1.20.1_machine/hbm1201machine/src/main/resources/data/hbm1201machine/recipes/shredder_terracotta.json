@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:shredder",
+  "ingredient": {
+    "tag": "minecraft:terracotta"
+  },
+  "result": {
+    "item": "minecraft:clay_ball",
+    "count": 4
+  }
+}

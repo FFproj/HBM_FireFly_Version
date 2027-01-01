@@ -1,0 +1,32 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [4, 4] to be force loaded
+
+Changed the block at 8, 60, 8
+
+Changed the block at 16, 40, 8
+
+Changed the block at 44, 60, 8
+
+Changed the block at 40, 60, 40
+
+Changed the block at 12, 60, 8
+
+Modified block data of 8, 60, 8
+
+Modified block data of 16, 40, 8
+
+Modified block data of 44, 60, 8
+
+Modified block data of 40, 60, 40
+
+[radar] powered=true range=1000 entries=0 redstone=0
+
+[radar] powered=false range=1000 entries=0 redstone=0
+
+[radar] target entries=1 redstone=15
+
+[radar] target entries=1 redstone=6
+
+[radar] powered=true range=3000 entries=0 redstone=0
+
+8, 60, 8 has the following block data: 6000L
+

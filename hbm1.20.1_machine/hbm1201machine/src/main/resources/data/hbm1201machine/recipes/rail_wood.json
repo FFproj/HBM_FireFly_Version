@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["S S", "SRS", "S S"],
+  "key": {
+    "S": { "item": "minecraft:stick" },
+    "R": { "item": "minecraft:string" }
+  },
+  "result": { "item": "hbm1201machine:rail_wood", "count": 16 }
+}

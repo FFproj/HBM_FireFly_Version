@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/ladder",
+  "textures": {
+    "texture": "hbm1201machine:block/ladder_sturdy"
+  }
+}

@@ -1,0 +1,47 @@
+Compiled from "FoundrySlagtap.java"
+public class com.hbm.blocks.machine.FoundrySlagtap extends com.hbm.blocks.machine.FoundryOutlet {
+  public com.hbm.blocks.machine.FoundrySlagtap();
+    Code:
+       0: aload_0
+       1: invokespecial #9                  // Method com/hbm/blocks/machine/FoundryOutlet."<init>":()V
+       4: return
+
+  public void func_149651_a(net.minecraft.client.renderer.texture.IIconRegister);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #19                 // Method com/hbm/blocks/machine/FoundryOutlet.func_149651_a:(Lnet/minecraft/client/renderer/texture/IIconRegister;)V
+       5: aload_0
+       6: aload_1
+       7: ldc           #21                 // String hbm:foundry_slagtap_top
+       9: invokeinterface #27,  2           // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      14: putfield      #31                 // Field iconTop:Lnet/minecraft/util/IIcon;
+      17: aload_0
+      18: aload_1
+      19: ldc           #33                 // String hbm:foundry_slagtap_side
+      21: invokeinterface #27,  2           // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      26: putfield      #36                 // Field iconSide:Lnet/minecraft/util/IIcon;
+      29: aload_0
+      30: aload_1
+      31: ldc           #38                 // String hbm:foundry_slagtap_bottom
+      33: invokeinterface #27,  2           // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      38: putfield      #41                 // Field iconBottom:Lnet/minecraft/util/IIcon;
+      41: aload_0
+      42: aload_1
+      43: ldc           #43                 // String hbm:foundry_slagtap_inner
+      45: invokeinterface #27,  2           // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      50: putfield      #46                 // Field iconInner:Lnet/minecraft/util/IIcon;
+      53: aload_0
+      54: aload_1
+      55: ldc           #48                 // String hbm:foundry_slagtap_front
+      57: invokeinterface #27,  2           // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      62: putfield      #51                 // Field iconFront:Lnet/minecraft/util/IIcon;
+      65: return
+
+  public net.minecraft.tileentity.TileEntity func_149915_a(net.minecraft.world.World, int);
+    Code:
+       0: new           #57                 // class com/hbm/tileentity/machine/TileEntityFoundrySlagtap
+       3: dup
+       4: invokespecial #58                 // Method com/hbm/tileentity/machine/TileEntityFoundrySlagtap."<init>":()V
+       7: areturn
+}

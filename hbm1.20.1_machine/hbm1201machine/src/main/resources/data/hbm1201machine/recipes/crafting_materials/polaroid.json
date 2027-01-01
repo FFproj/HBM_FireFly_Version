@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "RPY",
+    " B "
+  ],
+  "key": {
+    "B": {
+      "tag": "forge:dusts/lapis"
+    },
+    "C": {
+      "tag": "forge:dusts/coal"
+    },
+    "R": {
+      "tag": "forge:dusts/red_copper"
+    },
+    "Y": {
+      "tag": "forge:dusts/gold"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:polaroid"
+  }
+}

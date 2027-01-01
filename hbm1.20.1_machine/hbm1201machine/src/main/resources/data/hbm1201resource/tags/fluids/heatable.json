@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:water",
+    "hbm1201resource:coolant",
+    "hbm1201resource:oil",
+    "hbm1201resource:heavywater",
+    "hbm1201resource:crackoil",
+    "hbm1201resource:mug",
+    "hbm1201resource:blood",
+    "hbm1201resource:sodium",
+    "hbm1201resource:thorium_salt",
+    "hbm1201resource:oil_ds",
+    "hbm1201resource:crackoil_ds",
+    "hbm1201resource:lead",
+    "hbm1201resource:perfluoromethyl",
+    "hbm1201resource:perfluoromethyl_cold",
+    "hbm1201resource:air"
+  ]
+}

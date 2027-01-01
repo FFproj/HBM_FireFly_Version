@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:billet_americium_fuel"
+    },
+    {
+      "item": "hbm1201resource:billet_americium_fuel"
+    },
+    {
+      "item": "hbm1201resource:billet_americium_fuel"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:ingot_americium_fuel",
+    "count": 2
+  }
+}

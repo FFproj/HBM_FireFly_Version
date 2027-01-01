@@ -1,0 +1,12 @@
+{
+  "name": "RBMK反应堆碳化钨中子反射器",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_reflector",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "中子反射器可用于利用将要离开RBMK的中子。撞击到中子反射器 上的中子不会进行路径模拟，相反，这些中子会直接“传送”至发射它的燃料 通道上。"
+    }
+  ]
+}

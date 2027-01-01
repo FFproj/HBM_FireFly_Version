@@ -1,0 +1,10 @@
+  PASS radar above altitude is powered (range 1000)
+  PASS radar below altitude is not powered
+  PASS near target drives redstone 15
+  PASS distant target drives reduced redstone
+  PASS large radar keeps range 3000
+  PASS radar consumed power (9000 < 50000)
+  PASS below-altitude radar did not consume power
+  PASS screen linked to the radar
+  PASS screen kept the radar range
+===== radar smoke: 0 failure(s) =====

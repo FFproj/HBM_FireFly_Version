@@ -1,0 +1,4 @@
+newmtl base
+map_Kd hbm1201machine:block/reactor_small_base
+newmtl rods
+map_Kd hbm1201machine:block/reactor_small_rods

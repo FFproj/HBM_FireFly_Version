@@ -1,0 +1,12 @@
+{
+  "name": "铝",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_aluminium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "常见的轻质金属，在早期可使用$(l:machines/comboven)复式炼焦炉$()冶炼冰晶石（含铝矿石）来得到铝。后期可通过加工铝土矿，后使用电解机处理氧化铝溶液得到。$(br2)用于制作管道，一般流体储存，制作$(l:materials/gunmetal)炮铜$()和导弹弹体。"
+    }
+  ]
+}

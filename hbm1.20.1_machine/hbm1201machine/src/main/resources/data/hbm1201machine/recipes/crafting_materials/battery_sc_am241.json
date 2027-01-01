@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:battery_sc_empty"
+    },
+    {
+      "item": "hbm1201resource:billet_am241"
+    },
+    {
+      "item": "hbm1201resource:billet_am241"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:battery_sc_am241"
+  }
+}

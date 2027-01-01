@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "hbm1201resource:ore_thorium_deepslate"
+  },
+  "result": "hbm1201resource:ingot_th232",
+  "experience": 3,
+  "cookingtime": 200
+}

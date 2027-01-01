@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:fishing_rod"
+    },
+    "title": {
+      "translate": "advancements.hbm1201machine.main.go_fish.title"
+    },
+    "description": {
+      "translate": "advancements.hbm1201machine.main.go_fish.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "hbm1201machine:main/root",
+  "criteria": {
+    "fished": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {}
+    }
+  },
+  "requirements": [
+    [
+      "fished"
+    ]
+  ]
+}

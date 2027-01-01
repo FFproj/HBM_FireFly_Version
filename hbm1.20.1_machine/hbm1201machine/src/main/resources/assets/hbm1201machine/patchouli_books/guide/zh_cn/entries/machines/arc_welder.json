@@ -1,0 +1,12 @@
+{
+  "name": "电弧焊机",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_arc_welder",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "主要用于制造焊接板和装配导弹，其能量需求会随配方大幅度改变。在能够通过坩埚铸造$(l:materials/densewire)致密线材$()前，使用电弧焊机制造致密铜线或金线很重要，因为制造致密线材的铸造模具需要 一个致密线材作为样本。"
+    }
+  ]
+}

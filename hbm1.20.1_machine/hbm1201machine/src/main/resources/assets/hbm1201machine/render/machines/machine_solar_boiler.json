@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_solar_boiler",
+  "backend": "STATIC",
+  "model": "hbm1201machine:models/machines/machine_solar_boiler.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_solar_boiler",
+      "render_type": "cutout",
+      "cull": false
+    }
+  },
+  "static_groups": [
+    "Base"
+  ],
+  "animated_groups": [],
+  "item_model": "hbm1201machine:models/item/machine_solar_boiler.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

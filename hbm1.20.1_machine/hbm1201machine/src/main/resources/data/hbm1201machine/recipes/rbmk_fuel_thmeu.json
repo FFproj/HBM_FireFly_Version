@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201machine:rbmk_fuel_empty"
+    },
+    {
+      "item": "hbm1201resource:billet_thorium_fuel"
+    },
+    {
+      "item": "hbm1201resource:billet_thorium_fuel"
+    },
+    {
+      "item": "hbm1201resource:billet_thorium_fuel"
+    },
+    {
+      "item": "hbm1201resource:billet_thorium_fuel"
+    },
+    {
+      "item": "hbm1201resource:billet_thorium_fuel"
+    },
+    {
+      "item": "hbm1201resource:billet_thorium_fuel"
+    },
+    {
+      "item": "hbm1201resource:billet_thorium_fuel"
+    },
+    {
+      "item": "hbm1201resource:billet_thorium_fuel"
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:rbmk_fuel_thmeu",
+    "count": 1
+  }
+}

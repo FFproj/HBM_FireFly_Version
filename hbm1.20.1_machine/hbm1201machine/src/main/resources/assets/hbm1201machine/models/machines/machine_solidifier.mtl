@@ -1,0 +1,6 @@
+newmtl hbm
+map_Kd hbm1201machine:block/machine_solidifier
+newmtl fluid
+map_Kd minecraft:block/white_concrete
+newmtl glass
+map_Kd minecraft:block/glass

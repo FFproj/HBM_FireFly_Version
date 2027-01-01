@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:clay_ball" },
+    { "item": "minecraft:clay_ball" },
+    { "item": "minecraft:clay_ball" },
+    { "item": "minecraft:clay_ball" },
+    { "item": "hbm1201resource:powder_aluminium" }
+  ],
+  "result": { "item": "hbm1201resource:ball_fireclay", "count": 4 }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "I I",
+    "GPG"
+  ],
+  "key": {
+    "I": {
+      "item": "hbm1201resource:ingot_rubber"
+    },
+    "G": {
+      "item": "hbm1201machine:glass_ash"
+    },
+    "P": {
+      "item": "hbm1201resource:ingot_polymer"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:ashglasses"
+  }
+}

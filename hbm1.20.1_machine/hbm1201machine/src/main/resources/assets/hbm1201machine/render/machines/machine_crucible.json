@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_crucible",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_crucible.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_crucible",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Main"
+  ],
+  "animated_groups": [
+    {
+      "group": "Lava",
+      "mode": "CUSTOM",
+      "controller": "hbm1201machine:foundry_molten_crucible"
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_crucible.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

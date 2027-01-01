@@ -1,0 +1,7 @@
+{
+  "type": "hbm1201machine:pyrooven",
+  "input_fluid": { "fluid": "hbm1201resource:steam", "amount": 500 },
+  "input_item": { "ingredient": { "item": "minecraft:coal" }, "count": 1 },
+  "output_fluid": { "fluid": "hbm1201resource:syngas", "amount": 1000 },
+  "duration": 100
+}

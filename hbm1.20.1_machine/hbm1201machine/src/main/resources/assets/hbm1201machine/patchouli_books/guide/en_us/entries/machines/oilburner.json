@@ -1,0 +1,12 @@
+{
+  "name": "Fluid Burner",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:heater_oilburner",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "An $(l:machines/heatsource)external heat source$() powered by flammable fluids, usually derivatives of $(l:fluids/crude_oil)oil$(). Needs to be turned on in the GUI to function. The flow rate can be increased using a screwdriver, from 1mB/t to 10mB/t."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:press",
+  "stamp": "FLAT",
+  "ingredient": {
+    "tag": "hbm1201machine:chemplant/coke"
+  },
+  "result": {
+    "item": "hbm1201resource:ingot_graphite"
+  }
+}

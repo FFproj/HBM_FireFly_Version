@@ -1,0 +1,39 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [6, 2] to be force loaded
+
+Successfully filled 81 block(s)
+
+Successfully filled 81 block(s)
+
+Successfully filled 81 block(s)
+
+Successfully filled 81 block(s)
+
+[place] CONSUME face=up master=4, 41, 4
+
+[place] CONSUME face=up master=4, 41, 4
+
+[place] CONSUME face=up master=24, 43, 4
+
+[place] CONSUME face=up master=24, 43, 4
+
+Changed the block at 34, 47, 4
+
+[place] CONSUME face=down master=34, 44, 4
+
+[place] CONSUME face=down master=34, 44, 4
+
+[place] CONSUME face=up master=44, 40, 4
+
+[place] CONSUME face=up master=44, 40, 4
+
+Changed the block at 64, 41, 4
+
+[place] FAIL face=up master=64, 41, 4
+
+[place] FAIL face=up master=64, 41, 4
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

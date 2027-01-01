@@ -1,0 +1,14 @@
+{
+  "type": "hbm1201machine:cracking",
+  "input": "hbm1201resource:xylene",
+  "inputAmount": 100,
+  "steamAmount": 200,
+  "output1": {
+    "fluid": "hbm1201resource:aromatics",
+    "amount": 80
+  },
+  "output2": {
+    "fluid": "hbm1201resource:petroleum",
+    "amount": 20
+  }
+}

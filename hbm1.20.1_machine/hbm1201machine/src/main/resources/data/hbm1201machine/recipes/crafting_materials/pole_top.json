@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "T T",
+    "TRT",
+    "BBB"
+  ],
+  "key": {
+    "T": {
+      "tag": "forge:ingots/tungsten"
+    },
+    "B": {
+      "tag": "forge:ingots/beryllium"
+    },
+    "R": {
+      "tag": "forge:ingots/red_copper"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:pole_top"
+  }
+}

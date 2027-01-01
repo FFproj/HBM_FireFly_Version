@@ -1,0 +1,12 @@
+{
+  "name": "煤液化油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "煤液化油可通过液化煤或褐煤首次获得。主要用于通过$(l:machines/fractioning)分馏$()或加氢处理生产$(l:fluids/coal_gasoline)煤汽油$()。此外也用于生产合成气。还可通过对$(l:fluids/coal_tar_creosete)煤焦杂酚油$()进行$(l:machines/fractioning)分馏$()获得。"
+    }
+  ]
+}

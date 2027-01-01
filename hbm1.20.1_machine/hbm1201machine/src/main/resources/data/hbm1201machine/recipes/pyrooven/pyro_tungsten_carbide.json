@@ -1,0 +1,8 @@
+{
+  "type": "hbm1201machine:pyrooven",
+  "input_fluid": { "fluid": "hbm1201resource:syngas", "amount": 2000 },
+  "input_item": { "ingredient": { "tag": "forge:dusts/tungsten" }, "count": 1 },
+  "output_fluid": { "fluid": "hbm1201resource:spentsteam", "amount": 1000 },
+  "output_item": { "item": "hbm1201resource:ingot_tungsten_carbide", "count": 1 },
+  "duration": 300
+}

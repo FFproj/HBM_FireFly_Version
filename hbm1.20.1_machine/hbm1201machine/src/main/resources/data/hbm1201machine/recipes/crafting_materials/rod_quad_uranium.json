@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201nuclear:rod_quad_empty"
+    },
+    {
+      "item": "hbm1201resource:billet_uranium"
+    },
+    {
+      "item": "hbm1201resource:billet_uranium"
+    },
+    {
+      "item": "hbm1201resource:billet_uranium"
+    },
+    {
+      "item": "hbm1201resource:billet_uranium"
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:rod_quad_uranium"
+  }
+}

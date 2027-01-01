@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SAS",
+    "A A",
+    "SAS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:ingots/steel"
+    },
+    "A": {
+      "tag": "forge:plates/aluminium"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:fluid_duct_paintable",
+    "count": 8
+  }
+}

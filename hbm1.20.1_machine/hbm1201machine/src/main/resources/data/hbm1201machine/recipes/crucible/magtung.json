@@ -1,0 +1,21 @@
+{
+  "type": "hbm1201machine:crucible",
+  "name": "crucible.magtung",
+  "frequency": 3,
+  "input": [
+    [
+      "tungsten",
+      72
+    ],
+    [
+      "schrabidium",
+      8
+    ]
+  ],
+  "output": [
+    [
+      "magtung",
+      72
+    ]
+  ]
+}

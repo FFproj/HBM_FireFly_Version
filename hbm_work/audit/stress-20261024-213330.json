@@ -1,0 +1,13 @@
+{
+  "machines": 20,
+  "ticks": 400,
+  "tickAvgMs": 50.0,
+  "tickP50Ms": 50.003,
+  "tickP95Ms": 51.068,
+  "tickP99Ms": 51.451,
+  "tickMaxMs": 51.862,
+  "settleAvgMsPerTick": 14.24,
+  "capabilityLookupsPerTick": 60.0,
+  "pressureViewsPerTick": 9300.0,
+  "graphsPerTick": 155.0
+}

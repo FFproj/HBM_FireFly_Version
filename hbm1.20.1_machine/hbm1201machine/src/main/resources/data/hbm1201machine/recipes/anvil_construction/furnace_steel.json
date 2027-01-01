@@ -1,0 +1,43 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 2,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "minecraft:stone_bricks"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_steel"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_copper"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:steel_grate"
+      },
+      "count": 16
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201machine:furnace_steel",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

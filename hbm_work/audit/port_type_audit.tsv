@@ -1,0 +1,96 @@
+machine	style	energy	fluid	both	status
+barrel_antimatter	FLUID_ONLY	0	1	0	OK
+barrel_corroded	FLUID_ONLY	0	1	0	OK
+barrel_iron	FLUID_ONLY	0	1	0	OK
+barrel_plastic	FLUID_ONLY	0	1	0	OK
+barrel_steel	FLUID_ONLY	0	1	0	OK
+barrel_tcalloy	FLUID_ONLY	0	1	0	OK
+charger	UNKNOWN	1	0	0	OK
+chimney_brick	UNKNOWN	0	4	0	OK
+chimney_industrial	UNKNOWN	0	4	0	OK
+furnace_combination	FLUID_ONLY	0	16	0	OK
+heater_electric	POWER_ONLY	1	0	0	OK
+heater_heatex	FLUID_ONLY	0	4	0	OK
+heater_oilburner	FLUID_ONLY	0	4	0	OK
+machine_arc_furnace	POWER_ONLY	6	0	0	OK
+machine_autocrafter	POWER_ONLY	1	0	0	OK
+machine_bat9000	FLUID_ONLY	0	8	0	OK
+machine_battery	POWER_ONLY	1	0	0	OK
+machine_battery_potato	POWER_ONLY	1	0	0	OK
+machine_battery_socket	POWER_ONLY	6	0	0	OK
+machine_boiler	FLUID_ONLY	0	3	0	OK
+machine_catalytic_cracker	FLUID_ONLY	0	8	0	OK
+machine_centrifuge	UNKNOWN	4	0	0	OK
+machine_chemical_factory	SEPARATE	14	14	12	OK
+machine_chungus	SEPARATE	1	3	0	OK
+machine_coker	FLUID_ONLY	0	4	0	OK
+machine_crystallizer	UNKNOWN	0	0	4	OK
+machine_deuterium_tower	UNKNOWN	0	0	4	OK
+machine_dineutronium_battery	POWER_ONLY	1	0	0	OK
+machine_drain	UNKNOWN	0	1	0	OK
+machine_epress	POWER_ONLY	1	0	0	OK
+machine_exposure_chamber	POWER_ONLY	5	0	0	OK
+machine_fel	UNKNOWN	1	0	0	OK
+machine_flare	UNKNOWN	0	0	4	OK
+machine_fluidtank	FLUID_ONLY	0	4	0	OK
+machine_forcefield	UNKNOWN	1	0	0	OK
+machine_fracking_tower	UNKNOWN	0	1	0	OK
+machine_fraction_tower	FLUID_ONLY	0	4	0	OK
+machine_gascent	UNKNOWN	0	0	4	OK
+machine_hephaestus	FLUID_ONLY	0	8	0	OK
+machine_industrial_boiler	FLUID_ONLY	0	5	0	OK
+machine_industrial_turbine	SEPARATE	1	6	0	OK
+machine_lithium_battery	POWER_ONLY	1	0	0	OK
+machine_microwave	POWER_ONLY	1	0	0	OK
+machine_mining_laser	UNKNOWN	1	4	0	OK
+machine_orbus	FLUID_ONLY	0	8	0	OK
+machine_pumpjack	UNKNOWN	0	4	0	OK
+machine_radgen	UNKNOWN	1	0	0	OK
+machine_radiolysis	UNKNOWN	0	4	0	OK
+machine_rotary_furnace	UNKNOWN	0	4	0	OK
+machine_rtg_grey	POWER_ONLY	6	0	0	OK
+machine_schrabidium_battery	POWER_ONLY	1	0	0	OK
+machine_shredder	POWER_ONLY	1	0	0	OK
+machine_silex	UNKNOWN	0	2	0	OK
+machine_solar_boiler	FLUID_ONLY	0	2	0	OK
+machine_stirling	POWER_ONLY	4	0	0	OK
+machine_stirling_creative	POWER_ONLY	4	0	0	OK
+machine_stirling_steel	POWER_ONLY	4	0	0	OK
+machine_teleporter	UNKNOWN	1	0	0	OK
+machine_tower_large	UNKNOWN	0	12	0	OK
+machine_tower_small	UNKNOWN	0	4	0	OK
+machine_turbine	SEPARATE	1	2	0	OK
+machine_turbinegas	SEPARATE	1	5	0	OK
+machine_well	UNKNOWN	0	5	0	OK
+machine_zirnox	UNKNOWN	0	5	0	OK
+pump_steam	FLUID_ONLY	0	4	0	OK
+radiobox	UNKNOWN	1	0	0	OK
+machine_arc_welder	ALL	0	0	6	OK (BOTH)
+machine_assembly_factory	ALL	0	0	16	OK (BOTH)
+machine_assembly_machine	ALL	0	0	8	OK (BOTH)
+machine_catalytic_reformer	ALL	0	0	6	OK (BOTH)
+machine_chemical_plant	SAME_BOTH	0	0	8	OK (BOTH)
+machine_combustion_engine	ALL	0	0	4	OK (BOTH)
+machine_compressor	ALL	0	0	3	OK (BOTH)
+machine_compressor_compact	ALL	0	0	6	OK (BOTH)
+machine_condenser	ALL	0	0	1	OK (BOTH)
+machine_condenser_powered	ALL	0	0	6	OK (BOTH)
+machine_cyclotron	ALL	0	0	12	OK (BOTH)
+machine_diesel	ALL	0	0	1	OK (BOTH)
+machine_electrolyser	ALL	0	0	16	OK (BOTH)
+machine_excavator	ALL	0	0	4	OK (BOTH)
+machine_hydrotreater	ALL	0	0	4	OK (BOTH)
+machine_intake	ALL	0	0	1	OK (BOTH)
+machine_large_turbine	ALL	0	0	3	OK (BOTH)
+machine_liquefactor	ALL	0	0	6	OK (BOTH)
+machine_mixer	ALL	0	0	2	OK (BOTH)
+machine_precass	ALL	0	0	8	OK (BOTH)
+machine_pyrooven	ALL	0	0	5	OK (BOTH)
+machine_refinery	ALL	0	0	4	OK (BOTH)
+machine_soldering_station	ALL	0	0	4	OK (BOTH)
+machine_solidifier	ALL	0	0	6	OK (BOTH)
+machine_steam_engine	ALL	0	0	3	OK (BOTH)
+machine_turbofan	ALL	0	0	4	OK (BOTH)
+machine_vacuum_distill	ALL	0	0	4	OK (BOTH)
+machine_wood_burner	ALL	0	0	2	OK (BOTH)
+pump_electric	ALL	0	0	4	OK (BOTH)

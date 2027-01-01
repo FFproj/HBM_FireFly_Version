@@ -1,0 +1,16 @@
+{
+  "name": "粉碎机与化工厂",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201machine:machine_chemical_plant",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)粉碎机$()以及一对$(l)粉碎机刀片$()可以将大多数矿石粉碎成可熔炼的粉末，使产量提高一倍。这些粉末也是制作电路的基础，例如$(l)集成电路板$()以及后续的$(l)军用级电路板$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "有了第一批机器后，就可以制造$(l)化工厂$()，用于生产电路、混凝土以及进行石化加工等。"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/machine_tower_large.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_tower_large.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": {
+    "particle": "hbm1201machine:block/machine_tower_large"
+  },
+  "render_type": "cutout",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -5.436,
+        -3.1385
+      ],
+      "scale": [
+        0.0654,
+        0.0654,
+        0.0654
+      ]
+    },
+    "ground": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -5.436,
+        -3.1385
+      ],
+      "scale": [
+        0.0654,
+        0.0654,
+        0.0654
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -5.436,
+        -3.1385
+      ],
+      "scale": [
+        0.0654,
+        0.0654,
+        0.0654
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -5.436,
+        -3.1385
+      ],
+      "scale": [
+        0.0654,
+        0.0654,
+        0.0654
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -5.436,
+        -3.1385
+      ],
+      "scale": [
+        0.0654,
+        0.0654,
+        0.0654
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 60,
+  "power": 100,
+  "item_inputs": [
+    {
+      "item": "hbm1201resource:biomass",
+      "count": 16
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:air",
+      "amount": 4000
+    }
+  ],
+  "item_outputs": [],
+  "fluid_outputs": [
+    {
+      "fluid": "hbm1201resource:biogas",
+      "amount": 2000
+    }
+  ]
+}

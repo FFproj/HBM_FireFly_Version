@@ -1,0 +1,6 @@
+{
+  "type": "hbm1201machine:particle_accelerator",
+  "inputs": [ { "item": "hbm1201machine:particle_strange" }, { "item": "hbm1201resource:powder_magic" } ],
+  "momentum": 12500,
+  "outputs": [ { "item": "hbm1201machine:particle_sparkticle" }, { "item": "hbm1201resource:dust" } ]
+}

@@ -1,0 +1,33 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:nuggets/euphemium"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:cell_empty"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "tag": "forge:storage_blocks/schrabidium"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:singularity",
+    "count": 1
+  },
+  "duration": 100,
+  "power": 100,
+  "fluid_input": {
+    "fluid": "hbm1201resource:aschrab",
+    "amount": 4000
+  }
+}

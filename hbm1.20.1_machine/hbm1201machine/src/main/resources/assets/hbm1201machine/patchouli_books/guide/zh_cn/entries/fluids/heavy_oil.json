@@ -1,0 +1,12 @@
+{
+  "name": "重油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在$(l:machines/refinery)炼油厂$()$(l:machines/boiler)加热$()原油后获得。重油是一种副产品，在早期通常被废弃，在后期则用于生产焦油、$(l:materials/coke)焦炭$()、$(l:fluids/engine_lubricant)发动机润滑油$()，也可进一步精炼以制造沥青。$(br2)另见：$(br)$(l:oil/oil1)基础石油处理$()$(br)$(l:oil/oil2)高级石油处理$()$(br)$(l:oil/oil3)真空石油处理$()"
+    }
+  ]
+}

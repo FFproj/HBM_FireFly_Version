@@ -1,0 +1,22 @@
+{
+  "type": "hbm1201machine:silex",
+  "input": {
+    "item": "hbm1201machine:rbmk_pellet_balefire_gold"
+  },
+  "pellet_stage": 0,
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser": "VISIBLE",
+  "outputs": [
+    {
+      "item": "hbm1201resource:nugget_au198",
+      "count": 1,
+      "weight": 90
+    },
+    {
+      "item": "hbm1201resource:powder_balefire",
+      "count": 1,
+      "weight": 10
+    }
+  ]
+}

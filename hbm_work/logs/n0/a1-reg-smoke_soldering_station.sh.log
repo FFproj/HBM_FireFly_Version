@@ -1,0 +1,12 @@
+  PASS GUI texture present: processing/gui_soldering_station.png
+  PASS no server/recipe exceptions
+  PASS analog circuit produced
+  PASS all six ingredients consumed
+  PASS missing solder wire left the inputs untouched
+  PASS SPEED III + POWER III formula (duration=150, consumption=350)
+  PASS fluid recipe produced a capacitor board
+  PASS 250 mB peroxide consumed
+  PASS soldering menu uses MenuDataBuilder (data=10:24464,1,0,1,100,0,0,0,-1,0)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/soldering-station-20261107-172114.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/soldering-station-20261107-172114.rcon.txt
+[soldering-station] PASS

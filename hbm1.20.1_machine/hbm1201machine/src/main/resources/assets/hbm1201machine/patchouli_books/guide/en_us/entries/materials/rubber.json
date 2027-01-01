@@ -1,0 +1,12 @@
+{
+  "name": "Rubber",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_rubber",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Oil product, derived from $(l:fluids/unsaturated_hydrocarbons)unsaturated hydrocabons$() and $(l:materials/sulfur)sulfur$(). Requires at least a $(l:machines/crackingtower)cracking tower$() to make. Can replace $(l:materials/latex)latex$() in every recipe."
+    }
+  ]
+}

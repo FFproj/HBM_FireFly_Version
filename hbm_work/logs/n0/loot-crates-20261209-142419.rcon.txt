@@ -1,0 +1,14 @@
+Changed the block at 4, -60, 4
+
+Changed the block at 12, -60, 4
+
+[crate] can dropped=7
+
+[crate] jungle stacks=5
+
+Test passed
+
+Test passed
+
+Stopping the server
+

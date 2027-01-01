@@ -1,0 +1,12 @@
+{
+  "name": "Jet Fuel",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Jet fuel is primarily obtained by mixing $(l:fluids/reformate)reformate$() and $(l:fluids/kerosene)kerosene$(). Jet fuel is primarily used as a combustible $(l:fluids/type_fuels)fuel$() for additional power. It may also be obtained by $(l:machines/fractioning)fractioning$() $(l:fluids/desulfurized_light_oil)desulfurized light oil$()."
+    }
+  ]
+}

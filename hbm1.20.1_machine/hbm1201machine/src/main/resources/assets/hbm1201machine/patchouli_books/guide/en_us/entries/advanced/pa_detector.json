@@ -1,0 +1,12 @@
+{
+  "name": "Particle Detector",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:pa_detector",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Final component of the $(l:advanced/pa_particleaccelerator)particle accelerator$(), ends the simulation and tries to perform the recipe. Requires empty capsules to catch the resulting particles, inputs are simply voided if the particle cannot be collected. Particle detection requires a defocus of 0, ensure that the accelerator has sufficient $(l:advanced/pa_quadrupole)quadrupoles$().$(br2)This component requires cooling through cold perfluoromethyl. The returned room temperature fluid can be cooled again using $(l:machines/compressor)compressors$()."
+    }
+  ]
+}

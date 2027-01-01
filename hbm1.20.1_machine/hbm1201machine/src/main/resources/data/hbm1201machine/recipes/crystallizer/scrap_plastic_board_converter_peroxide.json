@@ -1,0 +1,15 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "item": "hbm1201resource:scrap_plastic_board_converter"
+  },
+  "fluid": {
+    "id": "peroxide",
+    "amount": 500
+  },
+  "result": {
+    "item": "hbm1201resource:circuit_star_piece_board_converter",
+    "count": 1
+  },
+  "duration": 600
+}

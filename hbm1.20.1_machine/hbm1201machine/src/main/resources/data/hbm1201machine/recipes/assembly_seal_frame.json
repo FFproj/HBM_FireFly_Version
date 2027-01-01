@@ -1,0 +1,29 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/dura_steel"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_steel"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "forge:wires/dense_mingrade"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:seal_frame",
+    "count": 1
+  },
+  "duration": 100,
+  "power": 100
+}

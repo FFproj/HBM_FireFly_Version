@@ -1,0 +1,12 @@
+{
+  "name": "葵花籽油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "液化或混合向日葵可制得葵花籽油。主要通过混合用于生产$(l:fluids/biofuel)生物燃料$()或$(l:fluids/engine_lubricant)润滑油$()。"
+    }
+  ]
+}

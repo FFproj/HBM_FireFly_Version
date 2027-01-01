@@ -1,0 +1,16 @@
+{
+  "name": "Fractioning Tower",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_fraction_tower",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Used in many refining processes to extend the $(l:machines/refinery)refinery's$() variety of outputs. Splits one fluid into exactly two output fluids. Right-click with a fluid identifier to set the input type. Stacking multiple fractioning towers will combine them, the type has to be set on the lowest one. Input oil travels upwards and output oil travels downwards, so it is advised to always connect pipes to the bottom tower segment. Segments can be split using fraction tower spacers."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "See also:$(br)$(l:oil/oil1)Basic Oil Processing$()$(br)$(l:oil/oil2)Advanced Oil Processing$()$(br)$(l:oil/oil3)Vacuum Oil Processing$()"
+    }
+  ]
+}

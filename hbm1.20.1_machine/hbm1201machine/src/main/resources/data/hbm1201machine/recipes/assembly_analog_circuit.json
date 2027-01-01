@@ -1,0 +1,35 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_pcb"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_polymer"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:wire_tungsten"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_niobium"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:circuit_analog",
+    "count": 1
+  },
+  "duration": 200,
+  "power": 250
+}

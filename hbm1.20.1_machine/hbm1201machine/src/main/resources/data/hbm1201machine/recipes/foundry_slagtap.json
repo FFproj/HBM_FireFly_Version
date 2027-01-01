@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "hbm1201machine:foundry_channel" },
+    { "item": "minecraft:stone_bricks" }
+  ],
+  "result": { "item": "hbm1201machine:foundry_slagtap", "count": 1 }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:crystal_tungsten"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:powder_tungsten",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:powder_tungsten",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:powder_iron",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:powder_lithium_tiny",
+      "count": 1
+    }
+  ]
+}

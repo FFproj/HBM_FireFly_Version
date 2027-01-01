@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FBF",
+    "BTB",
+    "FBF"
+  ],
+  "key": {
+    "F": {
+      "item": "hbm1201resource:bolt_steel"
+    },
+    "B": {
+      "item": "hbm1201machine:reinforced_brick"
+    },
+    "T": {
+      "item": "hbm1201resource:oil_tar"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:brick_compound",
+    "count": 4
+  }
+}

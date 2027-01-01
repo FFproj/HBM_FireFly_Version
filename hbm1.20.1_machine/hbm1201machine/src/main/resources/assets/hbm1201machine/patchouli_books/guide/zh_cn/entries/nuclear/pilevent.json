@@ -1,0 +1,16 @@
+{
+  "name": "芝加哥反应堆通风口",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:pile_rod_uranium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "通风口用于将 1 PU 的压缩空气送入$(l:nuclear/pile)芝加哥反应堆$()的通风通道。由于有压力要求，每个堆体因此至少需要一台$(l:machines/compressor)压缩机$()。热空气会从通风通道的输出侧无害地排出堆体。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "通风口的冷却效果只作用于与通风通道接触的燃料通道，更准确地说，是位于通风通道正上方和正下方各一格的燃料通道。冷却不足时，通道温度会超过 800°C，引燃高度易燃的石墨砖，强制炸散整个堆体。$(br2)另见：$(br)* $(l:nuclear/pileloader)芝加哥反应堆燃料装填器$()$(br)* $(l:nuclear/pilecontrol)芝加哥反应堆控制棒$()"
+    }
+  ]
+}

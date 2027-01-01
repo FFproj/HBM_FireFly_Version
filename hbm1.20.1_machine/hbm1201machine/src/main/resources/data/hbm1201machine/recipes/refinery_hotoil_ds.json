@@ -1,0 +1,13 @@
+{
+  "type": "hbm1201machine:refinery",
+  "input": "hbm1201resource:hotoil_ds",
+  "inputAmount": 100,
+  "energy": 5,
+  "outputs": [
+    { "fluid": "hbm1201resource:heavyoil", "amount": 30 },
+    { "fluid": "hbm1201resource:naphtha_ds", "amount": 35 },
+    { "fluid": "hbm1201resource:lightoil_ds", "amount": 20 },
+    { "fluid": "hbm1201resource:unsaturateds", "amount": 15 }
+  ],
+  "solid": { "item": "hbm1201resource:oil_tar", "count": 1 }
+}

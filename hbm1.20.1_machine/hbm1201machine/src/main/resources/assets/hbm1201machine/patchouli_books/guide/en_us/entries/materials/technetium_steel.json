@@ -1,0 +1,12 @@
+{
+  "name": "Technetium Steel",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_tcalloy",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Alloy made from $(l:materials/steel)steel$() and $(l:materials/technetium)technetium$(). Corrosion resistant, used in stronger fluid tanks and many advanced machines. Obtainable after either a ZIRNOX or PWR due to technetium being synthetic.$(br2)Fully interchangable with $(l:materials/cadmium_steel)cadmium steel$()."
+    }
+  ]
+}

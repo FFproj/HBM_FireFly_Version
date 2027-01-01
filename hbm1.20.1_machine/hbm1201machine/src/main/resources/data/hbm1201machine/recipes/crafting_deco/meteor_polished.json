@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CC",
+    "CC"
+  ],
+  "key": {
+    "C": {
+      "item": "hbm1201machine:block_meteor_broken"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:meteor_polished",
+    "count": 4
+  }
+}

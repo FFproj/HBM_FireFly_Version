@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:gas_centrifuge",
+  "stage": "MEUF6",
+  "consumed": 200,
+  "produced": 100,
+  "output": "HEUF6",
+  "high_speed": false,
+  "results": [
+    { "item": "hbm1201resource:nugget_u238", "count": 1 }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "电加热器",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:heater_electric",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "一种由电力供能的$(l:machines/heatsource)外部热源$()，需要用螺丝刀配置。$(br2)由于热力学第一定律，用电加热器烧水发电产生的电力会少于烧水消耗的电力。"
+    }
+  ]
+}

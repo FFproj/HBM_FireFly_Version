@@ -1,0 +1,20 @@
+  PASS OilDrillBehavior.java present
+  PASS PumpjackBehavior.java present
+  PASS OilWellMenu.java present
+  PASS OilWellScreen.java present
+  PASS gui_well.png present
+  PASS machine_pumpjack.json present
+  PASS machine_pumpjack.obj present
+  PASS animated group rotor pre-split
+  PASS animated group head pre-split
+  PASS animated group carriage pre-split
+  PASS behavior registered
+  PASS screen registered
+  PASS behaviour opens the oil-well menu
+  PASS no server/recipe exceptions
+  PASS deposit produced oil: 0, 40, 0 has the following block data: {FluidName: "hbm1201resource:oil", Amount: 5250}
+  PASS deposit produced gas: 0, 40, 0 has the following block data: {FluidName: "hbm1201resource:gas", Amount: 845}
+  PASS stone below was drilled into oil_pipe
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/pumpjack-20261108-125203.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/pumpjack-20261108-125203.rcon.txt
+[pumpjack] PASS

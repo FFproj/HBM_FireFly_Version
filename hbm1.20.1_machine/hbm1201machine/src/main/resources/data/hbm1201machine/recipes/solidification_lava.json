@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:solidification",
+  "input": {
+    "fluid": "minecraft:lava",
+    "amount": 1000
+  },
+  "output": {
+    "item": "minecraft:obsidian",
+    "count": 1
+  }
+}

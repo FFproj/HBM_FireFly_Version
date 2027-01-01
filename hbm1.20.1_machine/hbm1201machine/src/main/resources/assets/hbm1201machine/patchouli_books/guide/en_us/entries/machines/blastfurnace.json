@@ -1,0 +1,12 @@
+{
+  "name": "Blast Furnace",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_blast_furnace",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Simple furnace that can combine two items into one output and an optional byproduct, usually in the form of an alloy. Needed early on as the first source of $(l:materials/steel)steel$() and $(l:materials/mingrade)red copper$(). Does not accept all furnace fuels, only works with hot burning ones like coal, coke, or solid fuel. Accepts hot air blast which accelerates the process up to three times the recipe's intended speed. Produces flue gas, which can be burned for energy or simply flared."
+    }
+  ]
+}

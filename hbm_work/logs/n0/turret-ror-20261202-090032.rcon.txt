@@ -1,0 +1,94 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [2, 2] to be force loaded
+
+Gamerule doMobSpawning is now set to: false
+
+The difficulty has been set to Easy
+
+Changed the block at 0, -59, 0
+
+Block hbm1201machine:turret_part_large does not accept '0' for dx property
+...=north,dx=0,dz=1]<--[HERE]
+
+Block hbm1201machine:turret_part_large does not accept '0' for dx property
+...=north,dx=0,dz=2]<--[HERE]
+
+Block hbm1201machine:turret_part_large does not accept '0' for dx property
+...=north,dx=0,dz=3]<--[HERE]
+
+Block hbm1201machine:turret_part_large does not accept '0' for dz property
+...h,dx=1,dz=0]<--[HERE]
+
+Changed the block at 1, -59, 1
+
+Changed the block at 1, -59, 2
+
+Changed the block at 1, -59, 3
+
+Block hbm1201machine:turret_part_large does not accept '0' for dz property
+...h,dx=2,dz=0]<--[HERE]
+
+Changed the block at 2, -59, 1
+
+Changed the block at 2, -59, 2
+
+Changed the block at 2, -59, 3
+
+Block hbm1201machine:turret_part_large does not accept '0' for dz property
+...h,dx=3,dz=0]<--[HERE]
+
+Changed the block at 3, -59, 1
+
+Changed the block at 3, -59, 2
+
+Changed the block at 3, -59, 3
+
+Modified block data of 0, -59, 0
+
+Changed the block at 0, -58, 0
+
+Modified block data of 0, -58, 0
+
+[rtty] turt <- setactive!0
+
+[turret] target=null energy=997300 ammo=1 yaw=180.0 pitch=0.0 search=10 active=false queued=0 manual=false
+
+[rtty] turt <- setactive!1
+
+[turret] target=null energy=993200 ammo=0 yaw=180.0 pitch=0.0 search=9 active=true queued=0 manual=false
+
+[rtty] turt <- targetplayers!1
+
+0, -59, 0 has the following block data: 1b
+
+[rtty] turt <- targetmobs!0
+
+0, -59, 0 has the following block data: 0b
+
+[rtty] turt <- addwhitelist!Dev
+
+0, -59, 0 has the following block data: {Size: 11, Items: [{Slot: 0, id: "hbm1201machine:turret_chip", Count: 1b, tag: {player_0: "Dev", playercount: 1}}]}
+
+[rtty] turt <- setmanual!1
+
+0, -59, 0 has the following block data: 1
+
+[rtty] turt <- setactive!0
+
+[rtty] turt <- enqueue!2:-59:300
+
+[turret] target=null energy=974700 ammo=0 yaw=180.0 pitch=0.0 search=4 active=false queued=2 manual=true
+
+[rtty] turt <- setactive!1
+
+[turret] target=null energy=962600 ammo=0 yaw=59.0 pitch=45.0 search=3 active=true queued=2 manual=true
+
+Changed the block at 20, -59, 0
+
+Changed the block at 20, -58, 0
+
+Modified block data of 20, -58, 0
+
+[rtty] arty <- setmode!2
+
+20, -59, 0 has the following block data: 2
+

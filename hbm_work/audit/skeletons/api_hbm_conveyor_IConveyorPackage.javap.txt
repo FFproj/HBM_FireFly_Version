@@ -1,0 +1,4 @@
+Compiled from "IConveyorPackage.java"
+public interface api.hbm.conveyor.IConveyorPackage {
+  public abstract net.minecraft.item.ItemStack[] getItemStacks();
+}

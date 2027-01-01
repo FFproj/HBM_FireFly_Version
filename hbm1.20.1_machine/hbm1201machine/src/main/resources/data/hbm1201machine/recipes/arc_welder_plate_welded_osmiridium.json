@@ -1,0 +1,21 @@
+{
+  "type": "hbm1201machine:arc_welder",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_osmiridium"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:plate_welded_osmiridium",
+    "count": 1
+  },
+  "duration": 6000,
+  "consumption": 50000000,
+  "fluid": {
+    "fluid": "hbm1201resource:reformgas",
+    "amount": 16000
+  }
+}

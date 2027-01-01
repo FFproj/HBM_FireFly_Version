@@ -1,0 +1,12 @@
+{
+  "name": "射频腔",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:pa_rfc",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "属于$(l:advanced/pa_particleaccelerator)粒子加速器$()的有源组件。每次通过给粒子增加 100 点动量，同时增加 100 点散焦。散焦超过 1000 的粒子会崩溃，因此必须用$(l:advanced/pa_quadrupole)四极磁铁$()重新聚焦。$(br2)该组件需要通过冷四氟甲烷冷却。回收的室温流体可以再次用$(l:machines/compressor)压缩机$()冷却。$(br2)该组件是单向的，请确保粒子沿红色箭头方向前进！"
+    }
+  ]
+}

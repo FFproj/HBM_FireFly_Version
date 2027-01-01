@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:page_of_1"
+    },
+    {
+      "item": "hbm1201resource:page_of_2"
+    },
+    {
+      "item": "hbm1201resource:page_of_3"
+    },
+    {
+      "item": "hbm1201resource:page_of_4"
+    },
+    {
+      "item": "hbm1201resource:page_of_5"
+    },
+    {
+      "item": "hbm1201resource:page_of_6"
+    },
+    {
+      "item": "hbm1201resource:page_of_7"
+    },
+    {
+      "item": "hbm1201resource:page_of_8"
+    },
+    {
+      "item": "hbm1201nuclear:egg_balefire"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:book_of_",
+    "count": 1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:shell_steel"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:pipe_steel"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:concrete_smooth"
+      },
+      "count": 64
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:drill_titanium"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:motor_desh"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_desh"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_capacitor"
+      },
+      "count": 16
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:machine_fracking_tower"
+  },
+  "duration": 600,
+  "power": 100
+}

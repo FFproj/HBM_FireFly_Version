@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "hbm1201resource:cell_antimatter"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:pellet_antimatter",
+    "count": 1
+  }
+}

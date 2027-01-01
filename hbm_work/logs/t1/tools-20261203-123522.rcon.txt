@@ -1,0 +1,80 @@
+recipe=hbm1201machine:tools_steel_pickaxe result=hbm1201machine:steel_pickaxe count=1
+
+recipe=hbm1201machine:tools_steel_axe result=hbm1201machine:steel_axe count=1
+
+recipe=hbm1201machine:tools_steel_shovel result=hbm1201machine:steel_shovel count=1
+
+recipe=hbm1201machine:tools_steel_hoe result=hbm1201machine:steel_hoe count=1
+
+recipe=hbm1201machine:tools_titanium_pickaxe result=hbm1201machine:titanium_pickaxe count=1
+
+recipe=hbm1201machine:tools_titanium_axe result=hbm1201machine:titanium_axe count=1
+
+recipe=hbm1201machine:tools_titanium_shovel result=hbm1201machine:titanium_shovel count=1
+
+recipe=hbm1201machine:tools_titanium_hoe result=hbm1201machine:titanium_hoe count=1
+
+recipe=hbm1201machine:tools_cmb_pickaxe result=hbm1201machine:cmb_pickaxe count=1
+
+recipe=hbm1201machine:tools_cmb_axe result=hbm1201machine:cmb_axe count=1
+
+recipe=hbm1201machine:tools_cmb_shovel result=hbm1201machine:cmb_shovel count=1
+
+recipe=hbm1201machine:tools_cmb_hoe result=hbm1201machine:cmb_hoe count=1
+
+recipe=hbm1201machine:tools_desh_pickaxe result=hbm1201machine:desh_pickaxe count=1
+
+recipe=hbm1201machine:tools_desh_axe result=hbm1201machine:desh_axe count=1
+
+recipe=hbm1201machine:tools_desh_shovel result=hbm1201machine:desh_shovel count=1
+
+recipe=hbm1201machine:tools_desh_hoe result=hbm1201machine:desh_hoe count=1
+
+recipe=hbm1201machine:tools_schrabidium_pickaxe result=hbm1201machine:schrabidium_pickaxe count=1
+
+recipe=hbm1201machine:tools_schrabidium_axe result=hbm1201machine:schrabidium_axe count=1
+
+recipe=hbm1201machine:tools_schrabidium_shovel result=hbm1201machine:schrabidium_shovel count=1
+
+recipe=hbm1201machine:tools_schrabidium_hoe result=hbm1201machine:schrabidium_hoe count=1
+
+recipe=hbm1201machine:tools_cobalt_pickaxe result=hbm1201machine:cobalt_pickaxe count=1
+
+recipe=hbm1201machine:tools_cobalt_axe result=hbm1201machine:cobalt_axe count=1
+
+recipe=hbm1201machine:tools_cobalt_shovel result=hbm1201machine:cobalt_shovel count=1
+
+recipe=hbm1201machine:tools_cobalt_hoe result=hbm1201machine:cobalt_hoe count=1
+
+recipe=hbm1201machine:tools_cobalt_decorated_pickaxe result=hbm1201machine:cobalt_decorated_pickaxe count=1
+
+recipe=hbm1201machine:tools_cobalt_decorated_axe result=hbm1201machine:cobalt_decorated_axe count=1
+
+recipe=hbm1201machine:tools_cobalt_decorated_shovel result=hbm1201machine:cobalt_decorated_shovel count=1
+
+recipe=hbm1201machine:tools_cobalt_decorated_hoe result=hbm1201machine:cobalt_decorated_hoe count=1
+
+recipe=hbm1201machine:tools_starmetal_pickaxe result=hbm1201machine:starmetal_pickaxe count=1
+
+recipe=hbm1201machine:tools_starmetal_axe result=hbm1201machine:starmetal_axe count=1
+
+recipe=hbm1201machine:tools_starmetal_shovel result=hbm1201machine:starmetal_shovel count=1
+
+recipe=hbm1201machine:tools_starmetal_hoe result=hbm1201machine:starmetal_hoe count=1
+
+[tool] preset=1 area=RECURSION harvest=none silk=0 fortune=0
+
+[tool] preset=2 area=none harvest=SILK silk=1 fortune=0
+
+[tool] preset=3 area=none harvest=LUCK silk=0 fortune=1
+
+[tool] preset=5 area=none harvest=LUCK silk=0 fortune=5
+
+[tool] area preset=1 half=3 broken=250 expected=342 durability=499
+
+[tool] area preset=2 half=3 broken=124 expected=342 durability=2875
+
+[tool] hit mode=stun heads=0 stunned=true duration=60
+
+[tool] hit mode=behead heads=1 stunned=false duration=0
+

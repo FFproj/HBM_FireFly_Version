@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=east":  { "model": "hbm1201machine:block/soyuz_launcher", "y": 0 },
+    "facing=south": { "model": "hbm1201machine:block/soyuz_launcher", "y": 90 },
+    "facing=west":  { "model": "hbm1201machine:block/soyuz_launcher", "y": 180 },
+    "facing=north": { "model": "hbm1201machine:block/soyuz_launcher", "y": 270 }
+  }
+}

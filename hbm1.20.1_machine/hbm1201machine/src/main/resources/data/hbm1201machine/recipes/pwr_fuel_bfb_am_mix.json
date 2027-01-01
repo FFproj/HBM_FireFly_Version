@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NFN",
+    "NIN",
+    "NBN"
+  ],
+  "key": {
+    "F": {
+      "item": "hbm1201resource:billet_am_mix"
+    },
+    "I": {
+      "item": "hbm1201resource:plate_polymer"
+    },
+    "B": {
+      "item": "hbm1201resource:billet_bismuth"
+    },
+    "N": {
+      "item": "hbm1201resource:nugget_plutonium_fuel"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:pwr_fuel_bfb_am_mix",
+    "count": 1
+  }
+}

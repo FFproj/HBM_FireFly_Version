@@ -1,0 +1,27 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [0, 0] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+4, -60, 4 has the following block data: {spent_p: 0s, spent: {FluidName: "hbm1201resource:spentsteam", Amount: 5120}, steam_p: 0s, inventory: {Size: 7, Items: []}, steam_type: "hbm1201resource:steam", spent_type: "hbm1201resource:spentsteam"}
+
+4, -60, 4 has the following block data: 48581L
+
+[renderstate] hbm1201machine:machine_turbine @ 4, -60, 4 working=false progress=0/0 lid=0.00 speed=0 aux=[] display=-
+
+4, -60, 4 has the following block data: 41653L
+
+4, -60, 4 has the following block data: 39571L
+
+4, -60, 4 has the following block data: 35714L
+
+4, -60, 4 has the following block data: 32233L
+
+4, -60, 4 has the following block data: 30622L
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

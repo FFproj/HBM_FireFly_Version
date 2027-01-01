@@ -1,0 +1,10 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/miner_rocket.obj",
+  "mtl_override": "hbm1201machine:models/machines/miner_rocket.mtl",
+  "flip_v": true,
+  "automatic_culling": false,
+  "render_type": "cutout",
+  "textures": { "particle": "hbm1201machine:block/miner_rocket" },
+  "display": { "none": {} }
+}

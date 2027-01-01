@@ -1,0 +1,12 @@
+{
+  "name": "生物燃料",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:fluids/biogas)沼气$()与乙醇在$(l:machines/chemplant)化工厂$()中混合可获得生物燃料。主要作为$(l:fluids/type_fuels)燃料$()燃烧，用于补充发电。"
+    }
+  ]
+}

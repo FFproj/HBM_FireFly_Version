@@ -1,0 +1,16 @@
+{
+  "name": "Black Gold",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201machine:machine_pumpjack",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Use an $(l)Oil Reservoir Detector$() to find underground oil deposits, then place a $(l)Pumpjack$() or $(l)Oil Derrick$() above them to extract crude oil. Deposits are finite.$(br2)Crude oil is not ready to use: pipe it through a $(l)Boiler$() first to heat it into Hot Crude Oil."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Feed $(l)Hot Crude Oil$() into an $(l)Oil Refinery$() to split it into Heavy Oil, Naphtha, Light Oil and Petroleum Gas. Those fractions can be processed further in fractioning towers and chemical plants."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "E E",
+    "E E"
+  ],
+  "key": {
+    "E": {
+      "item": "hbm1201resource:hazmat_cloth"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:hazmat_boots",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "RBMK Fluid Heater",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_heater",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The RBMK fluid heater provides an alternate way of cooling the RBMK compared to the $(l:nuclear/boiler)RBMK steam channel$(). Instead of boiling water into turbine-usable steam, it heats up a type of coolant which may be used in different ways. Hot coolant can be used in a $(l:machines/heatexchanger)heat exchanging heater$() to either power certain machines directly, or to boil water in a $(l:machines/boiler)boiler$(), creating a secondary loop. Do note that the coolant used needs to be compatible with the fluid heater, PWR-exclusive coolants like liquid sodium will not work in an RBMK."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Just like in a steam channel, the cold coolant normally enters the bottom and the hot coolant exits from the top. Both connections can be on the bottom when using an $(l:nuclear/loader)RBMK steam connector$()."
+    }
+  ]
+}

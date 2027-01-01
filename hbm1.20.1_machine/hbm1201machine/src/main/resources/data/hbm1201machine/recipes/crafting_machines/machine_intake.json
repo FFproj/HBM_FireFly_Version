@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "PMP",
+    "PTP"
+  ],
+  "key": {
+    "G": {
+      "item": "hbm1201machine:steel_grate"
+    },
+    "P": {
+      "item": "hbm1201resource:plate_steel"
+    },
+    "M": {
+      "item": "hbm1201resource:motor"
+    },
+    "T": {
+      "item": "hbm1201resource:tank_steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:machine_intake",
+    "count": 1
+  }
+}

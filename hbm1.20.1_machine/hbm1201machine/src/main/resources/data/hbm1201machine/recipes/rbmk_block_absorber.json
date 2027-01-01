@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SBS",
+    "BSB",
+    "SBS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:ingots/steel"
+    },
+    "B": {
+      "tag": "forge:ingots/boron"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:rbmk_absorber",
+    "count": 4
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Steam Engine",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_steam_engine",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The earliest way of making power out of $(l:fluids/steam)steam$(), usually from a $(l:machines/boiler)boiler$(). Outputs $(l:fluids/steam)low-pressure steam$(), which either has to be vented or $(l:machines/condenser)condensed$() back into water.$(br2)Can only handle regular pressure steam, higher pressures require a steam turbine."
+    }
+  ]
+}

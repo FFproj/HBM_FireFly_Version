@@ -1,0 +1,12 @@
+{
+  "name": "有机溶剂",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "将任意$(l:fluids/naphtha)石脑油$()变体与$(l:fluids/aromatic_hydrocarbons)芳香烃$()混合可获得有机溶剂。用途包括基岩矿处理和高级电路生产。"
+    }
+  ]
+}

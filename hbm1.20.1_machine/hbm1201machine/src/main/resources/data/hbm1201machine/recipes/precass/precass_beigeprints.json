@@ -1,0 +1,31 @@
+{
+  "type": "hbm1201machine:precass",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "minecraft:paper"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:cinnebar"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:pufferfish"
+      },
+      "count": 8
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201resource:blueprint_folder_beige",
+      "count": 1
+    }
+  ],
+  "duration": 6000,
+  "power": 50000
+}

@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:powder_magtung",
+    "hbm1201resource:powder_magnetized_tungsten"
+  ]
+}

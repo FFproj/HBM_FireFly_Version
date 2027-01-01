@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "CPC",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:ingots/tcalloy"
+    },
+    "C": {
+      "item": "hbm1201resource:ingot_pc"
+    },
+    "P": {
+      "item": "hbm1201resource:motor"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:part_generic_piston_electric",
+    "count": 4
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "type": "hbm1201machine:silex",
+  "input": {
+    "item": "hbm1201machine:rbmk_pellet_pu238be"
+  },
+  "pellet_stage": 9,
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser": "IR",
+  "outputs": [
+    {
+      "item": "hbm1201resource:powder_xe135_tiny",
+      "count": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm1201resource:nugget_pu238",
+      "count": 1,
+      "weight": 4
+    },
+    {
+      "item": "hbm1201resource:nugget_beryllium",
+      "count": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm1201resource:nugget_lead",
+      "count": 1,
+      "weight": 23
+    },
+    {
+      "item": "hbm1201resource:nuclear_waste_tiny",
+      "count": 1,
+      "weight": 22
+    },
+    {
+      "item": "hbm1201resource:powder_coal_tiny",
+      "count": 1,
+      "weight": 45
+    }
+  ]
+}

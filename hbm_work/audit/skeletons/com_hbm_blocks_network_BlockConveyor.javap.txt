@@ -1,0 +1,82 @@
+Compiled from "BlockConveyor.java"
+public class com.hbm.blocks.network.BlockConveyor extends com.hbm.blocks.network.BlockConveyorBendable {
+  public com.hbm.blocks.network.BlockConveyor();
+    Code:
+       0: aload_0
+       1: invokespecial #14                 // Method com/hbm/blocks/network/BlockConveyorBendable."<init>":()V
+       4: return
+
+  public net.minecraft.item.Item func_149650_a(int, java.util.Random, int);
+    Code:
+       0: getstatic     #24                 // Field com/hbm/items/ModItems.conveyor_wand:Lnet/minecraft/item/Item;
+       3: areturn
+
+  public boolean onScrew(net.minecraft.world.World, net.minecraft.entity.player.EntityPlayer, int, int, int, int, float, float, float, api.hbm.block.IToolable$ToolType);
+    Code:
+       0: aload         10
+       2: getstatic     #35                 // Field api/hbm/block/IToolable$ToolType.SCREWDRIVER:Lapi/hbm/block/IToolable$ToolType;
+       5: if_acmpeq     10
+       8: iconst_0
+       9: ireturn
+      10: aload_1
+      11: iload_3
+      12: iload         4
+      14: iload         5
+      16: invokevirtual #41                 // Method net/minecraft/world/World.func_72805_g:(III)I
+      19: istore        11
+      21: iload         11
+      23: istore        12
+      25: aload_0
+      26: iload         11
+      28: invokevirtual #45                 // Method getPathDirection:(I)I
+      31: istore        13
+      33: aload_2
+      34: invokevirtual #51                 // Method net/minecraft/entity/player/EntityPlayer.func_70093_af:()Z
+      37: ifne          83
+      40: iload         11
+      42: bipush        9
+      44: if_icmple     50
+      47: iinc          11, -8
+      50: iload         11
+      52: iconst_5
+      53: if_icmple     59
+      56: iinc          11, -4
+      59: iload         11
+      61: invokestatic  #57                 // Method net/minecraftforge/common/util/ForgeDirection.getOrientation:(I)Lnet/minecraftforge/common/util/ForgeDirection;
+      64: getstatic     #61                 // Field net/minecraftforge/common/util/ForgeDirection.UP:Lnet/minecraftforge/common/util/ForgeDirection;
+      67: invokevirtual #65                 // Method net/minecraftforge/common/util/ForgeDirection.getRotation:(Lnet/minecraftforge/common/util/ForgeDirection;)Lnet/minecraftforge/common/util/ForgeDirection;
+      70: invokevirtual #69                 // Method net/minecraftforge/common/util/ForgeDirection.ordinal:()I
+      73: iload         13
+      75: iconst_4
+      76: imul
+      77: iadd
+      78: istore        12
+      80: goto          116
+      83: iload         13
+      85: iconst_2
+      86: if_icmpge     95
+      89: iinc          12, 4
+      92: goto          116
+      95: iinc          12, -8
+      98: aload_1
+      99: iload_3
+     100: iload         4
+     102: iload         5
+     104: getstatic     #75                 // Field com/hbm/blocks/ModBlocks.conveyor_lift:Lnet/minecraft/block/Block;
+     107: iload         12
+     109: iconst_3
+     110: invokevirtual #79                 // Method net/minecraft/world/World.func_147465_d:(IIILnet/minecraft/block/Block;II)Z
+     113: pop
+     114: iconst_1
+     115: ireturn
+     116: aload_1
+     117: iload_3
+     118: iload         4
+     120: iload         5
+     122: iload         12
+     124: iconst_3
+     125: invokevirtual #83                 // Method net/minecraft/world/World.func_72921_c:(IIIII)Z
+     128: pop
+     129: iconst_1
+     130: ireturn
+}

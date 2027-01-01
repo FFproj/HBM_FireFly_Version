@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:gas_centrifuge",
+  "stage": "MUD",
+  "consumed": 1000,
+  "produced": 500,
+  "output": "MUD_HEAVY",
+  "high_speed": false,
+  "results": [
+    { "item": "hbm1201resource:powder_lead", "count": 1 },
+    { "item": "hbm1201resource:dust", "count": 1 }
+  ]
+}

@@ -1,0 +1,113 @@
+Compiled from "GUISoyuzCapsule.java"
+public class com.hbm.inventory.gui.GUISoyuzCapsule extends net.minecraft.client.gui.inventory.GuiContainer {
+  private static net.minecraft.util.ResourceLocation texture;
+
+  private com.hbm.tileentity.machine.storage.TileEntitySoyuzCapsule diFurnace;
+
+  public com.hbm.inventory.gui.GUISoyuzCapsule(net.minecraft.entity.player.InventoryPlayer, com.hbm.tileentity.machine.storage.TileEntitySoyuzCapsule);
+    Code:
+       0: aload_0
+       1: new           #13                 // class com/hbm/inventory/container/ContainerSoyuzCapsule
+       4: dup
+       5: aload_1
+       6: aload_2
+       7: invokespecial #15                 // Method com/hbm/inventory/container/ContainerSoyuzCapsule."<init>":(Lnet/minecraft/entity/player/InventoryPlayer;Lcom/hbm/tileentity/machine/storage/TileEntitySoyuzCapsule;)V
+      10: invokespecial #18                 // Method net/minecraft/client/gui/inventory/GuiContainer."<init>":(Lnet/minecraft/inventory/Container;)V
+      13: aload_0
+      14: aload_2
+      15: putfield      #20                 // Field diFurnace:Lcom/hbm/tileentity/machine/storage/TileEntitySoyuzCapsule;
+      18: aload_0
+      19: sipush        176
+      22: putfield      #24                 // Field field_146999_f:I
+      25: aload_0
+      26: sipush        168
+      29: putfield      #27                 // Field field_147000_g:I
+      32: return
+
+  protected void func_146979_b(int, int);
+    Code:
+       0: aload_0
+       1: getfield      #20                 // Field diFurnace:Lcom/hbm/tileentity/machine/storage/TileEntitySoyuzCapsule;
+       4: invokevirtual #40                 // Method com/hbm/tileentity/machine/storage/TileEntitySoyuzCapsule.func_145818_k_:()Z
+       7: ifeq          20
+      10: aload_0
+      11: getfield      #20                 // Field diFurnace:Lcom/hbm/tileentity/machine/storage/TileEntitySoyuzCapsule;
+      14: invokevirtual #44                 // Method com/hbm/tileentity/machine/storage/TileEntitySoyuzCapsule.func_145825_b:()Ljava/lang/String;
+      17: goto          34
+      20: aload_0
+      21: getfield      #20                 // Field diFurnace:Lcom/hbm/tileentity/machine/storage/TileEntitySoyuzCapsule;
+      24: invokevirtual #44                 // Method com/hbm/tileentity/machine/storage/TileEntitySoyuzCapsule.func_145825_b:()Ljava/lang/String;
+      27: iconst_0
+      28: anewarray     #46                 // class java/lang/Object
+      31: invokestatic  #52                 // Method net/minecraft/client/resources/I18n.func_135052_a:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      34: astore_3
+      35: aload_0
+      36: getfield      #58                 // Field field_146289_q:Lnet/minecraft/client/gui/FontRenderer;
+      39: aload_3
+      40: aload_0
+      41: getfield      #24                 // Field field_146999_f:I
+      44: iconst_2
+      45: idiv
+      46: aload_0
+      47: getfield      #58                 // Field field_146289_q:Lnet/minecraft/client/gui/FontRenderer;
+      50: aload_3
+      51: invokevirtual #64                 // Method net/minecraft/client/gui/FontRenderer.func_78256_a:(Ljava/lang/String;)I
+      54: iconst_2
+      55: idiv
+      56: isub
+      57: bipush        6
+      59: ldc           #65                 // int 4210752
+      61: invokevirtual #69                 // Method net/minecraft/client/gui/FontRenderer.func_78276_b:(Ljava/lang/String;III)I
+      64: pop
+      65: aload_0
+      66: getfield      #58                 // Field field_146289_q:Lnet/minecraft/client/gui/FontRenderer;
+      69: ldc           #71                 // String container.inventory
+      71: iconst_0
+      72: anewarray     #46                 // class java/lang/Object
+      75: invokestatic  #52                 // Method net/minecraft/client/resources/I18n.func_135052_a:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      78: bipush        8
+      80: aload_0
+      81: getfield      #27                 // Field field_147000_g:I
+      84: bipush        96
+      86: isub
+      87: iconst_2
+      88: iadd
+      89: ldc           #65                 // int 4210752
+      91: invokevirtual #69                 // Method net/minecraft/client/gui/FontRenderer.func_78276_b:(Ljava/lang/String;III)I
+      94: pop
+      95: return
+
+  protected void func_146976_a(float, int, int);
+    Code:
+       0: fconst_1
+       1: fconst_1
+       2: fconst_1
+       3: fconst_1
+       4: invokestatic  #83                 // Method org/lwjgl/opengl/GL11.glColor4f:(FFFF)V
+       7: invokestatic  #89                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      10: invokevirtual #93                 // Method net/minecraft/client/Minecraft.func_110434_K:()Lnet/minecraft/client/renderer/texture/TextureManager;
+      13: getstatic     #95                 // Field texture:Lnet/minecraft/util/ResourceLocation;
+      16: invokevirtual #101                // Method net/minecraft/client/renderer/texture/TextureManager.func_110577_a:(Lnet/minecraft/util/ResourceLocation;)V
+      19: aload_0
+      20: aload_0
+      21: getfield      #104                // Field field_147003_i:I
+      24: aload_0
+      25: getfield      #107                // Field field_147009_r:I
+      28: iconst_0
+      29: iconst_0
+      30: aload_0
+      31: getfield      #24                 // Field field_146999_f:I
+      34: aload_0
+      35: getfield      #27                 // Field field_147000_g:I
+      38: invokevirtual #111                // Method func_73729_b:(IIIIII)V
+      41: return
+
+  static {};
+    Code:
+       0: new           #119                // class net/minecraft/util/ResourceLocation
+       3: dup
+       4: ldc           #121                // String hbm:textures/gui/gui_soyuz_capsule.png
+       6: invokespecial #124                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;)V
+       9: putstatic     #95                 // Field texture:Lnet/minecraft/util/ResourceLocation;
+      12: return
+}

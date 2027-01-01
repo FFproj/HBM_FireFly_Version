@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  A",
+    "#C#",
+    "#B#"
+  ],
+  "key": {
+    "A": {
+      "item": "hbm1201resource:plate_lead"
+    },
+    "#": {
+      "item": "hbm1201resource:ingot_polymer"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_advanced"
+    },
+    "B": {
+      "item": "hbm1201machine:designator"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:designator_manual"
+  }
+}

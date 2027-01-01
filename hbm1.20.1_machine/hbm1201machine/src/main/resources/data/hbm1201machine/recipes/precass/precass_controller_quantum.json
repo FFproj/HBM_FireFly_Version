@@ -1,0 +1,17 @@
+{
+  "type": "hbm1201machine:precass",
+  "inputs": [
+    { "ingredient": { "item": "hbm1201resource:circuit_chip_quantum" }, "count": 16 },
+    { "ingredient": { "item": "hbm1201resource:circuit_chip_bismoid" }, "count": 48 },
+    { "ingredient": { "item": "hbm1201resource:circuit_atomic_clock" }, "count": 8 },
+    { "ingredient": { "item": "hbm1201resource:circuit_controller_advanced" }, "count": 2 },
+    { "ingredient": { "item": "hbm1201resource:upgrade_overdrive_1" }, "count": 1 },
+    { "ingredient": { "tag": "forge:wires/lead" }, "count": 32 }
+  ],
+  "fluid_input": { "fluid": "hbm1201resource:perfluoromethyl_cold", "amount": 6000 },
+  "outputs": [
+    { "item": "hbm1201resource:circuit_controller_quantum", "count": 1 }
+  ],
+  "duration": 600,
+  "power": 250000
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "III",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "item": "hbm1201resource:plate_iron"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:mask_of_infamy",
+    "count": 1
+  }
+}

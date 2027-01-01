@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hbm1201machine:block/icf/struct_icf_core"
+    },
+    "facing=east": {
+      "model": "hbm1201machine:block/icf/struct_icf_core"
+    },
+    "facing=south": {
+      "model": "hbm1201machine:block/icf/struct_icf_core"
+    },
+    "facing=west": {
+      "model": "hbm1201machine:block/icf/struct_icf_core"
+    }
+  }
+}

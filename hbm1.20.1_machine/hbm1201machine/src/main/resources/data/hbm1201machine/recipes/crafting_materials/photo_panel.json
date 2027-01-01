@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "IPI",
+    " C "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "I": {
+      "item": "hbm1201resource:plate_polymer"
+    },
+    "P": {
+      "item": "hbm1201resource:billet_silicon"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_pcb"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:photo_panel",
+    "count": 1
+  }
+}

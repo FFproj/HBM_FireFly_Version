@@ -1,0 +1,29 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/tcalloy"
+      },
+      "count": 20
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/desh"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/rubber"
+      },
+      "count": 8
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:drillbit_tcalloy",
+    "count": 1
+  },
+  "duration": 100,
+  "power": 100
+}

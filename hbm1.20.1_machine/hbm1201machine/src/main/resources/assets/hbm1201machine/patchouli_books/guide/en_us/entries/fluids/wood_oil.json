@@ -1,0 +1,12 @@
+{
+  "name": "Wood Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Wood oil can be obtained by as a byproduct from logs, saplings, or sawdust briquettes in a $(l:machines/comboven)combination oven$(). It may be used to produce additional $(l:fluids/heating_oil)heating oil$() and $(l:fluids/aromatic_hydrocarbons)aromatic hydrocarbons$() through $(l:machines/crackingtower)cracking$() or radiolysis. It can also be mixed with $(l:fluids/fish_oil)fish oil$() or $(l:fluids/sunflower_seed_oil)sunflower seed oil$() to make $(l:fluids/biofuel)biofuel$()."
+    }
+  ]
+}

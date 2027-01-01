@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:crystal_rare"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:powder_desh_mix",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:powder_desh_mix",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:nugget_zirconium",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:nugget_zirconium",
+      "count": 2
+    }
+  ]
+}

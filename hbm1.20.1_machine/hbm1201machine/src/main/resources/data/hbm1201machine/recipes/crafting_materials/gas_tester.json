@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G",
+    "C",
+    "I"
+  ],
+  "key": {
+    "G": {
+      "item": "hbm1201resource:plate_gold"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_vacuum_tube"
+    },
+    "I": {
+      "item": "hbm1201resource:plate_iron"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:gas_tester",
+    "count": 1
+  }
+}

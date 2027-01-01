@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:billet_pb209"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:nugget_pb209",
+    "count": 6
+  }
+}

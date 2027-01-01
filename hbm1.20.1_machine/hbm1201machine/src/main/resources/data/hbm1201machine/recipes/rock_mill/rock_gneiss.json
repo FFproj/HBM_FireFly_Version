@@ -1,0 +1,18 @@
+{
+  "type": "hbm1201machine:rock_mill",
+  "duration": 200,
+  "power": 25,
+  "item_inputs": [
+    { "item": "hbm1201resource:stone_gneiss", "count": 1 }
+  ],
+  "fluid_input": { "fluid": "minecraft:water", "amount": 250 },
+  "chance_outputs": [
+    { "item": "minecraft:gravel", "count": 1, "weight": 50 },
+    { "item": "minecraft:sand", "count": 1, "weight": 10 },
+    { "item": "hbm1201resource:powder_lithium", "count": 1, "weight": 25 },
+    { "item": "hbm1201resource:powder_niobium", "count": 1, "weight": 5 },
+    { "item": "hbm1201resource:powder_uranium", "count": 1, "weight": 5 },
+    { "item": "hbm1201resource:powder_gold", "count": 1, "weight": 5 }
+  ],
+  "fluid_output": { "fluid": "hbm1201resource:colloid", "amount": 250 }
+}

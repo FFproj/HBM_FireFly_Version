@@ -1,0 +1,12 @@
+{
+  "name": "Cinnabar",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:gem_cinnabar",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Rare ore. Can be $(l:machines/acidizer)acidized$() into 375mB worth of $(l:fluids/mercury)mercury$() drops, or $(l:machines/comboven)combination smelted$() into 100mB of mercury and some sulfur. Mainly exists as an early means to get mercury for $(l:materials/desh)desh$() production."
+    }
+  ]
+}

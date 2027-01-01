@@ -1,0 +1,14 @@
+  PASS GasFlareBehavior.java present
+  PASS GasFlareMenu.java present
+  PASS GasFlareScreen.java present
+  PASS gui_flare_stack.png present
+  PASS behavior registered
+  PASS screen registered
+  PASS no server/recipe exceptions
+  PASS burning gas generated FE: 0, 40, 0 has the following block data: 10500L
+  PASS burn mode drained gas to 2940 mB
+  PASS vent mode drained gas (0 mB left)
+  PASS vent mode generated no FE
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/flare-20261104-160001.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/flare-20261104-160001.rcon.txt
+[flare] PASS

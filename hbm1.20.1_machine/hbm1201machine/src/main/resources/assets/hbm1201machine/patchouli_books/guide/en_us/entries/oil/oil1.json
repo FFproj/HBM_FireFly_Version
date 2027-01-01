@@ -1,0 +1,24 @@
+{
+  "name": "Basic Oil Processing",
+  "category": "hbm1201machine:oil",
+  "icon": "hbm1201machine:machine_refinery",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Basic oil processing (\"Oil 1\") involves separating $(l:fluids/crude_oil)crude oil$() using a $(l:machines/refinery)refinery$().$(br2)For this you will need:$(br)$(l:machines/boiler)Boiler$()$(br)$(l:machines/heatsource)External Heat Source$()$(br)$(l:machines/refinery)Oil Refinery$()$(br)$(l:machines/fractioning)Fractioning Tower$()$(br2)Connect your source of crude oil to the boiler. Set the boiler's input type to crude oil by right-clicking it with a fluid identifier. Power up the boiler using a heat source (like a $(l:machines/firebox)firebox$()) and pipe the resulting hot crude oil into the refinery."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Most resulting oils can be split once more with a fractioning tower. Once again use a fluid identifier to set the fractioning tower's input type, then connect it with the refinery."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "This process will yield the following fluids:$(br)$(l:fluids/petroleum_gas)Petroleum Gas$() (for plastics and various other uses)$(br)$(l:fluids/bitumen)Bitumen$() (for asphalt)$(br)$(l:fluids/heating_oil)Heating Oil$() (mostly for burning)$(br)$(l:fluids/industrial_oil)Industrial Oil$() (may be processed into $(l:fluids/petroil)petroil$())$(br)$(l:fluids/engine_lubricant)Engine Lubricant$() (for various uses)$(br)$(l:fluids/diesel)Diesel$() (powerful early engine $(l:fluids/type_fuels)fuel$())$(br)$(l:fluids/kerosene)Kerosene$() (powerful $(l:fluids/type_fuels)fuel$())"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "These resources enable the creation of some new materials:$(br)$(l:materials/polymer)Polymer$() from $(l:fluids/petroleum_gas)petroleum gas$()$(br)$(l:fluids/gasoline)Gasoline$() out of $(l:fluids/naphtha)naphtha$()$(br)$(l:materials/desh)Desh$() using $(l:fluids/light_oil)light oil$()$(br)$(l:fluids/lpg)LPG$(), a compressed form of $(l:fluids/petroleum_gas)petroleum gas$(), powerful $(l:fluids/type_fuels)fuel$()"
+    }
+  ]
+}

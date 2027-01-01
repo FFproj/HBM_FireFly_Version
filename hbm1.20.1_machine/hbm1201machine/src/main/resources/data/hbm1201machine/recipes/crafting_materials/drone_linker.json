@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "T",
+    "C"
+  ],
+  "key": {
+    "T": {
+      "item": "hbm1201resource:drone_waypoint"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_basic"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:drone_linker",
+    "count": 1
+  }
+}

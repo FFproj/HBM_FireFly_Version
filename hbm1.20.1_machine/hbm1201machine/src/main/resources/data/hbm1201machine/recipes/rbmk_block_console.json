@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SCS",
+    "GLG",
+    "SRS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:ingots/steel"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_basic"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "L": {
+      "tag": "forge:ingots/lead"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:rbmk_console",
+    "count": 1
+  }
+}

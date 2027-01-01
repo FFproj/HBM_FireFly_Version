@@ -1,0 +1,12 @@
+{
+  "name": "紫铜（Minecraft Grade Copper / Red Copper）",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_red_copper",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "由铜与红石按等量在$(l:machines/blastfurnace)高炉$()中炼成的合金。几乎所有电气设备都会用到，常以线材形式使用。"
+    }
+  ]
+}

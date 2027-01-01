@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C",
+    "T",
+    "C"
+  ],
+  "key": {
+    "C": {
+      "tag": "forge:ingots/desh"
+    },
+    "T": {
+      "tag": "forge:ingots/tungsten"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:arc_electrode_desh"
+  }
+}

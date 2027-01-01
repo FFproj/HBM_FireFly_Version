@@ -1,0 +1,12 @@
+{
+  "name": "无线红石中继卫星",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "中继卫星可以将$(l:advanced/redstoneoverradio)无线红石$()信号发送到其他维度。它只作为发射器，不能接收其他维度的信号。$(br2)* '$(e)relay $(e)<dimension> $(e)<channel> $(e)<signal>$()' 会使用指定的频道和信号内容，在选定维度中创建信号。维度 ID 为数字：主世界为 0，下界为 -1，末地为 1。"
+    }
+  ]
+}

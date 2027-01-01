@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "hbm1201nuclear:melon_schrabidium"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:giant_melon_schrabidium",
+    "count": 1
+  }
+}

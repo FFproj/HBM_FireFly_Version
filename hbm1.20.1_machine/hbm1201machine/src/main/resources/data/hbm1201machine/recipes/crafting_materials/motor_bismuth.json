@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BCB",
+    "SDS",
+    "BCB"
+  ],
+  "key": {
+    "B": {
+      "tag": "forge:nuggets/bismuth"
+    },
+    "C": {
+      "tag": "forge:wires/dense_neodymium"
+    },
+    "S": {
+      "tag": "forge:plates/cast_steel"
+    },
+    "D": {
+      "tag": "forge:ingots/dura_steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:motor_bismuth"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hbm1201machine:block/rbmk_crane_console" },
+    "facing=east": { "model": "hbm1201machine:block/rbmk_crane_console" },
+    "facing=south": { "model": "hbm1201machine:block/rbmk_crane_console" },
+    "facing=west": { "model": "hbm1201machine:block/rbmk_crane_console" }
+  }
+}

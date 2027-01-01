@@ -1,0 +1,58 @@
+machine	block.hbm1201machine.machine_bat9000	tile.machine_bat9000.name	Big-Ass Tank 9000	Big-Ass Tank 9000 (LEGACY)
+machine	block.hbm1201machine.machine_difurnace_extension	tile.machine_difurnace_extension.name	Blast Furnace Extension	Blast Furnace Extension (LEGACY)
+machine	block.hbm1201machine.machine_turbine	tile.machine_turbine.name	Steam Turbine	Steam Turbine (LEGACY)
+machine	item.hbm1201machine.sat_miner	item.sat_miner.name	Asteroid Mining Ship	Asteroid Mining Ship (LEGACY)
+machine	item.hbm1201machine.missile_soyuz.desc	item.missile_soyuz.name	A powerful launch vehicle.	Soyuz-FG
+machine	item.hbm1201machine.missile_soyuz.skin.0	item.missile_soyuz.name	Original	Soyuz-FG
+machine	item.hbm1201machine.missile_soyuz.skin.1	item.missile_soyuz.name	Luna	Soyuz-FG
+machine	item.hbm1201machine.missile_soyuz.skin.2	item.missile_soyuz.name	War	Soyuz-FG
+machine	item.hbm1201machine.missile_soyuz_lander.desc	item.missile_soyuz_lander.name	Doubles as a crappy lander!	Orbital Module
+machine	item.hbm1201machine.sat_mapper	item.sat_mapper.name	Surface Mapping Satellite	Surface Mapping Satellite (LEGACY)
+machine	item.hbm1201machine.sat_scanner	item.sat_scanner.name	Satellite with Depth-Resource Scanning Module	Satellite with Depth-Resource Scanning Module (LEGACY)
+machine	item.hbm1201machine.sat_radar	item.sat_radar.name	Radar Survey Satellite	Radar Survey Satellite (LEGACY)
+machine	item.hbm1201machine.sat_laser	item.sat_laser.name	Orbital Death Ray	Orbital Death Ray (LEGACY)
+machine	item.hbm1201machine.sat_resonator	item.sat_resonator.name	Xenium Resonator Satellite	Xenium Resonator Satellite (LEGACY)
+machine	item.hbm1201machine.sat_foeq	item.sat_foeq.name	PEAF - Mk.I FOEQ Duna Probe with experimental Nuclear Propul	PEAF - Mk.I FOEQ Duna Probe with experimental Nuclear Propul
+machine	item.hbm1201machine.sat_lunar_miner	item.sat_lunar_miner.name	Lunar Mining Ship	Lunar Mining Ship (LEGACY)
+machine	item.hbm1201machine.mirror_tool.linked	item.mirror_tool.name	Solar boiler linked	Mirror Adjustment Tool
+machine	item.hbm1201machine.mirror_tool.aimed	item.mirror_tool.name	Mirror aimed at the boiler	Mirror Adjustment Tool
+machine	item.hbm1201machine.mirror_tool.reach	item.mirror_tool.name	Target out of range (max 100 blocks)	Mirror Adjustment Tool
+machine	item.hbm1201machine.mirror_tool.angle	item.mirror_tool.name	Mirror must be below the boiler	Mirror Adjustment Tool
+machine	item.hbm1201machine.rbmk_tool.desc	item.rbmk_tool.name	Right-click an RBMK column to link it, then right-click a co	RBMK Console Linking Device
+machine	item.hbm1201machine.rbmk_tool.linked	item.rbmk_tool.name	Linked to RBMK column at %s	RBMK Console Linking Device
+machine	item.hbm1201machine.rbmk_tool.set	item.rbmk_tool.name	Target set to %s	RBMK Console Linking Device
+machine	item.hbm1201machine.rbmk_tool.rotated	item.rbmk_tool.name	Display rotated to %s degrees	RBMK Console Linking Device
+machine	item.hbm1201machine.rbmk_tool.linked_at	item.rbmk_tool.name	Linked: %s	RBMK Console Linking Device
+machine	item.hbm1201machine.rbmk_tool.crane_set	item.rbmk_tool.name	Crane centred on %s	RBMK Console Linking Device
+machine	rbmk.column.control	rbmk.control.level	Control rods	%s
+machine	rbmk.column.boiler	rbmk.boiler.water	Steam channel	Feedwater: %s / %s
+nuclear	item.hbm1201nuclear.gas_mask.no_filter	item.gas_mask.name	No filter installed	Gas Mask
+nuclear	item.hbm1201nuclear.gas_mask.filter	item.gas_mask.name	Filter: %s	Gas Mask
+nuclear	item.hbm1201nuclear.gas_mask.blacklist	item.gas_mask.name	Does not block every gas hazard	Gas Mask
+nuclear	item.hbm1201nuclear.detonator.tooltip.set	item.detonator.name	Shift right-click to set position,	Detonator
+nuclear	item.hbm1201nuclear.detonator.tooltip.detonate	item.detonator.name	right-click to detonate!	Detonator
+nuclear	item.hbm1201nuclear.detonator.position_set	item.detonator.name	Position set!	Detonator
+nuclear	item.hbm1201nuclear.detonator.no_position	item.detonator.name	No position set!	Detonator
+nuclear	item.hbm1201nuclear.detonator.linked	item.detonator.name	Linked to %s, %s, %s	Detonator
+nuclear	item.hbm1201nuclear.detonator_multi.tooltip.add	item.detonator_multi.name	Shift right-click block to add position,	Multi Detonator
+nuclear	item.hbm1201nuclear.detonator_multi.tooltip.detonate	item.detonator_multi.name	right-click to detonate!	Multi Detonator
+nuclear	item.hbm1201nuclear.detonator_multi.tooltip.clear	item.detonator_multi.name	Shift right-click in the air to clear positions.	Multi Detonator
+nuclear	item.hbm1201nuclear.detonator_multi.position_added	item.detonator_multi.name	Position added!	Multi Detonator
+nuclear	item.hbm1201nuclear.detonator_multi.cleared	item.detonator_multi.name	Locations cleared!	Multi Detonator
+nuclear	item.hbm1201nuclear.detonator_multi.triggered	item.detonator_multi.name	Triggered %s/%s!	Multi Detonator
+nuclear	item.hbm1201nuclear.detonator_laser.tooltip	item.detonator_laser.name	Aim & click to detonate!	Laser Detonator
+nuclear	item.hbm1201nuclear.detonator_deadman.tooltip.set	item.detonator_deadman.name	Shift right-click to set position,	Dead Man's Detonator
+nuclear	item.hbm1201nuclear.detonator_deadman.tooltip.drop	item.detonator_deadman.name	drop to detonate!	Dead Man's Detonator
+nuclear	item.hbm1201nuclear.detonator_de.tooltip	item.detonator_de.name	Explodes when dropped!	Dead Man's Explosive
+nuclear	item.hbm1201nuclear.igniter.tooltip	item.igniter.name	Used by right-clicking the Prototype	Igniter
+nuclear	item.hbm1201nuclear.defuser.tooltip	item.defuser.name	Right-click a landmine to disarm it	High-Tech Bomb Defusing Device
+resource	item.hbm1201resource.steel_plate	item.steel_plate.name	Steel Plate (Legacy)	Steel Chestplate
+resource	item.hbm1201resource.nugget_mercury	item.nugget_mercury.name	Tiny Drop of Mercury	Drop of Mercury
+resource	item.hbm1201resource.canister_full.empty	item.canister_full.name	Empty Canister	Canister:
+resource	item.hbm1201resource.gas_full.empty	item.gas_full.name	Empty Gas Tank	Gas Tank:
+resource	item.hbm1201resource.fluid_tank_full.empty	item.fluid_tank_full.name	Empty Universal Fluid Tank	Universal Fluid Tank: %s
+resource	item.hbm1201resource.fluid_tank_lead_full.empty	item.fluid_tank_lead_full.name	Empty Hazardous Material Tank	Hazardous Material Tank: %s
+resource	item.hbm1201resource.battery_lithium	item.battery_lithium.name	Lithium-Ion Battery	Lithium-Ion Battery (LEGACY)
+resource	item.hbm1201resource.battery_schrabidium	item.battery_schrabidium.name	Schrabidium Battery	Schrabidium Battery (LEGACY)
+resource	item.hbm1201resource.fluid_barrel_full.empty	item.fluid_barrel_full.name	Empty Barrel	Fluid Barrel: %s
+resource	item.hbm1201resource.fluid_barrel_infinite.empty	item.fluid_barrel_infinite.name	Infinite Barrel (untyped)	Infinite Fluid Barrel

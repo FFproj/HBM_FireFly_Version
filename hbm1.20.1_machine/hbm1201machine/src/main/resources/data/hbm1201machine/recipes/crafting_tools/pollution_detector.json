@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SFS",
+    "SCS",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "hbm1201resource:plate_steel"
+    },
+    "F": {
+      "item": "hbm1201resource:filter_coal"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_vacuum_tube"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:pollution_detector"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "硝酸甘油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "将硝酸与$(l:fluids/fish_oil)鱼油$()或$(l:fluids/petroleum_gas)石油气$()混合可制得硝酸甘油。通过$(l:machines/acidizer)酸浸$()与石英粉混合可生产炸药，与锯末混合可生产柯达火药。"
+    }
+  ]
+}

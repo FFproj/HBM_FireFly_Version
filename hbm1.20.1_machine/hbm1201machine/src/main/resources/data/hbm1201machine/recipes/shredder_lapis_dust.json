@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:shredder",
+  "ingredient": {
+    "tag": "forge:dusts/lapis"
+  },
+  "result": {
+    "item": "hbm1201resource:powder_cobalt_tiny",
+    "count": 1
+  }
+}

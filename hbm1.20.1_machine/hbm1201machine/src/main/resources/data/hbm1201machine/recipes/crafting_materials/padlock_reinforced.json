@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "PBP",
+    "PDP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/dura_steel"
+    },
+    "D": {
+      "item": "hbm1201resource:plate_desh"
+    },
+    "B": {
+      "item": "hbm1201resource:bolt_dura"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:padlock_reinforced"
+  }
+}

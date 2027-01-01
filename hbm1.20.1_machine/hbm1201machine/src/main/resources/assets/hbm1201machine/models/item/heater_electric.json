@@ -1,0 +1,99 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/heater_electric.obj",
+  "mtl_override": "hbm1201machine:models/machines/heater_electric.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": {
+    "particle": "hbm1201machine:block/heater_electric"
+  },
+  "render_type": "cutout",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        1.0199,
+        -0.51,
+        0.8833
+      ],
+      "scale": [
+        0.2061,
+        0.2061,
+        0.2061
+      ]
+    },
+    "ground": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        1.0199,
+        -0.51,
+        0.8833
+      ],
+      "scale": [
+        0.2061,
+        0.2061,
+        0.2061
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        1.0199,
+        -0.51,
+        0.8833
+      ],
+      "scale": [
+        0.2061,
+        0.2061,
+        0.2061
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        1.0199,
+        -0.51,
+        0.8833
+      ],
+      "scale": [
+        0.2061,
+        0.2061,
+        0.2061
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        1.0199,
+        -0.51,
+        0.8833
+      ],
+      "scale": [
+        0.2061,
+        0.2061,
+        0.2061
+      ]
+    }
+  }
+}

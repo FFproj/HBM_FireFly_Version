@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/steel"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/tungsten"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:drillbit_steel",
+    "count": 1
+  },
+  "duration": 100,
+  "power": 100
+}

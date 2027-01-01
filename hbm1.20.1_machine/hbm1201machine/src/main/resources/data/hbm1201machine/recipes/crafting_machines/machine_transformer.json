@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SCS",
+    "MDM",
+    "SCS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:iron_ingot"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_capacitor"
+    },
+    "M": {
+      "item": "hbm1201resource:coil_copper"
+    },
+    "D": {
+      "item": "hbm1201resource:wire_dense_mingrade"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:machine_transformer",
+    "count": 1
+  }
+}

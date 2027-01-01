@@ -1,0 +1,30 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 0] to be force loaded
+
+Changed the block at 0, 39, 0
+
+Changed the block at 0, 40, 0
+
+Modified block data of 0, 40, 0
+
+0, 39, 0 has the following block data: 0
+
+0, 40, 0 has the following block data: {Size: 2, Items: [{Slot: 0, id: "minecraft:coal", Count: 1b}]}
+
+0, 40, 0 has the following block data: 1934
+
+0, 39, 0 has the following block data: {ash_coal: 0, ash_misc: 0, ash_fly: 0, inventory: {Size: 5, Items: [{Slot: 0, id: "hbm1201resource:powder_ash_coal", Count: 1b}]}, ash_soot: 0, ash_wood: 0}
+
+Modified block data of 0, 40, 0
+
+0, 39, 0 has the following block data: 0
+
+0, 39, 0 has the following block data: {Size: 5, Items: [{Slot: 0, id: "hbm1201resource:powder_ash_coal", Count: 2b}]}
+
+Changed the block at 5, 39, 0
+
+Modified block data of 5, 39, 0
+
+5, 39, 0 has the following block data: {Size: 5, Items: [{Slot: 0, id: "hbm1201resource:powder_ash_wood", Count: 1b}]}
+
+Stopping the server
+

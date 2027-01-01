@@ -1,0 +1,12 @@
+{
+  "name": "焦化装置",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_coker",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "可以以不同的效率将多种油转化为$(l:materials/coke)石油焦炭$()。一般会产生一种副产物油，这种油可被处理为$(l:oil/oil2)裂化油产品$()。需要$(l:machines/heatsource)外部热源$()。"
+    }
+  ]
+}

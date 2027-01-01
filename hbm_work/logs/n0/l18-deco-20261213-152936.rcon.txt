@@ -1,0 +1,32 @@
+Changed the block at 0, -60, 4
+
+Test passed
+
+Changed the block at 4, -60, 4
+
+Test passed
+
+Changed the block at 8, -60, 4
+
+Test passed
+
+Changed the block at 12, -60, 4
+
+Test passed
+
+[hbm] recipe hbm1201machine:crafting_materials/block_smore present=true
+
+[hbm] recipe hbm1201machine:crafting_materials/ingot_smore_from_block present=true
+
+[hbm] recipe hbm1201machine:crafting_materials/block_insulator present=true
+
+[hbm] recipe hbm1201machine:crafting_materials/plate_polymer_from_insulator present=true
+
+[hbm] hbm1201resource:stone_porous visible=true
+
+[hbm] hbm1201resource:block_smore visible=true
+
+[hbm] hbm1201resource:block_insulator visible=true
+
+Stopping the server
+

@@ -1,0 +1,28 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 60,
+  "power": 5000,
+  "item_inputs": [
+    {
+      "item": "hbm1201resource:pellet_charged",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:sas3",
+      "amount": 2000
+    },
+    {
+      "fluid": "hbm1201resource:peroxide",
+      "amount": 2000
+    }
+  ],
+  "item_outputs": [],
+  "fluid_outputs": [
+    {
+      "fluid": "hbm1201resource:schrabidic",
+      "amount": 2000
+    }
+  ]
+}

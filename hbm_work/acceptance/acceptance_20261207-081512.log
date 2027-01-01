@@ -1,0 +1,352 @@
+acceptance 20261207-081512
+=== smoke_soyuz_launch 08:15:12 ===
+  PASS soyuz: countdown running (no rocket yet)
+  PASS soyuz: lift-off after the 600-tick countdown
+  PASS soyuz: satellite deployed above y=600
+  PASS soyuz: rocket discarded after deployment
+===== soyuz launch smoke: 0 failure(s) =====
+=== smoke_cans 08:17:06 ===
+  PASS no server/recipe exceptions
+  PASS canned beef properties
+  PASS canned slime properties
+  PASS canned recursion properties
+  PASS astronaut food tube properties
+  PASS can_key is registered as a non-food item
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/cans-20261207-081706.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/cans-20261207-081706.rcon.txt
+[cans] PASS
+=== smoke_drinks 08:19:17 ===
+  PASS no server/recipe exceptions
+  PASS nuka cola registered
+  PASS quantum registered
+  PASS fritz cola registered
+  PASS empty bottle is a plain item
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/drinks-20261207-081917.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/drinks-20261207-081917.rcon.txt
+[drinks] PASS
+=== smoke_brick_slabs 08:20:52 ===
+  PASS brick_concrete_slab
+  PASS brick_concrete_mossy_slab
+  PASS brick_concrete_cracked_slab
+  PASS brick_concrete_broken_slab
+  PASS brick_ducrete_slab
+  PASS brick_concrete_stairs
+  PASS brick_concrete_mossy_stairs
+  PASS brick_concrete_cracked_stairs
+  PASS brick_concrete_broken_stairs
+  PASS brick_ducrete_stairs
+  PASS no server/recipe exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/brick-slabs-20261207-082052.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/brick-slabs-20261207-082052.rcon.txt
+[brick-slabs] PASS
+=== smoke_forgotten 08:22:44 ===
+  PASS brick_forgotten
+  PASS brick_forgotten_lock
+  PASS no server/recipe exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/forgotten-20261207-082244.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/forgotten-20261207-082244.rcon.txt
+[forgotten] PASS
+=== smoke_spotlights 08:24:43 ===
+  PASS spotlight_incandescent
+  PASS spotlight_incandescent_off
+  PASS spotlight_fluoro
+  PASS spotlight_fluoro_off
+  PASS spotlight_halogen
+  PASS spotlight_halogen_off
+  PASS no server/recipe exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/spotlights-20261207-082443.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/spotlights-20261207-082443.rcon.txt
+[spotlights] PASS
+=== smoke_mush 08:26:03 ===
+  PASS mush block
+  PASS glowing stew item
+  PASS no server/recipe exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/mush-20261207-082603.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/mush-20261207-082603.rcon.txt
+[mush] PASS
+=== smoke_huge_mush 08:27:51 ===
+  PASS mushroom base stem
+  PASS mushroom stem
+  PASS mushroom cap
+  PASS no server/recipe exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/huge-mush-20261207-082751.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/huge-mush-20261207-082751.rcon.txt
+[huge-mush] PASS
+=== smoke_mush_soil 08:28:43 ===
+  PASS mushroom survives on waste earth
+  PASS no server/recipe exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/mush-soil-20261207-082843.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/mush-soil-20261207-082843.rcon.txt
+[mush-soil] PASS
+=== smoke_ecology_registration 08:30:02 ===
+  PASS block hbm1201nuclear:dirt_dead
+  PASS block hbm1201nuclear:dirt_oily
+  PASS block hbm1201nuclear:plant_dead
+  PASS block hbm1201nuclear:plant_flower
+  PASS block hbm1201nuclear:plant_tall
+  PASS block hbm1201nuclear:plant_reeds
+  PASS block hbm1201nuclear:scorched_amethyst_block
+  PASS block hbm1201nuclear:waste_amethyst_block
+  PASS block hbm1201nuclear:radiant_amethyst_block
+  PASS block hbm1201nuclear:budding_waste_amethyst
+  PASS block hbm1201nuclear:budding_radiant_amethyst
+  PASS block hbm1201nuclear:waste_amethyst_cluster
+  PASS block hbm1201nuclear:radiant_amethyst_cluster
+  PASS block hbm1201nuclear:scorched_calcite
+  PASS block hbm1201nuclear:waste_calcite
+  PASS block hbm1201nuclear:scorched_limestone
+  PASS block hbm1201nuclear:waste_limestone
+  PASS block hbm1201nuclear:irradiated_sculk
+  PASS block hbm1201nuclear:irradiated_sculk_vein
+  PASS block hbm1201nuclear:irradiated_sculk_catalyst
+  PASS block hbm1201nuclear:molten_amethyst
+  PASS block hbm1201nuclear:molten_sculk
+  PASS block hbm1201nuclear:giant_apple
+  PASS block hbm1201nuclear:giant_apple_schrabidium
+  PASS block hbm1201nuclear:golden_melon
+  PASS block hbm1201nuclear:wildfire_melon
+  PASS block hbm1201nuclear:giant_melon_schrabidium
+  PASS block hbm1201nuclear:irradiated_bamboo
+  PASS block hbm1201nuclear:irradiated_kelp
+  PASS block hbm1201nuclear:giant_pumpkin
+  PASS block hbm1201nuclear:giant_carved_pumpkin
+  PASS block hbm1201nuclear:sa_flame
+  PASS block hbm1201nuclear:explosion_cake
+  PASS block hbm1201resource:limestone
+  PASS block hbm1201nuclear:frozen_oak_log
+  PASS block hbm1201nuclear:frozen_oak_leaves
+  PASS block hbm1201nuclear:frozen_oak_planks
+  PASS block hbm1201nuclear:frozen_birch_log
+  PASS block hbm1201nuclear:frozen_birch_leaves
+  PASS block hbm1201nuclear:frozen_birch_planks
+  PASS block hbm1201nuclear:frozen_spruce_log
+  PASS block hbm1201nuclear:frozen_spruce_leaves
+  PASS block hbm1201nuclear:frozen_spruce_planks
+  PASS block hbm1201nuclear:frozen_jungle_log
+  PASS block hbm1201nuclear:frozen_jungle_leaves
+  PASS block hbm1201nuclear:frozen_jungle_planks
+  PASS block hbm1201nuclear:frozen_acacia_log
+  PASS block hbm1201nuclear:frozen_acacia_leaves
+  PASS block hbm1201nuclear:frozen_acacia_planks
+  PASS block hbm1201nuclear:frozen_dark_oak_log
+  PASS block hbm1201nuclear:frozen_dark_oak_leaves
+  PASS block hbm1201nuclear:frozen_dark_oak_planks
+  PASS block hbm1201nuclear:frozen_mangrove_log
+  PASS block hbm1201nuclear:frozen_mangrove_leaves
+  PASS block hbm1201nuclear:frozen_mangrove_planks
+  PASS block hbm1201nuclear:frozen_cherry_log
+  PASS block hbm1201nuclear:frozen_cherry_leaves
+  PASS block hbm1201nuclear:frozen_cherry_planks
+  PASS item instantiation
+  PASS entity hbm1201nuclear:wildfire_chicken
+  PASS entity hbm1201nuclear:wildfire_phantom
+  PASS entity hbm1201nuclear:sa328_chicken
+  PASS entity hbm1201nuclear:sa328_phantom
+  PASS no server/recipe exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/ecology-reg-20261207-083002.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/ecology-reg-20261207-083002.rcon.txt
+[ecology-reg] PASS
+=== smoke_ecology_stage 08:31:33 ===
+  PASS wither grass -> dirt_dead
+  PASS mycelium dirt changed
+  PASS stage selftest
+  PASS pollution -> FUNGUS
+  PASS no server exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/ecology-stage-20261207-083133.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/ecology-stage-20261207-083133.rcon.txt
+[ecology-stage] PASS
+=== smoke_radiation_ecology 08:33:02 ===
+  PASS amethyst -> waste
+  PASS sculk -> irradiated
+  PASS waste -> radiant
+  PASS no server exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/rad-ecology-20261207-083302.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/rad-ecology-20261207-083302.rcon.txt
+[rad-ecology] PASS
+=== smoke_sculk_ecology 08:34:38 ===
+  PASS sculk spread changed=1
+  PASS spread target is sculk
+  PASS sculk absorbed field 100.00 -> 99.96
+  PASS no server exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/sculk-eco-20261207-083438.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/sculk-eco-20261207-083438.rcon.txt
+[sculk-eco] PASS
+=== smoke_plant_variants 08:35:57 ===
+  PASS plant_dead variant 4
+  PASS plant_flower variant 5
+  PASS plant_tall lower
+  PASS plant_tall upper
+  PASS reeds bottom
+  PASS reeds mid
+  PASS reeds top
+  PASS no server exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/plant-variants-20261207-083557.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/plant-variants-20261207-083557.rcon.txt
+[plant-variants] PASS
+=== smoke_limestone_worldgen 08:37:03 ===
+  PASS limestone feature placed (Successfully filled 22 block(s))
+  PASS no worldgen exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/limestone-worldgen-20261207-083703.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/limestone-worldgen-20261207-083703.rcon.txt
+[limestone-worldgen] PASS
+=== smoke_cluster_worldgen 08:38:09 ===
+server exited
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+
+> Configure project :
+Java: 17.0.20.1, JVM: 17.0.20.1+1-LTS (Microsoft), Arch: amd64
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Gradle build daemon has been stopped: stop command received
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+> Task :compileJava
+=== smoke_depth_cluster_worldgen 08:38:36 ===
+  PASS cluster_depth_iron placed/executed
+  PASS cluster_depth_titanium placed/executed
+  PASS cluster_depth_tungsten placed/executed
+  PASS no worldgen exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/depth-cluster-20261207-083836.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/depth-cluster-20261207-083836.rcon.txt
+[depth-cluster] PASS
+=== smoke_geyser_worldgen 08:41:22 ===
+  PASS chlorine geyser placed
+  PASS chlorine geyser block
+  PASS nether geyser placed
+  PASS nether geyser block
+  PASS no worldgen exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/geyser-worldgen-20261207-084122.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/geyser-worldgen-20261207-084122.rcon.txt
+[geyser-worldgen] PASS
+=== smoke_meteor_impact 08:43:18 ===
+  PASS meteor impact placed
+  PASS meteor rubble present
+  PASS no worldgen exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/meteor-impact-20261207-084319.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/meteor-impact-20261207-084319.rcon.txt
+[meteor-impact] PASS
+=== smoke_nml_surface 08:46:51 ===
+  PASS nml surface placed
+  PASS waste surface present
+  PASS no worldgen exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/nml-surface-20261207-084651.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/nml-surface-20261207-084651.rcon.txt
+[nml-surface] PASS
+=== smoke_nml_biome 08:47:44 ===
+  PASS sellafield spot (Successfully filled 41 block(s))
+nml at 1744 82 1376 biome=true surface=hbm1201nuclear:waste_earth
+  PASS nml biome found
+  PASS waste surface (hbm1201nuclear:waste_earth)
+  PASS biome at reported position
+  PASS TerraBlender initialized
+  PASS no load exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/nml-biome-20261207-084744.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/nml-biome-20261207-084744.rcon.txt
+[nml-biome] PASS
+=== smoke_ecology_advancements 08:49:04 ===
+  PASS 8 advancement files
+  PASS no advancement parse errors
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/ecology-adv-20261207-084905.log
+[ecology-adv] PASS
+=== smoke_mob_spawns 08:50:10 ===
+  PASS summon nuclear_creeper
+  PASS summon glowing_one
+  PASS spawn egg item
+  PASS spawn data parse
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/mob-spawns-20261207-085010.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/mob-spawns-20261207-085010.rcon.txt
+[mob-spawns] PASS
+=== smoke_ladders 08:51:04 ===
+server exited
+[08:51:45] [main/INFO] [or.ff.hb.Hbm1201machine/]: Loaded arc welder recipe hbm1201machine:arc_welder_thruster_large (3 inputs, result=thruster_large)
+[08:51:45] [main/INFO] [or.ff.hb.Hbm1201machine/]: Loaded arc welder recipe hbm1201machine:arc_welder_missile_cluster (3 inputs, result=missile_cluster)
+[08:51:45] [main/INFO] [or.ff.hb.Hbm1201machine/]: Loaded arc welder recipe hbm1201machine:arc_welder_missile_volcano (3 inputs, result=missile_volcano)
+[08:51:45] [main/INFO] [or.ff.hb.Hbm1201machine/]: Loaded arc welder recipe hbm1201machine:arc_welder_fuel_tank_large (3 inputs, result=fuel_tank_large)
+[08:51:45] [main/INFO] [or.ff.hb.Hbm1201machine/]: Loaded arc welder recipe hbm1201machine:arc_welder_missile_incendiary (3 inputs, result=missile_incendiary)
+[08:51:45] [main/INFO] [or.ff.hb.Hbm1201machine/]: Loaded arc welder recipe hbm1201machine:arc_welder_motor_copper (2 inputs, result=motor)
+[08:51:45] [main/INFO] [minecraft/RecipeManager]: Loaded 43 recipes
+[08:51:45] [main/INFO] [minecraft/AdvancementList]: Loaded 1279 advancements
+
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Gradle build daemon has been stopped: stop command received
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+=== smoke_large_doors 08:51:55 ===
+  PASS blast_door
+  PASS sliding_blast_door
+  PASS cargo_door
+  PASS sliding_seal_door
+  PASS silo_hatch
+  PASS silo_hatch_large
+  PASS seal_hatch
+  PASS seal_frame
+  PASS seal_controller
+  PASS no server/recipe exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/large-doors-20261207-085155.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/large-doors-20261207-085155.rcon.txt
+[large-doors] PASS
+=== smoke_pole_top 08:53:31 ===
+  PASS pole_top
+  PASS pole_satellite_receiver
+  PASS no server/recipe exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/pole-top-20261207-085331.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/pole-top-20261207-085331.rcon.txt
+[pole-top] PASS
+=== smoke_drops 08:54:45 ===
+  PASS hbm1201machine:furnace_iron[facing=north] -> hbm1201machine:furnace_iron x1
+  PASS hbm1201machine:machine_annihilator[facing=north] -> hbm1201machine:machine_annihilator x1
+  PASS hbm1201machine:heater_electric[facing=north] -> hbm1201machine:heater_electric x1
+  PASS hbm1201machine:fluid_pipe -> hbm1201machine:fluid_pipe x1
+  PASS hbm1201machine:radio_telex[facing=north] -> hbm1201machine:radio_telex x1
+  PASS hbm1201machine:crate_iron[facing=north] -> hbm1201machine:crate_iron x1
+  PASS hbm1201machine:filing_cabinet[facing=north] -> hbm1201machine:filing_cabinet x1
+  PASS hbm1201machine:spotlight_incandescent[facing=north] -> hbm1201machine:spotlight_incandescent x1
+  PASS hbm1201machine:deco_toaster[facing=north] -> hbm1201machine:deco_toaster x1
+  PASS hbm1201machine:steel_grate[level=3] -> hbm1201machine:steel_grate x1
+  PASS hbm1201machine:asphalt_slab[type=double,waterlogged=false] -> hbm1201machine:asphalt_slab x2
+  PASS hbm1201machine:asphalt_slab[type=bottom,waterlogged=false] -> hbm1201machine:asphalt_slab x1
+  PASS hbm1201machine:concrete_slab[type=top,waterlogged=false] -> hbm1201machine:concrete_slab x1
+  PASS hbm1201machine:door_metal[facing=north,half=lower,hinge=left,open=false,powered=false] -> hbm1201machine:door_metal x1
+  PASS hbm1201machine:door_metal[facing=north,half=upper,hinge=left,open=false,powered=false]: no drop
+  PASS hbm1201machine:blast_door[facing=north,half=lower,hinge=right,open=false,powered=false] -> hbm1201machine:blast_door x1
+  PASS hbm1201machine:blast_door[facing=north,half=upper,hinge=right,open=false,powered=false]: no drop
+  PASS hbm1201machine:mass_storage[facing=north,variant=desh] -> hbm1201machine:mass_storage_desh x1
+  PASS hbm1201machine:mass_storage[facing=north,variant=wood] -> hbm1201machine:mass_storage_wood x1
+  PASS no server/recipe/loot exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/drops-20261207-085446.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/drops-20261207-085446.rcon.txt
+[drops] PASS
+=== smoke_turret_large 08:56:24 ===
+  PASS placeturret 20,-60,4
+  PASS placed hbm1201machine:turret_part_large[dx=1,dz=0]
+  PASS placed hbm1201machine:turret_part_large[dx=0,dz=1]
+  PASS placed hbm1201machine:turret_part_large[dx=3,dz=3]
+  PASS hbm1201machine:turret_arty[facing=north]
+  PASS hbm1201machine:turret_part_large[facing=north,dx=1,dz=0]
+  PASS hbm1201machine:turret_part_large[facing=north,dx=0,dz=1]
+  PASS hbm1201machine:turret_part_large[facing=north,dx=3,dz=0]
+  PASS hbm1201machine:turret_part_large[facing=north,dx=0,dz=3]
+  PASS hbm1201machine:turret_part_large[facing=north,dx=3,dz=3]
+  PASS hbm1201machine:turret_part_large[facing=south,dx=0,dz=0]
+  PASS hbm1201machine:turret_himars[facing=east]
+  PASS no server exceptions
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/turret-large-20261207-085624.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/turret-large-20261207-085624.rcon.txt
+[turret-large] PASS

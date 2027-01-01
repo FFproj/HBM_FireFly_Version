@@ -1,0 +1,12 @@
+{
+  "name": "煤汽油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对$(l:fluids/coal_oil)煤液化油$()进行$(l:machines/fractioning)分馏$()可首次获得煤汽油。主要用作$(l:fluids/type_fuels)燃料$()，也可转化为$(l:fluids/leaded_coal_gasoline)含铅煤汽油$()以获得更高功率。也可通过对$(l:fluids/heavy_oil)重油$()和煤进行$(l:machines/pyrooven)热解$()获得。$(br2)另见：$(br)$(l:oil/oil1)基础石油处理$()"
+    }
+  ]
+}

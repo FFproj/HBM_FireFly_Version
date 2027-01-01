@@ -1,0 +1,54 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [4, 4] to be force loaded
+
+Changed the block at 8, 60, 8
+
+Changed the block at 9, 60, 8
+
+Changed the block at 16, 60, 16
+
+Changed the block at 17, 60, 16
+
+Summoned new Stone
+
+Changed the block at 24, 60, 24
+
+Changed the block at 25, 60, 24
+
+Changed the block at 28, 60, 28
+
+Changed the block at 32, 60, 32
+
+Changed the block at 36, 60, 36
+
+Changed the block at 44, 60, 44
+
+Changed the block at 48, 60, 48
+
+Changed the block at 48, 61, 48
+
+Modified block data of 8, 60, 8
+
+Test passed
+
+[machine] machine_detector behavior=DetectorBehavior energy=0/5 signal=0 status=No power
+
+Test passed
+
+Stone has the following entity data: [16.5d, 124.15259444238323d, 16.5d]
+
+[machine] fan behavior=FanBehavior energy=0/0 signal=0 status=Blowing
+
+[machine] machine_siren behavior=SirenBehavior energy=0/0 signal=0 status=Alarm sounding
+
+[machine] machine_transformer behavior=TransformerBehavior energy=0/0 signal=0 status=Transformer shell (decoration)
+
+[machine] field_disturber behavior=FieldDisturberBehavior energy=0/0 signal=0 status=Field disturber (awaits the MK3 nuclear system)
+
+[machine] teleanchor behavior=TeleanchorBehavior energy=0/0 signal=0 status=Teleport anchor (awaits the teleporter)
+
+[machine] fraction_spacer behavior=FractionSpacerBehavior energy=0/0 signal=0 status=Fraction tower spacer
+
+Test passed
+
+[machine] machine_difurnace_extension behavior=DifurnaceExtensionBehavior energy=0/0 signal=0 status=Blast furnace extension (right-click to open the furnace below)
+

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "PMP",
+    " P "
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:ingot_desh"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_chip"
+    },
+    "M": {
+      "item": "hbm1201machine:mass_storage_iron"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:mass_storage_desh",
+    "count": 1
+  }
+}

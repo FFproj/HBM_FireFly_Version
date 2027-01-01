@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:rangefinder"
+    },
+    {
+      "item": "hbm1201resource:circuit_advanced"
+    },
+    {
+      "tag": "forge:ingots/rubber"
+    },
+    {
+      "tag": "forge:wires/dense_gold"
+    }
+  ],
+  "result": {
+    "item": "hbm1201nuclear:detonator_laser"
+  }
+}

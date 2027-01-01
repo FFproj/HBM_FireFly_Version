@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:liquefaction",
+  "input": {
+    "item": "hbm1201resource:ore_oil_sand"
+  },
+  "output": {
+    "fluid": "hbm1201resource:bitumen",
+    "amount": 100
+  }
+}

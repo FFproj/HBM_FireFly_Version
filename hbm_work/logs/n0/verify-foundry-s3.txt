@@ -1,0 +1,46 @@
+================ git ================
+cd76f128 feat(machine): cargo landing pad + mining satellite (S3)
+## foundry-refactor
+?? hbmold/
+================ dev_status ================
+== git
+branch: foundry-refactor
+head:   cd76f128
+?? hbmold/
+
+== coverage
+registry=129 implemented=124 skeleton=5
+
+== latest CMD
+| CMD-2026-11-09-323 | 2026-11-09 | 浇筑 vs 1.0.27 最终部件审计：修 5 处（channel/tank 铲子、链铸机掉落/自动化/GUI 坐标/熔融条）、更正 outlet 过滤记录；输出完整差异矩阵 | ✅ 完成；foundry 37/37、client/gate + 力场/雷达/传送器 PASS（分析/298） |
+| CMD-2026-11-09-324 | 2026-11-09 | 审计后低风险补丁：链铸机水/汽流体图标、坩埚自动化 1..9、`brick_fire` 方块+配方+标签；更正 age/isSideSolid 记录 | ✅ 完成；foundry 37/37、recipes/client/gate + 全量回归 PASS（分析/298 §1b） |
+| CMD-2026-11-09-325 | 2026-11-09 | 文档收尾：熔铸会话日志（分析/299）+ 卫星子系统计划与 API 影响分析（分析/300）+ 接续卡 58 更新 | 📋 完成；无代码改动；下一批卫星 MVP（S0–S3）待确认 |
+================ dev_gate ================
+
+[dev-gate] PASS
+================ api alignment ================
+[api-align] CHECK PASS
+================ resource paths ================
+resource paths: checked=198 FAIL=0
+report: hbm_work\audit\resource_paths.tsv
+================ smokes ================
+----- smoke_foundry_core
+===== foundry core smoke: 0 failure(s) =====
+----- smoke_foundry
+===== foundry smoke: 0 failure(s) =====
+----- smoke_foundry_recipes
+===== foundry recipe smoke: 0 failure(s) =====
+----- smoke_foundry_golden
+===== foundry golden smoke: 0 failure(s) =====
+----- smoke_forcefield
+===== forcefield smoke: 0 failure(s) =====
+----- smoke_radar_api
+===== radar-api smoke: 0 failure(s) =====
+----- smoke_radar
+===== radar smoke: 0 failure(s) =====
+----- smoke_teleporter
+===== teleporter smoke: 0 failure(s) =====
+----- smoke_client_render
+[client-render] PASS
+================ summary ================
+ALL PASS

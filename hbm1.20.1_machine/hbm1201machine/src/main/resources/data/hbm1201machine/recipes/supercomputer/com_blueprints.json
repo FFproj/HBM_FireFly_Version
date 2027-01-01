@@ -1,0 +1,27 @@
+{
+  "type": "hbm1201machine:supercomputer",
+  "duration": 18000,
+  "power": 50000,
+  "item_inputs": [
+    {
+      "item": "minecraft:paper",
+      "count": 16
+    },
+    {
+      "item": "minecraft:blue_dye",
+      "count": 16
+    }
+  ],
+  "chance_outputs": [
+    {
+      "item": "hbm1201resource:blueprint_folder_blue",
+      "count": 1,
+      "weight": 20
+    },
+    {
+      "item": "minecraft:paper",
+      "count": 16,
+      "weight": 80
+    }
+  ]
+}

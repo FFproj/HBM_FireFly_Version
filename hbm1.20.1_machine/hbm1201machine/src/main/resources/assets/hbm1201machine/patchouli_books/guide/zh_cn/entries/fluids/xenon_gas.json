@@ -1,0 +1,12 @@
+{
+  "name": "氙气",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在$(l:machines/chemplant)化工厂$()中加工压缩空气可获得氙气。主要作为传送器所用纠缠套件的原料，也用于 ICF。此外还可用于带翼变体的月球控制论装甲。"
+    }
+  ]
+}

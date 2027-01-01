@@ -1,0 +1,10 @@
+Changed the block at 4, -60, 4
+
+Placed "hbm1201resource:chlorine_geyser" at 4, -59, 4
+
+Changed the block at 8, -60, 8
+
+Placed "hbm1201resource:nether_geyser" at 8, -59, 8
+
+Stopping the server
+

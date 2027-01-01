@@ -1,0 +1,16 @@
+  PASS  no server exceptions
+  PASS  faceSettings stored on the block entity
+  PASS  WEST face NONE disconnects the WEST pipe
+  PASS  WEST face NONE keeps the EAST port pipe connected
+  PASS  SOUTH face NONE disconnects the cable
+  PASS  WEST face NONE stops steam delivery
+  PASS  WEST face BOTH reconnects the pipe
+  PASS  SOUTH face BOTH reconnects the cable
+  PASS  steam flows again after the face override
+  PASS  spent steam still leaves through the EAST port
+  PASS  legacy portSettings OFF still disconnects after the face keys are gone
+  PASS  removing the energy face key restores the cable
+  PASS  legacy portSettings OFF still stops steam delivery
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n1/port-face-20261107-202956.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n1/port-face-20261107-202956.rcon.txt
+[port-face] PASS

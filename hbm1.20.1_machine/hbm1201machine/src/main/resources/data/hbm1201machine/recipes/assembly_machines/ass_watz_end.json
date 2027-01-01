@@ -1,0 +1,29 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/welded_tcalloy"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/boron"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/welded_steel"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:watz_end",
+    "count": 3
+  },
+  "duration": 100,
+  "power": 100
+}

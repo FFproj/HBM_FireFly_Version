@@ -1,0 +1,13 @@
+{
+  "type": "hbm1201machine:coker",
+  "input": "hbm1201resource:diesel",
+  "inputAmount": 1600,
+  "output": {
+    "item": "hbm1201resource:coke_petroleum",
+    "count": 1
+  },
+  "byproduct": {
+    "fluid": "hbm1201resource:naphtha_coker",
+    "amount": 160
+  }
+}

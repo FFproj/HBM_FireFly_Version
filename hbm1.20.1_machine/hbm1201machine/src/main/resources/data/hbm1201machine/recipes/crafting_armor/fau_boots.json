@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PDP",
+    "PBP"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:plate_armor_fau"
+    },
+    "D": {
+      "item": "hbm1201resource:billet_polonium"
+    },
+    "B": {
+      "item": "hbm1201nuclear:starmetal_boots"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:fau_boots"
+  }
+}

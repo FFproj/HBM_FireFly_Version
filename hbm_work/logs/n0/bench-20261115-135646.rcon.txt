@@ -1,0 +1,6 @@
+[bench] R=96
+[bench] R=96 mode=BATCHED build=3945ms wall=5707ms ticks=59 blocks=20822 reads=0
+[bench] R=96 mode=PARALLEL build=72ms wall=3722ms ticks=1624 blocks=20822 reads=0
+[bench] R=96 mode=COLUMN build=48ms wall=1190ms ticks=23 blocks=259585 reads=1838088
+[bench] R=96 mode=SNAPSHOT build=242ms wall=1599ms ticks=31 blocks=259585 reads=1838088
+

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GIG",
+    "GCG"
+  ],
+  "key": {
+    "G": {
+      "item": "hbm1201machine:glass_boron"
+    },
+    "I": {
+      "item": "hbm1201resource:ingot_steel"
+    },
+    "C": {
+      "item": "hbm1201resource:ingot_cobalt"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:chemistry_set_boron"
+  }
+}

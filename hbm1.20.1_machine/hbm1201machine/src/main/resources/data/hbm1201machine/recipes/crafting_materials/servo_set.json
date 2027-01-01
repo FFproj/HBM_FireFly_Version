@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MBM",
+    "PBP",
+    "MBM"
+  ],
+  "key": {
+    "M": {
+      "item": "hbm1201resource:motor"
+    },
+    "B": {
+      "item": "hbm1201resource:bolt_steel"
+    },
+    "P": {
+      "item": "hbm1201resource:plate_iron"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:servo_set"
+  }
+}

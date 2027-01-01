@@ -1,0 +1,15 @@
+{
+  "type": "hbm1201machine:fraction",
+  "input": "hbm1201resource:reformate",
+  "inputAmount": 100,
+  "outputs": [
+    {
+      "fluid": "hbm1201resource:aromatics",
+      "amount": 40
+    },
+    {
+      "fluid": "hbm1201resource:xylene",
+      "amount": 60
+    }
+  ]
+}

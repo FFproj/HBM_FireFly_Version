@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:shredder",
+  "ingredient": {
+    "item": "hbm1201machine:meteor_brick_cracked"
+  },
+  "result": {
+    "item": "hbm1201resource:powder_meteorite",
+    "count": 1
+  }
+}

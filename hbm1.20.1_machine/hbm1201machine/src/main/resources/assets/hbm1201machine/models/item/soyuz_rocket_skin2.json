@@ -1,0 +1,10 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/soyuz_rocket_soyuz_authentic.obj",
+  "mtl_override": "hbm1201machine:models/machines/soyuz_rocket_soyuz_authentic.mtl",
+  "flip_v": true,
+  "automatic_culling": false,
+  "render_type": "cutout",
+  "textures": { "particle": "hbm1201machine:block/soyuz_authentic_payload" },
+  "display": { "none": {} }
+}

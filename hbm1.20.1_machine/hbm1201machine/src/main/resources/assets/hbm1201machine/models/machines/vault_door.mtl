@@ -1,0 +1,4 @@
+newmtl hbm
+map_Kd hbm1201machine:block/legacy_vault_door
+newmtl label
+map_Kd hbm1201machine:block/legacy_vault_door_label

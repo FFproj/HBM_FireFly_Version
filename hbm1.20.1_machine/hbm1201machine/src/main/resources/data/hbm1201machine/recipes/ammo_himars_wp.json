@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "tag": "forge:ingots/steel" },
+    { "item": "minecraft:gunpowder" },
+    { "item": "minecraft:gunpowder" },
+    { "item": "minecraft:blaze_powder" }
+  ],
+  "result": { "item": "hbm1201machine:ammo_himars_wp", "count": 1 }
+}

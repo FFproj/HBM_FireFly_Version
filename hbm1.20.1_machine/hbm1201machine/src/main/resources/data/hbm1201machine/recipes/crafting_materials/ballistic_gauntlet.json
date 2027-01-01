@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " WS",
+    "WRS",
+    " RS"
+  ],
+  "key": {
+    "W": {
+      "tag": "forge:wires/copper"
+    },
+    "R": {
+      "item": "hbm1201resource:ring_starmetal"
+    },
+    "S": {
+      "item": "hbm1201resource:plate_steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:ballistic_gauntlet",
+    "count": 1
+  }
+}

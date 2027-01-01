@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:pyrooven",
+  "input_fluid": {
+    "fluid": "hbm1201resource:heatingoil",
+    "amount": 1800
+  },
+  "output_item": {
+    "item": "hbm1201machine:solid_fuel",
+    "count": 1
+  },
+  "duration": 60
+}

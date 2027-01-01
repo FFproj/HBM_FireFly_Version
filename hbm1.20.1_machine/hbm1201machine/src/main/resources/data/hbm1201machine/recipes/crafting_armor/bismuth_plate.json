@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RWR",
+    "PCP",
+    "SFS"
+  ],
+  "key": {
+    "R": {
+      "item": "hbm1201resource:crystal_rare"
+    },
+    "W": {
+      "item": "hbm1201resource:wire_gold"
+    },
+    "P": {
+      "item": "hbm1201resource:plate_bismuth"
+    },
+    "C": {
+      "item": "hbm1201machine:laser_crystal_bismuth"
+    },
+    "S": {
+      "item": "hbm1201resource:ring_starmetal"
+    },
+    "F": {
+      "item": "hbm1201resource:rag"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:bismuth_plate"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "item": "hbm1201resource:powder_calcium"
+  },
+  "fluid": {
+    "id": "redmud",
+    "amount": 75
+  },
+  "result": {
+    "item": "hbm1201resource:powder_cement",
+    "count": 8
+  },
+  "duration": 100,
+  "productivity": 0.1
+}

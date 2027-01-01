@@ -1,0 +1,29 @@
+{
+  "type": "hbm1201machine:arc_welder",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/titanium"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "tag": "forge:ingots/fiberglass"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_pc"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:part_generic_low_density_element",
+    "count": 1
+  },
+  "duration": 200,
+  "consumption": 10000
+}

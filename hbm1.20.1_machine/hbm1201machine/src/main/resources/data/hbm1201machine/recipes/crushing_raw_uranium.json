@@ -1,0 +1,7 @@
+{
+  "type": "hbm1201machine:crushing",
+  "ingredient": { "item": "hbm1201resource:raw_uranium" },
+  "result": { "item": "hbm1201resource:dust_uranium", "count": 1 },
+  "energy": 200,
+  "processingTime": 100
+}

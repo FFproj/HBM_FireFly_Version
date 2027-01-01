@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "hbm1201resource:plate_lead" },
+    { "item": "hbm1201resource:plate_lead" },
+    { "item": "hbm1201resource:ingot_uranium" }
+  ],
+  "result": { "item": "hbm1201machine:ammo_tau_uranium", "count": 16 }
+}

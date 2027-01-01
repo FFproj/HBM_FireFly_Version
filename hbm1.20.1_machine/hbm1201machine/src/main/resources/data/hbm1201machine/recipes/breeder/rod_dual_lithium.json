@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:breeder",
+  "input": {
+    "item": "hbm1201machine:rod_dual_lithium"
+  },
+  "flux": 400,
+  "output": {
+    "item": "hbm1201machine:rod_dual_tritium",
+    "count": 1
+  }
+}

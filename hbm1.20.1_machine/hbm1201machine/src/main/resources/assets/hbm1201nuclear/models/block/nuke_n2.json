@@ -1,0 +1,12 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "model": "hbm1201nuclear:models/n2.obj",
+  "mtl_override": "hbm1201nuclear:models/n2.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201nuclear:block/nuke_n2"
+  },
+  "ambientocclusion": false,
+  "mode": "whole"
+}

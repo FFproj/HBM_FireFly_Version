@@ -1,0 +1,14 @@
+{
+  "type": "hbm1201machine:rock_mill",
+  "duration": 100,
+  "power": 25,
+  "item_inputs": [
+    { "item": "minecraft:cobblestone", "count": 1 }
+  ],
+  "fluid_input": { "fluid": "minecraft:water", "amount": 250 },
+  "chance_outputs": [
+    { "item": "minecraft:gravel", "count": 1, "weight": 95 },
+    { "item": "hbm1201resource:powder_quartz", "count": 1, "weight": 5 }
+  ],
+  "fluid_output": { "fluid": "hbm1201resource:colloid", "amount": 250 }
+}

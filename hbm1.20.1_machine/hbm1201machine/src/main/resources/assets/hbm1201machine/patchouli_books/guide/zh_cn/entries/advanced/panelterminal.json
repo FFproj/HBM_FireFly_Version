@@ -1,0 +1,16 @@
+{
+  "name": "无线红石终端",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:rbmk_terminal",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "手动$(l:advanced/redstoneoverradio)无线红石$()发射设备，可通过命令行发送信号。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "可用命令：$(br)* '$(e)chan $(e)<channel>$()' 设置终端广播的无线红石频道。$(br)* '$(e)send $(e)<signal>$()' 在已配置频道上发送一个单 tick 信号。$(br)* '$(e)start $(e)<signal>$()' 在已配置频道上每 tick 发送一次重复轮询信号。有重复信号激活时终端颜色会改变。每个终端同时只能有一个重复信号。$(br)* '$(e)stop$()' 停止正在运行的重复信号。$(br)* '$(e)clear$()' 清空屏幕上显示的命令历史。"
+    }
+  ]
+}

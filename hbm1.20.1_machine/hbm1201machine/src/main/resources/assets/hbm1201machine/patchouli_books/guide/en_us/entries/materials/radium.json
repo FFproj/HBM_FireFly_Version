@@ -1,0 +1,12 @@
+{
+  "name": "Radium-226",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_ra226",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Rare radioactive material found in $(l:materials/uranium)uranium$() and $(l:materials/thorium)thorium$() ores, may be extracted using a $(l:machines/centrifuge)centrifuge$(). Used with beryllium in Ra226Be neutron sources, which are vital for kickstarting the $(l:nuclear/pile)Chicago Pile$(), PWR and RBMK. The first available neutron source, and often times the cheapest.$(br2)Moderately radioactive."
+    }
+  ]
+}

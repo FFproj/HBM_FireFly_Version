@@ -1,0 +1,12 @@
+{
+  "name": "Vacuum Light Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Vacuum light oil can be obtained by vacuum refining $(l:machines/compressor)pressurized$() $(l:fluids/crude_oil)crude oil$(). It is primarily $(l:machines/fractioning)fractioned$() into $(l:fluids/kerosene)kerosene$() and $(l:fluids/reformate_gas)reformate gas$()."
+    }
+  ]
+}

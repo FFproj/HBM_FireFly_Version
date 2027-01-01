@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_satlink",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_satlink.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_satlink",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Base"
+  ],
+  "animated_groups": [
+    {
+      "group": "Rotor",
+      "mode": "CUSTOM",
+      "controller": "hbm1201machine:satlink_rotor"
+    },
+    {
+      "group": "Dish",
+      "mode": "CUSTOM",
+      "controller": "hbm1201machine:satlink_dish"
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_satlink.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

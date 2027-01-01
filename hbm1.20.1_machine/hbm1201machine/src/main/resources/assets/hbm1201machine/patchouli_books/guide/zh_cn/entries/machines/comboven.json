@@ -1,0 +1,12 @@
+{
+  "name": "复式炼焦炉",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:furnace_combination",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "一种焦炉，可产出固体产物和流体产物。需要$(l:machines/heatsource)外部热源$()才能工作。"
+    }
+  ]
+}

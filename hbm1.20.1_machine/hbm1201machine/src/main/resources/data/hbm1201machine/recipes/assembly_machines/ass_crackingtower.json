@@ -1,0 +1,34 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:steel_scaffold_steel"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:shell_steel"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_desh"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_niobium"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:machine_catalytic_cracker"
+  },
+  "duration": 200,
+  "power": 100
+}

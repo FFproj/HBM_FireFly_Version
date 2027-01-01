@@ -1,0 +1,16 @@
+{
+  "name": "Fusion Reactor Boiler",
+  "category": "hbm1201machine:power",
+  "icon": "hbm1201machine:fusion_boiler",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Simplest energy-extracting component of a $(l:power/fusionreactor)fusion reactor$(), uses the plasma output energy (measured in TU/t) from the $(l:power/torus)torus$() to boil water into super dense steam. Each mB of water uses 200TU to boil, as a boiler would, however, the fusion reactor boiler produces a higher compression level of steam directly, making it more efficient than conventional boilers."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Due to using plasma energy, boilers are affected by port sharing rules, meaning that having multiple connected boilers (or $(l:power/mhdt)MHDTs$()) decreases the amount of energy each boiler gets, but overall increases the total amount extracted from the torus."
+    }
+  ]
+}

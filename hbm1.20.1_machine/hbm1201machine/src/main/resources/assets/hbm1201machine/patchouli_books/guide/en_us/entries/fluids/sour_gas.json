@@ -1,0 +1,12 @@
+{
+  "name": "Sour Gas",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sour gas is first obtained by vacuum refining $(l:machines/compressor)pressurized$() $(l:fluids/crude_oil)crude oil$(). It is used in a variety of applications including the production of TATB, and the $(l:machines/acidizer)conversion$() of $(l:materials/latex)latex$() to $(l:materials/rubber)rubber$(). It may also be obtained by hydrotreating various $(l:fluids/crude_oil)oil$() and $(l:fluids/cracked_diesel)diesel$() variants."
+    }
+  ]
+}

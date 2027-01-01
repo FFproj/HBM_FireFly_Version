@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "tag": "forge:dusts/lapis"
+  },
+  "result": {
+    "item": "minecraft:lapis_lazuli",
+    "count": 1
+  },
+  "duration": 100
+}

@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:mixer",
+  "output": {
+    "fluid": "hbm1201resource:coolant",
+    "amount": 2000,
+    "duration": 50
+  },
+  "input1": {
+    "fluid": "minecraft:water",
+    "amount": 1800
+  },
+  "solid": {
+    "item": "hbm1201resource:niter"
+  },
+  "solidCount": 1
+}

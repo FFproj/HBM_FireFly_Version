@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:electrolysis",
+  "input": "hbm1201resource:potassium_chloride",
+  "inputAmount": 250,
+  "duration": 20,
+  "output1": {
+    "fluid": "hbm1201resource:chlorine",
+    "amount": 125
+  },
+  "byproducts": [
+    {
+      "item": "hbm1201resource:dust",
+      "count": 1
+    }
+  ]
+}

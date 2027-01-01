@@ -1,0 +1,7 @@
+{
+  "parent": "hbm1201resource:block/radio_torch_template",
+  "textures": {
+    "torch": "hbm1201resource:block/drone_waypoint"
+  },
+  "render_type": "minecraft:cutout"
+}

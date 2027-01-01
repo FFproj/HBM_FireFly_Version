@@ -1,0 +1,8 @@
+[hazard] PASS checks=10
+
+[radiation] PASS checks=12
+
+[explosion] PASS checks=3 fallout=100.0
+
+32, 200, 32 has the following block data: {x: 32, FilterSlot: {Size: 1, Items: []}, y: 200, z: 32, id: "hbm1201machine:machine", behavior: {heat: 0, co2_p: 0s, water_p: 0s, isOn: 0b, steam_p: 0s, pressure: 0, inventory: {Size: 24, Items: []}}, formed: 0b}
+

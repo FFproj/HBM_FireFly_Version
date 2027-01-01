@@ -1,0 +1,12 @@
+{
+  "name": "Aluminium",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_aluminium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Common, lightweight metal. Available early on from smelting cryolite ('aluminium-bearing ore') in a $(l:machines/comboven)combination oven$(). Can be made later by processing bauxite, and electrolyzing the resulting alumina solution.$(br2)Used in piping, general fluid handling, as part of $(l:materials/gunmetal)gunmetal$() and missile fuselages."
+    }
+  ]
+}

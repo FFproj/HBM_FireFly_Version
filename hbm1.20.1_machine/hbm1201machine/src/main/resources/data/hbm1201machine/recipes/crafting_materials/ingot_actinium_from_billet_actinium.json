@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:billet_actinium"
+    },
+    {
+      "item": "hbm1201resource:billet_actinium"
+    },
+    {
+      "item": "hbm1201resource:billet_actinium"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:ingot_actinium",
+    "count": 2
+  }
+}

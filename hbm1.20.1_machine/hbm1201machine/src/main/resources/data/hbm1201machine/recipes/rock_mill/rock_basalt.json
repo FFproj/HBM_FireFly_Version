@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:rock_mill",
+  "duration": 200,
+  "power": 25,
+  "item_inputs": [
+    { "item": "minecraft:basalt", "count": 1 }
+  ],
+  "fluid_input": { "fluid": "minecraft:water", "amount": 250 },
+  "chance_outputs": [
+    { "item": "minecraft:gravel", "count": 1, "weight": 50 },
+    { "item": "hbm1201resource:powder_ash_misc", "count": 1, "weight": 25 },
+    { "item": "hbm1201resource:powder_quartz", "count": 1, "weight": 15 },
+    { "item": "minecraft:obsidian", "count": 1, "weight": 10 }
+  ],
+  "fluid_output": { "fluid": "hbm1201resource:colloid", "amount": 250 }
+}

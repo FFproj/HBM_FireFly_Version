@@ -1,0 +1,15 @@
+{
+  "type": "hbm1201machine:fraction",
+  "input": "hbm1201resource:egg",
+  "inputAmount": 100,
+  "outputs": [
+    {
+      "fluid": "hbm1201resource:cholesterol",
+      "amount": 50
+    },
+    {
+      "fluid": "hbm1201resource:radiosolvent",
+      "amount": 50
+    }
+  ]
+}

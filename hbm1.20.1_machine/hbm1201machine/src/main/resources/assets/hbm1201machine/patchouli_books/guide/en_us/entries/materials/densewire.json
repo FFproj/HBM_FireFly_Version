@@ -1,0 +1,12 @@
+{
+  "name": "Dense Wire",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:wire_dense",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Made primarily by casting material from the crucible. The foundry mold requires dense wires to be made, therefore it is necessary to make at least one wire from either copper or gold using the $(l:machines/arc_welder)arc welder$() recipe."
+    }
+  ]
+}

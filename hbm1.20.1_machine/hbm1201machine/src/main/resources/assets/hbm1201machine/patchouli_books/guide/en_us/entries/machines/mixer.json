@@ -1,0 +1,12 @@
+{
+  "name": "Industrial Mixer",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_mixer",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Can combine two fluids and one item into a single fluid. The recipe is defined by setting the output fluid with a fluid identifier. If an output has multiple possible recipes, the recipe can be changed using the [C] button."
+    }
+  ]
+}

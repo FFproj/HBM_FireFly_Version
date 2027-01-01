@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "SGS",
+    " T "
+  ],
+  "key": {
+    "A": {
+      "item": "hbm1201resource:powder_aluminium"
+    },
+    "S": {
+      "item": "hbm1201resource:plate_steel"
+    },
+    "G": {
+      "tag": "minecraft:glass_panes"
+    },
+    "T": {
+      "item": "hbm1201resource:circuit_vacuum_tube"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:crt_display",
+    "count": 4
+  }
+}

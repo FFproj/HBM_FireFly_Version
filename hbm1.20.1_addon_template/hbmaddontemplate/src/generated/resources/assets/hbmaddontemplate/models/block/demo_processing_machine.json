@@ -1,0 +1,13 @@
+{
+  "ambientocclusion": false,
+  "automatic_culling": false,
+  "emissive_ambient": false,
+  "flip_v": true,
+  "loader": "fireflytechcore:static_machine",
+  "machine": "demo_processing_machine",
+  "mode": "whole",
+  "model": "hbmaddontemplate:models/machines/demo_machine.obj",
+  "mtl_override": "hbmaddontemplate:models/machines/demo_machine.mtl",
+  "namespace": "hbmaddontemplate",
+  "render_type": "minecraft:cutout"
+}

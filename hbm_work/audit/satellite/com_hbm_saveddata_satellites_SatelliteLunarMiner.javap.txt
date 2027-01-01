@@ -1,0 +1,15 @@
+Compiled from "SatelliteLunarMiner.java"
+public class com.hbm.saveddata.satellites.SatelliteLunarMiner extends com.hbm.saveddata.satellites.SatelliteMiner {
+  public com.hbm.saveddata.satellites.SatelliteLunarMiner();
+    Code:
+       0: aload_0
+       1: invokespecial #9                  // Method com/hbm/saveddata/satellites/SatelliteMiner."<init>":()V
+       4: return
+
+  static {};
+    Code:
+       0: ldc           #2                  // class com/hbm/saveddata/satellites/SatelliteLunarMiner
+       2: ldc           #14                 // String POOL_SAT_LUNAR
+       4: invokestatic  #18                 // Method registerCargo:(Ljava/lang/Class;Ljava/lang/String;)V
+       7: return
+}

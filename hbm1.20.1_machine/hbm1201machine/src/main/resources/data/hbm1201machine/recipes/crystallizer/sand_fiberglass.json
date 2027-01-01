@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "item": "minecraft:sand"
+  },
+  "result": {
+    "item": "hbm1201resource:ingot_fiberglass",
+    "count": 1
+  },
+  "duration": 100,
+  "productivity": 0.15
+}

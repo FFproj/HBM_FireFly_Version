@@ -1,0 +1,99 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/items/machine_fluidtank.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_fluidtank.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": {
+    "particle": "hbm1201machine:block/machine_fluidtank"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -2.4426,
+        -1.4102
+      ],
+      "scale": [
+        0.1545,
+        0.1545,
+        0.1545
+      ]
+    },
+    "ground": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -2.4426,
+        -1.4102
+      ],
+      "scale": [
+        0.1545,
+        0.1545,
+        0.1545
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -2.4426,
+        -1.4102
+      ],
+      "scale": [
+        0.1545,
+        0.1545,
+        0.1545
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -2.4426,
+        -1.4102
+      ],
+      "scale": [
+        0.1545,
+        0.1545,
+        0.1545
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -2.4426,
+        -1.4102
+      ],
+      "scale": [
+        0.1545,
+        0.1545,
+        0.1545
+      ]
+    }
+  },
+  "render_type": "cutout"
+}

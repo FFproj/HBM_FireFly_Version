@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TTT",
+    "PCP",
+    "TTT"
+  ],
+  "key": {
+    "T": { "item": "hbm1201resource:struct_scaffold" },
+    "P": { "item": "hbm1201resource:plate_steel" },
+    "C": { "item": "hbm1201resource:circuit_advanced" }
+  },
+  "result": { "item": "hbm1201machine:launch_pad_large" }
+}

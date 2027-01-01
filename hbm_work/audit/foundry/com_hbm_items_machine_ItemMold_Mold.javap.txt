@@ -1,0 +1,43 @@
+Compiled from "ItemMold.java"
+public abstract class com.hbm.items.machine.ItemMold$Mold {
+  public int order;
+
+  public int id;
+
+  public int size;
+
+  public java.lang.String name;
+
+  final com.hbm.items.machine.ItemMold this$0;
+
+  public com.hbm.items.machine.ItemMold$Mold(com.hbm.items.machine.ItemMold, int, int, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #20                 // Field this$0:Lcom/hbm/items/machine/ItemMold;
+       5: aload_0
+       6: invokespecial #23                 // Method java/lang/Object."<init>":()V
+       9: aload_0
+      10: getstatic     #26                 // Field com/hbm/items/machine/ItemMold.nextOrder:I
+      13: dup
+      14: iconst_1
+      15: iadd
+      16: putstatic     #26                 // Field com/hbm/items/machine/ItemMold.nextOrder:I
+      19: putfield      #28                 // Field order:I
+      22: aload_0
+      23: iload_2
+      24: putfield      #30                 // Field id:I
+      27: aload_0
+      28: iload_3
+      29: putfield      #32                 // Field size:I
+      32: aload_0
+      33: aload         4
+      35: putfield      #34                 // Field name:Ljava/lang/String;
+      38: return
+
+  public abstract net.minecraft.item.ItemStack getOutput(com.hbm.inventory.material.NTMMaterial);
+
+  public abstract int getCost();
+
+  public abstract java.lang.String getTitle();
+}

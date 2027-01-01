@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " SD",
+    "APS",
+    "FA "
+  ],
+  "key": {
+    "S": {
+      "item": "hbm1201resource:blades_steel"
+    },
+    "D": {
+      "item": "hbm1201resource:powder_chlorophyte"
+    },
+    "A": {
+      "tag": "forge:ingots/fiberglass"
+    },
+    "P": {
+      "item": "hbm1201machine:bismuth_pickaxe"
+    },
+    "F": {
+      "tag": "forge:bolts/steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:chlorophyte_pickaxe",
+    "count": 1
+  }
+}

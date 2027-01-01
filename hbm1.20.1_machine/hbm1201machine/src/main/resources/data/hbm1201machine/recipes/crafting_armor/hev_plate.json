@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MPM",
+    "IBI",
+    "PPP"
+  ],
+  "key": {
+    "M": {
+      "item": "hbm1201resource:motor_desh"
+    },
+    "P": {
+      "item": "hbm1201resource:plate_armor_hev"
+    },
+    "I": {
+      "item": "hbm1201resource:ingot_polymer"
+    },
+    "B": {
+      "item": "hbm1201nuclear:titanium_plate"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:hev_plate"
+  }
+}

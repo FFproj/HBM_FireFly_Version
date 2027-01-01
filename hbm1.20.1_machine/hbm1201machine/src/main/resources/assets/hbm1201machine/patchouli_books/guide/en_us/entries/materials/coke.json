@@ -1,0 +1,16 @@
+{
+  "name": "Coke",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:coke_coal",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "High-purity carbon, has twice the burn value of coal. Can be pressed into $(l:materials/graphite)graphite$(), used in various $(l:materials/steel)steel$() recipes or as a source of carbon for the crucible.$(br2)Coal coke can be made by smelting coal briquettes, or combination smelting coal in its various forms.$(br2)Lignite coke is made from the much cheaper and less powerful lignite in much the same way, despite this it has the same characteristics."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Petroleum coke is made either from non-coal tars in a $(l:machines/comboven)combination oven$(), or by coking various types of oil in a $(l:machines/coker)coker$()."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 2,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:sulfur"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:shell_steel"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_cast_copper"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_basic"
+      },
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201machine:machine_deuterium_extractor",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:ingot_steel",
+    "hbm1201resource:steel_ingot"
+  ]
+}

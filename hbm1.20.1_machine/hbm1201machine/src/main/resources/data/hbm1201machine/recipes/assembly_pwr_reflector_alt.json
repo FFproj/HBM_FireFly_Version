@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_steel"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/weaponsteel"
+      },
+      "count": 16
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:pwr_reflector",
+    "count": 4
+  },
+  "duration": 200,
+  "power": 500
+}

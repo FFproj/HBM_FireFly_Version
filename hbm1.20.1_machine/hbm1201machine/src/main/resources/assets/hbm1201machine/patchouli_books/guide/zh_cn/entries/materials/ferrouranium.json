@@ -1,0 +1,12 @@
+{
+  "name": "铀铁合金",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_ferrouranium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "由$(l:materials/steel)钢$()与$(l:materials/uranium-238)铀-238$()在坩埚中制成的合金。主要用于强化混凝土、武器部件和高爆弹药。"
+    }
+  ]
+}

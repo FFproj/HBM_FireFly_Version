@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "facing=east,open=false": {
+      "model": "hbm1201machine:block/silo_hatch_large"
+    },
+    "facing=east,open=true": {
+      "model": "hbm1201machine:block/silo_hatch_large"
+    },
+    "facing=south,open=false": {
+      "model": "hbm1201machine:block/silo_hatch_large"
+    },
+    "facing=south,open=true": {
+      "model": "hbm1201machine:block/silo_hatch_large"
+    },
+    "facing=west,open=false": {
+      "model": "hbm1201machine:block/silo_hatch_large"
+    },
+    "facing=west,open=true": {
+      "model": "hbm1201machine:block/silo_hatch_large"
+    },
+    "facing=north,open=false": {
+      "model": "hbm1201machine:block/silo_hatch_large"
+    },
+    "facing=north,open=true": {
+      "model": "hbm1201machine:block/silo_hatch_large"
+    }
+  }
+}

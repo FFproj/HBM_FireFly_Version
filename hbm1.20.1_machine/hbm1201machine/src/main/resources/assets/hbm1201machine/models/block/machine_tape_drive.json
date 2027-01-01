@@ -1,0 +1,16 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "machine": "machine_tape_drive",
+  "namespace": "hbm1201machine",
+  "model": "hbm1201machine:models/machines/tape_drive.obj",
+  "mtl_override": "hbm1201machine:models/machines/tape_drive.mtl",
+  "automatic_culling": false,
+  "ambientocclusion": false,
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201machine:block/tape_drive"
+  },
+  "render_type": "cutout",
+  "mode": "whole"
+}

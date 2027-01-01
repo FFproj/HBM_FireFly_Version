@@ -1,0 +1,16 @@
+{
+  "name": "基础炼油",
+  "category": "hbm1201machine:oil",
+  "icon": "hbm1201machine:machine_refinery",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "基础炼油（“一期石油工程”）包括使用$(l:machines/refinery)炼油厂$()分离$(l:fluids/crude_oil)原油$()的不同组分。$(br2)建设这个工程需要：$(br)$(l:machines/boiler)锅炉$()$(br)$(l:machines/heatsource)外部热源$()$(br)$(l:machines/refinery)炼油厂$()$(br)$(l:machines/fractioning)分馏塔$()$(br2)首先将原油来源连接至锅炉，然后手持流体识别码右键点击锅炉，以将锅炉的输入 流体设定为原油；之后再使用热源（如$(l:machines/firebox)燃烧室$()） 加热锅炉，并用管道将得到的热原油导至炼油厂中。$(br2)炼油厂的大多数产品可以用分馏塔再处理一次。再一次使用流体识别码标记分馏 塔的输入流体种类，接下来将其与炼油厂连接。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "上述过程会产生以下流体：$(br)$(l:fluids/petroleum_gas)石油气$()（用于制作塑料，也有一些其他用途）$(br)$(l:fluids/bitumen)沥青$()（用于制作沥青方块）$(br)$(l:fluids/heating_oil)燃油$()（主要用作燃料）$(br)$(l:fluids/industrial_oil)工业油$()（可以制成$(l:fluids/petroil)燃料油$()）$(br)$(l:fluids/engine_lubricant)润滑油$() （用途较多）$(br)$(l:fluids/diesel)柴油$()（前期强力的内燃机燃料）$(br)$(l:fluids/kerosene)煤油$()（高能燃料）$(br2)这些资源解锁了以下新材料的制造：$(br)$(l:materials/polymer)聚合物$()，使用石油气制作；$(br)$(l:fluids/gasoline)汽油$()，使用石脑油制作；$(br)$(l:materials/desh)Desh$()，使用轻油制作；$(br)$(l:fluids/lpg)液化石油气$()，石油气的压缩形态，一种强力的燃料。"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Redstone-over-Radio Lever",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:rbmk_lever",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Interactive $(l:advanced/redstoneoverradio)redstone over radio$() transmitting device, needs to be configured with a scredriver first. Up to two large breaker switches can be enabled using the red buttons, each button can transmit one value over its own RoR channel. Levers behave similar to keypad buttons, except that they can transmit different values depending on whether they have been turned on or off. With polling enabled, the switch will continuously send the signal corresponding to whichevever state it is in, except when the lever is currently being flipped. State change causes it to only send a single pulse after it has been flipped."
+    }
+  ]
+}

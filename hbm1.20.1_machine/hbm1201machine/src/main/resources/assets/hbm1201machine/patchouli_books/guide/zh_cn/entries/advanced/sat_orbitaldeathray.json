@@ -1,0 +1,16 @@
+{
+  "name": "轨道死亡射线",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "轨道死亡射线是一种强力的核动力轨道武器，发射的激光威力相当于高当量小型核弹，但不会造成辐射。尽管能源强劲，射线需要五分钟才能完全充能。与$(l:advanced/sat_orbitallaser)精确激光$()不同，它没有实体瞄准选项，无法击落导弹或命中高速目标。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "* '$(e)fire$()' 在射线完成充能后，向当前目标位置发射激光。$(br)* '$(e)canfire$()' 根据冷却是否结束以及死亡射线是否就绪，向 RX 写入 'TRUE' 或 'FALSE'。"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "ABA",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "hbm1201resource:ingot_asbestos"
+    },
+    "B": {
+      "item": "hbm1201machine:brick_light"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:brick_asbestos",
+    "count": 2
+  }
+}

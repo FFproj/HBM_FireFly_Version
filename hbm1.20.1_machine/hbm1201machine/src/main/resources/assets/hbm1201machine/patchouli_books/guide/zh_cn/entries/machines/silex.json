@@ -1,0 +1,16 @@
+{
+  "name": "SILEX（激光同位素分离）",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_silex",
+  "sortnum": 102,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "SILEX 是激光富集机器。需要让 FEL 光束穿过它，并装入对应激光水晶；光束强度不能低于配方要求，更高强度会加快处理速度。机器以过氧化物作为工艺流体。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "输入可以是物品（铀/钚粉末、乏燃料、RBMK 燃料丸）或流体（UF6/PUF6），储罐保存工作流体。产物按权重随机：JEI 页面会显示每种产物的百分比。RBMK 燃料丸配方会严格匹配消耗/氙中毒阶段，详见 $(l:nuclear/rbmk_pellet_recycling)RBMK 燃料丸回收$()。"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "type": "hbm1201machine:crucible",
+  "name": "crucible.hss",
+  "frequency": 9,
+  "input": [
+    [
+      "steel",
+      40
+    ],
+    [
+      "tungsten",
+      24
+    ],
+    [
+      "cobalt",
+      8
+    ]
+  ],
+  "output": [
+    [
+      "dura",
+      72
+    ]
+  ]
+}

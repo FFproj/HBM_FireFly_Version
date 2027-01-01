@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:heater_firebox",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/heater_firebox.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/heater_firebox",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Main"
+  ],
+  "animated_groups": [
+    {
+      "group": "Door",
+      "pivot": [0.88, 0.5, 1.97],
+      "axis": "Y",
+      "mode": "door",
+      "state": "lid",
+      "speed": -1.0
+    },
+    {
+      "group": "InnerBurning",
+      "mode": "conditional",
+      "visible_if": "working"
+    },
+    {
+      "group": "InnerEmpty",
+      "mode": "conditional",
+      "visible_if": "!working"
+    }
+  ],
+  "passes": [
+    {
+      "group": "InnerBurning",
+      "blend": "cutout",
+      "lighting": "fullbright",
+      "cull": false,
+      "emissive": true,
+      "order": 10,
+      "visible_if": "working"
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/heater_firebox.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

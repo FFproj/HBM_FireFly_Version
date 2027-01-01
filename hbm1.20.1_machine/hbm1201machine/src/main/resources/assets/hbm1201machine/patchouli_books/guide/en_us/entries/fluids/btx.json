@@ -1,0 +1,12 @@
+{
+  "name": "BTX",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "BTX can be obtained by $(l:machines/fractioning)fractioning$() $(l:fluids/reformate)reformate$() or $(l:fluids/desulfurized_naphtha)desulfurized naphtha$(). It is primarily used to produce hard plastic when combined with phosgene. Later, it is used to produce crystalline fullerite through $(l:machines/acidizer)acidizing$() fullerine. It can be $(l:machines/crackingtower)cracked$() for additional $(l:fluids/aromatic_hydrocarbons)aromatic hydrocarbons$() and $(l:fluids/petroleum_gas)petroleum gas$()."
+    }
+  ]
+}

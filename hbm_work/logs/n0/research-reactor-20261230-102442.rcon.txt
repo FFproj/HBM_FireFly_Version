@@ -1,0 +1,21 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [6, 2] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+Changed the block at 24, -60, 4
+
+Modified block data of 24, -60, 4
+
+4, -60, 4 has the following block data: {heat: 6249, slotLife: [I; 3150, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], level: 1.0d, inventory: {Size: 12, Items: [{Slot: 0, id: "hbm1201resource:plate_fuel_ra226be", Count: 1b}, {Slot: 1, id: "hbm1201resource:waste_plate_u233", Count: 1b}]}, targetLevel: 1.0d}
+
+24, -60, 4 has the following block data: {heat: 0, slotLife: [I; 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], level: 0.0d, inventory: {Size: 12, Items: [{Slot: 0, id: "hbm1201resource:plate_fuel_ra226be", Count: 1b}]}, targetLevel: 0.0d}
+
+[gui] custom menu ResearchReactorMenu data=5:6426,30,10000,10000,0
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

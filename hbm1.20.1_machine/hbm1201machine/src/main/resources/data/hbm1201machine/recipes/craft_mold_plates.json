@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:mold_base"
+    },
+    {
+      "item": "hbm1201resource:plate_iron"
+    },
+    {
+      "item": "hbm1201resource:plate_iron"
+    },
+    {
+      "item": "hbm1201resource:plate_iron"
+    },
+    {
+      "item": "hbm1201resource:plate_iron"
+    },
+    {
+      "item": "hbm1201resource:plate_iron"
+    },
+    {
+      "item": "hbm1201resource:plate_iron"
+    },
+    {
+      "item": "hbm1201resource:plate_iron"
+    },
+    {
+      "item": "hbm1201resource:plate_iron"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:mold_plates",
+    "count": 1
+  }
+}

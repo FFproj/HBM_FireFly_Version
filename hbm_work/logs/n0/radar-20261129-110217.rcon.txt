@@ -1,0 +1,106 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [4, 4] to be force loaded
+
+Changed the block at 8, 60, 8
+
+Changed the block at 16, 40, 8
+
+Changed the block at 44, 60, 8
+
+Changed the block at 40, 60, 40
+
+Changed the block at 12, 60, 8
+
+Integer must not be more than 7, found 8
+...er 8 60 8 8 12 60 8<--[HERE]
+
+Modified block data of 8, 60, 8
+
+Modified block data of 16, 40, 8
+
+Modified block data of 44, 60, 8
+
+Modified block data of 40, 60, 40
+
+[radar] powered=true range=1000 entries=0 redstone=0 jammed=false
+
+[radar] powered=false range=1000 entries=0 redstone=0 jammed=false
+
+[radar] target entries=1 redstone=15
+
+[radar] target entries=1 redstone=6
+
+[radar] powered=true range=3000 entries=0 redstone=0 jammed=false
+
+8, 60, 8 has the following block data: 12500L
+
+16, 40, 8 has the following block data: 50000L
+
+12, 60, 8 has the following block data: {refX: 0, refZ: 0, refY: 0, range: 0, linked: 0b}
+
+Changed the block at 24, 60, 8
+
+Modified block data of 24, 60, 8
+
+Expected whitespace to end one argument, but found trailing data
+...201machine:missile_generic<--[HERE]
+
+[radar] entries=0
+
+[radar] powered=true range=1000 entries=0 redstone=0 jammed=false
+
+Modified block data of 24, 60, 8
+
+[radar] powered=false range=1000 entries=0 redstone=0 jammed=false
+
+Modified block data of 24, 60, 8
+
+No entity was found
+
+Expected whitespace to end one argument, but found trailing data
+...201machine:missile_stealth<--[HERE]
+
+[radar] entries=0
+
+No entity was found
+
+Expected whitespace to end one argument, but found trailing data
+...201machine:missile_anti_ballistic<--[HERE]
+
+[radar] entries=0
+
+Modified block data of 24, 60, 8
+
+[radar] entries=0
+
+Modified block data of 24, 60, 8
+
+No entity was found
+
+Changed the block at 8, 60, 24
+
+Modified block data of 8, 60, 24
+
+Modified block data of 8, 60, 24
+
+[radar] linker slot 0 -> 8, 60, 24
+
+Expected whitespace to end one argument, but found trailing data
+...201machine:missile_generic<--[HERE]
+
+8, 60, 24 has the following block data: {Size: 8, Items: [{Slot: 0, id: "hbm1201machine:missile_test", Count: 1b}]}
+
+[radar] fired=true slot=0 entity=-1 target=24,60,8
+
+Test failed
+
+Killed Missile
+
+Modified block data of 8, 60, 24
+
+Modified block data of 8, 60, 24
+
+Expected whitespace to end one argument, but found trailing data
+...201machine:missile_generic<--[HERE]
+
+[radar] abms=2,y=95,tracking=-1  count=1
+

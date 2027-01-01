@@ -1,0 +1,12 @@
+{
+  "name": "深度扫描卫星",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "深度扫描卫星是中微子透镜工作所必需的。它目前与地面站没有特殊交互。"
+    }
+  ]
+}

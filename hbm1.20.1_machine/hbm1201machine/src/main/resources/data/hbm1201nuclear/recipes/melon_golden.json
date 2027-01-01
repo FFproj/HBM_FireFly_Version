@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GMG",
+    "GGG"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:nuggets/gold"
+    },
+    "M": {
+      "item": "minecraft:melon_slice"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:melon_golden",
+    "count": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCP",
+    "DMD",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:ingot_pc"
+    },
+    "C": {
+      "tag": "forge:wires/dense_gold"
+    },
+    "D": {
+      "tag": "forge:ingots/desh"
+    },
+    "M": {
+      "item": "hbm1201resource:motor"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:motor_desh"
+  }
+}

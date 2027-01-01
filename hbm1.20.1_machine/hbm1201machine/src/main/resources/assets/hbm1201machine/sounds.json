@@ -1,0 +1,632 @@
+{
+  "block.broadcast1": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:block/broadcast1",
+        "stream": true
+      }
+    ]
+  },
+  "block.broadcast2": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:block/broadcast2",
+        "stream": true
+      }
+    ]
+  },
+  "block.broadcast3": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:block/broadcast3",
+        "stream": true
+      }
+    ]
+  },
+  "block.reactor_start": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:block/reactor_start",
+        "stream": false
+      }
+    ]
+  },
+  "block.screm": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:screm/scream1",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream01",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream2",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream02",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream3",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream03",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream4",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream04",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream5",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream05",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream6",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream06",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream7",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream07",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream08",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream09",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream10",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream11",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream12",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream13",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream14",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream15",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream16",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream17",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream18",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream19",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream20",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream21",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream22",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream23",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream24",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:screm/scream25",
+        "stream": false
+      }
+    ]
+  },
+  "block.rbmk_explosion": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:block/rbmk_explosion",
+        "stream": false
+      }
+    ]
+  },
+  "block.rbmk_az5_cover": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:block/rbmk_az5_cover",
+        "stream": false
+      }
+    ]
+  },
+  "item.upgrade_plug": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "hbm1201machine:item/upgrade_plug",
+        "stream": false
+      }
+    ]
+  },
+  "item.tech_bleep": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "hbm1201machine:item/tech_bleep",
+        "stream": false
+      }
+    ]
+  },
+  "item.tech_boop": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "hbm1201machine:item/tech_boop",
+        "stream": false
+      }
+    ]
+  },
+  "weapon.spark_shoot": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "hbm1201machine:weapon/spark_shoot1",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:weapon/spark_shoot2",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:weapon/spark_shoot3",
+        "stream": false
+      }
+    ]
+  },
+  "block.soyuz_ready": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:block/soyuz_ready",
+        "stream": true
+      }
+    ]
+  },
+  "entity.soyuz_takeoff": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "hbm1201machine:entity/soyuz_takeoff",
+        "stream": true
+      }
+    ]
+  },
+  "alarm.hatch": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "hbm1201machine:alarm/hatch",
+        "stream": false
+      }
+    ]
+  },
+  "alarm.soyuzed": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "hbm1201machine:alarm/soyuzed",
+        "stream": false
+      }
+    ]
+  },
+  "weapon.nuclear_explosion": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:weapon/nuclear_explosion",
+        "stream": true
+      }
+    ]
+  },
+  "weapon.missile_takeoff": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:weapon/missile_takeoff",
+        "stream": true
+      }
+    ]
+  },
+  "item.geiger": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "hbm1201machine:tool/geiger1",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:tool/geiger2",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:tool/geiger3",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:tool/geiger4",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:tool/geiger5",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:tool/geiger6",
+        "stream": false
+      }
+    ]
+  },
+  "weapon.flamethrower_shoot": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "hbm1201machine:weapon/flamethrower_shoot",
+        "stream": false
+      }
+    ]
+  },
+  "weapon.immolator_shoot": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "hbm1201machine:weapon/immolator_shoot",
+        "stream": false
+      }
+    ]
+  },
+  "weapon.rocket_flame": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "hbm1201machine:weapon/rocket_flame",
+        "stream": false
+      }
+    ]
+  },
+  "step.metal": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "hbm1201machine:step/metal",
+        "stream": false
+      }
+    ]
+  },
+  "step.iron_jump": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "hbm1201machine:step/iron_jump",
+        "stream": false
+      }
+    ]
+  },
+  "step.iron_land": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "hbm1201machine:step/iron_land",
+        "stream": false
+      }
+    ]
+  },
+  "step.powered": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "hbm1201machine:step/powered1",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:step/powered2",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:step/powered3",
+        "stream": false
+      }
+    ]
+  },
+  "block.fusion_reactor_running": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:block/fusion_reactor_running",
+        "stream": false
+      }
+    ]
+  },
+  "block.shutdown": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:block/shutdown",
+        "stream": true
+      }
+    ]
+  },
+  "block.steam_engine_operate": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:block/steam_engine_operate",
+        "stream": false
+      }
+    ]
+  },
+  "block.lever_start": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:block/lever_start",
+        "stream": false
+      }
+    ]
+  },
+  "block.lever_stop": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:block/lever_stop",
+        "stream": false
+      }
+    ]
+  },
+  "block.spark": {
+    "category": "block",
+    "sounds": [
+      "hbm1201machine:block/spark1",
+      "hbm1201machine:block/spark2",
+      "hbm1201machine:block/spark3",
+      "hbm1201machine:block/spark4",
+      "hbm1201machine:block/spark5",
+      "hbm1201machine:block/spark6"
+    ]
+  },
+  "door.wgh_start": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:block/door/wgh_start",
+        "stream": true
+      }
+    ]
+  },
+  "door.wgh_stop": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:block/door/wgh_stop",
+        "stream": true
+      }
+    ]
+  },
+  "door.garage_move": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:block/door/garage_move",
+        "stream": true
+      }
+    ]
+  },
+  "door.garage_stop": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:block/door/garage_stop",
+        "stream": true
+      }
+    ]
+  },
+  "turret.chekhov_fire": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:turret/chekhov_fire",
+        "stream": false
+      }
+    ]
+  },
+  "turret.sentry_fire": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:turret/sentry_fire",
+        "stream": false
+      }
+    ]
+  },
+  "turret.sentry_lockon": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:turret/sentry_lockon",
+        "stream": false
+      }
+    ]
+  },
+  "turret.richard_fire": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:turret/richard_fire",
+        "stream": false
+      }
+    ]
+  },
+  "turret.jeremy_fire": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:turret/jeremy_fire1",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:turret/jeremy_fire2",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:turret/jeremy_fire3",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:turret/jeremy_fire4",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:turret/jeremy_fire5",
+        "stream": false
+      }
+    ]
+  },
+  "turret.jeremy_reload": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:turret/jeremy_reload",
+        "stream": false
+      }
+    ]
+  },
+  "turret.howard_fire": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:turret/howard_fire",
+        "stream": false
+      }
+    ]
+  },
+  "turret.howard_reload": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:turret/howard_reload",
+        "stream": false
+      }
+    ]
+  },
+  "turret.tauon_fire": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:turret/tauon_fire",
+        "stream": false
+      }
+    ]
+  },
+  "turret.mortar_whistle": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:weapon/mortar_whistle",
+        "stream": false
+      }
+    ]
+  },
+  "weapon.casing_small": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "hbm1201machine:weapon/casing/small1",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:weapon/casing/small2",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:weapon/casing/small3",
+        "stream": false
+      }
+    ]
+  },
+  "weapon.muke_explosion": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:weapon/muke_explosion",
+        "stream": false
+      }
+    ]
+  },
+  "weapon.tesla": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "hbm1201machine:weapon/tesla1",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:weapon/tesla2",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:weapon/tesla3",
+        "stream": false
+      },
+      {
+        "name": "hbm1201machine:weapon/tesla4",
+        "stream": false
+      }
+    ]
+  }
+}

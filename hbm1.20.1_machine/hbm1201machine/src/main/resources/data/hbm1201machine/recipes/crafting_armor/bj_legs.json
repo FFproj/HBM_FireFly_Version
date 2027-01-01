@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MBM",
+    "NSN",
+    "N N"
+  ],
+  "key": {
+    "M": {
+      "item": "hbm1201resource:motor_desh"
+    },
+    "B": {
+      "item": "hbm1201resource:block_star"
+    },
+    "N": {
+      "item": "hbm1201resource:plate_armor_lunar"
+    },
+    "S": {
+      "item": "hbm1201nuclear:starmetal_legs"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:bj_legs"
+  }
+}

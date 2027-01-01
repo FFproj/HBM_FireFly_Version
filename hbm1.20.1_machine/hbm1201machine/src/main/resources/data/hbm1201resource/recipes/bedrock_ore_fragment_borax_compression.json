@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "hbm1201resource:fragment_borax"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:powder_borax",
+    "count": 1
+  }
+}

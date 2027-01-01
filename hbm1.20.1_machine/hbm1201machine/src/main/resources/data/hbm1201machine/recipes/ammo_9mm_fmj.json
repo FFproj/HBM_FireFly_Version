@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "tag": "forge:ingots/steel" },
+    { "item": "minecraft:gunpowder" }
+  ],
+  "result": { "item": "hbm1201machine:ammo_9mm_fmj", "count": 12 }
+}

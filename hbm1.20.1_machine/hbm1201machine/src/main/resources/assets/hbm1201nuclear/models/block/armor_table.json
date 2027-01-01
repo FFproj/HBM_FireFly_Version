@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "hbm1201nuclear:block/armor_table_top",
+    "bottom": "hbm1201nuclear:block/armor_table_bottom",
+    "side": "hbm1201nuclear:block/armor_table_side",
+    "particle": "hbm1201nuclear:block/armor_table_side"
+  }
+}

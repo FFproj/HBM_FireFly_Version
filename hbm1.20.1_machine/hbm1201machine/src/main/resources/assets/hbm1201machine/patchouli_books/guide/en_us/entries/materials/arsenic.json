@@ -1,0 +1,12 @@
+{
+  "name": "Arsenic",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_arsenic",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Obtainable by treating oily scraps with $(l:fluids/high_performance_solvent)high-performance solvent$() in an $(l:machines/acidizer)acidizer$(). Oily scraps can be created by $(l:machines/shredder)shredding$() polluted blocks created by the $(l:machines/fracker)fracking tower$(). Primarily used as $(l:materials/arsenic_bronze)arsenic bronze$()."
+    }
+  ]
+}

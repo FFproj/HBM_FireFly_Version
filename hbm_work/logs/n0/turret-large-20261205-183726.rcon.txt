@@ -1,0 +1,28 @@
+No blocks were filled
+
+[placeturret] result=CONSUME
+
+Set the time to 1000
+
+Set the time to 1000
+
+Set the time to 1000
+
+Changed the block at 4, -60, 4
+
+Changed the block at 5, -60, 4
+
+Changed the block at 4, -60, 5
+
+Changed the block at 7, -60, 4
+
+Changed the block at 4, -60, 7
+
+Changed the block at 7, -60, 7
+
+Changed the block at 8, -60, 8
+
+Changed the block at 8, -60, 9
+
+Stopping the server
+

@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/welded_zirconium"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:billet_ra226be"
+      },
+      "count": 3
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:pwr_neutron_source",
+    "count": 1
+  },
+  "duration": 200,
+  "power": 500
+}

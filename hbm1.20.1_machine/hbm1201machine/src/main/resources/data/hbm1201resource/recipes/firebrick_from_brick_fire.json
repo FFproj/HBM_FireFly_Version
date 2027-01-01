@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "hbm1201resource:brick_fire" }
+  ],
+  "result": { "item": "hbm1201resource:ingot_firebrick", "count": 4 }
+}

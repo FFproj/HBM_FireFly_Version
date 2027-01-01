@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:liquefaction",
+  "input": {
+    "item": "hbm1201resource:powder_sodium"
+  },
+  "output": {
+    "fluid": "hbm1201resource:sodium",
+    "amount": 100
+  }
+}

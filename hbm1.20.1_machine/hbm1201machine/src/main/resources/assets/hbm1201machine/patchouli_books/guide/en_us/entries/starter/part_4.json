@@ -1,0 +1,16 @@
+{
+  "name": "Stamps & Molds",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201resource:stamp_book_printing1",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The old $(l)Machine Template Folder$() is not used in this port: assembly machines and chemical plants pick recipes directly from their recipe list, so no template item is needed.$(br2)For the $(l)Burner Press$() you need stamp items. Craft a $(l)Flat Stamp$() from three bricks and three stone, iron, steel, titanium or obsidian (nether bricks work too); a Desh flat stamp uses four bricks, four Desh ingots and one Ferrouranium ingot. Then use the $(l)Anvil$() to turn a flat stamp into plate, wire or circuit stamps."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Foundry casting uses $(l)Molds$(): craft a Blank Foundry Mold (`mold_base`) from firebrick ingots and an iron ingot, then combine it with a plate or craft simple molds directly."
+    }
+  ]
+}

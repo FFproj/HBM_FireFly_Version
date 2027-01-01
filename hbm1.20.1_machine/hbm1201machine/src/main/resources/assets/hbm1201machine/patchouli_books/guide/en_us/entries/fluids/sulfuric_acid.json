@@ -1,0 +1,12 @@
+{
+  "name": "Sulfuric Acid",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sulfuric acid is first obtained my mixing $(l:fluids/hydrogen_peroxide)hydrogen peroxide$() with water and sulfur. It is one of the most vital fluids as it is used in every stage of progression. $(br)It is first used to $(l:machines/acidizer)acidize$() ores into crystals. It is also a key part of bedrock ore processing. Additionally, it is used to dissolve some radioactive fuels in the purex. Sulfuric acid is also used in the production of military grade circuit boards. Lastly, it may be mixed to produce fracking solution or nitric acid for bedrock ore and bedrock oil processing. It may also be obtained by $(l:machines/coker)coking$() or electrolysing vitriol."
+    }
+  ]
+}

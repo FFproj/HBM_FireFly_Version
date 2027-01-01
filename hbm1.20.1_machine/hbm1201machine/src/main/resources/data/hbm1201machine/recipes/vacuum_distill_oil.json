@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:vacuum_distill",
+  "input": "hbm1201resource:oil",
+  "inputAmount": 100,
+  "energy": 10000,
+  "outputs": [
+    { "fluid": "hbm1201resource:heavyoil_vacuum", "amount": 40 },
+    { "fluid": "hbm1201resource:reformate", "amount": 25 },
+    { "fluid": "hbm1201resource:lightoil_vacuum", "amount": 20 },
+    { "fluid": "hbm1201resource:sourgas", "amount": 15 }
+  ]
+}

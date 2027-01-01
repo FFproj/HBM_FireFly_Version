@@ -1,0 +1,4 @@
+{
+  "parent": "hbm1201machine:block/radio_torch",
+  "textures": { "texture": "hbm1201machine:block/rtty_controller" }
+}

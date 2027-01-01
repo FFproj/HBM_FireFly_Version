@@ -1,0 +1,21 @@
+Successfully filled 81 block(s)
+
+Placed "hbm1201machine:sellafield_spot" at 4, 66, 4
+
+Successfully filled 729 block(s)
+
+Placed "hbm1201resource:ore_uranium" at 4, 62, 4
+
+Successfully filled 4 block(s)
+
+Placed "hbm1201resource:ore_lead" at 4, 62, 4
+
+Successfully filled 4 block(s)
+
+Failed to place feature
+
+nml at -1456 82 -192 biome=true surface=hbm1201nuclear:waste_earth
+Marked chunk [-91, -12] in minecraft:overworld to be force loaded
+
+Stopping the server
+

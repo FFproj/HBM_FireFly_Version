@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:heavyoil",
+    "hbm1201resource:smear",
+    "hbm1201resource:heatingoil",
+    "hbm1201resource:reclaimed",
+    "hbm1201resource:heavyoil_vacuum",
+    "hbm1201resource:heatingoil_vacuum"
+  ]
+}

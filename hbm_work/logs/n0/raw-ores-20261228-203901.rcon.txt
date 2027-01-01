@@ -1,0 +1,292 @@
+Changed the block at 4, -60, 4
+
+Changed the block at 40, -60, 40
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Uranium] from loot table hbm1201resource:blocks/ore_uranium
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Uranium] from loot table hbm1201resource:blocks/deepslate_ore_uranium
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Uranium] from loot table hbm1201resource:blocks/ore_uranium_scorched
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Titanium] from loot table hbm1201resource:blocks/ore_titanium
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Aluminium] from loot table hbm1201resource:blocks/ore_aluminium
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Aluminium] from loot table hbm1201resource:blocks/deepslate_ore_aluminium
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Lead] from loot table hbm1201resource:blocks/ore_lead
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Beryllium] from loot table hbm1201resource:blocks/ore_beryllium
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Thorium] from loot table hbm1201resource:blocks/ore_thorium
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Cobalt] from loot table hbm1201resource:blocks/ore_cobalt
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Cobalt] from loot table hbm1201resource:blocks/deepslate_ore_cobalt
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Copper] from loot table hbm1201resource:blocks/ore_copper
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Copper] from loot table hbm1201resource:blocks/deepslate_ore_copper
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Tungsten] from loot table hbm1201resource:blocks/ore_tungsten
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Uranium] from loot table hbm1201resource:blocks/ore_nether_uranium
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Plutonium] from loot table hbm1201resource:blocks/ore_nether_plutonium
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Cobalt] from loot table hbm1201resource:blocks/ore_nether_cobalt
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Tungsten] from loot table hbm1201resource:blocks/ore_nether_tungsten
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Schrabidium] from loot table hbm1201resource:blocks/ore_nether_schrabidium
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Schrabidium] from loot table hbm1201resource:blocks/ore_schrabidium
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Schrabidium] from loot table hbm1201resource:blocks/ore_gneiss_schrabidium
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Iron] from loot table hbm1201resource:blocks/ore_gneiss_iron
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Gold] from loot table hbm1201resource:blocks/ore_gneiss_gold
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Copper] from loot table hbm1201resource:blocks/ore_gneiss_copper
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Lithium] from loot table hbm1201resource:blocks/ore_gneiss_lithium
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Raw Uranium] from loot table hbm1201resource:blocks/ore_gneiss_uranium
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Cinnabar] from loot table hbm1201resource:blocks/ore_cinnebar
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 4 [Fluorite] from loot table hbm1201resource:blocks/ore_fluorite
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Rare Earth Ore Chunk] from loot table hbm1201resource:blocks/ore_rare
+
+Changed the block at 4, -60, 4
+
+Stopping the server
+

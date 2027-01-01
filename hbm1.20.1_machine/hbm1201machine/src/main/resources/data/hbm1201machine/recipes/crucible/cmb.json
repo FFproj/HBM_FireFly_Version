@@ -1,0 +1,21 @@
+{
+  "type": "hbm1201machine:crucible",
+  "name": "crucible.cmb",
+  "frequency": 3,
+  "input": [
+    [
+      "magtung",
+      48
+    ],
+    [
+      "mud",
+      24
+    ]
+  ],
+  "output": [
+    [
+      "cmb",
+      72
+    ]
+  ]
+}

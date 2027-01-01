@@ -1,0 +1,41 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:shell_aluminium"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:shell_titanium"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_pc"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:rocket_fuel"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_basic"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:missile_assembly",
+    "count": 1
+  },
+  "duration": 200,
+  "power": 100
+}

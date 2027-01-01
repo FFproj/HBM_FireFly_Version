@@ -1,0 +1,33 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:can_empty"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:potion"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:sugar"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:can_creature",
+    "count": 1
+  },
+  "duration": 100,
+  "power": 100,
+  "fluid_input": {
+    "fluid": "hbm1201resource:diesel",
+    "amount": 1000
+  }
+}

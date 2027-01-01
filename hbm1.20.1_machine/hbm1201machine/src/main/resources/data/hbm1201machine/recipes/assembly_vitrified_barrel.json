@@ -1,0 +1,29 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:tank_steel"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/lead"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:nuclear_waste_vitrified"
+      },
+      "count": 10
+    }
+  ],
+  "result": {
+    "item": "hbm1201nuclear:vitrified_barrel",
+    "count": 1
+  },
+  "duration": 400,
+  "power": 400
+}

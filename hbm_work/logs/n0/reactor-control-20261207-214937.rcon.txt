@@ -1,0 +1,23 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [6, 2] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+Changed the block at 24, -60, 4
+
+Modified block data of 24, -60, 4
+
+Changed the block at 44, -60, 4
+
+4, -60, 4 has the following block data: {heat: 29892, slotLife: [I; 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], level: 0.74735d, inventory: {Size: 12, Items: []}, targetLevel: 0.74735d}
+
+[gui] custom menu ReactorControlMenu data=9:1,29890,0,75,0,100,0,800,0
+
+[gui] custom menu ReactorControlMenu data=9:0,0,0,0,0,100,0,0,0
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

@@ -1,0 +1,12 @@
+  PASS no server/command exceptions
+  PASS excavator: base on the clicked cell (4,40,4), no extra layer
+  PASS excavator master at y=40 / bottom part at y=40
+  PASS excavator floor untouched and structure formed
+  PASS mining laser: Base body on the clicked cell (24,40,4)
+  PASS mining laser floor untouched
+  PASS mining laser hangs below a ceiling (master y=44, top cell y=46)
+  PASS ore slopper: no shift (master stays at the clicked cell)
+  PASS blocked shifted master refused the placement (nothing placed)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/placement-offset-20261107-175609.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/placement-offset-20261107-175609.rcon.txt
+[placement-offset] PASS

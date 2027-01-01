@@ -1,0 +1,199 @@
+Compiled from "ContainerMassStorage.java"
+public class com.hbm.inventory.container.ContainerMassStorage extends com.hbm.inventory.container.ContainerBase {
+  private com.hbm.tileentity.machine.storage.TileEntityMassStorage storage;
+
+  public com.hbm.inventory.container.ContainerMassStorage(net.minecraft.entity.player.InventoryPlayer, com.hbm.tileentity.machine.storage.TileEntityMassStorage);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokespecial #12                 // Method com/hbm/inventory/container/ContainerBase."<init>":(Lnet/minecraft/entity/player/InventoryPlayer;Lnet/minecraft/inventory/IInventory;)V
+       6: aload_0
+       7: aload_2
+       8: putfield      #14                 // Field storage:Lcom/hbm/tileentity/machine/storage/TileEntityMassStorage;
+      11: aload_0
+      12: getfield      #14                 // Field storage:Lcom/hbm/tileentity/machine/storage/TileEntityMassStorage;
+      15: invokevirtual #20                 // Method com/hbm/tileentity/machine/storage/TileEntityMassStorage.func_70295_k_:()V
+      18: aload_0
+      19: new           #22                 // class net/minecraft/inventory/Slot
+      22: dup
+      23: aload_0
+      24: getfield      #14                 // Field storage:Lcom/hbm/tileentity/machine/storage/TileEntityMassStorage;
+      27: iconst_0
+      28: bipush        61
+      30: bipush        17
+      32: invokespecial #25                 // Method net/minecraft/inventory/Slot."<init>":(Lnet/minecraft/inventory/IInventory;III)V
+      35: invokevirtual #29                 // Method func_75146_a:(Lnet/minecraft/inventory/Slot;)Lnet/minecraft/inventory/Slot;
+      38: pop
+      39: aload_0
+      40: new           #31                 // class com/hbm/inventory/SlotPattern
+      43: dup
+      44: aload_0
+      45: getfield      #14                 // Field storage:Lcom/hbm/tileentity/machine/storage/TileEntityMassStorage;
+      48: iconst_1
+      49: bipush        61
+      51: bipush        53
+      53: invokespecial #32                 // Method com/hbm/inventory/SlotPattern."<init>":(Lnet/minecraft/inventory/IInventory;III)V
+      56: invokevirtual #29                 // Method func_75146_a:(Lnet/minecraft/inventory/Slot;)Lnet/minecraft/inventory/Slot;
+      59: pop
+      60: aload_0
+      61: new           #34                 // class com/hbm/inventory/SlotTakeOnly
+      64: dup
+      65: aload_0
+      66: getfield      #14                 // Field storage:Lcom/hbm/tileentity/machine/storage/TileEntityMassStorage;
+      69: iconst_2
+      70: bipush        61
+      72: bipush        89
+      74: invokespecial #35                 // Method com/hbm/inventory/SlotTakeOnly."<init>":(Lnet/minecraft/inventory/IInventory;III)V
+      77: invokevirtual #29                 // Method func_75146_a:(Lnet/minecraft/inventory/Slot;)Lnet/minecraft/inventory/Slot;
+      80: pop
+      81: aload_0
+      82: aload_1
+      83: bipush        8
+      85: sipush        139
+      88: sipush        197
+      91: invokevirtual #39                 // Method playerInv:(Lnet/minecraft/entity/player/InventoryPlayer;III)V
+      94: return
+
+  public net.minecraft.item.ItemStack func_82846_b(net.minecraft.entity.player.EntityPlayer, int);
+    Code:
+       0: aconst_null
+       1: astore_3
+       2: aload_0
+       3: getfield      #50                 // Field field_75151_b:Ljava/util/List;
+       6: iload_2
+       7: invokeinterface #56,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      12: checkcast     #22                 // class net/minecraft/inventory/Slot
+      15: astore        4
+      17: iload_2
+      18: iconst_2
+      19: if_icmpne     47
+      22: aload         4
+      24: ifnull        47
+      27: aload         4
+      29: invokevirtual #60                 // Method net/minecraft/inventory/Slot.func_75216_d:()Z
+      32: ifne          47
+      35: aload         4
+      37: aload_0
+      38: getfield      #14                 // Field storage:Lcom/hbm/tileentity/machine/storage/TileEntityMassStorage;
+      41: invokevirtual #64                 // Method com/hbm/tileentity/machine/storage/TileEntityMassStorage.quickExtract:()Lnet/minecraft/item/ItemStack;
+      44: invokevirtual #68                 // Method net/minecraft/inventory/Slot.func_75215_d:(Lnet/minecraft/item/ItemStack;)V
+      47: aload         4
+      49: ifnull        169
+      52: aload         4
+      54: invokevirtual #60                 // Method net/minecraft/inventory/Slot.func_75216_d:()Z
+      57: ifeq          169
+      60: aload         4
+      62: invokevirtual #73                 // Method net/minecraft/inventory/Slot.func_75211_c:()Lnet/minecraft/item/ItemStack;
+      65: astore        5
+      67: aload         5
+      69: invokevirtual #76                 // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+      72: astore_3
+      73: iload_2
+      74: ifeq          82
+      77: iload_2
+      78: iconst_2
+      79: if_icmpne     110
+      82: aload_0
+      83: aload         5
+      85: aload_0
+      86: getfield      #14                 // Field storage:Lcom/hbm/tileentity/machine/storage/TileEntityMassStorage;
+      89: invokevirtual #80                 // Method com/hbm/tileentity/machine/storage/TileEntityMassStorage.func_70302_i_:()I
+      92: aload_0
+      93: getfield      #50                 // Field field_75151_b:Ljava/util/List;
+      96: invokeinterface #83,  1           // InterfaceMethod java/util/List.size:()I
+     101: iconst_1
+     102: invokevirtual #87                 // Method func_75135_a:(Lnet/minecraft/item/ItemStack;IIZ)Z
+     105: ifne          136
+     108: aconst_null
+     109: areturn
+     110: aload_0
+     111: getfield      #14                 // Field storage:Lcom/hbm/tileentity/machine/storage/TileEntityMassStorage;
+     114: aload         5
+     116: invokevirtual #91                 // Method com/hbm/tileentity/machine/storage/TileEntityMassStorage.quickInsert:(Lnet/minecraft/item/ItemStack;)Z
+     119: ifne          136
+     122: aload_0
+     123: aload         5
+     125: iconst_0
+     126: iconst_1
+     127: iconst_0
+     128: invokevirtual #87                 // Method func_75135_a:(Lnet/minecraft/item/ItemStack;IIZ)Z
+     131: ifne          136
+     134: aconst_null
+     135: areturn
+     136: aload         5
+     138: getfield      #95                 // Field net/minecraft/item/ItemStack.field_77994_a:I
+     141: ifne          156
+     144: aload         4
+     146: aconst_null
+     147: checkcast     #70                 // class net/minecraft/item/ItemStack
+     150: invokevirtual #68                 // Method net/minecraft/inventory/Slot.func_75215_d:(Lnet/minecraft/item/ItemStack;)V
+     153: goto          161
+     156: aload         4
+     158: invokevirtual #98                 // Method net/minecraft/inventory/Slot.func_75218_e:()V
+     161: aload         4
+     163: aload_1
+     164: aload         5
+     166: invokevirtual #102                // Method net/minecraft/inventory/Slot.func_82870_a:(Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/item/ItemStack;)V
+     169: aload_3
+     170: areturn
+
+  public net.minecraft.item.ItemStack func_75144_a(int, int, int, net.minecraft.entity.player.EntityPlayer);
+    Code:
+       0: iload_1
+       1: iconst_1
+       2: if_icmpeq     15
+       5: aload_0
+       6: iload_1
+       7: iload_2
+       8: iload_3
+       9: aload         4
+      11: invokespecial #114                // Method com/hbm/inventory/container/ContainerBase.func_75144_a:(IIILnet/minecraft/entity/player/EntityPlayer;)Lnet/minecraft/item/ItemStack;
+      14: areturn
+      15: aload_0
+      16: iload_1
+      17: invokevirtual #118                // Method func_75139_a:(I)Lnet/minecraft/inventory/Slot;
+      20: astore        5
+      22: aconst_null
+      23: astore        6
+      25: aload         4
+      27: getfield      #123                // Field net/minecraft/entity/player/EntityPlayer.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+      30: invokevirtual #128                // Method net/minecraft/entity/player/InventoryPlayer.func_70445_o:()Lnet/minecraft/item/ItemStack;
+      33: astore        7
+      35: aload         5
+      37: invokevirtual #60                 // Method net/minecraft/inventory/Slot.func_75216_d:()Z
+      40: ifeq          53
+      43: aload         5
+      45: invokevirtual #73                 // Method net/minecraft/inventory/Slot.func_75211_c:()Lnet/minecraft/item/ItemStack;
+      48: invokevirtual #76                 // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+      51: astore        6
+      53: aload_0
+      54: getfield      #14                 // Field storage:Lcom/hbm/tileentity/machine/storage/TileEntityMassStorage;
+      57: invokevirtual #131                // Method com/hbm/tileentity/machine/storage/TileEntityMassStorage.getStockpile:()I
+      60: ifle          66
+      63: aload         6
+      65: areturn
+      66: aload         5
+      68: aload         7
+      70: invokevirtual #68                 // Method net/minecraft/inventory/Slot.func_75215_d:(Lnet/minecraft/item/ItemStack;)V
+      73: aload         6
+      75: areturn
+
+  public boolean func_75145_c(net.minecraft.entity.player.EntityPlayer);
+    Code:
+       0: aload_0
+       1: getfield      #14                 // Field storage:Lcom/hbm/tileentity/machine/storage/TileEntityMassStorage;
+       4: aload_1
+       5: invokevirtual #140                // Method com/hbm/tileentity/machine/storage/TileEntityMassStorage.func_70300_a:(Lnet/minecraft/entity/player/EntityPlayer;)Z
+       8: ireturn
+
+  public void func_75134_a(net.minecraft.entity.player.EntityPlayer);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #144                // Method com/hbm/inventory/container/ContainerBase.func_75134_a:(Lnet/minecraft/entity/player/EntityPlayer;)V
+       5: aload_0
+       6: getfield      #14                 // Field storage:Lcom/hbm/tileentity/machine/storage/TileEntityMassStorage;
+       9: invokevirtual #147                // Method com/hbm/tileentity/machine/storage/TileEntityMassStorage.func_70305_f:()V
+      12: return
+}

@@ -1,0 +1,1890 @@
+Meteor inbound at 0, 0
+
+recipe=hbm1201machine:anvil_construction/machine_blast_furnace result=hbm1201machine:machine_blast_furnace count=1
+
+recipe=hbm1201machine:anvil_construction/machine_rotary_furnace result=hbm1201machine:machine_rotary_furnace count=1
+
+recipe=hbm1201machine:anvil_construction/plate_desh_craft result=hbm1201resource:plate_desh count=4
+
+recipe=hbm1201machine:anvil_construction/stamp_iron_to_plate result=hbm1201resource:stamp_iron_plate count=1
+
+recipe=hbm1201machine:anvil_construction/recycle_deco_titanium result=hbm1201resource:ingot_titanium count=1
+
+recipe=hbm1201machine:crafting_machines/machine_press result=hbm1201machine:machine_press count=1
+
+recipe=hbm1201machine:crafting_machines/machine_autocrafter result=hbm1201machine:machine_autocrafter count=1
+
+recipe=hbm1201machine:crafting_machines/machine_mixer result=hbm1201machine:machine_mixer count=1
+
+recipe=hbm1201machine:crafting_machines/machine_tape_drive result=hbm1201machine:machine_tape_drive count=1
+
+recipe=hbm1201machine:crafting_storage/crate_iron result=hbm1201machine:crate_iron count=1
+
+recipe=hbm1201machine:crafting_storage/barrel_steel result=hbm1201machine:barrel_steel count=1
+
+recipe=hbm1201machine:crafting_storage/barrel_tcalloy result=hbm1201machine:barrel_tcalloy count=1
+
+recipe=hbm1201machine:crafting_materials/tank_steel result=hbm1201resource:tank_steel count=2
+
+recipe=hbm1201machine:crafting_machines/machine_storage_drum result=hbm1201machine:machine_storage_drum count=1
+
+recipe=hbm1201machine:crafting_machines/machine_drain result=hbm1201machine:machine_drain count=1
+
+recipe=hbm1201machine:crafting_machines/machine_intake result=hbm1201machine:machine_intake count=1
+
+recipe=hbm1201machine:assembly_machines/ass_diesel_generator result=hbm1201machine:machine_diesel count=1
+
+recipe=hbm1201machine:assembly_machines/ass_shredder result=hbm1201machine:machine_shredder count=1
+
+recipe=hbm1201machine:assembly_machines/ass_refinery result=hbm1201machine:machine_refinery count=1
+
+recipe=hbm1201machine:assembly_machines/ass_purex result=hbm1201machine:machine_purex count=1
+
+recipe=hbm1201machine:assembly_machines/ass_silex result=hbm1201machine:machine_silex count=1
+
+recipe=hbm1201machine:assembly_machines/ass_pumpjack result=hbm1201machine:machine_pumpjack count=1
+
+recipe=hbm1201machine:assembly_machines/ass_centrifuge_element result=hbm1201resource:centrifuge_element count=1
+
+recipe=hbm1201machine:assembly_machines/ass_centrifuge result=hbm1201machine:machine_centrifuge count=1
+
+recipe=hbm1201machine:assembly_machines/ass_gascent result=hbm1201machine:machine_gascent count=1
+
+recipe=hbm1201machine:crafting_materials/arc_electrode_graphite result=hbm1201resource:arc_electrode_graphite count=1
+
+recipe=hbm1201machine:assembly_machines/ass_electrolyser result=hbm1201machine:machine_electrolyser count=1
+
+recipe=hbm1201machine:assembly_machines/ass_arc_welder result=hbm1201machine:machine_arc_welder count=1
+
+recipe=hbm1201machine:crafting_materials/crt_display result=hbm1201resource:crt_display count=4
+
+recipe=hbm1201machine:assembly_machines/ass_radar result=hbm1201machine:machine_radar count=1
+
+recipe=hbm1201machine:assembly_machines/ass_radar_large result=hbm1201machine:machine_radar_large count=1
+
+recipe=hbm1201machine:crafting_materials/turbine_titanium result=hbm1201resource:turbine_titanium count=1
+
+recipe=hbm1201machine:crafting_materials/turbine_tungsten result=hbm1201resource:turbine_tungsten count=1
+
+recipe=hbm1201machine:assembly_machines/ass_turbofan result=hbm1201machine:machine_turbofan count=1
+
+recipe=hbm1201machine:assembly_machines/ass_gasturbine result=hbm1201machine:machine_turbinegas count=1
+
+recipe=hbm1201machine:assembly_machines/ass_iturbine result=hbm1201machine:machine_industrial_turbine count=1
+
+recipe=hbm1201machine:assembly_machines/ass_leviturbine result=hbm1201machine:machine_chungus count=1
+
+recipe=hbm1201machine:crafting_storage/steel_scaffold_steel result=hbm1201machine:steel_scaffold_steel count=8
+
+recipe=hbm1201machine:assembly_machines/ass_crackingtower result=hbm1201machine:machine_catalytic_cracker count=1
+
+recipe=hbm1201machine:assembly_machines/ass_thermoelement result=hbm1201resource:thermo_element count=1
+
+recipe=hbm1201machine:assembly_machines/ass_rtgunit result=hbm1201resource:rtg_unit count=1
+
+recipe=hbm1201machine:assembly_machines/ass_rtg result=hbm1201machine:machine_rtg_grey count=1
+
+recipe=hbm1201machine:shredder_limestone result=hbm1201resource:powder_limestone count=4
+
+recipe=hbm1201machine:crafting_materials/cement result=hbm1201resource:powder_cement count=4
+
+recipe=hbm1201machine:chemical_plant/chemplant_concrete result=hbm1201resource:concrete_smooth count=16
+
+recipe=hbm1201machine:crafting_machines/machine_transformer result=hbm1201machine:machine_transformer count=1
+
+recipe=hbm1201machine:assembly_machines/ass_pyrooven result=hbm1201machine:machine_pyrooven count=1
+
+recipe=hbm1201machine:assembly_machines/ass_fracker result=hbm1201machine:machine_fracking_tower count=1
+
+recipe=hbm1201machine:assembly_machines/ass_arcfurnace result=hbm1201machine:machine_arc_furnace count=1
+
+recipe=hbm1201machine:crafting_storage/crate_tungsten result=hbm1201machine:crate_tungsten count=1
+
+recipe=hbm1201machine:crafting_storage/crate_desh result=hbm1201machine:crate_desh count=1
+
+recipe=hbm1201machine:assembly_machines/ass_fluidtank result=hbm1201machine:machine_fluidtank count=1
+
+recipe=hbm1201machine:assembly_machines/ass_bigasstank result=hbm1201machine:machine_bigasstank count=1
+
+recipe=hbm1201machine:crafting_machines/filing_cabinet result=hbm1201machine:filing_cabinet count=1
+
+recipe=hbm1201machine:crafting_machines/radiorec result=hbm1201machine:radiorec count=1
+
+recipe=hbm1201machine:crafting_machines/machine_detector result=hbm1201machine:machine_detector count=1
+
+recipe=hbm1201machine:crafting_machines/machine_microwave result=hbm1201machine:machine_microwave count=1
+
+recipe=hbm1201machine:crafting_machines/charger result=hbm1201machine:charger count=1
+
+recipe=hbm1201machine:assembly_machines/ass_piston_hydraulic result=hbm1201resource:part_generic_piston_hydraulic count=4
+
+recipe=hbm1201machine:crafting_materials/catalyst_clay result=hbm1201resource:catalyst_clay count=1
+
+recipe=hbm1201machine:crafting_materials/sphere_steel result=hbm1201resource:sphere_steel count=1
+
+recipe=hbm1201machine:crafting_materials/deuterium_filter result=hbm1201resource:deuterium_filter count=1
+
+recipe=hbm1201machine:assembly_machines/ass_epress result=hbm1201machine:machine_epress count=1
+
+recipe=hbm1201machine:assembly_machines/ass_vacuumdistill result=hbm1201machine:machine_vacuum_distill count=1
+
+recipe=hbm1201machine:anvil_construction/machine_deuterium_tower result=hbm1201machine:machine_deuterium_tower count=1
+
+recipe=hbm1201machine:anvil_construction/heater_oilburner result=hbm1201machine:heater_oilburner count=1
+
+recipe=hbm1201machine:anvil_construction/heater_electric result=hbm1201machine:heater_electric count=1
+
+recipe=hbm1201machine:anvil_construction/heater_heatex result=hbm1201machine:heater_heatex count=1
+
+recipe=hbm1201machine:anvil_construction/furnace_steel result=hbm1201machine:furnace_steel count=1
+
+recipe=hbm1201machine:crafting_machines/machine_solar_boiler result=hbm1201machine:machine_solar_boiler count=1
+
+recipe=hbm1201machine:crafting_machines/furnace_iron result=hbm1201machine:furnace_iron count=1
+
+recipe=hbm1201machine:crafting_machines/fraction_spacer result=hbm1201machine:fraction_spacer count=1
+
+recipe=hbm1201machine:crafting_machines/mass_storage result=hbm1201machine:mass_storage_iron count=1
+
+recipe=hbm1201machine:assembly_machines/ass_flare result=hbm1201machine:machine_flare count=1
+
+recipe=hbm1201machine:assembly_machines/ass_filtercoal result=hbm1201resource:filter_coal count=1
+
+recipe=hbm1201machine:anvil_construction/chimney_industrial result=hbm1201machine:chimney_industrial count=1
+
+recipe=hbm1201machine:anvil_construction/machine_tower_large result=hbm1201machine:machine_tower_large count=1
+
+recipe=hbm1201machine:crafting_machines/mass_storage_wood result=hbm1201machine:mass_storage_wood count=1
+
+recipe=hbm1201machine:crafting_machines/mass_storage_desh result=hbm1201machine:mass_storage_desh count=1
+
+recipe=hbm1201machine:crafting_machines/mass_storage_steel result=hbm1201machine:mass_storage_steel count=1
+
+recipe=hbm1201machine:assembly_machines/ass_chemfac result=hbm1201machine:machine_chemical_factory count=1
+
+recipe=hbm1201machine:assembly_machines/ass_cyclotron result=hbm1201machine:machine_cyclotron count=1
+
+recipe=hbm1201machine:assembly_machines/ass_precass result=hbm1201machine:machine_precass count=1
+
+recipe=hbm1201machine:assembly_machines/ass_supercomputer result=hbm1201machine:machine_supercomputer count=1
+
+recipe=hbm1201nuclear:gas_mask_filter result=hbm1201nuclear:gas_mask_filter count=1
+
+recipe=hbm1201nuclear:gas_mask_filter_mono result=hbm1201nuclear:gas_mask_filter_mono count=1
+
+recipe=hbm1201nuclear:gas_mask_filter_combo result=hbm1201nuclear:gas_mask_filter_combo count=1
+
+recipe=hbm1201machine:assembly_machines/ass_radiolysis result=hbm1201machine:machine_radiolysis count=1
+
+recipe=hbm1201machine:assembly_machines/ass_fel result=hbm1201machine:machine_fel count=1
+
+recipe=hbm1201machine:assembly_machines/ass_forcefield result=hbm1201machine:machine_forcefield count=1
+
+recipe=hbm1201machine:assembly_machines/ass_satdock result=hbm1201machine:sat_dock count=1
+
+recipe=hbm1201machine:crafting_machines/machine_waste_drum result=hbm1201machine:machine_waste_drum count=1
+
+recipe=hbm1201machine:crafting_machines/solar_mirror result=hbm1201machine:solar_mirror count=3
+
+recipe=hbm1201machine:crafting_machines/fan result=hbm1201machine:fan count=1
+
+recipe=hbm1201machine:crafting_storage/barrel_antimatter result=hbm1201machine:barrel_antimatter count=1
+
+recipe=hbm1201machine:crafting_machines/teleanchor result=hbm1201machine:teleanchor count=1
+
+recipe=hbm1201machine:crafting_machines/field_disturber result=hbm1201machine:field_disturber count=1
+
+recipe=hbm1201machine:assembly_machines/ass_reactorcore result=hbm1201resource:reactor_core count=1
+
+recipe=hbm1201machine:assembly_machines/ass_entanglementkit result=hbm1201resource:entanglement_kit count=1
+
+recipe=hbm1201machine:crafting_materials/ring_starmetal result=hbm1201resource:ring_starmetal count=1
+
+recipe=hbm1201machine:assembly_machines/ass_orbus result=hbm1201machine:machine_orbus count=1
+
+recipe=hbm1201machine:assembly_machines/ass_radgen result=hbm1201machine:machine_radgen count=1
+
+recipe=hbm1201machine:assembly_machines/ass_zirnox result=hbm1201machine:machine_zirnox count=1
+
+recipe=hbm1201machine:crafting_machines/radiobox result=hbm1201machine:radiobox count=1
+
+recipe=hbm1201machine:crafting_machines/machine_conveyor_press result=hbm1201machine:machine_conveyor_press count=1
+
+recipe=hbm1201machine:assembly_machines/ass_teleporter result=hbm1201machine:machine_teleporter count=1
+
+recipe=hbm1201machine:crafting_machines/furnace_brick result=hbm1201machine:machine_furnace_brick count=1
+
+recipe=hbm1201machine:assembly_machines/ass_soyuzlauncher result=hbm1201machine:soyuz_launcher count=1
+
+recipe=hbm1201machine:anvil_smithing/anvil_mold_wire result=hbm1201resource:mold_wire count=1
+
+recipe=hbm1201machine:anvil_smithing/anvil_mold_wire_dense result=hbm1201resource:mold_wire_dense count=1
+
+recipe=hbm1201machine:anvil_smithing/anvil_mold_ingots result=hbm1201resource:mold_ingots count=1
+
+recipe=hbm1201machine:anvil_smithing/anvil_mold_plates result=hbm1201resource:mold_plates count=1
+
+recipe=hbm1201machine:anvil_smithing/anvil_mold_plates_cast result=hbm1201resource:mold_plates_cast count=1
+
+recipe=hbm1201machine:anvil_smithing/anvil_mold_wires_dense result=hbm1201resource:mold_wires_dense count=1
+
+recipe=hbm1201machine:anvil_smithing/anvil_mold_blades result=hbm1201resource:mold_blades count=1
+
+recipe=hbm1201machine:anvil_smithing/anvil_mold_stamp result=hbm1201resource:mold_stamp count=1
+
+recipe=hbm1201machine:anvil_smithing/anvil_upgrade_iron_to_dnt result=hbm1201nuclear:anvil_dnt count=1
+
+recipe=hbm1201machine:anvil_smithing/anvil_upgrade_lead_to_dnt result=hbm1201nuclear:anvil_dnt count=1
+
+recipe=hbm1201machine:chemical_plant/chemplant_polymer result=hbm1201resource:ingot_polymer count=4
+
+recipe=hbm1201machine:chemical_plant/chemplant_rubber result=hbm1201resource:ingot_rubber count=2
+
+recipe=hbm1201machine:chemical_plant/chemplant_pvc result=hbm1201resource:ingot_pvc count=2
+
+recipe=hbm1201machine:chemical_plant/chemplant_desh result=hbm1201resource:ingot_desh count=1
+
+recipe=hbm1201machine:chemical_plant/chemplant_deshcracked result=hbm1201resource:ingot_desh count=1
+
+recipe=hbm1201machine:chemical_plant/chemplant_asphalt result=hbm1201machine:asphalt count=16
+
+recipe=hbm1201machine:chemical_plant/chemplant_concreteasbestos result=hbm1201machine:concrete_asbestos count=16
+
+recipe=hbm1201machine:chemical_plant/chemplant_schrabidate result=hbm1201resource:powder_schrabidate count=1
+
+recipe=hbm1201machine:chemical_plant/chemplant_polarized result=hbm1201resource:part_generic_glass_polarized count=16
+
+recipe=hbm1201machine:chemical_plant/chemplant_yellowcake result=hbm1201resource:powder_yellowcake count=1
+
+recipe=hbm1201machine:chemical_plant/chemplant_uf6 result=hbm1201resource:sulfur count=2
+
+recipe=hbm1201machine:chemical_plant/chemplant_tarsand result=minecraft:sand count=16
+
+recipe=hbm1201machine:chemical_plant/chemplant_perfluoromethyl result=minecraft:air count=0
+
+recipe=hbm1201machine:chemical_plant/chemplant_cccentrifuge result=minecraft:air count=0
+
+recipe=hbm1201machine:chemical_plant/chemplant_sulfuricacid result=minecraft:air count=0
+
+recipe=hbm1201machine:chemical_plant/chemplant_nitricacid result=minecraft:air count=0
+
+recipe=hbm1201machine:chemical_plant/chemplant_coltanpain result=minecraft:air count=0
+
+recipe=hbm1201machine:chemical_plant/chemplant_puf6 result=minecraft:air count=0
+
+recipe=hbm1201machine:chemical_plant/chemplant_sas3 result=minecraft:air count=0
+
+recipe=hbm1201machine:crafting_materials/biomass_apple result=hbm1201resource:biomass count=4
+
+recipe=hbm1201machine:crafting_materials/biomass_wheat result=hbm1201resource:biomass count=4
+
+recipe=hbm1201machine:crafting_materials/biomass_potato result=hbm1201resource:biomass count=4
+
+recipe=hbm1201machine:crafting_materials/biomass_leaves result=hbm1201resource:biomass count=4
+
+recipe=hbm1201machine:crystallizer/pellet_charged result=hbm1201resource:pellet_charged count=1
+
+recipe=hbm1201machine:chemical_plant/chemplant_biosolidfuel result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:chemical_plant/chemplant_biooilsolidfuel result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:chemical_plant/chemplant_tel result=hbm1201resource:fuel_additive_antiknock count=1
+
+recipe=hbm1201machine:chemical_plant/chemplant_deicer result=hbm1201resource:fuel_additive_deicer count=1
+
+recipe=hbm1201machine:chemical_plant/chemplant_lightconstruction result=hbm1201resource:part_generic_plate_alclad_generic count=1
+
+recipe=hbm1201machine:chemical_plant/chemplant_ducrete result=hbm1201machine:ducrete_smooth count=8
+
+recipe=hbm1201machine:chemical_plant/chemplant_rustysteel result=hbm1201machine:deco_rusty_steel count=8
+
+recipe=hbm1201machine:chemical_plant/chemplant_biogas result=minecraft:air count=0
+
+recipe=hbm1201machine:chemical_plant/chemplant_schrabidic result=minecraft:air count=0
+
+recipe=hbm1201machine:pyrooven/pyro_sf_smear result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_heatingoil result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_heatingoil_vacuum result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_reclaimed result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_petroil result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_naphtha result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_naphtha_crack result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_diesel result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_diesel_reform result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_diesel_crack result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_diesel_crack_reform result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_lightoil result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_lightoil_crack result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_lightoil_vacuum result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_kerosene result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_kerosene_reform result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_sourgas result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_reformgas result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_syngas result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_petroleum result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_lpg result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_biofuel result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_aromatics result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_unsaturateds result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_reformate result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_sf_xylene result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:pyrooven/pyro_biomass_to_syngas result=minecraft:charcoal count=1
+
+recipe=hbm1201machine:pyrooven/pyro_cokergas_to_reformgas result=minecraft:air count=0
+
+recipe=hbm1201machine:assembly_machines/ass_hazcloth result=hbm1201resource:hazmat_cloth count=4
+
+recipe=hbm1201machine:assembly_machines/ass_firecloth result=hbm1201resource:asbestos_cloth count=4
+
+recipe=hbm1201machine:crafting_materials/hazmat_cloth_red result=hbm1201resource:hazmat_cloth_red count=1
+
+recipe=hbm1201machine:crafting_materials/hazmat_cloth_grey result=hbm1201resource:hazmat_cloth_grey count=1
+
+recipe=hbm1201machine:crafting_materials/asbestos_cloth result=hbm1201resource:asbestos_cloth count=8
+
+recipe=hbm1201machine:crafting_materials/rag result=hbm1201resource:rag count=4
+
+recipe=hbm1201machine:crafting_armor/hazmat_helmet result=hbm1201nuclear:hazmat_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/hazmat_plate result=hbm1201nuclear:hazmat_plate count=1
+
+recipe=hbm1201machine:crafting_armor/hazmat_legs result=hbm1201nuclear:hazmat_legs count=1
+
+recipe=hbm1201machine:crafting_armor/hazmat_boots result=hbm1201nuclear:hazmat_boots count=1
+
+recipe=hbm1201machine:crafting_armor/hazmat_helmet_red result=hbm1201nuclear:hazmat_helmet_red count=1
+
+recipe=hbm1201machine:crafting_armor/hazmat_plate_red result=hbm1201nuclear:hazmat_plate_red count=1
+
+recipe=hbm1201machine:crafting_armor/hazmat_legs_red result=hbm1201nuclear:hazmat_legs_red count=1
+
+recipe=hbm1201machine:crafting_armor/hazmat_boots_red result=hbm1201nuclear:hazmat_boots_red count=1
+
+recipe=hbm1201machine:crafting_armor/hazmat_helmet_grey result=hbm1201nuclear:hazmat_helmet_grey count=1
+
+recipe=hbm1201machine:crafting_armor/hazmat_plate_grey result=hbm1201nuclear:hazmat_plate_grey count=1
+
+recipe=hbm1201machine:crafting_armor/hazmat_legs_grey result=hbm1201nuclear:hazmat_legs_grey count=1
+
+recipe=hbm1201machine:crafting_armor/hazmat_boots_grey result=hbm1201nuclear:hazmat_boots_grey count=1
+
+recipe=hbm1201machine:crafting_armor/asbestos_helmet result=hbm1201nuclear:asbestos_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/asbestos_plate result=hbm1201nuclear:asbestos_plate count=1
+
+recipe=hbm1201machine:crafting_armor/asbestos_legs result=hbm1201nuclear:asbestos_legs count=1
+
+recipe=hbm1201machine:crafting_armor/asbestos_boots result=hbm1201nuclear:asbestos_boots count=1
+
+recipe=hbm1201machine:crafting_armor/gas_mask result=hbm1201nuclear:gas_mask count=1
+
+recipe=hbm1201machine:crafting_armor/gas_mask_m65 result=hbm1201nuclear:gas_mask_m65 count=1
+
+recipe=hbm1201machine:crafting_armor/gas_mask_mono result=hbm1201nuclear:gas_mask_mono count=1
+
+recipe=hbm1201machine:crafting_tools/steel_pickaxe result=hbm1201machine:steel_pickaxe count=1
+
+recipe=hbm1201machine:crafting_tools/steel_axe result=hbm1201machine:steel_axe count=1
+
+recipe=hbm1201machine:crafting_tools/steel_shovel result=hbm1201machine:steel_shovel count=1
+
+recipe=hbm1201machine:crafting_tools/steel_hoe result=hbm1201machine:steel_hoe count=1
+
+recipe=hbm1201machine:crafting_tools/titanium_pickaxe result=hbm1201machine:titanium_pickaxe count=1
+
+recipe=hbm1201machine:crafting_tools/titanium_axe result=hbm1201machine:titanium_axe count=1
+
+recipe=hbm1201machine:crafting_tools/titanium_shovel result=hbm1201machine:titanium_shovel count=1
+
+recipe=hbm1201machine:crafting_tools/titanium_hoe result=hbm1201machine:titanium_hoe count=1
+
+recipe=hbm1201machine:crafting_tools/cobalt_pickaxe result=hbm1201machine:cobalt_pickaxe count=1
+
+recipe=hbm1201machine:crafting_tools/cobalt_axe result=hbm1201machine:cobalt_axe count=1
+
+recipe=hbm1201machine:crafting_tools/cobalt_shovel result=hbm1201machine:cobalt_shovel count=1
+
+recipe=hbm1201machine:crafting_tools/cobalt_hoe result=hbm1201machine:cobalt_hoe count=1
+
+recipe=hbm1201machine:crafting_tools/cmb_pickaxe result=hbm1201machine:cmb_pickaxe count=1
+
+recipe=hbm1201machine:crafting_tools/cmb_axe result=hbm1201machine:cmb_axe count=1
+
+recipe=hbm1201machine:crafting_tools/cmb_shovel result=hbm1201machine:cmb_shovel count=1
+
+recipe=hbm1201machine:crafting_tools/cmb_hoe result=hbm1201machine:cmb_hoe count=1
+
+recipe=hbm1201machine:crafting_tools/desh_pickaxe result=hbm1201machine:desh_pickaxe count=1
+
+recipe=hbm1201machine:crafting_tools/desh_axe result=hbm1201machine:desh_axe count=1
+
+recipe=hbm1201machine:crafting_tools/desh_shovel result=hbm1201machine:desh_shovel count=1
+
+recipe=hbm1201machine:crafting_tools/desh_hoe result=hbm1201machine:desh_hoe count=1
+
+recipe=hbm1201machine:crafting_tools/dwarven_pickaxe result=hbm1201machine:dwarven_pickaxe count=1
+
+recipe=hbm1201machine:crafting_tools/smashing_hammer result=hbm1201machine:smashing_hammer count=1
+
+recipe=hbm1201machine:crafting_tools/elec_pickaxe result=hbm1201machine:elec_pickaxe count=1
+
+recipe=hbm1201machine:crafting_tools/elec_axe result=hbm1201machine:elec_axe count=1
+
+recipe=hbm1201machine:crafting_tools/elec_shovel result=hbm1201machine:elec_shovel count=1
+
+recipe=hbm1201machine:crafting_upgrades/upgrade_template result=hbm1201resource:upgrade_template count=1
+
+recipe=hbm1201machine:crafting_upgrades/upgrade_template_alt result=hbm1201resource:upgrade_template count=1
+
+recipe=hbm1201machine:crafting_upgrades/upgrade_muffler result=hbm1201resource:upgrade_muffler count=16
+
+recipe=hbm1201machine:crafting_upgrades/upgrade_nullifier result=hbm1201resource:upgrade_nullifier count=1
+
+recipe=hbm1201machine:crafting_upgrades/upgrade_smelter result=hbm1201resource:upgrade_smelter count=1
+
+recipe=hbm1201machine:crafting_upgrades/upgrade_shredder result=hbm1201resource:upgrade_shredder count=1
+
+recipe=hbm1201machine:crafting_upgrades/upgrade_centrifuge result=hbm1201resource:upgrade_centrifuge count=1
+
+recipe=hbm1201machine:crafting_upgrades/upgrade_crystallizer result=hbm1201resource:upgrade_crystallizer count=1
+
+recipe=hbm1201machine:crafting_upgrades/upgrade_screm result=hbm1201resource:upgrade_screm count=1
+
+recipe=hbm1201machine:crafting_upgrades/upgrade_gc_speed result=hbm1201resource:upgrade_gc_speed count=1
+
+recipe=hbm1201machine:crafting_upgrades/upgrade_stack_1 result=hbm1201resource:upgrade_stack_1 count=1
+
+recipe=hbm1201machine:crafting_upgrades/upgrade_stack_2 result=hbm1201resource:upgrade_stack_2 count=1
+
+recipe=hbm1201machine:crafting_upgrades/upgrade_stack_3 result=hbm1201resource:upgrade_stack_3 count=1
+
+recipe=hbm1201machine:crafting_upgrades/upgrade_ejector_1 result=hbm1201resource:upgrade_ejector_1 count=1
+
+recipe=hbm1201machine:crafting_upgrades/upgrade_ejector_2 result=hbm1201resource:upgrade_ejector_2 count=1
+
+recipe=hbm1201machine:crafting_upgrades/upgrade_ejector_3 result=hbm1201resource:upgrade_ejector_3 count=1
+
+recipe=hbm1201machine:crafting_upgrades/upgrade_5g result=hbm1201resource:upgrade_5g count=1
+
+recipe=hbm1201machine:soldering/soldering_upgrade_speed_1 result=hbm1201resource:upgrade_speed_1 count=1
+
+recipe=hbm1201machine:soldering/soldering_upgrade_effect_1 result=hbm1201resource:upgrade_effect_1 count=1
+
+recipe=hbm1201machine:soldering/soldering_upgrade_power_1 result=hbm1201resource:upgrade_power_1 count=1
+
+recipe=hbm1201machine:soldering/soldering_upgrade_fortune_1 result=hbm1201resource:upgrade_fortune_1 count=1
+
+recipe=hbm1201machine:soldering/soldering_upgrade_afterburn_1 result=hbm1201resource:upgrade_afterburn_1 count=1
+
+recipe=hbm1201machine:soldering/soldering_upgrade_radius result=hbm1201resource:upgrade_radius count=1
+
+recipe=hbm1201machine:soldering/soldering_upgrade_health result=hbm1201resource:upgrade_health count=1
+
+recipe=hbm1201machine:precass/precass_upgrade_effect_ii result=hbm1201resource:upgrade_effect_2 count=1
+
+recipe=hbm1201machine:precass/precass_upgrade_effect_iii result=hbm1201resource:upgrade_effect_3 count=1
+
+recipe=hbm1201machine:precass/precass_upgrade_power_iii result=hbm1201resource:upgrade_power_3 count=1
+
+recipe=hbm1201machine:precass/precass_upgrade_fortune_ii result=hbm1201resource:upgrade_fortune_2 count=1
+
+recipe=hbm1201machine:precass/precass_upgrade_fortune_iii result=hbm1201resource:upgrade_fortune_3 count=1
+
+recipe=hbm1201machine:precass/precass_upgrade_afterburn_ii result=hbm1201resource:upgrade_afterburn_2 count=1
+
+recipe=hbm1201machine:precass/precass_upgrade_afterburn_iii result=hbm1201resource:upgrade_afterburn_3 count=1
+
+recipe=hbm1201machine:precass/precass_upgrade_overdrive_i result=hbm1201resource:upgrade_overdrive_1 count=1
+
+recipe=hbm1201machine:precass/precass_upgrade_overdrive_ii result=hbm1201resource:upgrade_overdrive_2 count=1
+
+recipe=hbm1201machine:precass/precass_upgrade_overdrive_iii result=hbm1201resource:upgrade_overdrive_3 count=1
+
+recipe=hbm1201machine:food/can_luna result=hbm1201resource:can_luna count=1
+
+recipe=hbm1201machine:food/can_redbomb result=hbm1201resource:can_redbomb count=1
+
+recipe=hbm1201machine:food/tem_flakes result=hbm1201resource:tem_flakes count=1
+
+recipe=hbm1201machine:crafting_materials/cladding_rubber result=hbm1201nuclear:cladding_rubber count=1
+
+recipe=hbm1201machine:crafting_materials/cladding_lead result=hbm1201nuclear:cladding_lead count=1
+
+recipe=hbm1201machine:crafting_materials/cladding_desh result=hbm1201nuclear:cladding_desh count=1
+
+recipe=hbm1201machine:crafting_materials/servo_set result=hbm1201nuclear:servo_set count=1
+
+recipe=hbm1201machine:crafting_materials/servo_set_desh result=hbm1201nuclear:servo_set_desh count=1
+
+recipe=hbm1201machine:crafting_materials/insert_steel result=hbm1201nuclear:insert_steel count=1
+
+recipe=hbm1201machine:crafting_materials/insert_du result=hbm1201nuclear:insert_du count=1
+
+recipe=hbm1201machine:crafting_materials/insert_kevlar result=hbm1201nuclear:insert_kevlar count=1
+
+recipe=hbm1201machine:crafting_deco/gneiss_tile result=hbm1201machine:gneiss_tile count=4
+
+recipe=hbm1201machine:crafting_deco/gneiss_brick result=hbm1201machine:gneiss_brick count=4
+
+recipe=hbm1201machine:crafting_deco/gneiss_chiseled result=hbm1201machine:gneiss_chiseled count=1
+
+recipe=hbm1201machine:crafting_deco/tile_lab result=hbm1201machine:tile_lab count=4
+
+recipe=hbm1201machine:crafting_deco/tile_lab_cracked result=hbm1201machine:tile_lab_cracked count=6
+
+recipe=hbm1201machine:crafting_deco/tile_lab_broken result=hbm1201machine:tile_lab_broken count=6
+
+recipe=hbm1201machine:smelting_basalt result=hbm1201machine:basalt_smooth count=1
+
+recipe=hbm1201machine:crafting_deco/basalt_polished result=hbm1201machine:basalt_polished count=4
+
+recipe=hbm1201machine:crafting_deco/basalt_brick result=hbm1201machine:basalt_brick count=4
+
+recipe=hbm1201machine:crafting_deco/basalt_tiles result=hbm1201machine:basalt_tiles count=4
+
+recipe=hbm1201machine:crafting_deco/reinforced_light result=hbm1201machine:reinforced_light count=1
+
+recipe=hbm1201machine:crafting_deco/reinforced_lamp_off result=hbm1201machine:reinforced_lamp_off count=1
+
+recipe=hbm1201machine:crafting_deco/reinforced_sand result=hbm1201machine:reinforced_sand count=4
+
+recipe=hbm1201machine:crafting_deco/reinforced_laminate_pane result=hbm1201machine:reinforced_laminate_pane count=16
+
+recipe=hbm1201machine:chemical_plant/chemplant_reinforced_laminate result=hbm1201machine:reinforced_laminate count=1
+
+recipe=hbm1201machine:crafting_armor/bismuth_helmet result=hbm1201nuclear:bismuth_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/bismuth_plate result=hbm1201nuclear:bismuth_plate count=1
+
+recipe=hbm1201machine:crafting_armor/bismuth_legs result=hbm1201nuclear:bismuth_legs count=1
+
+recipe=hbm1201machine:crafting_armor/bismuth_boots result=hbm1201nuclear:bismuth_boots count=1
+
+recipe=hbm1201machine:crafting_armor/security_helmet result=hbm1201nuclear:security_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/security_plate result=hbm1201nuclear:security_plate count=1
+
+recipe=hbm1201machine:crafting_armor/security_legs result=hbm1201nuclear:security_legs count=1
+
+recipe=hbm1201machine:crafting_armor/security_boots result=hbm1201nuclear:security_boots count=1
+
+recipe=hbm1201machine:crafting_armor/zirconium_legs result=hbm1201nuclear:zirconium_legs count=1
+
+recipe=hbm1201machine:crafting_armor/liquidator_helmet result=hbm1201nuclear:liquidator_helmet count=1
+
+recipe=hbm1201machine:precass/precass_rpa_helmet result=hbm1201nuclear:rpa_helmet count=1
+
+recipe=hbm1201machine:precass/precass_rpa_legs result=hbm1201nuclear:rpa_legs count=1
+
+recipe=hbm1201machine:precass/precass_rpa_boots result=hbm1201nuclear:rpa_boots count=1
+
+Changed the block at 0, 100, 0
+
+recipe=hbm1201machine:crafting_armor/fau_plate result=hbm1201nuclear:fau_plate count=1
+
+recipe=hbm1201machine:crafting_armor/bj_legs result=hbm1201nuclear:bj_legs count=1
+
+recipe=hbm1201machine:crafting_armor/bj_boots result=hbm1201nuclear:bj_boots count=1
+
+recipe=hbm1201machine:crafting_armor/dns_legs result=hbm1201nuclear:dns_legs count=1
+
+recipe=hbm1201machine:crafting_armor/dns_boots result=hbm1201nuclear:dns_boots count=1
+
+recipe=hbm1201machine:crafting_armor/t51_helmet result=hbm1201nuclear:t51_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/t51_plate result=hbm1201nuclear:t51_plate count=1
+
+recipe=hbm1201machine:crafting_armor/t51_legs result=hbm1201nuclear:t51_legs count=1
+
+recipe=hbm1201machine:crafting_armor/t51_boots result=hbm1201nuclear:t51_boots count=1
+
+recipe=hbm1201machine:crafting_armor/ajr_helmet result=hbm1201nuclear:ajr_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/ajr_plate result=hbm1201nuclear:ajr_plate count=1
+
+recipe=hbm1201machine:crafting_armor/ajr_legs result=hbm1201nuclear:ajr_legs count=1
+
+recipe=hbm1201machine:crafting_armor/ajr_boots result=hbm1201nuclear:ajr_boots count=1
+
+recipe=hbm1201machine:crafting_armor/ajro_helmet result=hbm1201nuclear:ajro_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/ajro_plate result=hbm1201nuclear:ajro_plate count=1
+
+recipe=hbm1201machine:crafting_armor/ajro_legs result=hbm1201nuclear:ajro_legs count=1
+
+recipe=hbm1201machine:crafting_armor/ajro_boots result=hbm1201nuclear:ajro_boots count=1
+
+recipe=hbm1201machine:crafting_armor/hev_helmet result=hbm1201nuclear:hev_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/hev_plate result=hbm1201nuclear:hev_plate count=1
+
+recipe=hbm1201machine:crafting_armor/hev_legs result=hbm1201nuclear:hev_legs count=1
+
+recipe=hbm1201machine:crafting_armor/hev_boots result=hbm1201nuclear:hev_boots count=1
+
+recipe=hbm1201machine:crafting_armor/steamsuit_helmet result=hbm1201nuclear:steamsuit_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/steamsuit_plate result=hbm1201nuclear:steamsuit_plate count=1
+
+recipe=hbm1201machine:crafting_armor/steamsuit_legs result=hbm1201nuclear:steamsuit_legs count=1
+
+recipe=hbm1201machine:crafting_armor/steamsuit_boots result=hbm1201nuclear:steamsuit_boots count=1
+
+recipe=hbm1201machine:crafting_armor/dieselsuit_helmet result=hbm1201nuclear:dieselsuit_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/dieselsuit_plate result=hbm1201nuclear:dieselsuit_plate count=1
+
+recipe=hbm1201machine:crafting_armor/dieselsuit_legs result=hbm1201nuclear:dieselsuit_legs count=1
+
+recipe=hbm1201machine:crafting_armor/dieselsuit_boots result=hbm1201nuclear:dieselsuit_boots count=1
+
+recipe=hbm1201machine:crafting_armor/envsuit_helmet result=hbm1201nuclear:envsuit_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/envsuit_plate result=hbm1201nuclear:envsuit_plate count=1
+
+recipe=hbm1201machine:crafting_armor/envsuit_legs result=hbm1201nuclear:envsuit_legs count=1
+
+recipe=hbm1201machine:crafting_armor/envsuit_boots result=hbm1201nuclear:envsuit_boots count=1
+
+recipe=hbm1201machine:crafting_armor/fau_helmet result=hbm1201nuclear:fau_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/fau_legs result=hbm1201nuclear:fau_legs count=1
+
+recipe=hbm1201machine:crafting_armor/fau_boots result=hbm1201nuclear:fau_boots count=1
+
+recipe=hbm1201machine:crafting_armor/bj_helmet result=hbm1201nuclear:bj_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/bj_plate result=hbm1201nuclear:bj_plate count=1
+
+recipe=hbm1201machine:crafting_armor/dns_helmet result=hbm1201nuclear:dns_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/steel_helmet result=hbm1201nuclear:steel_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/steel_plate result=hbm1201nuclear:steel_plate count=1
+
+recipe=hbm1201machine:crafting_armor/steel_legs result=hbm1201nuclear:steel_legs count=1
+
+recipe=hbm1201machine:crafting_armor/steel_boots result=hbm1201nuclear:steel_boots count=1
+
+recipe=hbm1201machine:crafting_armor/titanium_helmet result=hbm1201nuclear:titanium_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/titanium_plate result=hbm1201nuclear:titanium_plate count=1
+
+recipe=hbm1201machine:crafting_armor/titanium_legs result=hbm1201nuclear:titanium_legs count=1
+
+recipe=hbm1201machine:crafting_armor/titanium_boots result=hbm1201nuclear:titanium_boots count=1
+
+recipe=hbm1201machine:crafting_armor/cmb_helmet result=hbm1201nuclear:cmb_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/cmb_plate result=hbm1201nuclear:cmb_plate count=1
+
+recipe=hbm1201machine:crafting_armor/cmb_legs result=hbm1201nuclear:cmb_legs count=1
+
+recipe=hbm1201machine:crafting_armor/cmb_boots result=hbm1201nuclear:cmb_boots count=1
+
+recipe=hbm1201machine:crafting_armor/starmetal_helmet result=hbm1201nuclear:starmetal_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/starmetal_plate result=hbm1201nuclear:starmetal_plate count=1
+
+recipe=hbm1201machine:crafting_armor/starmetal_legs result=hbm1201nuclear:starmetal_legs count=1
+
+recipe=hbm1201machine:crafting_armor/starmetal_boots result=hbm1201nuclear:starmetal_boots count=1
+
+recipe=hbm1201machine:crafting_armor/schrabidium_helmet result=hbm1201nuclear:schrabidium_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/schrabidium_plate result=hbm1201nuclear:schrabidium_plate count=1
+
+recipe=hbm1201machine:crafting_armor/schrabidium_legs result=hbm1201nuclear:schrabidium_legs count=1
+
+recipe=hbm1201machine:crafting_armor/schrabidium_boots result=hbm1201nuclear:schrabidium_boots count=1
+
+recipe=hbm1201machine:crafting_armor/cobalt_helmet result=hbm1201nuclear:cobalt_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/cobalt_plate result=hbm1201nuclear:cobalt_plate count=1
+
+recipe=hbm1201machine:crafting_armor/cobalt_legs result=hbm1201nuclear:cobalt_legs count=1
+
+recipe=hbm1201machine:crafting_armor/cobalt_boots result=hbm1201nuclear:cobalt_boots count=1
+
+recipe=hbm1201machine:crafting_armor/dnt_helmet result=hbm1201nuclear:dnt_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/dnt_plate result=hbm1201nuclear:dnt_plate count=1
+
+recipe=hbm1201machine:crafting_armor/dnt_legs result=hbm1201nuclear:dnt_legs count=1
+
+recipe=hbm1201machine:crafting_armor/dnt_boots result=hbm1201nuclear:dnt_boots count=1
+
+recipe=hbm1201machine:crafting_armor/euphemium_helmet result=hbm1201nuclear:euphemium_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/euphemium_plate result=hbm1201nuclear:euphemium_plate count=1
+
+recipe=hbm1201machine:crafting_armor/euphemium_legs result=hbm1201nuclear:euphemium_legs count=1
+
+recipe=hbm1201machine:crafting_armor/euphemium_boots result=hbm1201nuclear:euphemium_boots count=1
+
+recipe=hbm1201machine:crafting_armor/goggles result=hbm1201nuclear:goggles count=1
+
+recipe=hbm1201machine:crafting_armor/ashglasses result=hbm1201nuclear:ashglasses count=1
+
+recipe=hbm1201machine:crafting_armor/attachment_mask result=hbm1201nuclear:attachment_mask count=1
+
+recipe=hbm1201machine:crafting_armor/attachment_mask_mono result=hbm1201nuclear:attachment_mask_mono count=1
+
+recipe=hbm1201machine:crafting_armor/hazmat_paa_helmet result=hbm1201nuclear:hazmat_paa_helmet count=1
+
+recipe=hbm1201machine:crafting_armor/hazmat_paa_plate result=hbm1201nuclear:hazmat_paa_plate count=1
+
+recipe=hbm1201machine:crafting_armor/hazmat_paa_legs result=hbm1201nuclear:hazmat_paa_legs count=1
+
+recipe=hbm1201machine:crafting_armor/hazmat_paa_boots result=hbm1201nuclear:hazmat_paa_boots count=1
+
+recipe=hbm1201machine:crafting_armor/paa_plate result=hbm1201nuclear:paa_plate count=1
+
+recipe=hbm1201machine:crafting_armor/paa_legs result=hbm1201nuclear:paa_legs count=1
+
+recipe=hbm1201machine:crafting_armor/paa_boots result=hbm1201nuclear:paa_boots count=1
+
+recipe=hbm1201machine:crafting_tools/pipette result=hbm1201resource:pipette count=1
+
+recipe=hbm1201machine:crafting_tools/pipette_boron result=hbm1201resource:pipette_boron count=1
+
+recipe=hbm1201machine:crafting_tools/pipette_laboratory result=hbm1201resource:pipette_laboratory count=1
+
+recipe=hbm1201machine:crafting_tools/siphon result=hbm1201resource:siphon count=1
+
+recipe=hbm1201machine:crafting_tools/chemistry_set result=hbm1201resource:chemistry_set count=1
+
+recipe=hbm1201machine:crafting_tools/chemistry_set_boron result=hbm1201resource:chemistry_set_boron count=1
+
+recipe=hbm1201machine:crafting_tools/fuse result=hbm1201resource:fuse count=1
+
+recipe=hbm1201machine:assembly_machines/ass_emptypackage result=hbm1201resource:fluid_pack_empty count=1
+
+recipe=hbm1201machine:crafting_tools/rangefinder result=hbm1201resource:rangefinder count=1
+
+recipe=hbm1201machine:crafting_tools/oil_detector result=hbm1201resource:oil_detector count=1
+
+recipe=hbm1201machine:crafting_tools/survey_scanner result=hbm1201resource:survey_scanner count=1
+
+recipe=hbm1201machine:crafting_tools/designator_range result=hbm1201resource:designator_range count=1
+
+recipe=hbm1201machine:crafting_tools/designator_manual result=hbm1201resource:designator_manual count=1
+
+recipe=hbm1201machine:crafting_tools/designator_arty_range result=hbm1201resource:designator_arty_range count=1
+
+recipe=hbm1201machine:crafting_tools/digamma_diagnostic result=hbm1201resource:digamma_diagnostic count=1
+
+recipe=hbm1201machine:crafting_tools/coltan_tool result=hbm1201resource:coltan_tool count=1
+
+recipe=hbm1201machine:crafting_tools/mech_key result=hbm1201resource:mech_key count=1
+
+recipe=hbm1201machine:crafting_tools/geiger_counter result=hbm1201nuclear:geiger_counter count=1
+
+recipe=hbm1201machine:crafting_tools/dosimeter result=hbm1201nuclear:dosimeter count=1
+
+recipe=hbm1201machine:crafting_tools/pollution_detector result=hbm1201nuclear:pollution_detector count=1
+
+recipe=hbm1201machine:crafting_tools/ore_density_scanner result=hbm1201resource:ore_density_scanner count=1
+
+recipe=hbm1201machine:crafting_tools/defuser result=hbm1201nuclear:defuser count=1
+
+recipe=hbm1201machine:crafting_tools/linker result=hbm1201machine:linker count=1
+
+recipe=hbm1201machine:crafting_tools/crowbar result=hbm1201machine:crowbar count=1
+
+recipe=hbm1201machine:crafting_tools/blowtorch result=hbm1201machine:blowtorch count=1
+
+recipe=hbm1201machine:anvil_construction/deco_aluminium_construct result=hbm1201machine:deco_aluminium count=4
+
+recipe=hbm1201machine:anvil_construction/deco_aluminium_recycle result=hbm1201resource:ingot_aluminium count=1
+
+recipe=hbm1201machine:anvil_construction/deco_beryllium_construct result=hbm1201machine:deco_beryllium count=4
+
+recipe=hbm1201machine:anvil_construction/deco_beryllium_recycle result=hbm1201resource:ingot_beryllium count=1
+
+recipe=hbm1201machine:anvil_construction/deco_lead_construct result=hbm1201machine:deco_lead count=4
+
+recipe=hbm1201machine:anvil_construction/deco_lead_recycle result=hbm1201resource:ingot_lead count=1
+
+recipe=hbm1201machine:anvil_construction/deco_red_copper_construct result=hbm1201machine:deco_red_copper count=4
+
+recipe=hbm1201machine:anvil_construction/deco_red_copper_recycle result=hbm1201resource:ingot_red_copper count=1
+
+recipe=hbm1201machine:anvil_construction/deco_steel_construct result=hbm1201machine:deco_steel count=4
+
+recipe=hbm1201machine:anvil_construction/deco_steel_recycle result=hbm1201resource:ingot_steel count=1
+
+recipe=hbm1201machine:anvil_construction/deco_titanium_construct result=hbm1201machine:deco_titanium count=4
+
+recipe=hbm1201machine:anvil_construction/deco_titanium_recycle result=hbm1201resource:ingot_titanium count=1
+
+recipe=hbm1201machine:anvil_construction/deco_tungsten_construct result=hbm1201machine:deco_tungsten count=4
+
+recipe=hbm1201machine:anvil_construction/deco_tungsten_recycle result=hbm1201resource:ingot_tungsten count=1
+
+recipe=hbm1201machine:anvil_construction/deco_rusty_steel_recycle result=hbm1201resource:ingot_steel count=1
+
+recipe=hbm1201machine:anvil_construction/deco_asbestos_recycle result=hbm1201resource:ingot_asbestos count=1
+
+recipe=hbm1201machine:crafting_deco/brick_light result=hbm1201machine:brick_light count=4
+
+recipe=hbm1201machine:crafting_deco/brick_obsidian result=hbm1201machine:brick_obsidian count=4
+
+recipe=hbm1201machine:crafting_deco/brick_compound result=hbm1201machine:brick_compound count=4
+
+recipe=hbm1201machine:crafting_deco/brick_asbestos result=hbm1201machine:brick_asbestos count=2
+
+recipe=hbm1201machine:crafting_deco/ladder_steel result=hbm1201machine:ladder_steel count=8
+
+recipe=hbm1201machine:crafting_deco/ladder_copper result=hbm1201machine:ladder_copper count=8
+
+recipe=hbm1201machine:crafting_deco/ladder_gold result=hbm1201machine:ladder_gold count=8
+
+recipe=hbm1201machine:crafting_deco/ladder_titanium result=hbm1201machine:ladder_titanium count=8
+
+recipe=hbm1201machine:crafting_deco/ladder_sturdy result=hbm1201machine:ladder_sturdy count=8
+
+recipe=hbm1201machine:crafting_deco/door_metal result=hbm1201machine:door_metal count=1
+
+recipe=hbm1201machine:crafting_deco/door_office result=hbm1201machine:door_office count=1
+
+recipe=hbm1201machine:crafting_deco/door_bunker result=hbm1201machine:door_bunker count=1
+
+recipe=hbm1201machine:crafting_deco/concrete_pillar result=hbm1201machine:concrete_pillar count=6
+
+recipe=hbm1201machine:crafting_deco/concrete_white result=hbm1201machine:concrete_white count=8
+
+recipe=hbm1201machine:crafting_deco/concrete_orange result=hbm1201machine:concrete_orange count=8
+
+recipe=hbm1201machine:crafting_deco/concrete_magenta result=hbm1201machine:concrete_magenta count=8
+
+recipe=hbm1201machine:crafting_deco/concrete_light_blue result=hbm1201machine:concrete_light_blue count=8
+
+recipe=hbm1201machine:crafting_deco/concrete_yellow result=hbm1201machine:concrete_yellow count=8
+
+recipe=hbm1201machine:crafting_deco/concrete_lime result=hbm1201machine:concrete_lime count=8
+
+recipe=hbm1201machine:crafting_deco/concrete_pink result=hbm1201machine:concrete_pink count=8
+
+recipe=hbm1201machine:crafting_deco/concrete_gray result=hbm1201machine:concrete_gray count=8
+
+recipe=hbm1201machine:crafting_deco/concrete_silver result=hbm1201machine:concrete_silver count=8
+
+recipe=hbm1201machine:crafting_deco/concrete_cyan result=hbm1201machine:concrete_cyan count=8
+
+recipe=hbm1201machine:crafting_deco/concrete_purple result=hbm1201machine:concrete_purple count=8
+
+recipe=hbm1201machine:crafting_deco/concrete_blue result=hbm1201machine:concrete_blue count=8
+
+recipe=hbm1201machine:crafting_deco/concrete_brown result=hbm1201machine:concrete_brown count=8
+
+recipe=hbm1201machine:crafting_deco/concrete_green result=hbm1201machine:concrete_green count=8
+
+recipe=hbm1201machine:crafting_deco/concrete_red result=hbm1201machine:concrete_red count=8
+
+recipe=hbm1201machine:crafting_deco/concrete_black result=hbm1201machine:concrete_black count=8
+
+recipe=hbm1201machine:crafting_deco/concrete_colored_machine result=hbm1201machine:concrete_colored_machine count=6
+
+recipe=hbm1201machine:crafting_deco/concrete_colored_machine_stripe result=hbm1201machine:concrete_colored_machine_stripe count=6
+
+recipe=hbm1201machine:crafting_deco/concrete_colored_indigo result=hbm1201machine:concrete_colored_indigo count=6
+
+recipe=hbm1201machine:crafting_deco/concrete_colored_purple result=hbm1201machine:concrete_colored_purple count=6
+
+recipe=hbm1201machine:crafting_deco/concrete_colored_pink result=hbm1201machine:concrete_colored_pink count=6
+
+recipe=hbm1201machine:crafting_deco/concrete_colored_hazard result=hbm1201machine:concrete_colored_hazard count=6
+
+recipe=hbm1201machine:crafting_deco/concrete_colored_sand result=hbm1201machine:concrete_colored_sand count=6
+
+recipe=hbm1201machine:crafting_deco/concrete_colored_bronze result=hbm1201machine:concrete_colored_bronze count=6
+
+recipe=hbm1201machine:food/med_ipecac result=hbm1201resource:med_ipecac count=1
+
+recipe=hbm1201machine:food/med_ptsd result=hbm1201resource:med_ptsd count=1
+
+recipe=hbm1201machine:food/siox result=hbm1201resource:siox count=8
+
+recipe=hbm1201machine:food/plan_c result=hbm1201resource:plan_c count=1
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+recipe=hbm1201machine:crafting_materials/solid_fuel_presto result=hbm1201machine:solid_fuel_presto count=1
+
+recipe=hbm1201machine:crafting_materials/solid_fuel_presto_bf result=hbm1201machine:solid_fuel_presto_bf count=1
+
+recipe=hbm1201machine:crafting_materials/solid_fuel_presto_triplet_bf result=hbm1201machine:solid_fuel_presto_triplet_bf count=1
+
+recipe=hbm1201machine:solidification_balefire result=hbm1201machine:solid_fuel_bf count=1
+
+recipe=hbm1201machine:blast_furnace/blast_magnetized_tungsten result=hbm1201resource:ingot_magnetized_tungsten count=1
+
+recipe=hbm1201machine:blast_furnace/blast_tcalloy result=hbm1201resource:ingot_tcalloy count=1
+
+recipe=hbm1201machine:blast_furnace/blast_starmetal result=hbm1201resource:ingot_starmetal count=2
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+recipe=hbm1201machine:chemical_plant/chemplant_helium3 result=minecraft:air count=0
+
+recipe=hbm1201machine:chemical_plant/chemplant_balefire result=hbm1201resource:powder_balefire count=1
+
+recipe=hbm1201machine:crafting_materials/bottle_mercury result=hbm1201resource:bottle_mercury count=1
+
+recipe=hbm1201machine:crafting_materials/mercury_from_bottle result=hbm1201resource:ingot_mercury count=8
+
+recipe=hbm1201machine:smelt_combine_scrap result=hbm1201resource:ingot_combine_steel count=1
+
+recipe=hbm1201machine:solidification_salient result=hbm1201resource:bio_wafer count=8
+
+recipe=hbm1201machine:press_briquette_coal result=hbm1201resource:briquette_coal count=1
+
+recipe=hbm1201machine:press_briquette_lignite result=hbm1201resource:briquette_lignite count=1
+
+recipe=hbm1201machine:press_briquette_wood result=hbm1201resource:briquette_wood count=1
+
+recipe=hbm1201machine:smelt_briquette_coal result=hbm1201resource:coke_coal count=1
+
+recipe=hbm1201machine:smelt_briquette_lignite result=hbm1201resource:coke_lignite count=1
+
+recipe=hbm1201machine:smelt_briquette_wood result=minecraft:charcoal count=1
+
+recipe=hbm1201machine:combination/combination_briquette_coal result=hbm1201resource:coke_coal count=1
+
+recipe=hbm1201machine:combination/combination_briquette_lignite result=hbm1201resource:coke_lignite count=1
+
+recipe=hbm1201machine:combination/combination_briquette_wood result=minecraft:charcoal count=1
+
+recipe=hbm1201machine:combination/combination_lignite result=hbm1201resource:coke_lignite count=1
+
+recipe=hbm1201machine:combination/combination_cryolite result=hbm1201resource:powder_aluminium count=1
+
+recipe=hbm1201machine:combination/combination_oil_tar result=hbm1201resource:coke_petroleum count=1
+
+recipe=hbm1201machine:precass/precass_chip_quantum result=hbm1201resource:circuit_chip_quantum count=1
+
+recipe=hbm1201machine:precass/precass_controller_quantum result=hbm1201resource:circuit_controller_quantum count=1
+
+recipe=hbm1201machine:gas_centrifuge/mud result=hbm1201resource:powder_lead count=1
+
+recipe=hbm1201machine:press_wire_steel result=hbm1201resource:wire_steel count=8
+
+recipe=hbm1201machine:press_wire_lead result=hbm1201resource:wire_lead count=8
+
+recipe=hbm1201machine:press_wire_zirconium result=hbm1201resource:wire_zirconium count=8
+
+recipe=hbm1201machine:press_wire_magtung result=hbm1201resource:wire_magtung count=8
+
+recipe=hbm1201machine:press_flat_coke result=hbm1201resource:ingot_graphite count=1
+
+recipe=hbm1201machine:press_flat_biomass result=hbm1201resource:biomass_compressed count=1
+
+recipe=hbm1201machine:coker_calcium_solution result=minecraft:air count=0
+
+recipe=hbm1201machine:coker_vitriol result=minecraft:air count=0
+
+recipe=hbm1201machine:blast_furnace/blast_steel_dust result=hbm1201resource:ingot_steel count=2
+
+recipe=hbm1201machine:blast_furnace/blast_firebrick result=hbm1201resource:ingot_firebrick count=8
+
+recipe=hbm1201machine:blast_furnace/blast_firebrick_limestone result=hbm1201resource:ingot_firebrick count=8
+
+recipe=hbm1201machine:blast_furnace/blast_mingrade_dust result=hbm1201resource:ingot_red_copper count=2
+
+recipe=hbm1201machine:blast_furnace/blast_mingrade_ingot result=hbm1201resource:ingot_red_copper count=2
+
+recipe=hbm1201machine:blast_furnace/blast_mingrade_cursed result=hbm1201resource:ingot_red_copper count=2
+
+recipe=hbm1201machine:blast_furnace/blast_mingrade_ore result=hbm1201resource:ingot_red_copper count=6
+
+recipe=hbm1201machine:arc_welder_part_lde_aluminium result=hbm1201resource:part_generic_low_density_element count=1
+
+recipe=hbm1201machine:arc_welder_part_lde_titanium result=hbm1201resource:part_generic_low_density_element count=1
+
+recipe=hbm1201machine:arc_welder_neutron_reflector result=hbm1201machine:neutron_reflector count=2
+
+recipe=hbm1201machine:arc_welder_wire_dense_copper result=hbm1201resource:wire_dense_copper count=1
+
+recipe=hbm1201machine:arc_welder_wire_dense_mingrade result=hbm1201resource:wire_dense_mingrade count=1
+
+recipe=hbm1201machine:arc_welder_wire_dense_gold result=hbm1201resource:wire_dense_gold count=1
+
+recipe=hbm1201machine:arc_welder_plate_welded_zirconium result=hbm1201resource:plate_welded_zirconium count=1
+
+recipe=hbm1201machine:arc_welder_plate_welded_aluminium result=hbm1201resource:plate_welded_aluminium count=1
+
+recipe=hbm1201machine:arc_welder_plate_welded_tcalloy result=hbm1201resource:plate_welded_tcalloy count=1
+
+recipe=hbm1201machine:arc_welder_plate_welded_cdalloy result=hbm1201resource:plate_welded_cdalloy count=1
+
+recipe=hbm1201machine:arc_welder_plate_welded_tungsten result=hbm1201resource:plate_welded_tungsten count=1
+
+recipe=hbm1201machine:arc_welder_plate_welded_cmb result=hbm1201resource:plate_welded_cmb count=1
+
+recipe=hbm1201machine:arc_welder_plate_welded_osmiridium result=hbm1201resource:plate_welded_osmiridium count=1
+
+recipe=hbm1201machine:crystallizer/schrabidium_ore result=hbm1201resource:crystal_schrabidium count=1
+
+recipe=hbm1201machine:crystallizer/calcium_cement result=hbm1201resource:powder_cement count=8
+
+recipe=hbm1201machine:crystallizer/cinnabar_ore result=hbm1201resource:crystal_cinnebar count=1
+
+recipe=hbm1201machine:crystallizer/nether_fire_phosphorus result=hbm1201resource:crystal_phosphorus count=1
+
+recipe=hbm1201machine:crystallizer/tikite result=hbm1201resource:crystal_trixite count=1
+
+recipe=hbm1201machine:crystallizer/schraranium result=hbm1201resource:crystal_schraranium count=1
+
+recipe=hbm1201machine:crystallizer/sand_fiberglass result=hbm1201resource:ingot_fiberglass count=1
+
+recipe=hbm1201machine:crystallizer/silicon_quartz result=minecraft:quartz count=2
+
+recipe=hbm1201machine:crystallizer/redstone_block_mercury result=hbm1201resource:ingot_mercury count=1
+
+recipe=hbm1201machine:crystallizer/cinnabar_crystal_mercury result=hbm1201resource:ingot_mercury count=3
+
+recipe=hbm1201machine:crystallizer/borax_boron result=hbm1201resource:powder_boron_tiny count=3
+
+recipe=hbm1201machine:crystallizer/coal_block_graphite result=hbm1201machine:block_graphite count=1
+
+recipe=hbm1201machine:crystallizer/cobble_reinforced result=hbm1201machine:reinforced_stone count=1
+
+recipe=hbm1201machine:crystallizer/gravel_obsidian_brick result=hbm1201machine:brick_obsidian count=1
+
+recipe=hbm1201machine:crystallizer/rotten_flesh_leather result=minecraft:leather count=1
+
+recipe=hbm1201machine:crystallizer/coal_infernal_solid_fuel result=hbm1201machine:solid_fuel count=1
+
+recipe=hbm1201machine:crystallizer/gneiss_lithium result=hbm1201resource:powder_lithium count=1
+
+recipe=hbm1201machine:crystallizer/bonemeal_slime result=minecraft:slime_ball count=4
+
+recipe=hbm1201machine:crystallizer/bone_slime result=minecraft:slime_ball count=16
+
+recipe=hbm1201machine:crystallizer/scrap_oil_arsenic result=hbm1201resource:nugget_arsenic count=1
+
+recipe=hbm1201machine:crystallizer/fullerene_cft result=hbm1201resource:ingot_cft count=1
+
+recipe=hbm1201machine:crystallizer/diamond_dust result=minecraft:diamond count=1
+
+recipe=hbm1201machine:crystallizer/emerald_dust result=minecraft:emerald count=1
+
+recipe=hbm1201machine:crystallizer/lapis_dust result=minecraft:lapis_lazuli count=1
+
+recipe=hbm1201machine:crystallizer/semtex result=hbm1201resource:ingot_semtex count=1
+
+recipe=hbm1201machine:crystallizer/desh result=hbm1201resource:ingot_desh count=1
+
+recipe=hbm1201machine:crystallizer/meteorite_fragment result=hbm1201resource:fragment_meteorite count=1
+
+recipe=hbm1201machine:crystallizer/cadmium_rubber result=hbm1201resource:ingot_rubber count=16
+
+recipe=hbm1201machine:crystallizer/latex_rubber result=hbm1201resource:ingot_rubber count=1
+
+recipe=hbm1201machine:crystallizer/impure_osmiridium result=hbm1201resource:crystal_osmiridium count=1
+
+recipe=hbm1201machine:crystallizer/sand_clay result=minecraft:clay count=1
+
+recipe=hbm1201machine:crystallizer/pill_red result=hbm1201resource:pill_red count=1
+
+recipe=hbm1201machine:crystallizer/moon_turf result=hbm1201resource:chunk_ore_moonstone count=1
+
+recipe=hbm1201machine:centrifuge/chunk_ore_rare result=hbm1201resource:powder_cobalt_tiny count=2
+
+recipe=hbm1201machine:centrifuge/aluminium_ore result=hbm1201resource:chunk_ore_cryolite count=2
+
+recipe=hbm1201machine:centrifuge/schrabidium_ore result=hbm1201resource:powder_schrabidium count=1
+
+recipe=hbm1201machine:centrifuge/ore_tikite result=hbm1201resource:powder_plutonium count=2
+
+recipe=hbm1201machine:centrifuge/euphemium_cluster result=hbm1201resource:nugget_euphemium count=7
+
+recipe=hbm1201machine:centrifuge/ore_nether_fire result=minecraft:blaze_powder count=2
+
+recipe=hbm1201machine:centrifuge/powder_tektite result=hbm1201resource:powder_meteorite_tiny count=1
+
+recipe=hbm1201machine:centrifuge/block_slag result=minecraft:gravel count=1
+
+recipe=hbm1201machine:centrifuge/powder_ash_coal result=hbm1201resource:powder_coal_tiny count=2
+
+recipe=hbm1201machine:centrifuge/blaze_rod result=minecraft:blaze_powder count=1
+
+recipe=hbm1201machine:centrifuge/crystal_coal result=hbm1201resource:powder_coal count=3
+
+recipe=hbm1201machine:centrifuge/crystal_iron result=hbm1201resource:powder_iron count=2
+
+recipe=hbm1201machine:centrifuge/crystal_gold result=hbm1201resource:powder_gold count=2
+
+recipe=hbm1201machine:centrifuge/crystal_redstone result=minecraft:redstone count=3
+
+recipe=hbm1201machine:centrifuge/crystal_lapis result=hbm1201resource:powder_lapis count=4
+
+recipe=hbm1201machine:centrifuge/crystal_diamond result=hbm1201resource:powder_diamond count=1
+
+recipe=hbm1201machine:centrifuge/crystal_uranium result=hbm1201resource:powder_uranium count=2
+
+recipe=hbm1201machine:centrifuge/crystal_thorium result=hbm1201resource:powder_thorium count=2
+
+recipe=hbm1201machine:centrifuge/crystal_plutonium result=hbm1201resource:powder_plutonium count=2
+
+recipe=hbm1201machine:centrifuge/crystal_titanium result=hbm1201resource:powder_titanium count=2
+
+recipe=hbm1201machine:centrifuge/crystal_sulfur result=hbm1201resource:sulfur count=4
+
+recipe=hbm1201machine:centrifuge/crystal_niter result=hbm1201resource:niter count=3
+
+recipe=hbm1201machine:centrifuge/crystal_copper result=hbm1201resource:powder_copper count=2
+
+recipe=hbm1201machine:centrifuge/crystal_tungsten result=hbm1201resource:powder_tungsten count=2
+
+recipe=hbm1201machine:centrifuge/crystal_aluminium result=hbm1201resource:chunk_ore_cryolite count=3
+
+recipe=hbm1201machine:centrifuge/crystal_fluorite result=hbm1201resource:fluorite count=4
+
+recipe=hbm1201machine:centrifuge/crystal_beryllium result=hbm1201resource:powder_beryllium count=2
+
+recipe=hbm1201machine:centrifuge/crystal_lead result=hbm1201resource:powder_lead count=2
+
+recipe=hbm1201machine:centrifuge/crystal_schraranium result=hbm1201resource:nugget_schrabidium count=2
+
+recipe=hbm1201machine:centrifuge/crystal_schrabidium result=hbm1201resource:powder_schrabidium count=2
+
+recipe=hbm1201machine:centrifuge/crystal_rare result=hbm1201resource:powder_desh_mix count=1
+
+recipe=hbm1201machine:centrifuge/crystal_phosphorus result=hbm1201resource:powder_fire count=3
+
+recipe=hbm1201machine:centrifuge/crystal_trixite result=hbm1201resource:powder_plutonium count=2
+
+recipe=hbm1201machine:centrifuge/crystal_lithium result=hbm1201resource:powder_lithium count=2
+
+recipe=hbm1201machine:centrifuge/crystal_starmetal result=hbm1201resource:powder_dura_steel count=3
+
+recipe=hbm1201machine:centrifuge/crystal_cobalt result=hbm1201resource:powder_cobalt count=2
+
+recipe=hbm1201machine:assembly_plate_mixed result=hbm1201resource:plate_mixed count=4
+
+recipe=hbm1201machine:assembly_plate_dalekanium result=hbm1201resource:plate_dalekanium count=1
+
+recipe=hbm1201machine:assembly_flashdrive result=hbm1201machine:drive_flash_empty count=1
+
+recipe=hbm1201machine:assembly_diskdrive result=hbm1201machine:drive_disk_empty count=1
+
+recipe=hbm1201machine:assembly_part_beryllium result=hbm1201machine:part_beryllium count=8
+
+recipe=hbm1201machine:assembly_part_carbon result=hbm1201machine:part_carbon count=8
+
+recipe=hbm1201machine:assembly_part_copper result=hbm1201machine:part_copper count=8
+
+recipe=hbm1201machine:assembly_part_plutonium result=hbm1201machine:part_plutonium count=8
+
+recipe=hbm1201machine:assembly_seal_frame result=hbm1201machine:seal_frame count=1
+
+recipe=hbm1201machine:assembly_seal_controller result=hbm1201machine:seal_controller count=1
+
+recipe=hbm1201machine:assembly_vitrified_barrel result=hbm1201nuclear:vitrified_barrel count=1
+
+recipe=hbm1201machine:assembly_vault_door result=hbm1201machine:vault_door count=1
+
+recipe=hbm1201machine:assembly_blast_door result=hbm1201machine:blast_door count=1
+
+recipe=hbm1201machine:assembly_fire_door result=hbm1201machine:fire_door count=1
+
+recipe=hbm1201machine:assembly_transition_seal result=hbm1201machine:transition_seal count=1
+
+recipe=hbm1201machine:assembly_sliding_blast_door result=hbm1201machine:sliding_blast_door count=1
+
+recipe=hbm1201machine:assembly_large_vehicle_door result=hbm1201machine:large_vehicle_door count=1
+
+recipe=hbm1201machine:assembly_water_door result=hbm1201machine:water_door count=1
+
+recipe=hbm1201machine:assembly_qe_containment result=hbm1201machine:qe_containment count=1
+
+recipe=hbm1201machine:assembly_qe_sliding_door result=hbm1201machine:qe_sliding_door count=1
+
+recipe=hbm1201machine:assembly_round_airlock_door result=hbm1201machine:round_airlock_door count=1
+
+recipe=hbm1201machine:assembly_secure_access_door result=hbm1201machine:secure_access_door count=1
+
+recipe=hbm1201machine:assembly_sliding_seal_door result=hbm1201machine:sliding_seal_door count=1
+
+recipe=hbm1201machine:assembly_silo_hatch result=hbm1201machine:silo_hatch count=1
+
+recipe=hbm1201machine:assembly_silo_hatch_large result=hbm1201machine:silo_hatch_large count=1
+
+recipe=hbm1201machine:assembly_cargo_door result=hbm1201machine:cargo_door count=1
+
+recipe=hbm1201machine:assembly_drillbit_steel result=hbm1201resource:drillbit_steel count=1
+
+recipe=hbm1201machine:assembly_drillbit_hss result=hbm1201resource:drillbit_hss count=1
+
+recipe=hbm1201machine:assembly_drillbit_desh result=hbm1201resource:drillbit_desh count=1
+
+recipe=hbm1201machine:assembly_drillbit_tcalloy result=hbm1201resource:drillbit_tcalloy count=1
+
+recipe=hbm1201machine:assembly_drillbit_ferro result=hbm1201resource:drillbit_ferro count=1
+
+recipe=hbm1201machine:assembly_piston_set_steel result=hbm1201resource:piston_set_steel count=1
+
+recipe=hbm1201machine:assembly_piston_set_dura result=hbm1201resource:piston_set_dura count=1
+
+recipe=hbm1201machine:assembly_piston_set_desh result=hbm1201resource:piston_set_desh count=1
+
+recipe=hbm1201machine:assembly_piston_set_starmetal result=hbm1201resource:piston_set_starmetal count=1
+
+recipe=hbm1201machine:assembly_pa_beamline result=hbm1201machine:pa_beamline count=1
+
+recipe=hbm1201machine:assembly_pa_rfc result=hbm1201machine:pa_rfc count=1
+
+recipe=hbm1201machine:assembly_pa_quadrupole result=hbm1201machine:pa_quadrupole count=1
+
+recipe=hbm1201machine:assembly_pa_dipole result=hbm1201machine:pa_dipole count=1
+
+recipe=hbm1201machine:assembly_pa_source result=hbm1201machine:pa_source count=1
+
+recipe=hbm1201machine:assembly_pa_detector result=hbm1201machine:pa_detector count=1
+
+recipe=hbm1201machine:assembly_pa_coil_gold result=hbm1201machine:pa_coil_gold count=1
+
+recipe=hbm1201machine:assembly_pa_coil_niobium result=hbm1201machine:pa_coil_niobium count=1
+
+recipe=hbm1201machine:assembly_pa_coil_bscco result=hbm1201machine:pa_coil_bscco count=1
+
+recipe=hbm1201machine:assembly_pa_coil_chlorophyte result=hbm1201machine:pa_coil_chlorophyte count=1
+
+recipe=hbm1201machine:assembly_exposure_chamber result=hbm1201machine:machine_exposure_chamber count=1
+
+recipe=hbm1201machine:arc_furnace_flint result=hbm1201resource:nugget_silicon count=4
+
+recipe=hbm1201machine:arc_furnace_quartz_gem result=hbm1201resource:nugget_silicon count=3
+
+recipe=hbm1201machine:arc_furnace_quartz_dust result=hbm1201resource:nugget_silicon count=3
+
+recipe=hbm1201machine:arc_furnace_quartz_block result=hbm1201resource:nugget_silicon count=12
+
+recipe=hbm1201machine:arc_furnace_fiber_ingot result=hbm1201resource:nugget_silicon count=4
+
+recipe=hbm1201machine:arc_furnace_fiber_block result=hbm1201resource:nugget_silicon count=40
+
+recipe=hbm1201machine:arc_furnace_asbestos_ingot result=hbm1201resource:nugget_silicon count=4
+
+recipe=hbm1201machine:arc_furnace_asbestos_dust result=hbm1201resource:nugget_silicon count=4
+
+recipe=hbm1201machine:arc_furnace_asbestos_block result=hbm1201resource:nugget_silicon count=40
+
+recipe=hbm1201machine:arc_furnace_borax_dust result=hbm1201resource:powder_boron_tiny count=3
+
+recipe=hbm1201machine:silex/death result=minecraft:air count=0
+
+recipe=hbm1201machine:silex/vitriol result=minecraft:air count=0
+
+recipe=hbm1201machine:silex/redmud result=minecraft:air count=0
+
+recipe=hbm1201machine:silex/fullerene result=minecraft:air count=0
+
+recipe=hbm1201machine:silex/fallout result=minecraft:air count=0
+
+recipe=hbm1201machine:silex/gravel result=minecraft:air count=0
+
+recipe=hbm1201machine:shredder_quartz_stairs result=hbm1201resource:powder_quartz count=3
+
+recipe=hbm1201machine:shredder_quartz_slab result=hbm1201resource:powder_quartz count=2
+
+recipe=hbm1201machine:shredder_quartz_chiseled result=hbm1201resource:powder_quartz count=4
+
+recipe=hbm1201machine:shredder_quartz_pillar result=hbm1201resource:powder_quartz count=4
+
+recipe=hbm1201machine:shredder_ore_nether_fire result=hbm1201resource:powder_fire count=6
+
+recipe=hbm1201machine:shredder_packed_ice result=hbm1201resource:powder_ice count=1
+
+recipe=hbm1201machine:shredder_brick_light result=minecraft:clay_ball count=4
+
+recipe=hbm1201machine:shredder_concrete result=minecraft:gravel count=1
+
+recipe=hbm1201machine:shredder_concrete_smooth result=minecraft:gravel count=1
+
+recipe=hbm1201machine:shredder_brick_concrete result=minecraft:gravel count=1
+
+recipe=hbm1201machine:shredder_brick_concrete_mossy result=minecraft:gravel count=1
+
+recipe=hbm1201machine:shredder_brick_concrete_cracked result=minecraft:gravel count=1
+
+recipe=hbm1201machine:shredder_brick_concrete_broken result=minecraft:gravel count=1
+
+recipe=hbm1201machine:shredder_brick_obsidian result=hbm1201resource:gravel_obsidian count=1
+
+recipe=hbm1201machine:shredder_obsidian result=hbm1201resource:gravel_obsidian count=1
+
+recipe=hbm1201machine:shredder_ore_oil_empty result=minecraft:gravel count=1
+
+recipe=hbm1201machine:shredder_bricks result=minecraft:clay_ball count=4
+
+recipe=hbm1201machine:shredder_brick_stairs result=minecraft:clay_ball count=3
+
+recipe=hbm1201machine:shredder_flower_pot result=minecraft:clay_ball count=3
+
+recipe=hbm1201machine:shredder_brick result=minecraft:clay_ball count=1
+
+recipe=hbm1201machine:shredder_sandstone_stairs result=minecraft:sand count=6
+
+recipe=hbm1201machine:shredder_stone_gneiss result=hbm1201resource:powder_lithium_tiny count=1
+
+recipe=hbm1201machine:shredder_fragment_neodymium result=hbm1201resource:powder_neodymium_tiny count=1
+
+recipe=hbm1201machine:shredder_fragment_cobalt result=hbm1201resource:powder_cobalt_tiny count=1
+
+recipe=hbm1201machine:shredder_fragment_niobium result=hbm1201resource:powder_niobium_tiny count=1
+
+recipe=hbm1201machine:shredder_fragment_cerium result=hbm1201resource:powder_cerium_tiny count=1
+
+recipe=hbm1201machine:shredder_fragment_lanthanium result=hbm1201resource:powder_lanthanium_tiny count=1
+
+recipe=hbm1201machine:shredder_fragment_actinium result=hbm1201resource:powder_actinium_tiny count=1
+
+recipe=hbm1201machine:shredder_fragment_boron result=hbm1201resource:powder_boron_tiny count=1
+
+recipe=hbm1201machine:shredder_fragment_meteorite result=hbm1201resource:powder_meteorite_tiny count=1
+
+recipe=hbm1201machine:shredder_block_meteor result=hbm1201resource:powder_meteorite count=10
+
+recipe=hbm1201machine:shredder_enchanted_book result=hbm1201resource:powder_magic count=1
+
+recipe=hbm1201machine:shredder_meteor_polished result=hbm1201resource:powder_meteorite count=1
+
+recipe=hbm1201machine:shredder_meteor_brick result=hbm1201resource:powder_meteorite count=1
+
+recipe=hbm1201machine:shredder_meteor_brick_mossy result=hbm1201resource:powder_meteorite count=1
+
+recipe=hbm1201machine:shredder_meteor_brick_cracked result=hbm1201resource:powder_meteorite count=1
+
+recipe=hbm1201machine:shredder_meteor_brick_chiseled result=hbm1201resource:powder_meteorite count=1
+
+recipe=hbm1201machine:shredder_meteor_pillar result=hbm1201resource:powder_meteorite count=1
+
+recipe=hbm1201machine:shredder_ore_rare result=hbm1201resource:powder_desh_mix count=1
+
+recipe=hbm1201machine:shredder_ingot_schrabidate result=hbm1201resource:powder_schrabidate count=1
+
+recipe=hbm1201machine:shredder_block_schrabidate result=hbm1201resource:powder_schrabidate count=9
+
+recipe=hbm1201machine:shredder_ore_tektite_osmiridium result=hbm1201resource:powder_tektite count=1
+
+recipe=hbm1201machine:shredder_dirt result=hbm1201resource:dust count=1
+
+recipe=hbm1201machine:shredder_can_empty result=hbm1201resource:powder_aluminium count=2
+
+recipe=hbm1201machine:shredder_chunk_ore_rare result=hbm1201resource:powder_desh_mix count=1
+
+recipe=hbm1201machine:shredder_block_slag result=hbm1201resource:powder_cement count=4
+
+recipe=hbm1201machine:shredder_drive_flash_broken result=hbm1201resource:powder_polymer count=2
+
+recipe=hbm1201machine:shredder_drive_disk_broken result=hbm1201resource:powder_polymer count=4
+
+recipe=hbm1201machine:shredder_lapis_dust result=hbm1201resource:powder_cobalt_tiny count=1
+
+recipe=hbm1201machine:shredder_crystal_schraranium result=hbm1201resource:nugget_schrabidium count=3
+
+recipe=hbm1201machine:shredder_ingot_schraranium result=hbm1201resource:nugget_schrabidium count=2
+
+recipe=hbm1201machine:shredder_steel_poles result=hbm1201resource:powder_steel_tiny count=2
+
+recipe=hbm1201machine:shredder_steel_roof result=hbm1201resource:powder_steel_tiny count=9
+
+recipe=hbm1201machine:shredder_steel_wall result=hbm1201resource:powder_steel_tiny count=9
+
+recipe=hbm1201machine:shredder_skeleton_skull result=hbm1201resource:biomass count=4
+
+recipe=hbm1201machine:shredder_wither_skeleton_skull result=hbm1201resource:biomass count=4
+
+recipe=hbm1201machine:shredder_zombie_head result=hbm1201resource:biomass count=4
+
+recipe=hbm1201machine:shredder_player_head result=hbm1201resource:biomass count=4
+
+recipe=hbm1201machine:shredder_creeper_head result=hbm1201resource:biomass count=4
+
+recipe=hbm1201machine:purex/purex_flashgold result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_flashlead result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_schraranium result=minecraft:air count=0
+
+recipe=hbm1201machine:crystallizer/mustardwillow_cadmium result=hbm1201resource:powder_cadmium count=1
+
+recipe=hbm1201machine:crystallizer/dye_black_woodoil result=hbm1201resource:chemical_dye_black count=4
+
+recipe=hbm1201machine:crystallizer/dye_black_fishoil result=hbm1201resource:chemical_dye_black count=4
+
+recipe=hbm1201machine:crystallizer/dye_black_lightoil result=hbm1201resource:chemical_dye_black count=4
+
+recipe=hbm1201machine:crystallizer/dye_white_woodoil result=hbm1201resource:chemical_dye_white count=4
+
+recipe=hbm1201machine:crystallizer/dye_white_fishoil result=hbm1201resource:chemical_dye_white count=4
+
+recipe=hbm1201machine:crystallizer/dye_white_lightoil result=hbm1201resource:chemical_dye_white count=4
+
+recipe=hbm1201machine:crystallizer/dye_red_woodoil result=hbm1201resource:chemical_dye_red count=4
+
+recipe=hbm1201machine:crystallizer/dye_red_fishoil result=hbm1201resource:chemical_dye_red count=4
+
+recipe=hbm1201machine:crystallizer/dye_red_lightoil result=hbm1201resource:chemical_dye_red count=4
+
+recipe=hbm1201machine:crystallizer/dye_yellow_woodoil result=hbm1201resource:chemical_dye_yellow count=4
+
+recipe=hbm1201machine:crystallizer/dye_yellow_fishoil result=hbm1201resource:chemical_dye_yellow count=4
+
+recipe=hbm1201machine:crystallizer/dye_yellow_lightoil result=hbm1201resource:chemical_dye_yellow count=4
+
+recipe=hbm1201machine:crystallizer/dye_green_woodoil result=hbm1201resource:chemical_dye_green count=4
+
+recipe=hbm1201machine:crystallizer/dye_green_fishoil result=hbm1201resource:chemical_dye_green count=4
+
+recipe=hbm1201machine:crystallizer/dye_green_lightoil result=hbm1201resource:chemical_dye_green count=4
+
+recipe=hbm1201machine:crystallizer/dye_blue_woodoil result=hbm1201resource:chemical_dye_blue count=4
+
+recipe=hbm1201machine:crystallizer/dye_blue_fishoil result=hbm1201resource:chemical_dye_blue count=4
+
+recipe=hbm1201machine:crystallizer/dye_blue_lightoil result=hbm1201resource:chemical_dye_blue count=4
+
+recipe=hbm1201machine:press_printing1 result=hbm1201resource:page_of_1 count=1
+
+recipe=hbm1201machine:press_printing2 result=hbm1201resource:page_of_2 count=1
+
+recipe=hbm1201machine:press_printing3 result=hbm1201resource:page_of_3 count=1
+
+recipe=hbm1201machine:press_printing4 result=hbm1201resource:page_of_4 count=1
+
+recipe=hbm1201machine:press_printing5 result=hbm1201resource:page_of_5 count=1
+
+recipe=hbm1201machine:press_printing6 result=hbm1201resource:page_of_6 count=1
+
+recipe=hbm1201machine:press_printing7 result=hbm1201resource:page_of_7 count=1
+
+recipe=hbm1201machine:press_printing8 result=hbm1201resource:page_of_8 count=1
+
+recipe=hbm1201machine:press_flat_resin result=hbm1201resource:ball_resin count=1
+
+recipe=hbm1201machine:assembly_exsteelplating result=hbm1201resource:item_expensive_steel_plating count=1
+
+recipe=hbm1201machine:assembly_exheavyframe result=hbm1201resource:item_expensive_heavy_frame count=1
+
+recipe=hbm1201machine:assembly_excircuit result=hbm1201resource:item_expensive_circuit count=1
+
+recipe=hbm1201machine:assembly_exleadplating result=hbm1201resource:item_expensive_lead_plating count=1
+
+recipe=hbm1201machine:assembly_exferroplating result=hbm1201resource:item_expensive_ferro_plating count=1
+
+recipe=hbm1201machine:assembly_excomputer result=hbm1201resource:item_expensive_computer count=1
+
+recipe=hbm1201machine:assembly_bronzetubes result=hbm1201resource:item_expensive_bronze_tubes count=1
+
+recipe=hbm1201machine:assembly_explastic result=hbm1201resource:item_expensive_plastic count=1
+
+recipe=hbm1201machine:assembly_exgold result=hbm1201resource:item_expensive_gold_dust count=1
+
+recipe=hbm1201machine:assembly_protoreactor result=hbm1201resource:dysfunctional_reactor count=1
+
+recipe=hbm1201machine:assembly_rpa_plate result=hbm1201nuclear:rpa_plate count=1
+
+recipe=hbm1201machine:precass/precass_crystalcircuit result=hbm1201resource:orbital_assembly_crystal_circuit count=1
+
+recipe=hbm1201machine:precass/precass_blueprints result=hbm1201resource:blueprint_folder_blue count=1
+
+recipe=hbm1201machine:precass/precass_beigeprints result=hbm1201resource:blueprint_folder_beige count=1
+
+recipe=hbm1201machine:supercomputer/com_blueprints result=minecraft:air count=0
+
+recipe=hbm1201machine:supercomputer/com_beigeprints result=minecraft:air count=0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+recipe=hbm1201machine:crafting_materials/sand_mix_boron result=hbm1201resource:sand_mix_boron count=8
+
+recipe=hbm1201machine:crafting_materials/sand_mix_lead result=hbm1201resource:sand_mix_lead count=8
+
+recipe=hbm1201machine:crafting_materials/sand_mix_uranium result=hbm1201resource:sand_mix_uranium count=8
+
+recipe=hbm1201machine:crafting_materials/sand_mix_polonium result=hbm1201resource:sand_mix_polonium count=8
+
+recipe=hbm1201machine:crafting_materials/sand_mix_quartz result=hbm1201resource:sand_mix_quartz count=1
+
+recipe=hbm1201machine:crafting_materials/rebar_steel result=hbm1201resource:rebar count=8
+
+recipe=hbm1201machine:arc_furnace_ilmenite_ingot result=hbm1201resource:ingot_titanium count=3
+
+recipe=hbm1201machine:arc_furnace_sand_mix_quartz result=hbm1201machine:glass_quartz count=1
+
+recipe=hbm1201machine:crystallizer/gravel_diamond result=hbm1201resource:crystal_diamond count=1
+
+recipe=hbm1201machine:crystallizer/rebar_concrete result=hbm1201machine:concrete_rebar count=1
+
+recipe=hbm1201machine:rotary_furnace/titanium_tetrachloride result=minecraft:air count=0
+
+recipe=hbm1201machine:pyrooven/pyro_titanium_tetrachloride result=hbm1201resource:ingot_titanium count=5
+
+recipe=hbm1201machine:chemical_plant/chemplant_ticl4 result=minecraft:air count=0
+
+recipe=hbm1201machine:shredder_diamond_ore result=hbm1201resource:gravel_diamond count=2
+
+recipe=hbm1201machine:shredder_ore_sellafield_diamond result=hbm1201resource:gravel_diamond count=2
+
+recipe=hbm1201machine:shredder_boxcar result=hbm1201resource:powder_steel count=32
+
+recipe=hbm1201machine:purex/purex_vitliquid result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_vitgaseous result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_vitsolid result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_zirnoxnu result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_zirnoxmeu result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_zirnoxthmeu result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_zirnoxmox result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_zirnoxmep result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_zirnoxheu233 result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_zirnoxheu235 result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_zirnoxles result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_zirnoxzfbmox result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_platemox result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_platepu238be result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_platepu239 result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_platera226be result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_platesa326 result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_plateu233 result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_plateu235 result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_watzschrab result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_watzhes result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_watzmes result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_watzles result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_watzhen result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_watzmeu result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_watzmep result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_watzlead result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_watzboron result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_watzdu result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_watznaqadria result=minecraft:air count=0
+
+recipe=hbm1201machine:purex/purex_schrabzirnox result=minecraft:air count=0
+
+recipe=hbm1201machine:crafting_materials/nitra_from_small result=hbm1201resource:nitra count=1
+
+recipe=hbm1201machine:crafting_materials/nitra_small_from_nitra result=hbm1201resource:nitra_small count=4
+
+recipe=hbm1201machine:crafting_materials/crayon_red result=hbm1201resource:crayon count=4
+
+recipe=hbm1201machine:crafting_materials/protection_charm result=hbm1201resource:protection_charm count=1
+
+recipe=hbm1201machine:crafting_materials/meteor_charm result=hbm1201resource:meteor_charm count=1
+
+recipe=hbm1201machine:crafting_materials/neutrino_lens result=hbm1201resource:neutrino_lens count=1
+
+recipe=hbm1201machine:crafting_materials/gas_tester result=hbm1201resource:gas_tester count=1
+
+recipe=hbm1201machine:crafting_materials/ballistic_gauntlet result=hbm1201resource:ballistic_gauntlet count=1
+
+recipe=hbm1201machine:crafting_materials/analysis_tool result=hbm1201resource:analysis_tool count=1
+
+recipe=hbm1201machine:crafting_materials/settings_tool result=hbm1201resource:settings_tool count=1
+
+recipe=hbm1201machine:crafting_materials/reacher result=hbm1201resource:reacher count=1
+
+recipe=hbm1201machine:crafting_materials/toolbox result=hbm1201resource:toolbox count=1
+
+recipe=hbm1201machine:crafting_materials/acetylene_torch result=hbm1201resource:acetylene_torch count=1
+
+recipe=hbm1201machine:crafting_materials/rebar_placer result=hbm1201resource:rebar_placer count=1
+
+recipe=hbm1201machine:crafting_materials/matchstick result=hbm1201resource:matchstick count=16
+
+recipe=hbm1201machine:crafting_materials/boat_rubber result=hbm1201resource:boat_rubber count=1
+
+recipe=hbm1201machine:smelt_rag_damp result=hbm1201resource:rag count=1
+
+recipe=hbm1201machine:smelt_rag_piss result=hbm1201resource:rag count=1
+
+recipe=hbm1201machine:crafting_materials/balefire_and_ham result=hbm1201resource:balefire_and_ham count=1
+
+recipe=hbm1201machine:crafting_materials/peas result=hbm1201resource:peas count=1
+
+recipe=hbm1201machine:crafting_materials/canteen_vodka result=hbm1201resource:canteen_vodka count=1
+
+recipe=hbm1201machine:crafting_materials/syringe_antidote result=hbm1201resource:syringe_antidote count=6
+
+recipe=hbm1201machine:crafting_materials/syringe_poison result=hbm1201resource:syringe_poison count=1
+
+recipe=hbm1201machine:crafting_materials/syringe_awesome result=hbm1201resource:syringe_awesome count=1
+
+recipe=hbm1201machine:crafting_materials/fmn result=hbm1201resource:fmn count=1
+
+recipe=hbm1201machine:crafting_materials/five_htp result=hbm1201resource:five_htp count=1
+
+recipe=hbm1201machine:crafting_materials/cigarette result=hbm1201resource:cigarette count=16
+
+recipe=hbm1201machine:crafting_materials/iv_empty result=hbm1201resource:iv_empty count=4
+
+recipe=hbm1201machine:crafting_materials/iv_xp_empty result=hbm1201resource:iv_xp_empty count=1
+
+recipe=hbm1201machine:crafting_materials/stealth_boy result=hbm1201resource:stealth_boy count=1
+
+recipe=hbm1201machine:smelt_glyphid_meat result=hbm1201resource:glyphid_meat_grilled count=1
+
+recipe=hbm1201machine:crafting_materials/liquidator_plate result=hbm1201nuclear:liquidator_plate count=1
+
+recipe=hbm1201machine:crafting_materials/liquidator_legs result=hbm1201nuclear:liquidator_legs count=1
+
+recipe=hbm1201machine:crafting_materials/liquidator_boots result=hbm1201nuclear:liquidator_boots count=1
+
+recipe=hbm1201machine:crafting_materials/gas_mask_olde result=hbm1201nuclear:gas_mask_olde count=1
+
+recipe=hbm1201machine:crafting_materials/mask_of_infamy result=hbm1201nuclear:mask_of_infamy count=1
+
+recipe=hbm1201machine:crafting_materials/guide_book result=hbm1201machine:guide_book count=1
+
+recipe=hbm1201machine:crafting_armor/mask_rag result=hbm1201nuclear:mask_rag count=1
+
+recipe=hbm1201machine:crafting_armor/mask_piss result=hbm1201nuclear:mask_piss count=1
+
+recipe=hbm1201machine:crafting_materials/stamp_stone_flat result=hbm1201resource:stamp_stone_flat count=1
+
+recipe=hbm1201machine:crafting_materials/stamp_stone_flat_nether result=hbm1201resource:stamp_stone_flat count=1
+
+recipe=hbm1201machine:crafting_materials/stamp_iron_flat result=hbm1201resource:stamp_iron_flat count=1
+
+recipe=hbm1201machine:crafting_materials/stamp_iron_flat_nether result=hbm1201resource:stamp_iron_flat count=1
+
+recipe=hbm1201machine:crafting_materials/stamp_steel_flat result=hbm1201resource:stamp_steel_flat count=1
+
+recipe=hbm1201machine:crafting_materials/stamp_steel_flat_nether result=hbm1201resource:stamp_steel_flat count=1
+
+recipe=hbm1201machine:crafting_materials/stamp_titanium_flat result=hbm1201resource:stamp_titanium_flat count=1
+
+recipe=hbm1201machine:crafting_materials/stamp_titanium_flat_nether result=hbm1201resource:stamp_titanium_flat count=1
+
+recipe=hbm1201machine:crafting_materials/stamp_obsidian_flat result=hbm1201resource:stamp_obsidian_flat count=1
+
+recipe=hbm1201machine:crafting_materials/stamp_obsidian_flat_nether result=hbm1201resource:stamp_obsidian_flat count=1
+
+recipe=hbm1201machine:crafting_materials/stamp_desh_flat result=hbm1201resource:stamp_desh_flat count=1
+
+recipe=hbm1201machine:crafting_materials/stamp_desh_flat_nether result=hbm1201resource:stamp_desh_flat count=1
+
+recipe=hbm1201machine:crafting_materials/vitrified_waste_tiny_to_item result=hbm1201machine:nuclear_waste_vitrified count=1
+
+recipe=hbm1201machine:crafting_materials/vitrified_waste_item_to_tiny result=hbm1201machine:nuclear_waste_vitrified_tiny count=9
+
+recipe=hbm1201machine:crafting_materials/vitrified_waste_block result=hbm1201resource:block_waste_vitrified count=1
+
+recipe=hbm1201machine:crafting_materials/vitrified_waste_from_block result=hbm1201machine:nuclear_waste_vitrified count=9
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+
+Changed the block at 0, 100, 0
+

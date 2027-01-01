@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "II",
+    "SS",
+    "II"
+  ],
+  "key": {
+    "I": {
+      "item": "hbm1201resource:plate_steel"
+    },
+    "S": {
+      "item": "hbm1201resource:plate_lead"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:door_bunker",
+    "count": 1
+  }
+}

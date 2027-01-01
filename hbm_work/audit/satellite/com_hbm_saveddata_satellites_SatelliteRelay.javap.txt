@@ -1,0 +1,30 @@
+Compiled from "SatelliteRelay.java"
+public class com.hbm.saveddata.satellites.SatelliteRelay extends com.hbm.saveddata.satellites.Satellite {
+  public com.hbm.saveddata.satellites.SatelliteRelay();
+    Code:
+       0: aload_0
+       1: invokespecial #12                 // Method com/hbm/saveddata/satellites/Satellite."<init>":()V
+       4: aload_0
+       5: getstatic     #16                 // Field com/hbm/saveddata/satellites/Satellite$Interfaces.NONE:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+       8: putfield      #19                 // Field satIface:Lcom/hbm/saveddata/satellites/Satellite$Interfaces;
+      11: return
+
+  public void onOrbit(net.minecraft.world.World, double, double, double);
+    Code:
+       0: aload_1
+       1: getfield      #29                 // Field net/minecraft/world/World.field_73010_i:Ljava/util/List;
+       4: invokeinterface #35,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+       9: astore        8
+      11: aload         8
+      13: invokeinterface #41,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      18: ifeq          44
+      21: aload         8
+      23: invokeinterface #45,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      28: astore        9
+      30: aload         9
+      32: checkcast     #47                 // class net/minecraft/entity/player/EntityPlayer
+      35: getstatic     #53                 // Field com/hbm/main/MainRegistry.achFOEQ:Lnet/minecraft/stats/Achievement;
+      38: invokevirtual #57                 // Method net/minecraft/entity/player/EntityPlayer.func_71029_a:(Lnet/minecraft/stats/StatBase;)V
+      41: goto          11
+      44: return
+}

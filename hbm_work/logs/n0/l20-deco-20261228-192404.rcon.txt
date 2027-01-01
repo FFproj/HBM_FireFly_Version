@@ -1,0 +1,62 @@
+Changed the block at 0, -60, 4
+
+Test passed
+
+Changed the block at 4, -60, 4
+
+Test passed
+
+Changed the block at 8, -60, 4
+
+Test passed
+
+Changed the block at 12, -60, 4
+
+Test passed
+
+Changed the block at 20, -60, 4
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+Changed the block at 24, -60, 4
+
+Changed the block at 40, -60, 40
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Lantern] from loot table hbm1201machine:blocks/lantern
+
+40, -60, 40 has the following block data: [{Slot: 0b, id: "hbm1201machine:lantern", Count: 1b}]
+
+Modified block data of 40, -60, 40
+
+Dropped 0 items from loot table hbm1201machine:blocks/lantern
+
+40, -60, 40 has the following block data: []
+
+[hbm] recipe hbm1201machine:crafting_deco/lantern present=true
+
+[hbm] recipe hbm1201machine:crafting_deco/vinyl_tile_large present=true
+
+[hbm] recipe hbm1201machine:crafting_deco/vinyl_tile_small present=true
+
+[hbm] recipe hbm1201machine:crafting_deco/vinyl_tile_large_from_small present=true
+
+[hbm] hbm1201machine:brick_red visible=true
+
+[hbm] hbm1201machine:vinyl_tile_large visible=true
+
+[hbm] hbm1201machine:vinyl_tile_small visible=true
+
+[hbm] hbm1201machine:lantern visible=true
+
+Stopping the server
+

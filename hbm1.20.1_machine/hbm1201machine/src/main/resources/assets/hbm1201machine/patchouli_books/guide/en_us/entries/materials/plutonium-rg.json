@@ -1,0 +1,12 @@
+{
+  "name": "Reactor-Grade Plutonium",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_pu_mix",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Mixture of $(l:materials/plutonium-239)plutonium-239$() and $(l:materials/plutonium-240)plutonium-240$(). Common result of reprocessing many $(l:materials/uranium)uranium$()-based fuels, as well as by breeding uranium in the $(l:nuclear/pile)Chicago Pile$(). Usable in many reactors as medium enriched plutonium fuel.$(br2)Moderately radioactive."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "RBMK Automatic Control Rods",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_control_auto",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Automatic control rods, unlike the standard $(l:nuclear/controlrod)RBMK control rods$(), cannot be controlled manually, instead they must be configured to adjust their insertion level based on their own temperature. A minimum and maximum temperature, along with a minimum and maximum extraction level which corresponds to those values can be set, as well as a curve which defines the behavior between those levels."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It is possible, but not recommended, to have a reactor that runs solely on automatic control rods. They do see occasional use for smoothing out reaction spikes and for controlling the neutron sources on subcritical reactors."
+    }
+  ]
+}

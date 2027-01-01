@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:thorium_ore",
+    "hbm1201resource:ore_thorium",
+    "hbm1201resource:ore_thorium_deepslate"
+  ]
+}

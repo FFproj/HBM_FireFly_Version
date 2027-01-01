@@ -1,0 +1,12 @@
+{
+  "name": "RBMK起重机控制台",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_crane_console",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "RBMK起重机控制台用于在远距离安全提取、移动和插入燃料棒。用RBMK 连接装置将其连接至RBMK的方法与连接$(l:nuclear/console)RBMK控制台$()的方法相同。 一旦连接成功，控制台就会在反应堆上方生成起重机。操作起重机需要站在起 重机控制台前，默认使用方向键移动吊臂，按回车键装载或卸载燃料棒。起重 机的装卸能力与所有种类的$(l:nuclear/rod)燃料通道$()和$(l:nuclear/storage)燃料棒存储棒$()兼容。"
+    }
+  ]
+}

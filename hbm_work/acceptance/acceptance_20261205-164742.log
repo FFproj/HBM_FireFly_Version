@@ -1,0 +1,265 @@
+acceptance 20261205-164742
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :buildSrc:compileJava UP-TO-DATE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+
+> Configure project :
+Java: 17.0.20.1, JVM: 17.0.20.1+1-LTS (Microsoft), Arch: amd64
+
+> Task :compileJava UP-TO-DATE
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 10s
+3 actionable tasks: 3 up-to-date
+
+===== machine compileJava processResources
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :buildSrc:compileJava UP-TO-DATE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+
+> Configure project :
+Java: 17.0.20.1, JVM: 17.0.20.1+1-LTS (Microsoft), Arch: amd64
+
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 17s
+4 actionable tasks: 4 up-to-date
+
+===== render audit
+render audit: policy=166 static_models=667 descriptors=197
+FAIL=0 WARN=45
+
+===== multiblock audit
+machines=65 ports=104 directions=91 FAIL=0
+
+===== resource path audit
+resource paths: checked=2377 FAIL=0
+
+===== coverage
+registry=166 implemented=166 skeleton=0
+
+===== api alignment
+[api-align] registry=166 implemented=166 skeleton=0
+[api-align] kit: first-party=0/166 addon=1/13
+[api-align] behavior: classes=146 MachineBehavior=128/146 Processing=16/146
+[api-align] status: coreText=0/146 structured=84/146 semantic=83/1033
+[api-align] upgrade: core=52/292 scanner=23/146 legacy=1/1033
+[api-align] menu: classes=146 BaseMenu=134/146 quickMove=128/146 MenuDataBuilder=108/146
+[api-align] gui: first-party=0/1033 addon=1/13
+[api-align] render: stateSource=48/146 codeSpec=0/1033
+[api-align] helpers: autoOutput=0/146 itemInteractions=41/146
+[api-align] datagen: machine=1/1046 recipe=1/1046
+[api-align] report: hbm_work/audit/api_alignment.tsv
+
+===== port config audit
+FAIL=0
+
+===== fluid port audit
+risk=0 allowed=10
+
+===== fluid topology audit
+fluid topology audit: checks=17 FAIL=0
+
+===== port type audit
+port types: 66 typed machines, 95 checked (incl. ALL/SAME_BOTH verified as BOTH)
+FAIL=0 WARN=0
+
+===== port position audit
+issues=0
+
+===== port attach audit
+port attach audit: 0 machines with P+d inside their own slice (FAIL=0)
+
+===== tag generator drift check
+[tag-check] OK files=1077
+
+===== duplicate name audit
+duplicate name groups: 0
+
+===== tag coverage audit
+tag coverage: groups=0 tags=0 covered=0 partial=0 missing=0
+family coverage: families=21 tags=21 covered=42 missing=0
+recipe tags: referenced=138 unresolved=0 empty=0 platform=11 external=0
+hardcoded inputs: 0 occurrences in 0 files (whitelisted=0, blocking=0)
+P0 issues: 0
+blocking hardcoded inputs: 0
+
+[dev-gate] PASS
+=== smoke_power 16:48:17 ===
+  PASS FEnSU formed its sliced shell
+  PASS FEnSU stores energy
+  PASS industrial generator memorial has a BE
+  PASS old boiler has a BE
+===== power smoke: 0 failure(s) =====
+=== smoke_processing_batch 16:49:26 ===
+  PASS no server exceptions
+  PASS microwave smelted potato -> baked_potato
+  PASS autocrafter produced oak_planks
+  PASS microwave menu uses MenuDataBuilder (power=33000)
+  PASS autocrafter menu uses MenuDataBuilder (power=9600, recipes=1)
+  PASS arc-welder menu uses MenuDataBuilder (power=1252000, recipes=30)
+  PASS arc welder produced motor
+  PASS arc welder accepts a split ingredient stack (1+1 steel)
+  PASS arc welder footprint parts exist (west lower cell)
+  PASS arc welder charges through a part-side cable
+  PASS welder tag matches the explicit steel_plate id
+  PASS welder mingrade-wire variant produced motor
+  PASS welder status: wrong item -> NO_RECIPE(2)
+  PASS welder status: empty -> IDLE(0)
+  PASS welder status: matching items -> RUNNING(1)
+  PASS welder recipes loaded (>=5)
+  PASS arc welder serialises its processing state
+log: /c/Users/Administrator/Desktop/HBM-1.20.1閲嶇疆鏂规/hbm_work/logs/n0/processing-batch-20261205-164926.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1閲嶇疆鏂规/hbm_work/logs/n0/processing-batch-20261205-164926.rcon.txt
+[processing-batch] PASS
+=== smoke_machine_recipes 16:51:05 ===
+server exited
+Caused by: java.lang.IllegalStateException: Failed to load registries due to above errors
+	at net.minecraft.resources.RegistryDataLoader.load(RegistryDataLoader.java:77) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar:?] {re:classloading}
+	at net.minecraft.server.WorldLoader.loadLayer(WorldLoader.java:54) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar:?] {re:classloading}
+	at net.minecraft.server.WorldLoader.loadAndReplaceLayer(WorldLoader.java:58) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar:?] {re:classloading}
+	at net.minecraft.server.WorldLoader.load(WorldLoader.java:31) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar:?] {re:classloading}
+	at net.minecraft.server.Main.lambda$main$2(Main.java:167) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar:?] {re:classloading}
+	at net.minecraft.Util.blockUntilDone(Util.java:777) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar:?] {re:classloading}
+	at net.minecraft.Util.blockUntilDone(Util.java:772) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar:?] {re:classloading}
+	at net.minecraft.server.Main.main(Main.java:166) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar:?] {re:classloading}
+	... 16 more
+[devmonitor] 剖析报告已写入: C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\devmonitor-profile.json
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 1m 20s
+12 actionable tasks: 5 executed, 7 up-to-date
+=== smoke_port_types 16:52:33 ===
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+[rcon] connect failed: connect ECONNREFUSED 127.0.0.1:25606
+  PASS no server exceptions
+  PASS steam port rejects cable
+  FAIL steam port rejected pipe
+  FAIL power port rejected cable
+  PASS power port rejects pipe
+log: /c/Users/Administrator/Desktop/HBM-1.20.1閲嶇疆鏂规/hbm_work/logs/n0/port-types-20261205-165233.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1閲嶇疆鏂规/hbm_work/logs/n0/port-types-20261205-165233.rcon.txt
+[port-types] FAIL=1
+=== smoke_tag_compat 16:53:23 ===
+  PASS cable.json uses forge:wires/copper
+  PASS electric_furnace.json uses forge:wires/copper
+  PASS generator.json uses forge:wires/copper
+  PASS assembly_basic_circuit.json no longer hardcodes wire_copper
+  PASS tag forge/tags/items/wires/copper.json contains:copper_wire wire_copper
+  PASS tag forge/tags/items/dusts/uranium.json contains:dust_uranium powder_uranium
+  PASS tag forge/tags/items/dusts/thorium.json contains:dust_thorium powder_thorium
+server exited
+[16:54:01] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[16:54:01] [Server thread/ERROR] [minecraft/MinecraftServer]: Exception stopping the server
+java.lang.NullPointerException: Cannot invoke "net.minecraft.server.level.ServerLevel.getWorldBorder()" because "serverlevel2" is null
+	at net.minecraft.server.MinecraftServer.saveAllChunks(MinecraftServer.java:513) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23191!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.stopServer(MinecraftServer.java:584) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23191!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.dedicated.DedicatedServer.stopServer(DedicatedServer.java:510) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23191!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:689) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23191!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23191!/:?] {re:classloading,pl:accesstransformer:B}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+[16:54:01] [Server thread/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Unloading configs type SERVER
+[devmonitor] 剖析报告已写入: C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\devmonitor-profile.json
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 38s
+12 actionable tasks: 3 executed, 9 up-to-date
+=== smoke_mass_storage 16:54:08 ===
+server exited
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :buildSrc:compileJava UP-TO-DATE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+
+> Configure project :
+Java: 17.0.20.1, JVM: 17.0.20.1+1-LTS (Microsoft), Arch: amd64
+
+> Task :compileJava UP-TO-DATE
+=== smoke_foundry 16:54:26 ===
+  PASS GUI texture present: processing/gui_crucible.png
+  PASS GUI texture present: processing/gui_strand_caster.png
+server exited
+[16:55:03] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[16:55:03] [Server thread/ERROR] [minecraft/MinecraftServer]: Exception stopping the server
+java.lang.NullPointerException: Cannot invoke "net.minecraft.server.level.ServerLevel.getWorldBorder()" because "serverlevel2" is null
+	at net.minecraft.server.MinecraftServer.saveAllChunks(MinecraftServer.java:513) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23191!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.stopServer(MinecraftServer.java:584) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23191!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.dedicated.DedicatedServer.stopServer(DedicatedServer.java:510) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23191!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:689) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23191!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251) ~[forge-1.20.1-47.3.10_mapped_official_1.20.1-recomp.jar%23191!/:?] {re:classloading,pl:accesstransformer:B}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+[16:55:03] [Server thread/DEBUG] [ne.mi.fm.co.ConfigTracker/CONFIG]: Unloading configs type SERVER
+[devmonitor] 剖析报告已写入: C:\Users\Administrator\Desktop\HBM-1.20.1重置方案\hbm1.20.1_machine\hbm1201machine\run\devmonitor-profile.json
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 37s
+12 actionable tasks: 3 executed, 9 up-to-date
+=== smoke_foundry_recipes 16:55:10 ===
+  PASS recipe foundry_basin.json -> hbm1201machine:foundry_basin
+  PASS recipe foundry_mold.json -> hbm1201machine:foundry_mold
+  PASS recipe foundry_channel.json -> hbm1201machine:foundry_channel
+  PASS recipe foundry_tank.json -> hbm1201machine:foundry_tank
+  PASS recipe foundry_outlet.json -> hbm1201machine:foundry_outlet
+  PASS recipe foundry_slagtap.json -> hbm1201machine:foundry_slagtap
+  PASS recipe fireclay_ball.json -> hbm1201resource:ball_fireclay
+  PASS recipe smelt_firebrick.json -> hbm1201resource:ingot_firebrick
+  PASS recipe mold_base.json -> hbm1201resource:mold_base
+  PASS recipe craft_mold_ingot.json -> hbm1201resource:mold_ingot
+  PASS recipe machine_crucible.json -> hbm1201machine:machine_crucible
+  PASS recipe machine_strand_caster.json -> hbm1201machine:machine_strand_caster

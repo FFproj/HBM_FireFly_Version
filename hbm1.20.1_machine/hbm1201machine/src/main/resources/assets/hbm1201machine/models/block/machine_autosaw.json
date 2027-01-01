@@ -1,0 +1,15 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "model": "hbm1201machine:models/machines/machine_autosaw.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_autosaw.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201machine:block/machine_autosaw"
+  },
+  "ambientocclusion": false,
+  "render_type": "cutout",
+  "mode": "whole",
+  "machine": "machine_autosaw",
+  "namespace": "hbm1201machine"
+}

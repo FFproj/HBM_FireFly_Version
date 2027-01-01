@@ -1,0 +1,17 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "item": "hbm1201resource:powder_ash_fullerene",
+    "count": 4
+  },
+  "fluid": {
+    "id": "xylene",
+    "amount": 1000
+  },
+  "result": {
+    "item": "hbm1201resource:ingot_cft",
+    "count": 1
+  },
+  "duration": 600,
+  "productivity": 0.1
+}

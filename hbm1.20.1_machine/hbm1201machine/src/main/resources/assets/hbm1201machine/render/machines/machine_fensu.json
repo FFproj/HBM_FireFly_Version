@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_fensu",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_fensu.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_fensu",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Base",
+    "Lights"
+  ],
+  "animated_groups": [
+    {
+      "group": "Disc",
+      "pivot": [
+        0.5,
+        2.5,
+        0.5
+      ],
+      "axis": "X",
+      "mode": "CUSTOM",
+      "controller": "hbm1201machine:fensu_disc"
+    }
+  ],
+  "passes": [
+    {
+      "group": "Lights",
+      "lighting": "fullbright",
+      "cull": false
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_fensu.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

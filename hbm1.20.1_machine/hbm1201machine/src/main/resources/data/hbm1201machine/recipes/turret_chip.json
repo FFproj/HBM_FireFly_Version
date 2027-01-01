@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WWW",
+    "CPC",
+    "WWW"
+  ],
+  "key": {
+    "W": { "tag": "forge:wires/gold" },
+    "C": { "item": "hbm1201resource:circuit_advanced" },
+    "P": { "tag": "forge:ingots/polymer" }
+  },
+  "result": { "item": "hbm1201machine:turret_chip", "count": 1 }
+}

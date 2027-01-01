@@ -1,0 +1,12 @@
+{
+  "name": "重整油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对$(l:machines/compressor)加压$()后的$(l:fluids/crude_oil)原油$()进行真空精炼可获得重整油。用途多样，包括经$(l:machines/crackingtower)裂化$()或辐解生产$(l:fluids/reformate_gas)重整气$()；另一个重要用途是经$(l:machines/fractioning)分馏$()生产$(l:fluids/btx)BTX$()。此外它还是$(l:fluids/high_cetane_diesel)高十六烷值柴油$()和$(l:fluids/high_cetane_cracked_diesel)高十六烷值裂化柴油$()的关键原料。"
+    }
+  ]
+}

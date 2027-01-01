@@ -1,0 +1,12 @@
+{
+  "name": "Ore Acidizer",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_crystallizer",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Processing machine that can turn ores into crystals, which yield more when $(l:machines/centrifuge)centrifuged$(). Also used heavily for bedrock ore processing."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "hbm1201resource:block/block_insulator_top",
+    "side": "hbm1201resource:block/block_insulator_side"
+  }
+}

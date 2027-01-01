@@ -1,0 +1,27 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_steel"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_titanium"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:part_generic_piston_hydraulic",
+    "count": 4
+  },
+  "duration": 100,
+  "power": 100,
+  "fluid_input": {
+    "fluid": "hbm1201resource:lubricant",
+    "amount": 1000
+  }
+}

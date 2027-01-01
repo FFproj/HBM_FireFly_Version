@@ -1,0 +1,298 @@
+Compiled from "EntityMovingItem.java"
+public class com.hbm.entity.item.EntityMovingItem extends com.hbm.entity.item.EntityMovingConveyorObject implements api.hbm.conveyor.IConveyorItem {
+  public net.minecraft.entity.item.EntityItem cacheForRender;
+
+  public com.hbm.entity.item.EntityMovingItem(net.minecraft.world.World);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #13                 // Method com/hbm/entity/item/EntityMovingConveyorObject."<init>":(Lnet/minecraft/world/World;)V
+       5: aload_0
+       6: aconst_null
+       7: putfield      #15                 // Field cacheForRender:Lnet/minecraft/entity/item/EntityItem;
+      10: aload_0
+      11: ldc           #16                 // float 0.375f
+      13: ldc           #16                 // float 0.375f
+      15: invokevirtual #20                 // Method func_70105_a:(FF)V
+      18: return
+
+  public void setItemStack(net.minecraft.item.ItemStack);
+    Code:
+       0: aload_0
+       1: invokevirtual #30                 // Method func_70096_w:()Lnet/minecraft/entity/DataWatcher;
+       4: bipush        10
+       6: aload_1
+       7: invokevirtual #36                 // Method net/minecraft/entity/DataWatcher.func_75692_b:(ILjava/lang/Object;)V
+      10: aload_0
+      11: invokevirtual #30                 // Method func_70096_w:()Lnet/minecraft/entity/DataWatcher;
+      14: bipush        10
+      16: invokevirtual #40                 // Method net/minecraft/entity/DataWatcher.func_82708_h:(I)V
+      19: return
+
+  public net.minecraft.item.ItemStack getItemStack();
+    Code:
+       0: aload_0
+       1: invokevirtual #30                 // Method func_70096_w:()Lnet/minecraft/entity/DataWatcher;
+       4: bipush        10
+       6: invokevirtual #48                 // Method net/minecraft/entity/DataWatcher.func_82710_f:(I)Lnet/minecraft/item/ItemStack;
+       9: astore_1
+      10: aload_1
+      11: ifnonnull     27
+      14: new           #50                 // class net/minecraft/item/ItemStack
+      17: dup
+      18: getstatic     #56                 // Field net/minecraft/init/Blocks.field_150348_b:Lnet/minecraft/block/Block;
+      21: invokespecial #59                 // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/block/Block;)V
+      24: goto          28
+      27: aload_1
+      28: areturn
+
+  public boolean func_130002_c(net.minecraft.entity.player.EntityPlayer);
+    Code:
+       0: aload_0
+       1: getfield      #64                 // Field field_70170_p:Lnet/minecraft/world/World;
+       4: getfield      #70                 // Field net/minecraft/world/World.field_72995_K:Z
+       7: ifne          45
+      10: aload_0
+      11: getfield      #73                 // Field field_70128_L:Z
+      14: ifne          45
+      17: aload_1
+      18: getfield      #79                 // Field net/minecraft/entity/player/EntityPlayer.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+      21: aload_0
+      22: invokevirtual #81                 // Method getItemStack:()Lnet/minecraft/item/ItemStack;
+      25: invokevirtual #84                 // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+      28: invokevirtual #90                 // Method net/minecraft/entity/player/InventoryPlayer.func_70441_a:(Lnet/minecraft/item/ItemStack;)Z
+      31: ifeq          45
+      34: aload_1
+      35: getfield      #94                 // Field net/minecraft/entity/player/EntityPlayer.field_71069_bz:Lnet/minecraft/inventory/Container;
+      38: invokevirtual #100                // Method net/minecraft/inventory/Container.func_75142_b:()V
+      41: aload_0
+      42: invokevirtual #103                // Method func_70106_y:()V
+      45: iconst_0
+      46: ireturn
+
+  public boolean func_85031_j(net.minecraft.entity.Entity);
+    Code:
+       0: aload_0
+       1: getfield      #64                 // Field field_70170_p:Lnet/minecraft/world/World;
+       4: getfield      #70                 // Field net/minecraft/world/World.field_72995_K:Z
+       7: ifne          56
+      10: aload_0
+      11: getfield      #73                 // Field field_70128_L:Z
+      14: ifne          56
+      17: aload_0
+      18: invokevirtual #103                // Method func_70106_y:()V
+      21: aload_0
+      22: getfield      #64                 // Field field_70170_p:Lnet/minecraft/world/World;
+      25: new           #109                // class net/minecraft/entity/item/EntityItem
+      28: dup
+      29: aload_0
+      30: getfield      #64                 // Field field_70170_p:Lnet/minecraft/world/World;
+      33: aload_0
+      34: getfield      #113                // Field field_70165_t:D
+      37: aload_0
+      38: getfield      #116                // Field field_70163_u:D
+      41: aload_0
+      42: getfield      #119                // Field field_70161_v:D
+      45: aload_0
+      46: invokevirtual #81                 // Method getItemStack:()Lnet/minecraft/item/ItemStack;
+      49: invokespecial #122                // Method net/minecraft/entity/item/EntityItem."<init>":(Lnet/minecraft/world/World;DDDLnet/minecraft/item/ItemStack;)V
+      52: invokevirtual #125                // Method net/minecraft/world/World.func_72838_d:(Lnet/minecraft/entity/Entity;)Z
+      55: pop
+      56: iconst_0
+      57: ireturn
+
+  public boolean func_70097_a(net.minecraft.util.DamageSource, float);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #135                // Method net/minecraft/util/DamageSource.func_76346_g:()Lnet/minecraft/entity/Entity;
+       5: invokevirtual #137                // Method func_85031_j:(Lnet/minecraft/entity/Entity;)Z
+       8: pop
+       9: iconst_1
+      10: ireturn
+
+  protected void func_70088_a();
+    Code:
+       0: aload_0
+       1: invokevirtual #30                 // Method func_70096_w:()Lnet/minecraft/entity/DataWatcher;
+       4: bipush        10
+       6: iconst_5
+       7: invokevirtual #146                // Method net/minecraft/entity/DataWatcher.func_82709_a:(II)V
+      10: return
+
+  public void func_70071_h_();
+    Code:
+       0: aload_0
+       1: invokespecial #149                // Method com/hbm/entity/item/EntityMovingConveyorObject.func_70071_h_:()V
+       4: aload_0
+       5: getfield      #64                 // Field field_70170_p:Lnet/minecraft/world/World;
+       8: getfield      #70                 // Field net/minecraft/world/World.field_72995_K:Z
+      11: ifeq          67
+      14: aload_0
+      15: invokevirtual #81                 // Method getItemStack:()Lnet/minecraft/item/ItemStack;
+      18: astore_1
+      19: aload_0
+      20: getfield      #15                 // Field cacheForRender:Lnet/minecraft/entity/item/EntityItem;
+      23: ifnonnull     45
+      26: aload_0
+      27: new           #109                // class net/minecraft/entity/item/EntityItem
+      30: dup
+      31: aload_0
+      32: getfield      #64                 // Field field_70170_p:Lnet/minecraft/world/World;
+      35: dconst_0
+      36: dconst_0
+      37: dconst_0
+      38: aload_1
+      39: invokespecial #122                // Method net/minecraft/entity/item/EntityItem."<init>":(Lnet/minecraft/world/World;DDDLnet/minecraft/item/ItemStack;)V
+      42: putfield      #15                 // Field cacheForRender:Lnet/minecraft/entity/item/EntityItem;
+      45: aload_0
+      46: getfield      #15                 // Field cacheForRender:Lnet/minecraft/entity/item/EntityItem;
+      49: invokevirtual #152                // Method net/minecraft/entity/item/EntityItem.func_92059_d:()Lnet/minecraft/item/ItemStack;
+      52: aload_1
+      53: invokestatic  #156                // Method net/minecraft/item/ItemStack.func_77989_b:(Lnet/minecraft/item/ItemStack;Lnet/minecraft/item/ItemStack;)Z
+      56: ifne          67
+      59: aload_0
+      60: getfield      #15                 // Field cacheForRender:Lnet/minecraft/entity/item/EntityItem;
+      63: aload_1
+      64: invokevirtual #159                // Method net/minecraft/entity/item/EntityItem.func_92058_a:(Lnet/minecraft/item/ItemStack;)V
+      67: return
+
+  protected void func_70037_a(net.minecraft.nbt.NBTTagCompound);
+    Code:
+       0: aload_1
+       1: ldc           #164                // String Item
+       3: invokevirtual #170                // Method net/minecraft/nbt/NBTTagCompound.func_74775_l:(Ljava/lang/String;)Lnet/minecraft/nbt/NBTTagCompound;
+       6: astore_2
+       7: aload_0
+       8: aload_2
+       9: invokestatic  #174                // Method net/minecraft/item/ItemStack.func_77949_a:(Lnet/minecraft/nbt/NBTTagCompound;)Lnet/minecraft/item/ItemStack;
+      12: invokevirtual #176                // Method setItemStack:(Lnet/minecraft/item/ItemStack;)V
+      15: aload_0
+      16: invokevirtual #30                 // Method func_70096_w:()Lnet/minecraft/entity/DataWatcher;
+      19: bipush        10
+      21: invokevirtual #48                 // Method net/minecraft/entity/DataWatcher.func_82710_f:(I)Lnet/minecraft/item/ItemStack;
+      24: astore_3
+      25: aload_3
+      26: ifnull        36
+      29: aload_3
+      30: getfield      #180                // Field net/minecraft/item/ItemStack.field_77994_a:I
+      33: ifgt          40
+      36: aload_0
+      37: invokevirtual #103                // Method func_70106_y:()V
+      40: return
+
+  protected void func_70014_b(net.minecraft.nbt.NBTTagCompound);
+    Code:
+       0: aload_0
+       1: invokevirtual #81                 // Method getItemStack:()Lnet/minecraft/item/ItemStack;
+       4: ifnull        27
+       7: aload_1
+       8: ldc           #164                // String Item
+      10: aload_0
+      11: invokevirtual #81                 // Method getItemStack:()Lnet/minecraft/item/ItemStack;
+      14: new           #166                // class net/minecraft/nbt/NBTTagCompound
+      17: dup
+      18: invokespecial #186                // Method net/minecraft/nbt/NBTTagCompound."<init>":()V
+      21: invokevirtual #190                // Method net/minecraft/item/ItemStack.func_77955_b:(Lnet/minecraft/nbt/NBTTagCompound;)Lnet/minecraft/nbt/NBTTagCompound;
+      24: invokevirtual #194                // Method net/minecraft/nbt/NBTTagCompound.func_74782_a:(Ljava/lang/String;Lnet/minecraft/nbt/NBTBase;)V
+      27: return
+
+  public void enterBlock(api.hbm.conveyor.IEnterableBlock, com.hbm.util.fauxpointtwelve.BlockPos, net.minecraftforge.common.util.ForgeDirection);
+    Code:
+       0: aload_0
+       1: getfield      #73                 // Field field_70128_L:Z
+       4: ifeq          8
+       7: return
+       8: aload_1
+       9: aload_0
+      10: getfield      #64                 // Field field_70170_p:Lnet/minecraft/world/World;
+      13: aload_2
+      14: invokevirtual #202                // Method com/hbm/util/fauxpointtwelve/BlockPos.getX:()I
+      17: aload_2
+      18: invokevirtual #205                // Method com/hbm/util/fauxpointtwelve/BlockPos.getY:()I
+      21: aload_2
+      22: invokevirtual #208                // Method com/hbm/util/fauxpointtwelve/BlockPos.getZ:()I
+      25: aload_3
+      26: aload_0
+      27: invokeinterface #214,  7          // InterfaceMethod api/hbm/conveyor/IEnterableBlock.canItemEnter:(Lnet/minecraft/world/World;IIILnet/minecraftforge/common/util/ForgeDirection;Lapi/hbm/conveyor/IConveyorItem;)Z
+      32: ifeq          63
+      35: aload_1
+      36: aload_0
+      37: getfield      #64                 // Field field_70170_p:Lnet/minecraft/world/World;
+      40: aload_2
+      41: invokevirtual #202                // Method com/hbm/util/fauxpointtwelve/BlockPos.getX:()I
+      44: aload_2
+      45: invokevirtual #205                // Method com/hbm/util/fauxpointtwelve/BlockPos.getY:()I
+      48: aload_2
+      49: invokevirtual #208                // Method com/hbm/util/fauxpointtwelve/BlockPos.getZ:()I
+      52: aload_3
+      53: aload_0
+      54: invokeinterface #218,  7          // InterfaceMethod api/hbm/conveyor/IEnterableBlock.onItemEnter:(Lnet/minecraft/world/World;IIILnet/minecraftforge/common/util/ForgeDirection;Lapi/hbm/conveyor/IConveyorItem;)V
+      59: aload_0
+      60: invokevirtual #103                // Method func_70106_y:()V
+      63: return
+
+  public boolean onLeaveConveyor();
+    Code:
+       0: aload_0
+       1: getfield      #73                 // Field field_70128_L:Z
+       4: ifeq          9
+       7: iconst_1
+       8: ireturn
+       9: aload_0
+      10: invokevirtual #103                // Method func_70106_y:()V
+      13: new           #109                // class net/minecraft/entity/item/EntityItem
+      16: dup
+      17: aload_0
+      18: getfield      #64                 // Field field_70170_p:Lnet/minecraft/world/World;
+      21: aload_0
+      22: getfield      #113                // Field field_70165_t:D
+      25: aload_0
+      26: getfield      #229                // Field field_70159_w:D
+      29: ldc2_w        #230                // double 2.0d
+      32: dmul
+      33: dadd
+      34: aload_0
+      35: getfield      #116                // Field field_70163_u:D
+      38: aload_0
+      39: getfield      #234                // Field field_70181_x:D
+      42: ldc2_w        #230                // double 2.0d
+      45: dmul
+      46: dadd
+      47: aload_0
+      48: getfield      #119                // Field field_70161_v:D
+      51: aload_0
+      52: getfield      #237                // Field field_70179_y:D
+      55: ldc2_w        #230                // double 2.0d
+      58: dmul
+      59: dadd
+      60: aload_0
+      61: invokevirtual #81                 // Method getItemStack:()Lnet/minecraft/item/ItemStack;
+      64: invokespecial #122                // Method net/minecraft/entity/item/EntityItem."<init>":(Lnet/minecraft/world/World;DDDLnet/minecraft/item/ItemStack;)V
+      67: astore_1
+      68: aload_1
+      69: aload_0
+      70: getfield      #229                // Field field_70159_w:D
+      73: ldc2_w        #230                // double 2.0d
+      76: dmul
+      77: putfield      #238                // Field net/minecraft/entity/item/EntityItem.field_70159_w:D
+      80: aload_1
+      81: ldc2_w        #239                // double 0.1d
+      84: putfield      #241                // Field net/minecraft/entity/item/EntityItem.field_70181_x:D
+      87: aload_1
+      88: aload_0
+      89: getfield      #237                // Field field_70179_y:D
+      92: ldc2_w        #230                // double 2.0d
+      95: dmul
+      96: putfield      #242                // Field net/minecraft/entity/item/EntityItem.field_70179_y:D
+      99: aload_1
+     100: iconst_1
+     101: putfield      #245                // Field net/minecraft/entity/item/EntityItem.field_70133_I:Z
+     104: aload_0
+     105: getfield      #64                 // Field field_70170_p:Lnet/minecraft/world/World;
+     108: aload_1
+     109: invokevirtual #125                // Method net/minecraft/world/World.func_72838_d:(Lnet/minecraft/entity/Entity;)Z
+     112: pop
+     113: iconst_1
+     114: ireturn
+}

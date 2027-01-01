@@ -1,0 +1,16 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "model": "hbm1201machine:models/machines/furnace_iron.obj",
+  "mtl_override": "hbm1201machine:models/machines/furnace_iron.mtl",
+  "automatic_culling": false,
+  "ambientocclusion": false,
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201machine:block/furnace_iron"
+  },
+  "render_type": "translucent",
+  "mode": "whole",
+  "machine": "furnace_iron",
+  "namespace": "hbm1201machine"
+}

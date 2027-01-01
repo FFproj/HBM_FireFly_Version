@@ -1,0 +1,12 @@
+{
+  "name": "Combination Oven",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:furnace_combination",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A type of oven that can produce solid and liquid outputs. Requires an $(l:machines/heatsource)external heat source$() to function."
+    }
+  ]
+}

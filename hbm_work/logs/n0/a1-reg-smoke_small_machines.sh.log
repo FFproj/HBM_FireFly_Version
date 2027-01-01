@@ -1,0 +1,13 @@
+  PASS detector lit while powered
+  PASS detector reports its behaviour
+  PASS detector drops the pulse after the buffer drains
+  PASS fan pushed the entity upward (y=122.93826471163689)
+  PASS fan reports blowing
+  PASS siren reports the alarm
+  PASS transformer
+  PASS field disturber
+  PASS teleanchor
+  PASS fraction spacer
+  PASS fraction spacer placed its sliced shell
+  PASS difurnace extension
+===== small-machines smoke: 0 failure(s) =====

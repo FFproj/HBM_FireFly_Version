@@ -1,0 +1,12 @@
+{
+  "name": "Cholesterol Solution",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cholesterol solution can be obtained by $(l:machines/fractioning)fractioning$() $(l:fluids/dissolved_egg)dissolved egg$(). It is primarily used in the production of estradiol solution and additional $(l:fluids/reformate_gas)reformate gas$() through reforming."
+    }
+  ]
+}

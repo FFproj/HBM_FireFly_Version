@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S S",
+    "CIC",
+    "SRS"
+  ],
+  "key": {
+    "S": { "tag": "forge:ingots/steel" },
+    "C": { "item": "hbm1201resource:coil_copper" },
+    "I": { "tag": "forge:plates/iron" },
+    "R": { "item": "hbm1201resource:ingot_tcalloy" }
+  },
+  "result": { "item": "hbm1201machine:rail_booster", "count": 6 }
+}

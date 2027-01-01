@@ -1,0 +1,12 @@
+{
+  "name": "重整气",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在建成$(l:oil/oil3)真空石油处理$()后，可通过多种方法获得重整气。主要用途包括生产$(l:fluids/high_performance_solvent)高性能溶剂$()，以及在$(l:machines/arc_welder)电弧焊机$()中焊接铸造复合钢板。"
+    }
+  ]
+}

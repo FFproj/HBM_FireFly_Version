@@ -1,0 +1,14 @@
+{
+  "type": "hbm1201machine:combination",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_rad_byproduct_heavy"
+  },
+  "output": {
+    "item": "hbm1201resource:bedrock_ore_rad_roasted_heavy",
+    "count": 1
+  },
+  "fluid": {
+    "fluid": "hbm1201resource:vitriol",
+    "amount": 50
+  }
+}

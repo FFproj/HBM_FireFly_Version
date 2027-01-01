@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#hbm1201nuclear:is_crater",
+  "spawners": [
+    {
+      "type": "hbm1201nuclear:glowing_one",
+      "weight": 10,
+      "minCount": 1,
+      "maxCount": 2
+    }
+  ]
+}

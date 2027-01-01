@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "I",
+    "P"
+  ],
+  "key": {
+    "I": {
+      "item": "hbm1201resource:plate_polymer"
+    },
+    "P": {
+      "tag": "forge:plates/copper"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:circuit_pcb",
+    "count": 1
+  }
+}

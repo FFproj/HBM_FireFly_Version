@@ -1,0 +1,75 @@
+machine	renderer	group	kind	mode	axis	pivot	speed	distance	phase	state_key	visible_if	transform
+machine_stirling	RenderStirling	Base	static									
+machine_stirling	RenderStirling	Cog	rotate	CONTINUOUS	Z	0,1.375,0	-1		0	rot	hasCog	GL11.glRotatef(-rot, 0, 0, 1);
+machine_stirling	RenderStirling	CogSmall	rotate	CONTINUOUS	X	0,1.375,0.25	2		3	rot		GL11.glRotatef(rot * 2 + 3, 1, 0, 0);
+machine_stirling	RenderStirling	Piston	translate	CUSTOM	X		1	0.25	0.125	rot		GL11.glTranslated(Math.sin(rot * Math.PI / 90D) * 0.25 + 0.125, 0, 0);
+machine_stirling_steel	RenderStirling	Base	static									
+machine_stirling_steel	RenderStirling	Cog	rotate	CONTINUOUS	Z	0,1.375,0	-1		0	rot	hasCog	GL11.glRotatef(-rot, 0, 0, 1);
+machine_stirling_steel	RenderStirling	CogSmall	rotate	CONTINUOUS	X	0,1.375,0.25	2		3	rot		GL11.glRotatef(rot * 2 + 3, 1, 0, 0);
+machine_stirling_steel	RenderStirling	Piston	translate	CUSTOM	X		1	0.25	0.125	rot		GL11.glTranslated(Math.sin(rot * Math.PI / 90D) * 0.25 + 0.125, 0, 0);
+machine_stirling_creative	RenderStirling	Base	static									
+machine_stirling_creative	RenderStirling	Cog	rotate	CONTINUOUS	Z	0,1.375,0	-1		0	rot	hasCog	GL11.glRotatef(-rot, 0, 0, 1);
+machine_stirling_creative	RenderStirling	CogSmall	rotate	CONTINUOUS	X	0,1.375,0.25	2		3	rot		GL11.glRotatef(rot * 2 + 3, 1, 0, 0);
+machine_stirling_creative	RenderStirling	Piston	translate	CUSTOM	X		1	0.25	0.125	rot		GL11.glTranslated(Math.sin(rot * Math.PI / 90D) * 0.25 + 0.125, 0, 0);
+machine_wood_burner	RenderWoodBurner	ALL	static									renderAll()
+machine_boiler	RenderBoiler	ALL	static									renderAll()
+machine_industrial_boiler	RenderIndustrialBoiler	ALL	static									renderAll()
+heater_firebox	RenderFirebox	Main	static									
+heater_firebox	RenderFirebox	Door	rotate	DOOR	Y	1.375,0,0.375	1		0	door		GL11.glRotatef(door, 0F, -1F, 0F);
+heater_firebox	RenderFirebox	InnerBurning	conditional	CUSTOM						wasOn	firebox.wasOn	
+heater_firebox	RenderFirebox	InnerEmpty	conditional	CUSTOM						wasOn	!(firebox.wasOn)	
+heater_oven	RenderHeatingOven	Main	static									
+heater_oven	RenderHeatingOven	Door	translate	PROGRESS	Z		1	0.75	0	door		GL11.glTranslated(0, 0, door * 0.75D / 135D);
+heater_oven	RenderHeatingOven	InnerBurning	conditional	CUSTOM						wasOn	oven.wasOn	
+heater_oven	RenderHeatingOven	Inner	conditional	CUSTOM						wasOn	!(oven.wasOn)	
+heater_oilburner	RenderOilburner	ALL	static									renderAll()
+heater_electric	RenderElectricHeater	ALL	static									renderAll()
+heater_heatex	RenderHeaterHeatex	ALL	static									renderAll()
+furnace_iron	RenderFurnaceIron	Main	static									
+furnace_iron	RenderFurnaceIron	On	conditional	CUSTOM						wasOn	furnace.wasOn	
+furnace_iron	RenderFurnaceIron	Off	conditional	CUSTOM						wasOn	!(furnace.wasOn)	
+furnace_steel	RenderFurnaceSteel	ALL	static									renderAll()
+machine_press	RenderPress	ALL	static									renderAll()
+machine_epress	RenderEPress	ALL	static									renderAll()
+machine_arc_furnace	RenderArcFurnace	Furnace	static									
+machine_arc_furnace	RenderArcFurnace	ContentsHot	translate	CUSTOM	Y		1	-1.75	0	liquids	!arc.liquids.isEmpty()	GL11.glTranslated(0, -1.75 + arc.getStackAmount(arc.liquids) * 1.75 / arc.maxLiquid, 0);
+machine_arc_furnace	RenderArcFurnace	ContentsCold	conditional	CUSTOM						hasMaterial;isEmpty	!(!arc.liquids.isEmpty()) && (arc.hasMaterial)	
+machine_arc_furnace	RenderArcFurnace	Lid	translate	PROGRESS	Y		1	2	0	lift		GL11.glTranslated(0, 2 * lift, 0);
+machine_arc_furnace	RenderArcFurnace	Ring1	translate	PROGRESS	Y		1	2	0	lift	arc.electrodes[0] != arc.ELECTRODE_NONE	GL11.glTranslated(0, 2 * lift, 0);
+machine_arc_furnace	RenderArcFurnace	Ring2	translate	PROGRESS	Y		1	2	0	lift	arc.electrodes[1] != arc.ELECTRODE_NONE	GL11.glTranslated(0, 2 * lift, 0);
+machine_arc_furnace	RenderArcFurnace	Ring3	translate	PROGRESS	Y		1	2	0	lift	arc.electrodes[2] != arc.ELECTRODE_NONE	GL11.glTranslated(0, 2 * lift, 0);
+machine_arc_furnace	RenderArcFurnace	Electrode1	translate	PROGRESS	Y		1	2	0	lift	arc.electrodes[0] == arc.ELECTRODE_FRESH	GL11.glTranslated(0, 2 * lift, 0);
+machine_arc_furnace	RenderArcFurnace	Electrode2	translate	PROGRESS	Y		1	2	0	lift	arc.electrodes[1] == arc.ELECTRODE_FRESH	GL11.glTranslated(0, 2 * lift, 0);
+machine_arc_furnace	RenderArcFurnace	Electrode3	translate	PROGRESS	Y		1	2	0	lift	arc.electrodes[2] == arc.ELECTRODE_FRESH	GL11.glTranslated(0, 2 * lift, 0);
+machine_arc_furnace	RenderArcFurnace	Electrode1Hot	translate	PROGRESS	Y		1	2	0	lift	arc.electrodes[0] == arc.ELECTRODE_USED	GL11.glTranslated(0, 2 * lift, 0);
+machine_arc_furnace	RenderArcFurnace	Electrode2Hot	translate	PROGRESS	Y		1	2	0	lift	arc.electrodes[1] == arc.ELECTRODE_USED	GL11.glTranslated(0, 2 * lift, 0);
+machine_arc_furnace	RenderArcFurnace	Electrode3Hot	translate	PROGRESS	Y		1	2	0	lift	arc.electrodes[2] == arc.ELECTRODE_USED	GL11.glTranslated(0, 2 * lift, 0);
+machine_arc_furnace	RenderArcFurnace	Electrode1Short	translate	PROGRESS	Y		1	2	0	lift	arc.electrodes[0] == arc.ELECTRODE_DEPLETED	GL11.glTranslated(0, 2 * lift, 0);
+machine_arc_furnace	RenderArcFurnace	Electrode2Short	translate	PROGRESS	Y		1	2	0	lift	arc.electrodes[1] == arc.ELECTRODE_DEPLETED	GL11.glTranslated(0, 2 * lift, 0);
+machine_arc_furnace	RenderArcFurnace	Electrode3Short	translate	PROGRESS	Y		1	2	0	lift	arc.electrodes[2] == arc.ELECTRODE_DEPLETED	GL11.glTranslated(0, 2 * lift, 0);
+machine_arc_furnace	RenderArcFurnace	Cable1	rotate	CUSTOM	X	0,5.5,0.5	30		0	time	arc.electrodes[0] != arc.ELECTRODE_NONE && arc.isProgressing	if(arc.isProgressing) GL11.glRotated(Math.sin((arc.getWorldObj().getTotalWorldTime() + interp) / 2) * 30, 1, 0, 0);
+machine_arc_furnace	RenderArcFurnace	Cable2	rotate	CUSTOM	X	0,5.5,0	30		0	time	arc.electrodes[1] != arc.ELECTRODE_NONE && arc.isProgressing	if(arc.isProgressing) GL11.glRotated(Math.sin((arc.getWorldObj().getTotalWorldTime() + interp) / 2) * 30, 1, 0, 0);
+machine_arc_furnace	RenderArcFurnace	Cable3	rotate	CUSTOM	X	0,5.5,-0.5	30		0	time	arc.electrodes[2] != arc.ELECTRODE_NONE && arc.isProgressing	if(arc.isProgressing) GL11.glRotated(Math.sin((arc.getWorldObj().getTotalWorldTime() + interp) / 2) * 30, 1, 0, 0);
+machine_compressor	RenderCompressor	Compressor	static									
+machine_compressor	RenderCompressor	Pump	translate	PROGRESS	Y		1	3	0	lift		GL11.glTranslatef(0, lift * 3 - 3, 0);
+machine_compressor	RenderCompressor	Fan	rotate	CONTINUOUS	X	0,1.5,0	1		0	fan		GL11.glRotatef(fan, 1, 0, 0);
+machine_compressor_compact	RenderCompressorCompact	ALL	static									renderAll()
+machine_electrolyser	RenderElectrolyser	ALL	static									renderAll()
+machine_refinery	RenderRefinery	ALL	static									renderAll()
+machine_vacuum_distill	RenderVacuumDistill	ALL	static									renderAll()
+machine_fraction_tower	RenderFractionTower	ALL	static									renderAll()
+machine_catalytic_cracker	RenderCatalyticCracker	ALL	static									renderAll()
+machine_catalytic_reformer	RenderCatalyticReformer	ALL	static									renderAll()
+machine_hydrotreater	RenderHydrotreater	ALL	static									renderAll()
+machine_coker	RenderCoker	ALL	static									renderAll()
+pump_electric	RenderPump	Base	static									
+pump_electric	RenderPump	Rotor	rotate	CONTINUOUS	Z	0,2.25,0	1		0	rot		GL11.glRotated(rot - 90, 0, 0, 1);
+pump_electric	RenderPump	Arms	rotate	CONTINUOUS	Z	0,4.75,0	180		0	ang		GL11.glRotated(ang * 180D / Math.PI - 90D, 0, 0, -1);
+pump_electric	RenderPump	Piston	translate	CUSTOM	Y		1	1	0	cath		GL11.glTranslated(0, 1 - cath + sin, 0);
+machine_battery	RenderBatteryREDD	Base	static									
+machine_battery	RenderBatteryREDD	Wheel	rotate	CONTINUOUS	X	0,5.5,0	1		0	rot		GL11.glRotated(rot, 1, 0, 0);
+machine_battery	RenderBatteryREDD	Lights	rotate	CONTINUOUS	X	0,5.5,0	1		0	rot		GL11.glRotated(rot, 1, 0, 0);
+machine_battery	RenderBatteryREDD	Plasma	translate	CUSTOM	Y		1	1	0	mainOsc		GL11.glTranslated(0, mainOsc, 0);
+machine_fluidtank	RenderFluidTank	Frame	static									
+machine_fluidtank	RenderFluidTank	Tank	static									
+machine_fluidtank	RenderFluidTank	TankInner	conditional	CUSTOM						hasExploded	!(!tank.hasExploded)	

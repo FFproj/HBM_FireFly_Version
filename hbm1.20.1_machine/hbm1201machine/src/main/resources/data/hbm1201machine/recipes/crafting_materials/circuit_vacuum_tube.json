@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G",
+    "W",
+    "I"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "W": {
+      "tag": "forge:wires/carbon"
+    },
+    "I": {
+      "item": "hbm1201resource:plate_polymer"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:circuit_vacuum_tube"
+  }
+}

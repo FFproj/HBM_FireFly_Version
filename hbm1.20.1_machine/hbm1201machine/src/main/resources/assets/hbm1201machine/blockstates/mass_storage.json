@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north,variant=wood":  { "model": "hbm1201machine:block/mass_storage_wood",  "y": 180 },
+    "facing=east,variant=wood":   { "model": "hbm1201machine:block/mass_storage_wood",  "y": 270 },
+    "facing=south,variant=wood":  { "model": "hbm1201machine:block/mass_storage_wood",  "y": 0 },
+    "facing=west,variant=wood":   { "model": "hbm1201machine:block/mass_storage_wood",  "y": 90 },
+    "facing=north,variant=iron":  { "model": "hbm1201machine:block/mass_storage_iron",  "y": 180 },
+    "facing=east,variant=iron":   { "model": "hbm1201machine:block/mass_storage_iron",  "y": 270 },
+    "facing=south,variant=iron":  { "model": "hbm1201machine:block/mass_storage_iron",  "y": 0 },
+    "facing=west,variant=iron":   { "model": "hbm1201machine:block/mass_storage_iron",  "y": 90 },
+    "facing=north,variant=steel": { "model": "hbm1201machine:block/mass_storage_steel", "y": 180 },
+    "facing=east,variant=steel":  { "model": "hbm1201machine:block/mass_storage_steel", "y": 270 },
+    "facing=south,variant=steel": { "model": "hbm1201machine:block/mass_storage_steel", "y": 0 },
+    "facing=west,variant=steel":  { "model": "hbm1201machine:block/mass_storage_steel", "y": 90 },
+    "facing=north,variant=desh":  { "model": "hbm1201machine:block/mass_storage_desh",  "y": 180 },
+    "facing=east,variant=desh":   { "model": "hbm1201machine:block/mass_storage_desh",  "y": 270 },
+    "facing=south,variant=desh":  { "model": "hbm1201machine:block/mass_storage_desh",  "y": 0 },
+    "facing=west,variant=desh":   { "model": "hbm1201machine:block/mass_storage_desh",  "y": 90 }
+  }
+}

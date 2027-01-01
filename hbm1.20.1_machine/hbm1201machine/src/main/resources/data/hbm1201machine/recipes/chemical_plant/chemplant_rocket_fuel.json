@@ -1,0 +1,28 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 200,
+  "power": 100,
+  "item_inputs": [
+    {
+      "item": "hbm1201machine:solid_fuel",
+      "count": 2
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:petroleum",
+      "amount": 200
+    },
+    {
+      "fluid": "hbm1201resource:nitric_acid",
+      "amount": 100
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201machine:rocket_fuel",
+      "count": 4
+    }
+  ],
+  "fluid_outputs": []
+}

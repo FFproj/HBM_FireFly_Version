@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:purex",
+  "duration": 600,
+  "power": 1000,
+  "item_inputs": [
+    { "item": "hbm1201resource:billet_uranium_fuel", "count": 1 },
+    { "item": "hbm1201resource:billet_zirconium", "count": 3 }
+  ],
+  "fluid_inputs": [
+    { "fluid": "hbm1201resource:nitric_acid", "amount": 1000 },
+    { "fluid": "hbm1201resource:hydrogen", "amount": 4000 }
+  ],
+  "item_outputs": [
+    { "item": "hbm1201resource:billet_uzh", "count": 4 }
+  ]
+}

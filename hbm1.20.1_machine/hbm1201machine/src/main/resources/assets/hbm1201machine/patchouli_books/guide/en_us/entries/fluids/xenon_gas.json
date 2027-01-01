@@ -1,0 +1,12 @@
+{
+  "name": "Xenon Gas",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Xenon gas can be obtained by $(l:machines/chemplant)processing$() compressed air. It is primarily used as an ingredient in the entanglement kit used in teleporters. It is also used as an ingredient in the ICF. Additionally, it may also be used in the winged variant of lunar cybernetic armor."
+    }
+  ]
+}

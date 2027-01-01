@@ -1,0 +1,12 @@
+{
+  "name": "Lead",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_lead",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Common resource. Mainly used for things that involve radiation, as well as ammunition, and as solder for many circuits."
+    }
+  ]
+}

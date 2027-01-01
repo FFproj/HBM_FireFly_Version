@@ -1,0 +1,123 @@
+machine	role	tanks	source	note
+machine_diesel	INPUT	tank	TileEntityMachineDiesel.getReceivingTanks	BLOCK; static
+machine_diesel	OUTPUT		TileEntityMachineDiesel.getSendingTanks	BLOCK; dynamic_expr; expr: this.getSmokeTanks()
+machine_combustion_engine	INPUT	tank	TileEntityMachineCombustionEngine.getReceivingTanks	BLOCK; static
+machine_combustion_engine	OUTPUT		TileEntityMachineCombustionEngine.getSendingTanks	BLOCK; dynamic_expr; expr: this.getSmokeTanks()
+machine_wood_burner	INPUT	tank	TileEntityMachineWoodBurner.getReceivingTanks	BLOCK; static
+machine_solar_boiler	INPUT	water	TileEntitySolarBoiler.getReceivingTanks	BLOCK; static
+machine_solar_boiler	OUTPUT	steam	TileEntitySolarBoiler.getSendingTanks	BLOCK; static
+machine_steam_engine	INPUT	tanks[0]	TileEntitySteamEngine.getReceivingTanks	BLOCK; static
+machine_steam_engine	OUTPUT	tanks[1]	TileEntitySteamEngine.getSendingTanks	BLOCK; static
+machine_large_turbine	INPUT	tanks[0]	TileEntityMachineLargeTurbine.getReceivingTanks	BLOCK; static
+machine_large_turbine	OUTPUT	tanks[1]	TileEntityMachineLargeTurbine.getSendingTanks	BLOCK; static
+machine_industrial_turbine	INPUT	tanks[0]	TileEntityTurbineBase.getReceivingTanks	BLOCK; static
+machine_industrial_turbine	OUTPUT	tanks[1]	TileEntityTurbineBase.getSendingTanks	BLOCK; static
+machine_turbinegas	INPUT	tanks[0],tanks[1],tanks[2]	TileEntityMachineTurbineGas.getReceivingTanks	BLOCK; static
+machine_turbinegas	OUTPUT	tanks[3],smoke,smoke_leaded,smoke_poison	TileEntityMachineTurbineGas.getSendingTanks	BLOCK; static
+machine_turbofan	INPUT	tank	TileEntityMachineTurbofan.getReceivingTanks	BLOCK; static
+machine_turbofan	OUTPUT	blood,smoke,smoke_leaded,smoke_poison	TileEntityMachineTurbofan.getSendingTanks	BLOCK; static
+machine_chungus	INPUT	tanks[0]	TileEntityTurbineBase.getReceivingTanks	BLOCK; static
+machine_chungus	OUTPUT	tanks[1]	TileEntityTurbineBase.getSendingTanks	BLOCK; static
+machine_hephaestus	INPUT	input	TileEntityMachineHephaestus.getReceivingTanks	BLOCK; static
+machine_hephaestus	OUTPUT	output	TileEntityMachineHephaestus.getSendingTanks	BLOCK; static
+machine_boiler	INPUT	tanks[0]	TileEntityHeatBoiler.getReceivingTanks	BLOCK; static
+machine_boiler	OUTPUT	tanks[1]	TileEntityHeatBoiler.getSendingTanks	BLOCK; static
+machine_industrial_boiler	INPUT	tanks[0]	TileEntityHeatBoilerIndustrial.getReceivingTanks	BLOCK; static
+machine_industrial_boiler	OUTPUT	tanks[1]	TileEntityHeatBoilerIndustrial.getSendingTanks	BLOCK; static
+heater_firebox	OUTPUT		TileEntityFireboxBase.getSendingTanks	BLOCK; dynamic_expr; expr: this.getSmokeTanks()
+heater_oven	OUTPUT		TileEntityFireboxBase.getSendingTanks	BLOCK; dynamic_expr; expr: this.getSmokeTanks()
+heater_oilburner	INPUT	tank	TileEntityHeaterOilburner.getReceivingTanks	BLOCK; static
+heater_oilburner	OUTPUT		TileEntityHeaterOilburner.getSendingTanks	BLOCK; dynamic_expr; expr: this.getSmokeTanks()
+heater_heatex	INPUT	tanks[0]	TileEntityHeaterHeatex.getReceivingTanks	BLOCK; static
+heater_heatex	OUTPUT	tanks[1]	TileEntityHeaterHeatex.getSendingTanks	BLOCK; static
+furnace_combination	OUTPUT	tank,smoke,smoke_leaded,smoke_poison	TileEntityFurnaceCombination.getSendingTanks	BLOCK; static
+machine_strand_caster	INPUT	water	TileEntityMachineStrandCaster.getReceivingTanks	BLOCK; static
+machine_strand_caster	OUTPUT	steam	TileEntityMachineStrandCaster.getSendingTanks	BLOCK; static
+machine_autosaw	INPUT	tank	TileEntityMachineAutosaw.getReceivingTanks	BLOCK; static
+machine_compressor	INPUT	tanks[0]	TileEntityMachineCompressorBase.getReceivingTanks	BLOCK; static
+machine_compressor	OUTPUT	tanks[1]	TileEntityMachineCompressorBase.getSendingTanks	BLOCK; static
+machine_compressor_compact	INPUT	tanks[0]	TileEntityMachineCompressorBase.getReceivingTanks	BLOCK; static
+machine_compressor_compact	OUTPUT	tanks[1]	TileEntityMachineCompressorBase.getSendingTanks	BLOCK; static
+machine_electrolyser	INPUT	tanks[0],tanks[3]	TileEntityElectrolyser.getReceivingTanks	BLOCK; static
+machine_electrolyser	OUTPUT	tanks[1],tanks[2]	TileEntityElectrolyser.getSendingTanks	BLOCK; static
+machine_liquefactor	OUTPUT	tank	TileEntityMachineLiquefactor.getSendingTanks	BLOCK; static
+machine_solidifier	INPUT	tank	TileEntityMachineSolidifier.getReceivingTanks	BLOCK; static
+machine_chemical_plant	INPUT	inputTanks	TileEntityMachineChemicalPlant.getReceivingTanks	BLOCK; dynamic_field; returns field `inputTanks` (not a literal array)
+machine_chemical_plant	OUTPUT	outputTanks	TileEntityMachineChemicalPlant.getSendingTanks	BLOCK; dynamic_field; returns field `outputTanks` (not a literal array)
+machine_chemical_factory	INPUT	inputTanks	TileEntityMachineChemicalFactory.getReceivingTanks	BLOCK; dynamic_field; returns field `inputTanks` (not a literal array)
+machine_chemical_factory	OUTPUT	outputTanks	TileEntityMachineChemicalFactory.getSendingTanks	BLOCK; dynamic_field; returns field `outputTanks` (not a literal array)
+machine_mixer	INPUT	tanks[0],tanks[1]	TileEntityMachineMixer.getReceivingTanks	BLOCK; static
+machine_mixer	OUTPUT	tanks[2]	TileEntityMachineMixer.getSendingTanks	BLOCK; static
+machine_refinery	INPUT	tanks[0]	TileEntityMachineRefinery.getReceivingTanks	BLOCK; static
+machine_refinery	OUTPUT	tanks[1],tanks[2],tanks[3],tanks[4]	TileEntityMachineRefinery.getSendingTanks	BLOCK; static
+machine_vacuum_distill	INPUT	tanks[0]	TileEntityMachineVacuumDistill.getReceivingTanks	BLOCK; static
+machine_vacuum_distill	OUTPUT	tanks[1],tanks[2],tanks[3],tanks[4]	TileEntityMachineVacuumDistill.getSendingTanks	BLOCK; static
+machine_fraction_tower	INPUT	tanks[0]	TileEntityMachineFractionTower.getReceivingTanks	BLOCK; static
+machine_fraction_tower	OUTPUT	tanks[1],tanks[2]	TileEntityMachineFractionTower.getSendingTanks	BLOCK; static
+machine_catalytic_cracker	INPUT	tanks[0],tanks[1]	TileEntityMachineCatalyticCracker.getReceivingTanks	BLOCK; static
+machine_catalytic_cracker	OUTPUT	tanks[2],tanks[3],tanks[4]	TileEntityMachineCatalyticCracker.getSendingTanks	BLOCK; static
+machine_catalytic_reformer	INPUT	tanks[0]	TileEntityMachineCatalyticReformer.getReceivingTanks	BLOCK; static
+machine_catalytic_reformer	OUTPUT	tanks[1],tanks[2],tanks[3]	TileEntityMachineCatalyticReformer.getSendingTanks	BLOCK; static
+machine_hydrotreater	INPUT	tanks[0],tanks[1]	TileEntityMachineHydrotreater.getReceivingTanks	BLOCK; static
+machine_hydrotreater	OUTPUT	tanks[2],tanks[3]	TileEntityMachineHydrotreater.getSendingTanks	BLOCK; static
+machine_coker	INPUT	tanks[0]	TileEntityMachineCoker.getReceivingTanks	BLOCK; static
+machine_coker	OUTPUT	tanks[1]	TileEntityMachineCoker.getSendingTanks	BLOCK; static
+machine_pyrooven	INPUT	tanks[0]	TileEntityMachinePyroOven.getReceivingTanks	BLOCK; static
+machine_pyrooven	OUTPUT	tanks[1],smoke	TileEntityMachinePyroOven.getSendingTanks	BLOCK; static
+machine_assembly_machine	INPUT	inputTank	TileEntityMachineAssemblyMachine.getReceivingTanks	BLOCK; static
+machine_assembly_machine	OUTPUT	outputTank	TileEntityMachineAssemblyMachine.getSendingTanks	BLOCK; static
+machine_assembly_factory	INPUT	inputTanks	TileEntityMachineAssemblyFactory.getReceivingTanks	BLOCK; dynamic_field; returns field `inputTanks` (not a literal array)
+machine_assembly_factory	OUTPUT	outputTanks	TileEntityMachineAssemblyFactory.getSendingTanks	BLOCK; dynamic_field; returns field `outputTanks` (not a literal array)
+machine_precass	INPUT	inputTank	TileEntityMachinePrecAss.getReceivingTanks	BLOCK; static
+machine_precass	OUTPUT	outputTank	TileEntityMachinePrecAss.getSendingTanks	BLOCK; static
+machine_arc_welder	INPUT	tank	TileEntityMachineArcWelder.getReceivingTanks	BLOCK; static
+machine_soldering_station	INPUT	tank	TileEntityMachineSolderingStation.getReceivingTanks	BLOCK; static
+machine_well	INPUT		TileEntityOilDrillBase.getReceivingTanks	BLOCK; empty; new FluidTank[0]
+machine_well	OUTPUT	tanks	TileEntityOilDrillBase.getSendingTanks	BLOCK; dynamic_field; returns field `tanks` (not a literal array)
+machine_pumpjack	INPUT		TileEntityOilDrillBase.getReceivingTanks	BLOCK; empty; new FluidTank[0]
+machine_pumpjack	OUTPUT	tanks	TileEntityOilDrillBase.getSendingTanks	BLOCK; dynamic_field; returns field `tanks` (not a literal array)
+machine_fracking_tower	INPUT	tanks[2]	TileEntityMachineFrackingTower.getReceivingTanks	BLOCK; static
+machine_fracking_tower	OUTPUT	tanks[0],tanks[1]	TileEntityMachineFrackingTower.getSendingTanks	BLOCK; static
+machine_excavator	INPUT	tank	TileEntityMachineExcavator.getReceivingTanks	BLOCK; static
+machine_mining_laser	OUTPUT	tank	TileEntityMachineMiningLaser.getSendingTanks	BLOCK; static
+machine_ore_slopper	INPUT	tanks[0]	TileEntityMachineOreSlopper.getReceivingTanks	BLOCK; static
+machine_ore_slopper	OUTPUT	tanks[1]	TileEntityMachineOreSlopper.getSendingTanks	BLOCK; static
+pump_electric	INPUT		TileEntityMachinePumpBase.getReceivingTanks	BLOCK; empty; new FluidTank[0]
+pump_electric	INPUT	steam	TileEntityMachinePumpSteam.getReceivingTanks	BLOCK; static
+pump_electric	OUTPUT	water	TileEntityMachinePumpBase.getSendingTanks	BLOCK; static
+pump_electric	OUTPUT	water,lps	TileEntityMachinePumpSteam.getSendingTanks	BLOCK; static
+machine_fluidtank	INPUT	tank	TileEntityBarrel.getReceivingTanks	BLOCK; static
+machine_fluidtank	OUTPUT	tank	TileEntityBarrel.getSendingTanks	BLOCK; static
+machine_bat9000	INPUT	tank	TileEntityBarrel.getReceivingTanks	BLOCK; static
+machine_bat9000	OUTPUT	tank	TileEntityBarrel.getSendingTanks	BLOCK; static
+machine_orbus	INPUT	tank	TileEntityBarrel.getReceivingTanks	BLOCK; static
+machine_orbus	OUTPUT	tank	TileEntityBarrel.getSendingTanks	BLOCK; static
+barrel_plastic	INPUT	tank	TileEntityBarrel.getReceivingTanks	BLOCK; static
+barrel_plastic	OUTPUT	tank	TileEntityBarrel.getSendingTanks	BLOCK; static
+barrel_corroded	INPUT	tank	TileEntityBarrel.getReceivingTanks	BLOCK; static
+barrel_corroded	OUTPUT	tank	TileEntityBarrel.getSendingTanks	BLOCK; static
+barrel_iron	INPUT	tank	TileEntityBarrel.getReceivingTanks	BLOCK; static
+barrel_iron	OUTPUT	tank	TileEntityBarrel.getSendingTanks	BLOCK; static
+barrel_steel	INPUT	tank	TileEntityBarrel.getReceivingTanks	BLOCK; static
+barrel_steel	OUTPUT	tank	TileEntityBarrel.getSendingTanks	BLOCK; static
+barrel_tcalloy	INPUT	tank	TileEntityBarrel.getReceivingTanks	BLOCK; static
+barrel_tcalloy	OUTPUT	tank	TileEntityBarrel.getSendingTanks	BLOCK; static
+barrel_antimatter	INPUT	tank	TileEntityBarrel.getReceivingTanks	BLOCK; static
+barrel_antimatter	OUTPUT	tank	TileEntityBarrel.getSendingTanks	BLOCK; static
+machine_condenser	INPUT	tanks[0]	TileEntityCondenser.getReceivingTanks	BLOCK; static
+machine_condenser	OUTPUT	tanks[1]	TileEntityCondenser.getSendingTanks	BLOCK; static
+machine_condenser_powered	INPUT	tanks[0]	TileEntityCondenser.getReceivingTanks	BLOCK; static
+machine_condenser_powered	OUTPUT	tanks[1]	TileEntityCondenser.getSendingTanks	BLOCK; static
+machine_tower_small	INPUT	tanks[0]	TileEntityCondenser.getReceivingTanks	BLOCK; static
+machine_tower_small	OUTPUT	tanks[1]	TileEntityCondenser.getSendingTanks	BLOCK; static
+machine_tower_large	INPUT	tanks[0]	TileEntityCondenser.getReceivingTanks	BLOCK; static
+machine_tower_large	OUTPUT	tanks[1]	TileEntityCondenser.getSendingTanks	BLOCK; static
+pump_steam	INPUT		TileEntityMachinePumpBase.getReceivingTanks	BLOCK; empty; new FluidTank[0]
+pump_steam	INPUT	steam	TileEntityMachinePumpSteam.getReceivingTanks	BLOCK; static
+pump_steam	OUTPUT	water	TileEntityMachinePumpBase.getSendingTanks	BLOCK; static
+pump_steam	OUTPUT	water,lps	TileEntityMachinePumpSteam.getSendingTanks	BLOCK; static
+machine_drain	INPUT	tank	TileEntityMachineDrain.getReceivingTanks	BLOCK; static
+machine_intake	OUTPUT	compair	TileEntityMachineIntake.getSendingTanks	BLOCK; static
+chimney_brick	INPUT	tanks	TileEntityChimneyBase.getReceivingTanks	BLOCK; dynamic_field; returns field `tanks` (not a literal array)
+chimney_industrial	INPUT	tanks	TileEntityChimneyBase.getReceivingTanks	BLOCK; dynamic_field; returns field `tanks` (not a literal array)
+machine_flare	INPUT	tank	TileEntityMachineGasFlare.getReceivingTanks	BLOCK; static

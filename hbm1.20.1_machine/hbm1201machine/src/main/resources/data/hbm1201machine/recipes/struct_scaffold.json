@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "DCD",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "hbm1201machine:steel_scaffold_steel"
+    },
+    "D": {
+      "item": "hbm1201resource:pipe_steel"
+    },
+    "C": {
+      "item": "hbm1201machine:red_cable_classic"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:struct_scaffold",
+    "count": 8
+  }
+}

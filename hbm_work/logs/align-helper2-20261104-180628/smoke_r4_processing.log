@@ -1,0 +1,8 @@
+  PASS no server exceptions
+  PASS arc furnace produced ingot_uranium
+  PASS press family produced circuit_silicon
+  PASS /hbm renderstate output
+  PASS press display item in renderstate
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/r4-processing-20261104-180733.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/r4-processing-20261104-180733.rcon.txt
+[r4-processing] PASS

@@ -1,0 +1,16 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "machine": "piston_inserter",
+  "namespace": "hbm1201nuclear",
+  "model": "hbm1201nuclear:models/machines/piston_inserter.obj",
+  "mtl_override": "hbm1201nuclear:models/machines/piston_inserter.mtl",
+  "automatic_culling": false,
+  "ambientocclusion": false,
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201nuclear:block/piston_inserter"
+  },
+  "render_type": "cutout",
+  "mode": "whole"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "铋",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_bismuth",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "重金属，最初通过在 SILEX 中再处理乏 RBMK 燃料获得，也可在后期基岩矿处理中用$(l:fluids/high_performance_solvent)高性能溶剂$()制得。主要用于制造$(l:materials/bismuth_bronze)铋青铜$()。"
+    }
+  ]
+}

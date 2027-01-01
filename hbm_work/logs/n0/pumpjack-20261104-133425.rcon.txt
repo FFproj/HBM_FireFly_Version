@@ -1,0 +1,26 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 0] to be force loaded
+
+Changed the block at 0, 39, 0
+
+Changed the block at 0, 40, 0
+
+Modified block data of 0, 40, 0
+
+Changed the block at 10, 39, 0
+
+Changed the block at 10, 40, 0
+
+Modified block data of 10, 40, 0
+
+0, 40, 0 has the following block data: {FluidName: "hbm1201resource:oil", Amount: 5250}
+
+0, 40, 0 has the following block data: {FluidName: "hbm1201resource:gas", Amount: 1149}
+
+0, 40, 0 has the following block data: 0
+
+10, 40, 0 has the following block data: 2
+
+10, 40, 0 has the following block data: 2
+
+Stopping the server
+

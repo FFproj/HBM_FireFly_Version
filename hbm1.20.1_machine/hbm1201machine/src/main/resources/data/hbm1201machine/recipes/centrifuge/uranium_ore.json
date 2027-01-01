@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": { "tag": "forge:ores/uranium" },
+  "results": [
+    { "item": "hbm1201resource:powder_uranium", "count": 1 },
+    { "item": "hbm1201resource:powder_uranium", "count": 1 },
+    { "item": "hbm1201resource:nugget_ra226", "count": 1 },
+    { "item": "minecraft:gravel", "count": 1 }
+  ]
+}

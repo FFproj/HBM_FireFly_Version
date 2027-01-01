@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_asbestos"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:string"
+      },
+      "count": 8
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:asbestos_cloth",
+    "count": 4
+  },
+  "duration": 50,
+  "power": 100
+}

@@ -1,0 +1,9 @@
+{
+  "type": "hbm1201machine:coker",
+  "input": "hbm1201resource:watz",
+  "inputAmount": 4000,
+  "output": {
+    "item": "hbm1201resource:ingot_mud",
+    "count": 4
+  }
+}

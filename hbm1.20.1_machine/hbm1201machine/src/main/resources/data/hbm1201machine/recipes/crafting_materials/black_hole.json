@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "hbm1201resource:crystal_xen"
+    },
+    "C": {
+      "item": "hbm1201resource:singularity"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:black_hole",
+    "count": 1
+  }
+}

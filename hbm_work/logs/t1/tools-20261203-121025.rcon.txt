@@ -1,0 +1,40 @@
+recipe=hbm1201machine:tools_steel_pickaxe result=hbm1201machine:steel_pickaxe count=1
+
+recipe=hbm1201machine:tools_steel_axe result=hbm1201machine:steel_axe count=1
+
+recipe=hbm1201machine:tools_steel_shovel result=hbm1201machine:steel_shovel count=1
+
+recipe=hbm1201machine:tools_steel_hoe result=hbm1201machine:steel_hoe count=1
+
+recipe=hbm1201machine:tools_titanium_pickaxe result=hbm1201machine:titanium_pickaxe count=1
+
+recipe=hbm1201machine:tools_titanium_axe result=hbm1201machine:titanium_axe count=1
+
+recipe=hbm1201machine:tools_titanium_shovel result=hbm1201machine:titanium_shovel count=1
+
+recipe=hbm1201machine:tools_titanium_hoe result=hbm1201machine:titanium_hoe count=1
+
+recipe=hbm1201machine:tools_cmb_pickaxe result=hbm1201machine:cmb_pickaxe count=1
+
+recipe=hbm1201machine:tools_cmb_axe result=hbm1201machine:cmb_axe count=1
+
+recipe=hbm1201machine:tools_cmb_shovel result=hbm1201machine:cmb_shovel count=1
+
+recipe=hbm1201machine:tools_cmb_hoe result=hbm1201machine:cmb_hoe count=1
+
+recipe=hbm1201machine:tools_desh_pickaxe result=hbm1201machine:desh_pickaxe count=1
+
+recipe=hbm1201machine:tools_desh_axe result=hbm1201machine:desh_axe count=1
+
+recipe=hbm1201machine:tools_desh_shovel result=hbm1201machine:desh_shovel count=1
+
+recipe=hbm1201machine:tools_desh_hoe result=hbm1201machine:desh_hoe count=1
+
+recipe=hbm1201machine:tools_schrabidium_pickaxe result=hbm1201machine:schrabidium_pickaxe count=1
+
+recipe=hbm1201machine:tools_schrabidium_axe result=hbm1201machine:schrabidium_axe count=1
+
+recipe=hbm1201machine:tools_schrabidium_shovel result=hbm1201machine:schrabidium_shovel count=1
+
+recipe=hbm1201machine:tools_schrabidium_hoe result=hbm1201machine:schrabidium_hoe count=1
+

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "HAH",
+    "ACA",
+    "HAH"
+  ],
+  "key": {
+    "H": {
+      "item": "hbm1201nuclear:heart_piece"
+    },
+    "A": {
+      "tag": "forge:ingots/aluminium"
+    },
+    "C": {
+      "item": "hbm1201resource:coin_creeper"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:heart_container",
+    "count": 1
+  }
+}

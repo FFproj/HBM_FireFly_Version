@@ -1,0 +1,33 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 50,
+  "power": 100,
+  "item_inputs": [
+    {
+      "ingredient": {
+        "item": "minecraft:sugar"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:niter"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:sand"
+      },
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [],
+  "item_outputs": [
+    {
+      "item": "hbm1201resource:ball_dynamite",
+      "count": 2
+    }
+  ],
+  "fluid_outputs": []
+}

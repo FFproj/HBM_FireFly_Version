@@ -1,0 +1,6 @@
+{
+  "type": "hbm1201machine:combination",
+  "input": { "tag": "forge:dusts/chlorocalcite" },
+  "output": { "item": "hbm1201resource:powder_calcium", "count": 1 },
+  "fluid": { "fluid": "hbm1201resource:chlorine", "amount": 250 }
+}

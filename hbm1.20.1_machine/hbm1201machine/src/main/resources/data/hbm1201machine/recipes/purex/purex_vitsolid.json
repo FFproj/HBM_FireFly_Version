@@ -1,0 +1,21 @@
+{
+  "type": "hbm1201machine:purex",
+  "duration": 300,
+  "power": 1000,
+  "item_inputs": [
+    {
+      "item": "hbm1201resource:sand_mix_lead",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:nuclear_waste",
+      "count": 4
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201machine:nuclear_waste_vitrified",
+      "count": 4
+    }
+  ]
+}

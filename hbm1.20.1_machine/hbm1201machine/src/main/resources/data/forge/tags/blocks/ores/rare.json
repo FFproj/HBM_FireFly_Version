@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:ore_gneiss_rare",
+    "hbm1201resource:ore_rare",
+    "hbm1201resource:ore_rare_deepslate"
+  ]
+}

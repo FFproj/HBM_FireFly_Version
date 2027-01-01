@@ -1,0 +1,4 @@
+newmtl hbm
+map_Kd hbm1201machine:block/machine_fluidtank
+newmtl tank
+map_Kd hbm1201machine:block/machine_fluidtank_tank

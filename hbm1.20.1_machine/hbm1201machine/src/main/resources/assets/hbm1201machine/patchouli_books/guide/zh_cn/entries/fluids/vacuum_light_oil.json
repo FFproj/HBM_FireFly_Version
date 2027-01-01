@@ -1,0 +1,12 @@
+{
+  "name": "减压轻油",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对$(l:machines/compressor)加压$()后的$(l:fluids/crude_oil)原油$()进行真空精炼可获得减压轻油。主要经$(l:machines/fractioning)分馏$()得到$(l:fluids/kerosene)煤油$()和$(l:fluids/reformate_gas)重整气$()。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/soyuz_rocket_soyuz.obj",
+  "mtl_override": "hbm1201machine:models/machines/soyuz_rocket_soyuz.mtl",
+  "flip_v": true,
+  "automatic_culling": false,
+  "render_type": "cutout",
+  "textures": { "particle": "hbm1201machine:block/soyuz_payload" },
+  "overrides": [
+    { "predicate": { "custom_model_data": 1 }, "model": "hbm1201machine:item/soyuz_rocket_skin1" },
+    { "predicate": { "custom_model_data": 2 }, "model": "hbm1201machine:item/soyuz_rocket_skin2" }
+  ],
+  "display": { "none": {} }
+}

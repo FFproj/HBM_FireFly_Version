@@ -1,0 +1,69 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 1] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+Changed the block at 8, -60, 4
+
+Modified block data of 8, -60, 4
+
+Changed the block at 4, -60, 10
+
+Modified block data of 4, -60, 10
+
+Changed the block at 1, -60, 10
+
+Changed the block at 2, -60, 10
+
+4, -60, 4 has the following block data: {Size: 3, Items: [{Slot: 0, id: "minecraft:potato", Count: 2b}, {Slot: 1, id: "minecraft:baked_potato", Count: 2b}]}
+
+8, -60, 4 has the following block data: {Size: 21, Items: [{Slot: 0, id: "minecraft:oak_log", Count: 1b}, {Slot: 9, id: "minecraft:oak_planks", Count: 4b}, {Slot: 19, id: "minecraft:oak_planks", Count: 16b}]}
+
+4, -60, 10 has the following block data: {Size: 8, Items: [{Slot: 3, id: "hbm1201resource:motor", Count: 1b}]}
+
+4, -60, 10 has the following block data: {t_p: 0s, loadedRecipes: 6, processing: {duration: 0, progress: 0, version: 1, status: "IDLE"}, progress: 0, consumption: 100L, inventory: {Size: 8, Items: [{Slot: 3, id: "hbm1201resource:motor", Count: 1b}]}, processTime: 1, status: 0}
+
+[gui] custom menu MicrowaveMenu data=4:32950,0,82,1
+
+[gui] custom menu AutocrafterMenu data=4:9600,0,1,0
+
+[gui] custom menu ArcWelderMenu data=10:8816,19,0,1,100,0,-1,0,0,6
+
+Modified block data of 4, -60, 10
+
+4, -60, 10 has the following block data: {Size: 8, Items: [{Slot: 3, id: "hbm1201resource:motor", Count: 1b}]}
+
+Test passed
+
+Modified block data of 4, -60, 10
+
+4, -60, 10 has the following block data: {Size: 8, Items: [{Slot: 3, id: "hbm1201resource:motor", Count: 1b}]}
+
+Modified block data of 4, -60, 10
+
+4, -60, 10 has the following block data: {Size: 8, Items: [{Slot: 3, id: "hbm1201resource:motor", Count: 1b}]}
+
+Modified block data of 4, -60, 10
+
+4, -60, 10 has the following block data: 2
+
+Modified block data of 4, -60, 10
+
+4, -60, 10 has the following block data: 0
+
+Modified block data of 4, -60, 10
+
+4, -60, 10 has the following block data: 1
+
+4, -60, 10 has the following block data: 6
+
+Modified block data of 4, -60, 10
+
+4, -60, 10 has the following block data: 12540000L
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

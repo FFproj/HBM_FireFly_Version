@@ -1,0 +1,12 @@
+{
+  "name": "RBMK Autoloader",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_autoloader",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The autoloader is an advanced component of an RBMK that can be placed on top of $(l:nuclear/rod)fuel channels$(). The autoloader has two inventory grids, one for fresh fuel, and one for spent fuel, as well as a selector for the fuel enrichment percentage (i.e. 100% - depletion percentage) which can be changed in 5% increments. If the fuel rod's enrichment of the connected fuel channel is lower than the configured percentage, the autoloader will drop down, remove the spent fuel and insert a new fuel rod. The autoloader can be automated using hoppers or conveyors, the item access ports are on the very top."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IPI",
+    "I I",
+    "IPI"
+  ],
+  "key": {
+    "I": {
+      "item": "hbm1201resource:plate_polymer"
+    },
+    "P": {
+      "item": "hbm1201resource:plate_aluminium"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:barrel_plastic"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:shredder",
+  "ingredient": {
+    "item": "hbm1201resource:crystal_lead"
+  },
+  "result": {
+    "item": "hbm1201resource:powder_lead",
+    "count": 3
+  }
+}

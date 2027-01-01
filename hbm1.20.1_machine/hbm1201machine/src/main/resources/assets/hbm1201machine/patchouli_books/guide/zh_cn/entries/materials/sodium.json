@@ -1,0 +1,12 @@
+{
+  "name": "钠",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:powder_sodium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "主要通过方钠石获取，方钠石可作为多种矿石的$(l:machines/centrifuge)离心$()副产物获得。其液体形式可用作强力的PWR冷却剂。"
+    }
+  ]
+}

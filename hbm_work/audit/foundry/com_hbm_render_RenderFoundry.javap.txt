@@ -1,0 +1,424 @@
+Compiled from "RenderFoundry.java"
+public class com.hbm.render.tileentity.RenderFoundry extends net.minecraft.client.renderer.tileentity.TileEntitySpecialRenderer implements com.hbm.wiaj.actors.ITileActorRenderer {
+  public static final net.minecraft.util.ResourceLocation lava;
+
+  public com.hbm.render.tileentity.RenderFoundry();
+    Code:
+       0: aload_0
+       1: invokespecial #13                 // Method net/minecraft/client/renderer/tileentity/TileEntitySpecialRenderer."<init>":()V
+       4: return
+
+  private void drawItem(net.minecraft.item.ItemStack, double);
+    Code:
+       0: invokestatic  #22                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+       3: new           #24                 // class net/minecraft/client/renderer/entity/RenderItem
+       6: dup
+       7: invokespecial #25                 // Method net/minecraft/client/renderer/entity/RenderItem."<init>":()V
+      10: astore        4
+      12: ldc2_w        #26                 // double 0.125d
+      15: dload_2
+      16: ldc2_w        #26                 // double 0.125d
+      19: invokestatic  #31                 // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+      22: ldc2_w        #32                 // double 0.046875d
+      25: dstore        5
+      27: dload         5
+      29: dload         5
+      31: dload         5
+      33: invokestatic  #36                 // Method org/lwjgl/opengl/GL11.glScaled:(DDD)V
+      36: ldc2_w        #37                 // double 90.0d
+      39: dconst_1
+      40: dconst_0
+      41: dconst_0
+      42: invokestatic  #42                 // Method org/lwjgl/opengl/GL11.glRotated:(DDDD)V
+      45: invokestatic  #47                 // Method net/minecraft/client/renderer/RenderHelper.func_74520_c:()V
+      48: invokestatic  #53                 // Method net/minecraft/client/renderer/RenderBlocks.getInstance:()Lnet/minecraft/client/renderer/RenderBlocks;
+      51: invokestatic  #59                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      54: invokevirtual #63                 // Method net/minecraft/client/Minecraft.func_110434_K:()Lnet/minecraft/client/renderer/texture/TextureManager;
+      57: aload_1
+      58: iconst_1
+      59: fconst_0
+      60: fconst_1
+      61: fconst_0
+      62: invokestatic  #69                 // Method net/minecraftforge/client/ForgeHooksClient.renderInventoryItem:(Lnet/minecraft/client/renderer/RenderBlocks;Lnet/minecraft/client/renderer/texture/TextureManager;Lnet/minecraft/item/ItemStack;ZFFF)Z
+      65: ifne          88
+      68: aload         4
+      70: invokestatic  #59                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      73: getfield      #73                 // Field net/minecraft/client/Minecraft.field_71466_p:Lnet/minecraft/client/gui/FontRenderer;
+      76: invokestatic  #59                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      79: invokevirtual #63                 // Method net/minecraft/client/Minecraft.func_110434_K:()Lnet/minecraft/client/renderer/texture/TextureManager;
+      82: aload_1
+      83: iconst_0
+      84: iconst_0
+      85: invokevirtual #77                 // Method net/minecraft/client/renderer/entity/RenderItem.func_77015_a:(Lnet/minecraft/client/gui/FontRenderer;Lnet/minecraft/client/renderer/texture/TextureManager;Lnet/minecraft/item/ItemStack;II)V
+      88: invokestatic  #80                 // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+      91: invokestatic  #83                 // Method net/minecraft/client/renderer/RenderHelper.func_74519_b:()V
+      94: sipush        3008
+      97: invokestatic  #87                 // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+     100: return
+
+  private void drawBlock(net.minecraft.item.ItemStack, com.hbm.tileentity.machine.IRenderFoundry);
+    Code:
+       0: getstatic     #102                // Field net/minecraft/client/renderer/Tessellator.field_78398_a:Lnet/minecraft/client/renderer/Tessellator;
+       3: astore_3
+       4: aload_1
+       5: invokevirtual #108                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+       8: checkcast     #110                // class net/minecraft/item/ItemBlock
+      11: getfield      #114                // Field net/minecraft/item/ItemBlock.field_150939_a:Lnet/minecraft/block/Block;
+      14: astore        4
+      16: aload         4
+      18: iconst_1
+      19: aload_1
+      20: invokevirtual #118                // Method net/minecraft/item/ItemStack.func_77960_j:()I
+      23: invokevirtual #124                // Method net/minecraft/block/Block.func_149691_a:(II)Lnet/minecraft/util/IIcon;
+      26: astore        5
+      28: getstatic     #129                // Field net/minecraft/client/renderer/texture/TextureMap.field_110575_b:Lnet/minecraft/util/ResourceLocation;
+      31: invokestatic  #133                // InterfaceMethod com/hbm/wiaj/actors/ITileActorRenderer.bindTexture:(Lnet/minecraft/util/ResourceLocation;)V
+      34: aload_3
+      35: invokevirtual #136                // Method net/minecraft/client/renderer/Tessellator.func_78382_b:()V
+      38: aload_3
+      39: fconst_0
+      40: fconst_1
+      41: fconst_0
+      42: invokevirtual #140                // Method net/minecraft/client/renderer/Tessellator.func_78375_b:(FFF)V
+      45: aload_3
+      46: fconst_1
+      47: fconst_1
+      48: fconst_1
+      49: ldc           #141                // float 0.3f
+      51: invokevirtual #145                // Method net/minecraft/client/renderer/Tessellator.func_78369_a:(FFFF)V
+      54: aload_2
+      55: invokeinterface #151,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.outHeight:()D
+      60: dstore        6
+      62: aload_3
+      63: aload_2
+      64: invokeinterface #154,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minX:()D
+      69: dload         6
+      71: aload_2
+      72: invokeinterface #157,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minZ:()D
+      77: aload         5
+      79: invokeinterface #163,  1          // InterfaceMethod net/minecraft/util/IIcon.func_94209_e:()F
+      84: f2d
+      85: aload         5
+      87: invokeinterface #166,  1          // InterfaceMethod net/minecraft/util/IIcon.func_94210_h:()F
+      92: f2d
+      93: invokevirtual #170                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+      96: aload_3
+      97: aload_2
+      98: invokeinterface #154,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minX:()D
+     103: dload         6
+     105: aload_2
+     106: invokeinterface #173,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxZ:()D
+     111: aload         5
+     113: invokeinterface #176,  1          // InterfaceMethod net/minecraft/util/IIcon.func_94212_f:()F
+     118: f2d
+     119: aload         5
+     121: invokeinterface #166,  1          // InterfaceMethod net/minecraft/util/IIcon.func_94210_h:()F
+     126: f2d
+     127: invokevirtual #170                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     130: aload_3
+     131: aload_2
+     132: invokeinterface #179,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxX:()D
+     137: dload         6
+     139: aload_2
+     140: invokeinterface #173,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxZ:()D
+     145: aload         5
+     147: invokeinterface #176,  1          // InterfaceMethod net/minecraft/util/IIcon.func_94212_f:()F
+     152: f2d
+     153: aload         5
+     155: invokeinterface #182,  1          // InterfaceMethod net/minecraft/util/IIcon.func_94206_g:()F
+     160: f2d
+     161: invokevirtual #170                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     164: aload_3
+     165: aload_2
+     166: invokeinterface #179,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxX:()D
+     171: dload         6
+     173: aload_2
+     174: invokeinterface #157,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minZ:()D
+     179: aload         5
+     181: invokeinterface #163,  1          // InterfaceMethod net/minecraft/util/IIcon.func_94209_e:()F
+     186: f2d
+     187: aload         5
+     189: invokeinterface #182,  1          // InterfaceMethod net/minecraft/util/IIcon.func_94206_g:()F
+     194: f2d
+     195: invokevirtual #170                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     198: aload_3
+     199: invokevirtual #185                // Method net/minecraft/client/renderer/Tessellator.func_78381_a:()I
+     202: pop
+     203: return
+
+  public void func_147500_a(net.minecraft.tileentity.TileEntity, double, double, double, float);
+    Code:
+       0: aload_1
+       1: checkcast     #147                // class com/hbm/tileentity/machine/IRenderFoundry
+       4: astore        9
+       6: getstatic     #102                // Field net/minecraft/client/renderer/Tessellator.field_78398_a:Lnet/minecraft/client/renderer/Tessellator;
+       9: astore        10
+      11: invokestatic  #22                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+      14: dload_2
+      15: dload         4
+      17: dload         6
+      19: invokestatic  #31                 // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+      22: aload         9
+      24: instanceof    #196                // class net/minecraft/inventory/IInventory
+      27: ifeq          115
+      30: aload         9
+      32: checkcast     #196                // class net/minecraft/inventory/IInventory
+      35: astore        11
+      37: aload         11
+      39: iconst_0
+      40: invokeinterface #200,  2          // InterfaceMethod net/minecraft/inventory/IInventory.func_70301_a:(I)Lnet/minecraft/item/ItemStack;
+      45: astore        12
+      47: aload         12
+      49: ifnull        65
+      52: aload_0
+      53: aload         12
+      55: aload         9
+      57: invokeinterface #203,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.moldHeight:()D
+      62: invokespecial #205                // Method drawItem:(Lnet/minecraft/item/ItemStack;D)V
+      65: aload         11
+      67: iconst_1
+      68: invokeinterface #200,  2          // InterfaceMethod net/minecraft/inventory/IInventory.func_70301_a:(I)Lnet/minecraft/item/ItemStack;
+      73: astore        13
+      75: aload         13
+      77: ifnull        115
+      80: aload         13
+      82: invokevirtual #108                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+      85: instanceof    #110                // class net/minecraft/item/ItemBlock
+      88: ifeq          102
+      91: aload_0
+      92: aload         13
+      94: aload         9
+      96: invokespecial #209                // Method drawBlock:(Lnet/minecraft/item/ItemStack;Lcom/hbm/tileentity/machine/IRenderFoundry;)V
+      99: goto          115
+     102: aload_0
+     103: aload         13
+     105: aload         9
+     107: invokeinterface #151,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.outHeight:()D
+     112: invokespecial #205                // Method drawItem:(Lnet/minecraft/item/ItemStack;D)V
+     115: aload         9
+     117: invokeinterface #213,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.shouldRender:()Z
+     122: ifeq          624
+     125: getstatic     #215                // Field lava:Lnet/minecraft/util/ResourceLocation;
+     128: invokestatic  #133                // InterfaceMethod com/hbm/wiaj/actors/ITileActorRenderer.bindTexture:(Lnet/minecraft/util/ResourceLocation;)V
+     131: aload         9
+     133: invokeinterface #219,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.getMat:()Lcom/hbm/inventory/material/NTMMaterial;
+     138: getfield      #225                // Field com/hbm/inventory/material/NTMMaterial.moltenColor:I
+     141: istore        11
+     143: new           #227                // class java/awt/Color
+     146: dup
+     147: iload         11
+     149: invokespecial #229                // Method java/awt/Color."<init>":(I)V
+     152: astore        12
+     154: invokestatic  #22                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+     157: bipush        64
+     159: invokestatic  #232                // Method org/lwjgl/opengl/GL11.glPushAttrib:(I)V
+     162: sipush        2896
+     165: invokestatic  #235                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+     168: sipush        2884
+     171: invokestatic  #235                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+     174: getstatic     #240                // Field net/minecraft/client/renderer/OpenGlHelper.field_77476_b:I
+     177: ldc           #241                // float 240.0f
+     179: ldc           #241                // float 240.0f
+     181: invokestatic  #245                // Method net/minecraft/client/renderer/OpenGlHelper.func_77475_a:(IFF)V
+     184: aload         10
+     186: invokevirtual #136                // Method net/minecraft/client/renderer/Tessellator.func_78382_b:()V
+     189: aload         10
+     191: fconst_0
+     192: fconst_1
+     193: fconst_0
+     194: invokevirtual #140                // Method net/minecraft/client/renderer/Tessellator.func_78375_b:(FFF)V
+     197: aload         10
+     199: aload         12
+     201: invokevirtual #248                // Method java/awt/Color.getRed:()I
+     204: i2f
+     205: ldc           #249                // float 255.0f
+     207: fdiv
+     208: aload         12
+     210: invokevirtual #252                // Method java/awt/Color.getGreen:()I
+     213: i2f
+     214: ldc           #249                // float 255.0f
+     216: fdiv
+     217: aload         12
+     219: invokevirtual #255                // Method java/awt/Color.getBlue:()I
+     222: i2f
+     223: ldc           #249                // float 255.0f
+     225: fdiv
+     226: fconst_1
+     227: invokevirtual #145                // Method net/minecraft/client/renderer/Tessellator.func_78369_a:(FFFF)V
+     230: aload         10
+     232: aload         9
+     234: invokeinterface #154,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minX:()D
+     239: aload         9
+     241: invokeinterface #258,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.getLevel:()D
+     246: aload         9
+     248: invokeinterface #157,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minZ:()D
+     253: aload         9
+     255: invokeinterface #157,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minZ:()D
+     260: aload         9
+     262: invokeinterface #179,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxX:()D
+     267: invokevirtual #170                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     270: aload         10
+     272: aload         9
+     274: invokeinterface #154,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minX:()D
+     279: aload         9
+     281: invokeinterface #258,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.getLevel:()D
+     286: aload         9
+     288: invokeinterface #173,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxZ:()D
+     293: aload         9
+     295: invokeinterface #173,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxZ:()D
+     300: aload         9
+     302: invokeinterface #179,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxX:()D
+     307: invokevirtual #170                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     310: aload         10
+     312: aload         9
+     314: invokeinterface #179,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxX:()D
+     319: aload         9
+     321: invokeinterface #258,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.getLevel:()D
+     326: aload         9
+     328: invokeinterface #173,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxZ:()D
+     333: aload         9
+     335: invokeinterface #173,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxZ:()D
+     340: aload         9
+     342: invokeinterface #154,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minX:()D
+     347: invokevirtual #170                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     350: aload         10
+     352: aload         9
+     354: invokeinterface #179,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxX:()D
+     359: aload         9
+     361: invokeinterface #258,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.getLevel:()D
+     366: aload         9
+     368: invokeinterface #157,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minZ:()D
+     373: aload         9
+     375: invokeinterface #157,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minZ:()D
+     380: aload         9
+     382: invokeinterface #154,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minX:()D
+     387: invokevirtual #170                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     390: aload         10
+     392: invokevirtual #185                // Method net/minecraft/client/renderer/Tessellator.func_78381_a:()I
+     395: pop
+     396: iconst_0
+     397: invokestatic  #262                // Method org/lwjgl/opengl/GL11.glDepthMask:(Z)V
+     400: sipush        3042
+     403: invokestatic  #87                 // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+     406: sipush        770
+     409: iconst_1
+     410: invokestatic  #266                // Method org/lwjgl/opengl/GL11.glBlendFunc:(II)V
+     413: aload         10
+     415: invokevirtual #136                // Method net/minecraft/client/renderer/Tessellator.func_78382_b:()V
+     418: aload         10
+     420: fconst_0
+     421: fconst_1
+     422: fconst_0
+     423: invokevirtual #140                // Method net/minecraft/client/renderer/Tessellator.func_78375_b:(FFF)V
+     426: aload         10
+     428: fconst_1
+     429: fconst_1
+     430: fconst_1
+     431: ldc           #141                // float 0.3f
+     433: invokevirtual #145                // Method net/minecraft/client/renderer/Tessellator.func_78369_a:(FFFF)V
+     436: aload         10
+     438: aload         9
+     440: invokeinterface #154,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minX:()D
+     445: aload         9
+     447: invokeinterface #258,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.getLevel:()D
+     452: aload         9
+     454: invokeinterface #157,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minZ:()D
+     459: aload         9
+     461: invokeinterface #157,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minZ:()D
+     466: aload         9
+     468: invokeinterface #179,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxX:()D
+     473: invokevirtual #170                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     476: aload         10
+     478: aload         9
+     480: invokeinterface #154,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minX:()D
+     485: aload         9
+     487: invokeinterface #258,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.getLevel:()D
+     492: aload         9
+     494: invokeinterface #173,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxZ:()D
+     499: aload         9
+     501: invokeinterface #173,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxZ:()D
+     506: aload         9
+     508: invokeinterface #179,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxX:()D
+     513: invokevirtual #170                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     516: aload         10
+     518: aload         9
+     520: invokeinterface #179,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxX:()D
+     525: aload         9
+     527: invokeinterface #258,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.getLevel:()D
+     532: aload         9
+     534: invokeinterface #173,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxZ:()D
+     539: aload         9
+     541: invokeinterface #173,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxZ:()D
+     546: aload         9
+     548: invokeinterface #154,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minX:()D
+     553: invokevirtual #170                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     556: aload         10
+     558: aload         9
+     560: invokeinterface #179,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.maxX:()D
+     565: aload         9
+     567: invokeinterface #258,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.getLevel:()D
+     572: aload         9
+     574: invokeinterface #157,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minZ:()D
+     579: aload         9
+     581: invokeinterface #157,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minZ:()D
+     586: aload         9
+     588: invokeinterface #154,  1          // InterfaceMethod com/hbm/tileentity/machine/IRenderFoundry.minX:()D
+     593: invokevirtual #170                // Method net/minecraft/client/renderer/Tessellator.func_78374_a:(DDDDD)V
+     596: aload         10
+     598: invokevirtual #185                // Method net/minecraft/client/renderer/Tessellator.func_78381_a:()I
+     601: pop
+     602: sipush        3042
+     605: invokestatic  #235                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+     608: sipush        2896
+     611: invokestatic  #87                 // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+     614: invokestatic  #269                // Method org/lwjgl/opengl/GL11.glPopAttrib:()V
+     617: invokestatic  #80                 // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     620: iconst_1
+     621: invokestatic  #262                // Method org/lwjgl/opengl/GL11.glDepthMask:(Z)V
+     624: invokestatic  #80                 // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     627: return
+
+  public void renderActor(com.hbm.wiaj.WorldInAJar, int, float, net.minecraft.nbt.NBTTagCompound);
+    Code:
+       0: aload         4
+       2: ldc_w         #286                // String x
+       5: invokevirtual #292                // Method net/minecraft/nbt/NBTTagCompound.func_74762_e:(Ljava/lang/String;)I
+       8: istore        5
+      10: aload         4
+      12: ldc_w         #293                // String y
+      15: invokevirtual #292                // Method net/minecraft/nbt/NBTTagCompound.func_74762_e:(Ljava/lang/String;)I
+      18: istore        6
+      20: aload         4
+      22: ldc_w         #294                // String z
+      25: invokevirtual #292                // Method net/minecraft/nbt/NBTTagCompound.func_74762_e:(Ljava/lang/String;)I
+      28: istore        7
+      30: aload_0
+      31: aload_1
+      32: iload         5
+      34: iload         6
+      36: iload         7
+      38: invokevirtual #300                // Method com/hbm/wiaj/WorldInAJar.func_147438_o:(III)Lnet/minecraft/tileentity/TileEntity;
+      41: iload         5
+      43: i2d
+      44: iload         6
+      46: i2d
+      47: iload         7
+      49: i2d
+      50: fload_3
+      51: invokevirtual #302                // Method func_147500_a:(Lnet/minecraft/tileentity/TileEntity;DDDF)V
+      54: return
+
+  public void updateActor(int, net.minecraft.nbt.NBTTagCompound);
+    Code:
+       0: return
+
+  static {};
+    Code:
+       0: new           #312                // class net/minecraft/util/ResourceLocation
+       3: dup
+       4: ldc_w         #314                // String hbm
+       7: ldc_w         #316                // String textures/models/machines/lava_gray.png
+      10: invokespecial #319                // Method net/minecraft/util/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      13: putstatic     #215                // Field lava:Lnet/minecraft/util/ResourceLocation;
+      16: return
+}

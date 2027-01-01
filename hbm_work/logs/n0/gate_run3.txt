@@ -1,0 +1,112 @@
+
+===== machine compileJava processResources
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :buildSrc:compileJava UP-TO-DATE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+
+> Configure project :
+Java: 17.0.20.1, JVM: 17.0.20.1+1-LTS (Microsoft), Arch: amd64
+
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 22s
+4 actionable tasks: 4 up-to-date
+
+===== render audit
+render audit: policy=132 static_models=457 descriptors=194
+FAIL=0 WARN=35
+
+===== multiblock audit
+machines=62 ports=91 directions=91 FAIL=0
+
+===== resource path audit
+resource paths: checked=889 FAIL=0
+
+===== coverage
+registry=132 implemented=132 skeleton=0
+
+===== api alignment
+[api-align] registry=132 implemented=132 skeleton=0
+[api-align] kit: first-party=0/132 addon=1/11
+[api-align] behavior: classes=116 MachineBehavior=99/116 Processing=16/116
+[api-align] status: coreText=47/116 structured=61/116 semantic=60/462
+[api-align] upgrade: core=45/182 scanner=20/116 legacy=0/462
+[api-align] menu: classes=66 BaseMenu=66/66 quickMove=62/66 MenuDataBuilder=60/66
+[api-align] gui: first-party=0/462 addon=1/11
+[api-align] render: stateSource=47/116 codeSpec=0/462
+[api-align] helpers: autoOutput=0/116 itemInteractions=41/116
+[api-align] datagen: machine=1/473 recipe=1/473
+[api-align] report: hbm_work/audit/api_alignment.tsv
+
+===== port config audit
+FAIL=0
+
+===== fluid port audit
+risk=0 allowed=10
+
+===== port type audit
+port types: 54 typed machines, 82 checked (incl. ALL/SAME_BOTH verified as BOTH)
+FAIL=0 WARN=0
+
+===== port position audit
+issues=0
+
+===== port attach audit
+port attach audit: 0 machines with P+d inside their own slice (FAIL=0)
+
+===== tag generator drift check
+[tag-check] OK files=1077
+
+===== duplicate name audit
+duplicate name groups: 0
+
+===== tag coverage audit
+tag coverage: groups=0 tags=0 covered=0 partial=0 missing=0
+family coverage: families=21 tags=21 covered=42 missing=0
+recipe tags: referenced=95 unresolved=0 empty=0 platform=7 external=0
+hardcoded inputs: 0 occurrences in 0 files (whitelisted=0, blocking=0)
+P0 issues: 0
+blocking hardcoded inputs: 0
+
+===== client render smoke
+  PASS no skipped descriptor
+  PASS no duplicate descriptor
+  PASS no model bake failure
+  PASS no missing textures
+  PASS no controller error
+  PASS MachineGuiTextures initialized (ResourceLocation paths valid)
+[22:33:47] [Worker-Main-2/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_mining_laser.obj: static=hbm1201machine:models/machines/static/machine_mining_laser.obj groups=[Pivot, Laser]
+[22:33:47] [Worker-Main-3/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_orbus.obj: static=hbm1201machine:models/machines/static/machine_orbus.obj groups=[Fluid]
+[22:33:47] [Worker-Main-3/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_press.obj: static=hbm1201machine:models/machines/static/machine_press.obj groups=[Head]
+[22:33:47] [Worker-Main-16/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_pumpjack.obj: static=hbm1201machine:models/machines/static/machine_pumpjack.obj groups=[Carriage, Head, Rotor]
+[22:33:47] [Worker-Main-3/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_sawmill.obj: static=hbm1201machine:models/machines/static/machine_sawmill.obj groups=[GearRight, GearLeft, Blade]
+[22:33:47] [Worker-Main-12/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_satlink.obj: static=hbm1201machine:models/machines/static/machine_satlink.obj groups=[Rotor, Dish]
+[22:33:47] [Worker-Main-15/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_solidifier.obj: static=hbm1201machine:models/machines/static/machine_solidifier.obj groups=[Fluid, Glass]
+[22:33:47] [Worker-Main-19/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_stirling.obj: static=hbm1201machine:models/machines/static/machine_stirling.obj groups=[Piston, Cog, CogSmall]
+[22:33:47] [Worker-Main-16/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_solar_boiler.obj: static=hbm1201machine:models/machines/static/machine_solar_boiler.obj groups=[]
+[22:33:47] [Worker-Main-6/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_stirling_creative.obj: static=hbm1201machine:models/machines/static/machine_stirling_creative.obj groups=[Piston, Cog, CogSmall]
+[22:33:47] [Worker-Main-3/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_steam_engine.obj: static=hbm1201machine:models/machines/static/machine_steam_engine.obj groups=[Piston, Shaft, Transmission, Flywheel]
+[22:33:47] [Worker-Main-12/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_stirling_steel.obj: static=hbm1201machine:models/machines/static/machine_stirling_steel.obj groups=[Piston, Cog, CogSmall]
+[22:33:47] [Worker-Main-3/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_turbinegas.obj: static=hbm1201machine:models/machines/static/machine_turbinegas.obj groups=[]
+[22:33:47] [Worker-Main-16/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/machine_turbofan.obj: static=hbm1201machine:models/machines/static/machine_turbofan.obj groups=[Blades]
+[22:33:47] [Worker-Main-3/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/radiobox.obj: static=hbm1201machine:models/machines/static/radiobox.obj groups=[Lever]
+[22:33:47] [Worker-Main-9/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/pump_electric.obj: static=hbm1201machine:models/machines/static/pump_electric.obj groups=[Arms, Piston, Rotor]
+[22:33:47] [Worker-Main-14/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/pump_steam.obj: static=hbm1201machine:models/machines/static/pump_steam.obj groups=[Arms, Piston, Rotor]
+[22:33:47] [Worker-Main-5/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Using pre-split grouped model hbm1201machine:models/machines/soyuz_launcher.obj: static=hbm1201machine:models/machines/static/soyuz_launcher.obj groups=[tower, support]
+[22:33:54] [Render thread/INFO] [or.ff.hb.cl.re.de.RenderDescriptorReloadListener/]: Loaded 64 machine render descriptors
+[22:33:54] [Render thread/INFO] [or.ff.hb.cl.re.de.RenderDescriptorReloadListener/]: Loaded 64 machine render descriptors
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/client-render-20261117-223301.log
+[client-render] PASS
+
+[dev-gate] PASS

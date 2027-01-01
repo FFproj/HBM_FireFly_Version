@@ -1,0 +1,12 @@
+{
+  "name": "Nitroglycerin",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Nitroglycerin can be produced by mixing nitric acid with either $(l:fluids/fish_oil)fish oil$() or $(l:fluids/petroleum_gas)petroleum gas$(). Through $(l:machines/acidizer)acidizing$() it can be used to produce dynamite when mixed with quartz powder, or cordite when mixed with sawdust."
+    }
+  ]
+}

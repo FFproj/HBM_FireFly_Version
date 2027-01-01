@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:blast_door",
+  "backend": "BER",
+  "model": "hbm1201machine:models/machines/blast_door.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "base": {
+      "texture": "hbm1201machine:block/legacy_blast_door_base",
+      "render_type": "cutout",
+      "cull": true
+    },
+    "block": {
+      "texture": "hbm1201machine:block/legacy_blast_door_block",
+      "render_type": "cutout",
+      "cull": true
+    },
+    "tooth": {
+      "texture": "hbm1201machine:block/legacy_blast_door_tooth",
+      "render_type": "cutout",
+      "cull": true
+    },
+    "slider": {
+      "texture": "hbm1201machine:block/legacy_blast_door_slider",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [],
+  "animated_groups": [
+    {
+      "group": "Base",
+      "axis": "Y",
+      "mode": "PROGRESS",
+      "state": "progress",
+      "distance": 0
+    },
+    {
+      "group": "Block",
+      "axis": "Y",
+      "mode": "PROGRESS",
+      "state": "progress",
+      "distance": 0
+    },
+    {
+      "group": "Tooth",
+      "axis": "Y",
+      "mode": "PROGRESS",
+      "state": "progress",
+      "distance": 0
+    },
+    {
+      "group": "Slider",
+      "axis": "Y",
+      "mode": "PROGRESS",
+      "state": "progress",
+      "distance": 0
+    }
+  ],
+  "item_pose": "static"
+}

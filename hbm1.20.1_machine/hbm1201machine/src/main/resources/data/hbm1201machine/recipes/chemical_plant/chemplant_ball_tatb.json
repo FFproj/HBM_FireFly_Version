@@ -1,0 +1,28 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 50,
+  "power": 5000,
+  "item_inputs": [
+    {
+      "item": "hbm1201machine:ball_tnt",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:sourgas",
+      "amount": 200
+    },
+    {
+      "fluid": "hbm1201resource:nitric_acid",
+      "amount": 10
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201machine:ball_tatb",
+      "count": 1
+    }
+  ],
+  "fluid_outputs": []
+}

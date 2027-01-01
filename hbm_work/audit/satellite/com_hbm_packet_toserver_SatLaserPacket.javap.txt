@@ -1,0 +1,64 @@
+Compiled from "SatLaserPacket.java"
+public class com.hbm.packet.toserver.SatLaserPacket implements cpw.mods.fml.common.network.simpleimpl.IMessage {
+  int x;
+
+  int z;
+
+  int freq;
+
+  public com.hbm.packet.toserver.SatLaserPacket();
+    Code:
+       0: aload_0
+       1: invokespecial #18                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public com.hbm.packet.toserver.SatLaserPacket(int, int, int);
+    Code:
+       0: aload_0
+       1: invokespecial #18                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: iload_1
+       6: putfield      #23                 // Field x:I
+       9: aload_0
+      10: iload_2
+      11: putfield      #25                 // Field z:I
+      14: aload_0
+      15: iload_3
+      16: putfield      #27                 // Field freq:I
+      19: return
+
+  public void fromBytes(io.netty.buffer.ByteBuf);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #35                 // Method io/netty/buffer/ByteBuf.readInt:()I
+       5: putfield      #23                 // Field x:I
+       8: aload_0
+       9: aload_1
+      10: invokevirtual #35                 // Method io/netty/buffer/ByteBuf.readInt:()I
+      13: putfield      #25                 // Field z:I
+      16: aload_0
+      17: aload_1
+      18: invokevirtual #35                 // Method io/netty/buffer/ByteBuf.readInt:()I
+      21: putfield      #27                 // Field freq:I
+      24: return
+
+  public void toBytes(io.netty.buffer.ByteBuf);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: getfield      #23                 // Field x:I
+       5: invokevirtual #42                 // Method io/netty/buffer/ByteBuf.writeInt:(I)Lio/netty/buffer/ByteBuf;
+       8: pop
+       9: aload_1
+      10: aload_0
+      11: getfield      #25                 // Field z:I
+      14: invokevirtual #42                 // Method io/netty/buffer/ByteBuf.writeInt:(I)Lio/netty/buffer/ByteBuf;
+      17: pop
+      18: aload_1
+      19: aload_0
+      20: getfield      #27                 // Field freq:I
+      23: invokevirtual #42                 // Method io/netty/buffer/ByteBuf.writeInt:(I)Lio/netty/buffer/ByteBuf;
+      26: pop
+      27: return
+}

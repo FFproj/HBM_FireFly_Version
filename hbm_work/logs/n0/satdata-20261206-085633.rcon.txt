@@ -1,0 +1,36 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [6, 2] to be force loaded
+
+[satellite] launched hbm1201machine:science freq=7
+
+[satellite] 7 queued disk_empty -> disk_flightdata
+
+Changed the block at 4, 100, 5
+
+Changed the block at 4, 100, 4
+
+[satlink] freq set to 7 connected=true
+
+Modified block data of 4, 100, 4
+
+[satellite] launched hbm1201machine:science freq=8
+
+Changed the block at 14, 100, 5
+
+Changed the block at 14, 100, 4
+
+[satlink] freq set to 8 connected=true
+
+Modified block data of 14, 100, 4
+
+4, 100, 4 has the following block data: {inventory: {Size: 12, Items: [{Slot: 0, id: "hbm1201machine:drive_disk_flightdata", Count: 1b}]}}
+
+14, 100, 4 has the following block data: {inventory: {Size: 12, Items: [{Slot: 0, id: "hbm1201machine:drive_disk_empty", Count: 1b}]}}
+
+7 - hbm1201machine:science
+8 - hbm1201machine:science
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

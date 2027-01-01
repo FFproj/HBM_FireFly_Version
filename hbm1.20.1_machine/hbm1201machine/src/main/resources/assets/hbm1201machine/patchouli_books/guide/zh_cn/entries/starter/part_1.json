@@ -1,0 +1,12 @@
+{
+  "name": "介绍",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201machine:guide_book",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "如果你正在读这篇文章，很可能社会已经因这样或 那样的方式完全崩溃了。政府、国家和权威是过去的概念， 以及文明生活的所有便利设施。因此，本指南将 告诉您如何通过重新创造过去的行业和技术 来改善自己的生活，从而改变这种状况。"
+    }
+  ]
+}

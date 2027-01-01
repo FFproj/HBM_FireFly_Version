@@ -1,0 +1,106 @@
+Marked [-2, -1] chunks in minecraft:overworld from [-2, -1] to [1, 1] to be force loaded
+
+Changed the block at 0, -60, 8
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test passed
+
+Test failed
+
+Test failed
+
+[shape] -8, -60, 8 block.hbm1201machine.machine_part_machine_exposure_chamber shape=[0.000,0.000,0.000..1.000,1.000,1.000] collision=[0.000,0.000,0.000..1.000,1.000,1.000]
+
+Changed the block at 2, -60, 2
+
+[shape] 2, -60, 2 Iron Anvil shape=[0.250,0.000,0.000..0.750,0.750,1.000] collision=[0.250,0.000,0.000..0.750,0.750,1.000]
+
+Changed the block at 3, -60, 2
+
+[shape] 3, -60, 2 Iron Anvil shape=[0.000,0.000,0.250..1.000,0.750,0.750] collision=[0.000,0.000,0.250..1.000,0.750,0.750]
+
+Changed the block at 4, -60, 2
+
+[shape] 4, -60, 2 Steel Wall shape=[0.000,0.000,0.875..1.000,1.000,1.000] collision=[0.000,0.000,0.875..1.000,1.000,1.000]
+
+Changed the block at 5, -60, 2
+
+[shape] 5, -60, 2 Steel Wall Corner shape=[0.000,0.000,0.000..0.125,1.000,1.000 0.125,0.000,0.750..0.250,1.000,1.000 0.250,0.000,0.875..1.000,1.000,1.000] collision=[0.000,0.000,0.000..0.125,1.000,1.000 0.125,0.000,0.750..0.250,1.000,1.000 0.250,0.000,0.875..1.000,1.000,1.000]
+
+Changed the block at 6, -60, 2
+
+[shape] 6, -60, 2 Flat Steel Roof shape=[0.000,0.000,0.000..1.000,0.063,1.000] collision=[0.000,0.000,0.000..1.000,0.063,1.000]
+
+Changed the block at 7, -60, 2
+
+[shape] 7, -60, 2 Steel Beam shape=[0.438,0.000,0.438..0.563,1.000,0.563] collision=[0.438,0.000,0.438..0.563,1.000,0.563]
+
+Changed the block at 8, -60, 2
+
+[shape] 8, -60, 2 Cage Lamp shape=[0.000,0.300,0.250..0.300,0.700,0.750] collision=[]
+
+Changed the block at 9, -60, 2
+
+[shape] 9, -60, 2 Fluorescent Light shape=[-0.000,0.000,0.000..0.200,1.000,1.000] collision=[]
+
+Changed the block at 10, -60, 2
+
+[shape] 10, -60, 2 Halogen Floodlight shape=[0.000,0.250,0.150..0.400,0.750,0.850] collision=[]
+
+Changed the block at 11, -60, 2
+
+[shape] 11, -60, 2 Barbed Wire shape=[0.000,0.000,0.000..1.000,1.000,1.000] collision=[]
+
+Test passed
+
+Changed the block at 12, -60, 2
+
+[shape] 12, -60, 2 IBM 300PL shape=[0.125,0.000,0.000..0.875,0.875,1.000] collision=[0.125,0.000,0.000..0.875,0.875,1.000]
+
+Changed the block at 13, -60, 2
+
+[shape] 13, -60, 2 Broken Toaster shape=[0.375,0.000,0.188..0.625,0.313,0.750] collision=[0.375,0.000,0.188..0.625,0.313,0.750]
+
+Changed the block at 14, -60, 2
+
+[shape] 14, -60, 2 Tape Recorder shape=[0.000,0.000,0.000..0.875,1.000,1.000] collision=[0.000,0.000,0.000..0.875,1.000,1.000]
+
+Changed the block at 15, -60, 2
+
+[shape] 15, -60, 2 Steel Pole shape=[0.125,0.000,0.125..0.875,1.000,0.875] collision=[0.125,0.000,0.125..0.875,1.000,0.875]
+
+Changed the block at 16, -60, 2
+
+[shape] 16, -60, 2 Antenna Top shape=[0.250,0.000,0.250..0.750,0.375,0.750] collision=[0.250,0.000,0.250..0.750,0.375,0.750]
+
+Changed the block at 2, -60, 4
+
+[shape] 2, -60, 4 Charging Station shape=[0.313,0.250,0.000..0.688,0.750,0.250] collision=[0.313,0.250,0.000..0.688,0.750,0.250]
+
+Changed the block at 3, -60, 4
+
+[shape] 3, -60, 4 File Cabinet shape=[0.188,0.000,0.000..0.813,1.000,0.750] collision=[0.188,0.000,0.000..0.813,1.000,0.750]
+
+Changed the block at 4, -60, 4
+
+[shape] 4, -60, 4 Nuclear Waste Disposal Drum shape=[0.125,0.000,0.125..0.875,1.000,0.875] collision=[0.125,0.000,0.125..0.875,1.000,0.875]
+
+Changed the block at 5, -60, 4
+
+[shape] 5, -60, 4 Drive Enclosure shape=[0.000,0.000,0.000..0.750,1.000,1.000] collision=[0.000,0.000,0.000..0.750,1.000,1.000]
+
+Changed the block at 6, -60, 4
+
+[shape] 6, -60, 4 Microwave shape=[0.137,0.000,0.000..0.888,0.398,0.612] collision=[0.137,0.000,0.000..0.888,0.398,0.612]
+
+Changed the block at 7, -60, 4
+
+Test passed
+
+Stopping the server
+

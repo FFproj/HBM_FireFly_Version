@@ -1,0 +1,71 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 1] to be force loaded
+
+[sattypes] PASS registered.mapper
+[sattypes] PASS create.mapper
+[sattypes] PASS item.mapper
+[sattypes] PASS registered.scanner
+[sattypes] PASS create.scanner
+[sattypes] PASS item.scanner
+[sattypes] PASS registered.radar
+[sattypes] PASS create.radar
+[sattypes] PASS item.radar
+[sattypes] PASS registered.laser
+[sattypes] PASS create.laser
+[sattypes] PASS item.laser
+[sattypes] PASS registered.resonator
+[sattypes] PASS create.resonator
+[sattypes] PASS item.resonator
+[sattypes] PASS registered.relay
+[sattypes] PASS create.relay
+[sattypes] PASS item.relay
+[sattypes] PASS registered.miner
+[sattypes] PASS create.miner
+[sattypes] PASS item.miner
+[sattypes] PASS registered.lunar_miner
+[sattypes] PASS create.lunar_miner
+[sattypes] PASS item.lunar_miner
+[sattypes] PASS registered.horizons
+[sattypes] PASS create.horizons
+[sattypes] PASS item.horizons
+[sattypes] PASS nbt.count
+[sattypes] PASS nbt.types
+[sattypes] PASS flags.mapper
+[sattypes] PASS flags.scanner
+[sattypes] PASS flags.radar
+[sattypes] PASS flags.laser
+[sattypes] PASS flags.resonator
+[sattypes] PASS flags.relay
+[sattypes] PASS flags.miner
+[sattypes] PASS flags.lunar
+[sattypes] PASS flags.horizons
+[sattypes] PASS tests=38
+
+[satellite] launched hbm1201machine:mapper freq=200
+
+[satellite] launched hbm1201machine:scanner freq=201
+
+[satellite] launched hbm1201machine:radar freq=202
+
+[satellite] launched hbm1201machine:laser freq=203
+
+[satellite] launched hbm1201machine:resonator freq=204
+
+[satellite] launched hbm1201machine:relay freq=205
+
+[satellite] launched hbm1201machine:lunar_miner freq=206
+
+[satellite] launched hbm1201machine:horizons freq=207
+
+200 - hbm1201machine:mapper
+201 - hbm1201machine:scanner
+202 - hbm1201machine:radar
+203 - hbm1201machine:laser
+204 - hbm1201machine:resonator
+205 - hbm1201machine:relay
+206 - hbm1201machine:lunar_miner
+207 - hbm1201machine:horizons
+
+[satellite] click hbm1201machine:laser 0,0
+
+[satellite] coord hbm1201machine:resonator 0,100,0
+

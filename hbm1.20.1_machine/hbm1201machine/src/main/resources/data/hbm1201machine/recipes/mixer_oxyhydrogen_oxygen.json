@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:mixer",
+  "output": {
+    "fluid": "hbm1201resource:oxyhydrogen",
+    "amount": 1000,
+    "duration": 50
+  },
+  "input1": {
+    "fluid": "hbm1201resource:hydrogen",
+    "amount": 500
+  },
+  "input2": {
+    "fluid": "hbm1201resource:oxygen",
+    "amount": 500
+  }
+}

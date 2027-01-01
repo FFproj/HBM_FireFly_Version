@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_microwave",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_microwave.obj",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_microwave",
+      "render_type": "translucent",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "mainbody_Cube.001",
+    "window_Cube.002"
+  ],
+  "animated_groups": [
+    {
+      "group": "plate_Cylinder",
+      "pivot": [0.427, 0.15, 0.303],
+      "axis": "Y",
+      "mode": "CUSTOM",
+      "state": "working",
+      "speed": 1,
+      "controller": "hbm1201machine:microwave_plate"
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_microwave.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

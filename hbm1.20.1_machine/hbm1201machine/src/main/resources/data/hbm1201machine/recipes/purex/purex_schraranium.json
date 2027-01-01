@@ -1,0 +1,35 @@
+{
+  "type": "hbm1201machine:purex",
+  "duration": 200,
+  "power": 1000,
+  "item_inputs": [
+    {
+      "item": "hbm1201resource:ingot_schraranium",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:kerosene",
+      "amount": 2000
+    },
+    {
+      "fluid": "hbm1201resource:nitric_acid",
+      "amount": 1000
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201resource:nugget_schrabidium",
+      "count": 3
+    },
+    {
+      "item": "hbm1201resource:nugget_uranium",
+      "count": 3
+    },
+    {
+      "item": "hbm1201resource:nugget_neptunium",
+      "count": 2
+    }
+  ]
+}

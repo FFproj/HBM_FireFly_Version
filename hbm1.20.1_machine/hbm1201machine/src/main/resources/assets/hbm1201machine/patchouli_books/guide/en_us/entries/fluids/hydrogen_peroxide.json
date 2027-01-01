@@ -1,0 +1,12 @@
+{
+  "name": "Hydrogen Peroxide",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hydrogen peroxide can be obtained through $(l:machines/chemplant)processing$() water. It is one of the most vital fluids as it is used in every stage of progression. It is first used to process materials in the $(l:machines/acidizer)ore acidizer$(). It is used in the production of $(l:fluids/sulfuric_acid)sulfuric acid$(), coltan processing, and ferric schrabidate production. It may also be used to produce capacitor boards."
+    }
+  ]
+}

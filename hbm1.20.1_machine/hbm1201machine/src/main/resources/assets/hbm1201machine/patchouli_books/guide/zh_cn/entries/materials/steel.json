@@ -1,0 +1,12 @@
+{
+  "name": "钢",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_steel",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "铁的升级版本，基础材料，几乎用于所有东西。最初通过在$(l:machines/blastfurnace)高炉$()中混合煤与铁获得。后期可通过坩埚和$(l:machines/rotaryfurnace)回转炉$()使用升级配方。"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Shredder",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_shredder",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Allows ores to be shredded into powder, which doubles the yield. Any item that has no recipe will be shredded anyway, and turned to scrap. Requires two shredder blades to work, blades made from $(l:materials/desh)desh$() will never break. Will process one item from every slot at the same time, so filling all slots will make it run more efficiently."
+    }
+  ]
+}

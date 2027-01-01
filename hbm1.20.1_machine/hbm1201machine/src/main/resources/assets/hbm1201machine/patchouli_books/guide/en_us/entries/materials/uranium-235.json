@@ -1,0 +1,12 @@
+{
+  "name": "Uranium-235",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_u235",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Enriched uranium. Fissile, usable in some reactors directly as high enriched fuel, or mixed back with $(l:materials/uranium-238)uranium-238$() for medium enriched uranium fuels. Weapons grade. Created initially by processing uranium hexafluuoride in a cascade of four gas centrifuges, available later on by separating $(l:materials/uranium)natural uranium$() via SILEX.$(br2)Moderately radioactive."
+    }
+  ]
+}

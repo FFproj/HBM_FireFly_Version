@@ -1,0 +1,12 @@
+{
+  "name": "Borax",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:powder_borax",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Found as depth deposits near bedrock, required explosives to be mined. Source of $(l:materials/boron)boron$(), and an efficient way to make flux."
+    }
+  ]
+}

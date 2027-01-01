@@ -1,0 +1,73 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [8, 2] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -61, 4
+
+Changed the block at 4, -62, 4
+
+Changed the block at 4, -63, 4
+
+Modified block data of 4, -60, 4
+
+Modified block data of 4, -63, 4
+
+Changed the block at 24, -60, 4
+
+Changed the block at 24, -61, 4
+
+Modified block data of 24, -60, 4
+
+Nothing changed. The specified properties already have these values
+
+Changed the block at 44, -60, 4
+
+Changed the block at 44, -61, 4
+
+Changed the block at 44, -62, 4
+
+Changed the block at 44, -63, 4
+
+Modified block data of 44, -60, 4
+
+Nothing changed. The specified properties already have these values
+
+Changed the block at 64, -60, 4
+
+Changed the block at 64, -60, 5
+
+Changed the block at 64, -60, 6
+
+Changed the block at 64, -60, 7
+
+Modified block data of 64, -60, 4
+
+Modified block data of 64, -60, 7
+
+Changed the block at 84, -59, 4
+
+Changed the block at 84, -61, 4
+
+Changed the block at 84, -60, 4
+
+4, -60, 4 has the following block data: 276739L
+
+4, -63, 4 has the following block data: 729927L
+
+24, -60, 4 has the following block data: 1000000L
+
+24, -61, 4 has the following block data: 0L
+
+44, -63, 4 has the following block data: 0L
+
+64, -60, 7 has the following block data: 463287L
+
+Test passed
+
+Test passed
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

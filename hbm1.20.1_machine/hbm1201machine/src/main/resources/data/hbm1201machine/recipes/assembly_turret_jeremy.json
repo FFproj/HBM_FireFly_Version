@@ -1,0 +1,15 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    { "ingredient": { "item": "hbm1201resource:battery_lead" }, "count": 1 },
+    { "ingredient": { "tag": "forge:ingots/steel" }, "count": 32 },
+    { "ingredient": { "item": "hbm1201resource:motor" }, "count": 4 },
+    { "ingredient": { "item": "hbm1201resource:circuit_advanced" }, "count": 2 },
+    { "ingredient": { "item": "hbm1201resource:pipe_steel" }, "count": 10 },
+    { "ingredient": { "item": "hbm1201resource:ingot_gunmetal" }, "count": 8 },
+    { "ingredient": { "tag": "forge:storage_blocks/iron" }, "count": 2 }
+  ],
+  "result": { "item": "hbm1201machine:turret_jeremy", "count": 1 },
+  "duration": 260,
+  "power": 100
+}

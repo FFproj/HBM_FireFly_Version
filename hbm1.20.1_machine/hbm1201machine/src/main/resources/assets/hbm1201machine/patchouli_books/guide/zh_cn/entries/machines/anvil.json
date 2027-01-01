@@ -1,0 +1,12 @@
+{
+  "name": "砧",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201nuclear:anvil_iron",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "游戏流程中最早用到的工具之一。砧的GUI分为两个相关的部分：$(br2)上方的槽位用于锻造类型的配方，如锻造陨石锭和制作铸造模具；$(br2)下方的部分用于制造物品，如果选中了某个配方，那么点击蓝色按钮即可执行 该配方。砧会直接使用玩家物品栏中的物品。"
+    }
+  ]
+}

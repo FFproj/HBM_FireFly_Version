@@ -1,0 +1,659 @@
+Compiled from "BlockDynamicSlag.java"
+public class com.hbm.blocks.generic.BlockDynamicSlag extends net.minecraft.block.BlockContainer {
+  private java.util.HashMap<com.hbm.inventory.material.NTMMaterial, net.minecraft.util.IIcon> iconMap;
+
+  public com.hbm.blocks.generic.BlockDynamicSlag();
+    Code:
+       0: aload_0
+       1: getstatic     #24                 // Field net/minecraft/block/material/Material.field_151573_f:Lnet/minecraft/block/material/Material;
+       4: invokespecial #27                 // Method net/minecraft/block/BlockContainer."<init>":(Lnet/minecraft/block/material/Material;)V
+       7: aload_0
+       8: new           #29                 // class java/util/HashMap
+      11: dup
+      12: invokespecial #31                 // Method java/util/HashMap."<init>":()V
+      15: putfield      #33                 // Field iconMap:Ljava/util/HashMap;
+      18: aload_0
+      19: iconst_1
+      20: putfield      #37                 // Field field_149783_u:Z
+      23: return
+
+  public net.minecraft.tileentity.TileEntity func_149915_a(net.minecraft.world.World, int);
+    Code:
+       0: new           #7                  // class com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag
+       3: dup
+       4: invokespecial #42                 // Method com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag."<init>":()V
+       7: areturn
+
+  public void func_149651_a(net.minecraft.client.renderer.texture.IIconRegister);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #54                 // Method net/minecraft/block/BlockContainer.func_149651_a:(Lnet/minecraft/client/renderer/texture/IIconRegister;)V
+       5: aload_1
+       6: instanceof    #56                 // class net/minecraft/client/renderer/texture/TextureMap
+       9: ifeq          152
+      12: aload_1
+      13: checkcast     #56                 // class net/minecraft/client/renderer/texture/TextureMap
+      16: astore_2
+      17: getstatic     #60                 // Field com/hbm/inventory/material/Mats.orderedList:Ljava/util/List;
+      20: invokeinterface #66,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      25: astore_3
+      26: aload_3
+      27: invokeinterface #72,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      32: ifeq          152
+      35: aload_3
+      36: invokeinterface #76,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      41: checkcast     #78                 // class com/hbm/inventory/material/NTMMaterial
+      44: astore        4
+      46: aload         4
+      48: getfield      #81                 // Field com/hbm/inventory/material/NTMMaterial.solidColorLight:I
+      51: aload         4
+      53: getfield      #84                 // Field com/hbm/inventory/material/NTMMaterial.solidColorDark:I
+      56: if_icmpeq     149
+      59: new           #86                 // class java/lang/StringBuilder
+      62: dup
+      63: invokespecial #87                 // Method java/lang/StringBuilder."<init>":()V
+      66: aload_0
+      67: invokevirtual #91                 // Method func_149641_N:()Ljava/lang/String;
+      70: invokevirtual #95                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      73: ldc           #97                 // String -
+      75: invokevirtual #95                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      78: aload         4
+      80: getfield      #101                // Field com/hbm/inventory/material/NTMMaterial.names:[Ljava/lang/String;
+      83: iconst_0
+      84: aaload
+      85: invokevirtual #95                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      88: invokevirtual #104                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      91: astore        5
+      93: new           #106                // class com/hbm/render/icon/TextureAtlasSpriteMutatable
+      96: dup
+      97: aload         5
+      99: new           #108                // class com/hbm/render/icon/RGBMutatorInterpolatedComponentRemap
+     102: dup
+     103: ldc           #109                // int 16777215
+     105: ldc           #110                // int 5263440
+     107: aload         4
+     109: getfield      #81                 // Field com/hbm/inventory/material/NTMMaterial.solidColorLight:I
+     112: aload         4
+     114: getfield      #84                 // Field com/hbm/inventory/material/NTMMaterial.solidColorDark:I
+     117: invokespecial #113                // Method com/hbm/render/icon/RGBMutatorInterpolatedComponentRemap."<init>":(IIII)V
+     120: invokespecial #116                // Method com/hbm/render/icon/TextureAtlasSpriteMutatable."<init>":(Ljava/lang/String;Lcom/hbm/render/icon/RGBMutator;)V
+     123: invokevirtual #120                // Method com/hbm/render/icon/TextureAtlasSpriteMutatable.setBlockAtlas:()Lcom/hbm/render/icon/TextureAtlasSpriteMutatable;
+     126: astore        6
+     128: aload_2
+     129: aload         5
+     131: aload         6
+     133: invokevirtual #124                // Method net/minecraft/client/renderer/texture/TextureMap.setTextureEntry:(Ljava/lang/String;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;)Z
+     136: pop
+     137: aload_0
+     138: getfield      #33                 // Field iconMap:Ljava/util/HashMap;
+     141: aload         4
+     143: aload         6
+     145: invokevirtual #128                // Method java/util/HashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     148: pop
+     149: goto          26
+     152: return
+
+  public net.minecraft.util.IIcon func_149673_e(net.minecraft.world.IBlockAccess, int, int, int, int);
+    Code:
+       0: aload_1
+       1: iload_2
+       2: iload_3
+       3: iload         4
+       5: invokeinterface #146,  4          // InterfaceMethod net/minecraft/world/IBlockAccess.func_147438_o:(III)Lnet/minecraft/tileentity/TileEntity;
+      10: checkcast     #7                  // class com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag
+      13: astore        6
+      15: aload         6
+      17: ifnull        53
+      20: aload         6
+      22: getfield      #148                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.mat:Lcom/hbm/inventory/material/NTMMaterial;
+      25: ifnull        53
+      28: aload_0
+      29: getfield      #33                 // Field iconMap:Ljava/util/HashMap;
+      32: aload         6
+      34: getfield      #148                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.mat:Lcom/hbm/inventory/material/NTMMaterial;
+      37: invokevirtual #152                // Method java/util/HashMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      40: checkcast     #154                // class net/minecraft/util/IIcon
+      43: astore        7
+      45: aload         7
+      47: ifnull        53
+      50: aload         7
+      52: areturn
+      53: aload_0
+      54: getfield      #158                // Field field_149761_L:Lnet/minecraft/util/IIcon;
+      57: areturn
+
+  public int func_149720_d(net.minecraft.world.IBlockAccess, int, int, int);
+    Code:
+       0: aload_1
+       1: iload_2
+       2: iload_3
+       3: iload         4
+       5: invokeinterface #146,  4          // InterfaceMethod net/minecraft/world/IBlockAccess.func_147438_o:(III)Lnet/minecraft/tileentity/TileEntity;
+      10: checkcast     #7                  // class com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag
+      13: astore        5
+      15: aload         5
+      17: ifnull        52
+      20: aload         5
+      22: getfield      #148                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.mat:Lcom/hbm/inventory/material/NTMMaterial;
+      25: ifnull        52
+      28: aload_0
+      29: getfield      #33                 // Field iconMap:Ljava/util/HashMap;
+      32: aload         5
+      34: getfield      #148                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.mat:Lcom/hbm/inventory/material/NTMMaterial;
+      37: invokevirtual #172                // Method java/util/HashMap.containsKey:(Ljava/lang/Object;)Z
+      40: ifne          52
+      43: aload         5
+      45: getfield      #148                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.mat:Lcom/hbm/inventory/material/NTMMaterial;
+      48: getfield      #175                // Field com/hbm/inventory/material/NTMMaterial.moltenColor:I
+      51: ireturn
+      52: ldc           #109                // int 16777215
+      54: ireturn
+
+  public boolean func_149662_c();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public void func_149719_a(net.minecraft.world.IBlockAccess, int, int, int);
+    Code:
+       0: aload_1
+       1: iload_2
+       2: iload_3
+       3: iload         4
+       5: invokeinterface #146,  4          // InterfaceMethod net/minecraft/world/IBlockAccess.func_147438_o:(III)Lnet/minecraft/tileentity/TileEntity;
+      10: checkcast     #7                  // class com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag
+      13: astore        5
+      15: aload         5
+      17: ifnull        40
+      20: aload_0
+      21: fconst_0
+      22: fconst_0
+      23: fconst_0
+      24: fconst_1
+      25: aload         5
+      27: getfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+      30: i2f
+      31: getstatic     #184                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.maxAmount:I
+      34: i2f
+      35: fdiv
+      36: fconst_1
+      37: invokevirtual #188                // Method func_149676_a:(FFFFFF)V
+      40: return
+
+  public net.minecraft.util.AxisAlignedBB func_149668_a(net.minecraft.world.World, int, int, int);
+    Code:
+       0: aload_1
+       1: iload_2
+       2: iload_3
+       3: iload         4
+       5: invokevirtual #193                // Method net/minecraft/world/World.func_147438_o:(III)Lnet/minecraft/tileentity/TileEntity;
+       8: checkcast     #7                  // class com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag
+      11: astore        5
+      13: aload         5
+      15: ifnull        38
+      18: aload_0
+      19: fconst_0
+      20: fconst_0
+      21: fconst_0
+      22: fconst_1
+      23: aload         5
+      25: getfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+      28: i2f
+      29: getstatic     #184                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.maxAmount:I
+      32: i2f
+      33: fdiv
+      34: fconst_1
+      35: invokevirtual #188                // Method func_149676_a:(FFFFFF)V
+      38: iload_2
+      39: i2d
+      40: aload_0
+      41: getfield      #197                // Field field_149759_B:D
+      44: dadd
+      45: iload_3
+      46: i2d
+      47: aload_0
+      48: getfield      #200                // Field field_149760_C:D
+      51: dadd
+      52: iload         4
+      54: i2d
+      55: aload_0
+      56: getfield      #203                // Field field_149754_D:D
+      59: dadd
+      60: iload_2
+      61: i2d
+      62: aload_0
+      63: getfield      #206                // Field field_149755_E:D
+      66: dadd
+      67: iload_3
+      68: i2d
+      69: aload_0
+      70: getfield      #209                // Field field_149756_F:D
+      73: dadd
+      74: iload         4
+      76: i2d
+      77: aload_0
+      78: getfield      #212                // Field field_149757_G:D
+      81: dadd
+      82: invokestatic  #218                // Method net/minecraft/util/AxisAlignedBB.func_72330_a:(DDDDDD)Lnet/minecraft/util/AxisAlignedBB;
+      85: areturn
+
+  public void func_149674_a(net.minecraft.world.World, int, int, int, java.util.Random);
+    Code:
+       0: aload_1
+       1: iload_2
+       2: iload_3
+       3: iload         4
+       5: invokestatic  #226                // Method com/hbm/util/Compat.getTileStandard:(Lnet/minecraft/world/World;III)Lnet/minecraft/tileentity/TileEntity;
+       8: astore        6
+      10: aload_1
+      11: iload_2
+      12: iload_3
+      13: iconst_1
+      14: isub
+      15: iload         4
+      17: invokestatic  #226                // Method com/hbm/util/Compat.getTileStandard:(Lnet/minecraft/world/World;III)Lnet/minecraft/tileentity/TileEntity;
+      20: astore        7
+      22: aload         6
+      24: ifnull        35
+      27: aload         6
+      29: instanceof    #7                  // class com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag
+      32: ifne          45
+      35: aload_1
+      36: iload_2
+      37: iload_3
+      38: iload         4
+      40: invokevirtual #232                // Method net/minecraft/world/World.func_147468_f:(III)Z
+      43: pop
+      44: return
+      45: aload         6
+      47: checkcast     #7                  // class com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag
+      50: astore        8
+      52: aload_1
+      53: iload_2
+      54: iload_3
+      55: iconst_1
+      56: isub
+      57: iload         4
+      59: invokevirtual #236                // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+      62: aload_1
+      63: iload_2
+      64: iload_3
+      65: iconst_1
+      66: isub
+      67: iload         4
+      69: invokevirtual #242                // Method net/minecraft/block/Block.isReplaceable:(Lnet/minecraft/world/IBlockAccess;III)Z
+      72: ifeq          148
+      75: iload_3
+      76: ifle          148
+      79: aload_1
+      80: iload_2
+      81: iload_3
+      82: iconst_1
+      83: isub
+      84: iload         4
+      86: getstatic     #248                // Field com/hbm/blocks/ModBlocks.slag:Lnet/minecraft/block/Block;
+      89: invokevirtual #252                // Method net/minecraft/world/World.func_147449_b:(IIILnet/minecraft/block/Block;)Z
+      92: pop
+      93: aload_1
+      94: iload_2
+      95: iload_3
+      96: iconst_1
+      97: isub
+      98: iload         4
+     100: invokestatic  #226                // Method com/hbm/util/Compat.getTileStandard:(Lnet/minecraft/world/World;III)Lnet/minecraft/tileentity/TileEntity;
+     103: checkcast     #7                  // class com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag
+     106: astore        9
+     108: aload         9
+     110: aload         8
+     112: getfield      #148                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.mat:Lcom/hbm/inventory/material/NTMMaterial;
+     115: putfield      #148                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.mat:Lcom/hbm/inventory/material/NTMMaterial;
+     118: aload         9
+     120: aload         8
+     122: getfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     125: putfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     128: aload_1
+     129: iload_2
+     130: iload_3
+     131: iconst_1
+     132: isub
+     133: iload         4
+     135: invokevirtual #256                // Method net/minecraft/world/World.func_147471_g:(III)V
+     138: aload_1
+     139: iload_2
+     140: iload_3
+     141: iload         4
+     143: invokevirtual #232                // Method net/minecraft/world/World.func_147468_f:(III)Z
+     146: pop
+     147: return
+     148: aload         7
+     150: instanceof    #7                  // class com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag
+     153: ifeq          283
+     156: aload         7
+     158: checkcast     #7                  // class com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag
+     161: astore        9
+     163: aload         9
+     165: getfield      #148                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.mat:Lcom/hbm/inventory/material/NTMMaterial;
+     168: aload         8
+     170: getfield      #148                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.mat:Lcom/hbm/inventory/material/NTMMaterial;
+     173: if_acmpne     283
+     176: aload         9
+     178: getfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     181: getstatic     #184                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.maxAmount:I
+     184: if_icmpge     283
+     187: getstatic     #184                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.maxAmount:I
+     190: aload         9
+     192: getfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     195: isub
+     196: aload         8
+     198: getfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     201: invokestatic  #262                // Method java/lang/Math.min:(II)I
+     204: istore        10
+     206: aload         9
+     208: dup
+     209: getfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     212: iload         10
+     214: iadd
+     215: putfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     218: aload         8
+     220: dup
+     221: getfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     224: iload         10
+     226: isub
+     227: putfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     230: aload         8
+     232: getfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     235: ifgt          250
+     238: aload_1
+     239: iload_2
+     240: iload_3
+     241: iload         4
+     243: invokevirtual #232                // Method net/minecraft/world/World.func_147468_f:(III)Z
+     246: pop
+     247: goto          258
+     250: aload_1
+     251: iload_2
+     252: iload_3
+     253: iload         4
+     255: invokevirtual #256                // Method net/minecraft/world/World.func_147471_g:(III)V
+     258: aload_1
+     259: iload_2
+     260: iload_3
+     261: iconst_1
+     262: isub
+     263: iload         4
+     265: invokevirtual #256                // Method net/minecraft/world/World.func_147471_g:(III)V
+     268: aload_1
+     269: iload_2
+     270: iload_3
+     271: iconst_1
+     272: isub
+     273: iload         4
+     275: getstatic     #248                // Field com/hbm/blocks/ModBlocks.slag:Lnet/minecraft/block/Block;
+     278: iconst_1
+     279: invokevirtual #266                // Method net/minecraft/world/World.func_147464_a:(IIILnet/minecraft/block/Block;I)V
+     282: return
+     283: iconst_4
+     284: anewarray     #268                // class net/minecraftforge/common/util/ForgeDirection
+     287: dup
+     288: iconst_0
+     289: getstatic     #272                // Field net/minecraftforge/common/util/ForgeDirection.NORTH:Lnet/minecraftforge/common/util/ForgeDirection;
+     292: aastore
+     293: dup
+     294: iconst_1
+     295: getstatic     #275                // Field net/minecraftforge/common/util/ForgeDirection.SOUTH:Lnet/minecraftforge/common/util/ForgeDirection;
+     298: aastore
+     299: dup
+     300: iconst_2
+     301: getstatic     #278                // Field net/minecraftforge/common/util/ForgeDirection.EAST:Lnet/minecraftforge/common/util/ForgeDirection;
+     304: aastore
+     305: dup
+     306: iconst_3
+     307: getstatic     #281                // Field net/minecraftforge/common/util/ForgeDirection.WEST:Lnet/minecraftforge/common/util/ForgeDirection;
+     310: aastore
+     311: astore        9
+     313: iconst_0
+     314: istore        10
+     316: aload         9
+     318: astore        11
+     320: aload         11
+     322: arraylength
+     323: istore        12
+     325: iconst_0
+     326: istore        13
+     328: iload         13
+     330: iload         12
+     332: if_icmpge     391
+     335: aload         11
+     337: iload         13
+     339: aaload
+     340: astore        14
+     342: iload_2
+     343: aload         14
+     345: getfield      #288                // Field net/minecraftforge/common/util/ForgeDirection.offsetX:I
+     348: iadd
+     349: istore        15
+     351: iload         4
+     353: aload         14
+     355: getfield      #291                // Field net/minecraftforge/common/util/ForgeDirection.offsetZ:I
+     358: iadd
+     359: istore        16
+     361: aload_1
+     362: iload         15
+     364: iload_3
+     365: iload         16
+     367: invokevirtual #236                // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     370: aload_1
+     371: iload         15
+     373: iload_3
+     374: iload         16
+     376: invokevirtual #242                // Method net/minecraft/block/Block.isReplaceable:(Lnet/minecraft/world/IBlockAccess;III)Z
+     379: ifeq          385
+     382: iinc          10, 1
+     385: iinc          13, 1
+     388: goto          328
+     391: aload         8
+     393: getfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     396: aload         8
+     398: pop
+     399: getstatic     #184                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.maxAmount:I
+     402: iconst_5
+     403: idiv
+     404: if_icmplt     586
+     407: iload         10
+     409: ifle          586
+     412: aload         8
+     414: getfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     417: iload         10
+     419: iconst_2
+     420: imul
+     421: idiv
+     422: iconst_1
+     423: invokestatic  #294                // Method java/lang/Math.max:(II)I
+     426: istore        11
+     428: aload         9
+     430: astore        12
+     432: aload         12
+     434: arraylength
+     435: istore        13
+     437: iconst_0
+     438: istore        14
+     440: iload         14
+     442: iload         13
+     444: if_icmpge     586
+     447: aload         12
+     449: iload         14
+     451: aaload
+     452: astore        15
+     454: iload_2
+     455: aload         15
+     457: getfield      #288                // Field net/minecraftforge/common/util/ForgeDirection.offsetX:I
+     460: iadd
+     461: istore        16
+     463: iload         4
+     465: aload         15
+     467: getfield      #291                // Field net/minecraftforge/common/util/ForgeDirection.offsetZ:I
+     470: iadd
+     471: istore        17
+     473: aload_1
+     474: iload         16
+     476: iload_3
+     477: iload         17
+     479: invokevirtual #236                // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     482: aload_1
+     483: iload         16
+     485: iload_3
+     486: iload         17
+     488: invokevirtual #242                // Method net/minecraft/block/Block.isReplaceable:(Lnet/minecraft/world/IBlockAccess;III)Z
+     491: ifeq          580
+     494: aload_1
+     495: iload         16
+     497: iload_3
+     498: iload         17
+     500: getstatic     #248                // Field com/hbm/blocks/ModBlocks.slag:Lnet/minecraft/block/Block;
+     503: invokevirtual #252                // Method net/minecraft/world/World.func_147449_b:(IIILnet/minecraft/block/Block;)Z
+     506: pop
+     507: aload_1
+     508: iload         16
+     510: iload_3
+     511: iload         17
+     513: invokestatic  #226                // Method com/hbm/util/Compat.getTileStandard:(Lnet/minecraft/world/World;III)Lnet/minecraft/tileentity/TileEntity;
+     516: checkcast     #7                  // class com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag
+     519: astore        18
+     521: aload_1
+     522: iload         16
+     524: iload_3
+     525: iload         17
+     527: invokevirtual #256                // Method net/minecraft/world/World.func_147471_g:(III)V
+     530: aload_1
+     531: iload         16
+     533: iload_3
+     534: iload         17
+     536: getstatic     #248                // Field com/hbm/blocks/ModBlocks.slag:Lnet/minecraft/block/Block;
+     539: iconst_1
+     540: invokevirtual #266                // Method net/minecraft/world/World.func_147464_a:(IIILnet/minecraft/block/Block;I)V
+     543: aload         18
+     545: aload         8
+     547: getfield      #148                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.mat:Lcom/hbm/inventory/material/NTMMaterial;
+     550: putfield      #148                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.mat:Lcom/hbm/inventory/material/NTMMaterial;
+     553: aload         18
+     555: iload         11
+     557: putfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     560: aload         8
+     562: dup
+     563: getfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     566: iload         11
+     568: isub
+     569: putfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+     572: aload_1
+     573: iload_2
+     574: iload_3
+     575: iload         4
+     577: invokevirtual #256                // Method net/minecraft/world/World.func_147471_g:(III)V
+     580: iinc          14, 1
+     583: goto          440
+     586: return
+
+  public void func_149681_a(net.minecraft.world.World, int, int, int, int, net.minecraft.entity.player.EntityPlayer);
+    Code:
+       0: aload         6
+       2: getfield      #316                // Field net/minecraft/entity/player/EntityPlayer.field_71075_bZ:Lnet/minecraft/entity/player/PlayerCapabilities;
+       5: getfield      #321                // Field net/minecraft/entity/player/PlayerCapabilities.field_75098_d:Z
+       8: ifne          40
+      11: aload_0
+      12: getfield      #325                // Field harvesters:Ljava/lang/ThreadLocal;
+      15: aload         6
+      17: invokevirtual #331                // Method java/lang/ThreadLocal.set:(Ljava/lang/Object;)V
+      20: aload_0
+      21: aload_1
+      22: iload_2
+      23: iload_3
+      24: iload         4
+      26: iload         5
+      28: iconst_0
+      29: invokevirtual #335                // Method func_149697_b:(Lnet/minecraft/world/World;IIIII)V
+      32: aload_0
+      33: getfield      #325                // Field harvesters:Ljava/lang/ThreadLocal;
+      36: aconst_null
+      37: invokevirtual #331                // Method java/lang/ThreadLocal.set:(Ljava/lang/Object;)V
+      40: return
+
+  public void func_149636_a(net.minecraft.world.World, net.minecraft.entity.player.EntityPlayer, int, int, int, int);
+    Code:
+       0: aload_2
+       1: getstatic     #345                // Field net/minecraft/stats/StatList.field_75934_C:[Lnet/minecraft/stats/StatBase;
+       4: aload_0
+       5: invokestatic  #349                // Method func_149682_b:(Lnet/minecraft/block/Block;)I
+       8: aaload
+       9: iconst_1
+      10: invokevirtual #353                // Method net/minecraft/entity/player/EntityPlayer.func_71064_a:(Lnet/minecraft/stats/StatBase;I)V
+      13: aload_2
+      14: ldc_w         #354                // float 0.025f
+      17: invokevirtual #358                // Method net/minecraft/entity/player/EntityPlayer.func_71020_j:(F)V
+      20: return
+
+  public java.util.ArrayList<net.minecraft.item.ItemStack> getDrops(net.minecraft.world.World, int, int, int, int, int);
+    Code:
+       0: new           #363                // class java/util/ArrayList
+       3: dup
+       4: invokespecial #364                // Method java/util/ArrayList."<init>":()V
+       7: astore        7
+       9: aload_1
+      10: iload_2
+      11: iload_3
+      12: iload         4
+      14: invokevirtual #193                // Method net/minecraft/world/World.func_147438_o:(III)Lnet/minecraft/tileentity/TileEntity;
+      17: checkcast     #7                  // class com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag
+      20: astore        8
+      22: aload         8
+      24: ifnull        69
+      27: aload         8
+      29: getfield      #148                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.mat:Lcom/hbm/inventory/material/NTMMaterial;
+      32: ifnull        69
+      35: aload         8
+      37: getfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+      40: ifle          69
+      43: aload         7
+      45: new           #10                 // class com/hbm/inventory/material/Mats$MaterialStack
+      48: dup
+      49: aload         8
+      51: getfield      #148                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.mat:Lcom/hbm/inventory/material/NTMMaterial;
+      54: aload         8
+      56: getfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+      59: invokespecial #367                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+      62: invokestatic  #373                // Method com/hbm/items/machine/ItemScraps.create:(Lcom/hbm/inventory/material/Mats$MaterialStack;)Lnet/minecraft/item/ItemStack;
+      65: invokevirtual #376                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+      68: pop
+      69: aload         7
+      71: areturn
+
+  public net.minecraft.item.ItemStack getPickBlock(net.minecraft.util.MovingObjectPosition, net.minecraft.world.World, int, int, int, net.minecraft.entity.player.EntityPlayer);
+    Code:
+       0: aload_2
+       1: iload_3
+       2: iload         4
+       4: iload         5
+       6: invokevirtual #193                // Method net/minecraft/world/World.func_147438_o:(III)Lnet/minecraft/tileentity/TileEntity;
+       9: checkcast     #7                  // class com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag
+      12: astore        7
+      14: aload         7
+      16: ifnull        40
+      19: new           #10                 // class com/hbm/inventory/material/Mats$MaterialStack
+      22: dup
+      23: aload         7
+      25: getfield      #148                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.mat:Lcom/hbm/inventory/material/NTMMaterial;
+      28: aload         7
+      30: getfield      #181                // Field com/hbm/blocks/generic/BlockDynamicSlag$TileEntitySlag.amount:I
+      33: invokespecial #367                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+      36: invokestatic  #373                // Method com/hbm/items/machine/ItemScraps.create:(Lcom/hbm/inventory/material/Mats$MaterialStack;)Lnet/minecraft/item/ItemStack;
+      39: areturn
+      40: aload_0
+      41: aload_1
+      42: aload_2
+      43: iload_3
+      44: iload         4
+      46: iload         5
+      48: aload         6
+      50: invokespecial #385                // Method net/minecraft/block/BlockContainer.getPickBlock:(Lnet/minecraft/util/MovingObjectPosition;Lnet/minecraft/world/World;IIILnet/minecraft/entity/player/EntityPlayer;)Lnet/minecraft/item/ItemStack;
+      53: areturn
+}

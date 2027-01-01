@@ -1,0 +1,82 @@
+Successfully filled 1536 block(s)
+
+Placed "hbm1201resource:cluster_iron" at 76, -60, 8
+
+Placed "hbm1201resource:cluster_iron" at 77, -60, 8
+
+Placed "hbm1201resource:cluster_iron" at 78, -60, 8
+
+Placed "hbm1201resource:cluster_iron" at 79, -60, 8
+
+Failed to place feature
+
+Failed to place feature
+
+Placed "hbm1201resource:cluster_iron" at 82, -60, 8
+
+Placed "hbm1201resource:cluster_iron" at 83, -60, 8
+
+Failed to place feature
+
+Successfully filled 1536 block(s)
+
+Placed "hbm1201resource:cluster_titanium" at 92, -60, 8
+
+Placed "hbm1201resource:cluster_titanium" at 93, -60, 8
+
+Placed "hbm1201resource:cluster_titanium" at 94, -60, 8
+
+Placed "hbm1201resource:cluster_titanium" at 95, -60, 8
+
+Failed to place feature
+
+Placed "hbm1201resource:cluster_titanium" at 97, -60, 8
+
+Placed "hbm1201resource:cluster_titanium" at 98, -60, 8
+
+Failed to place feature
+
+Placed "hbm1201resource:cluster_titanium" at 100, -60, 8
+
+Successfully filled 1536 block(s)
+
+Placed "hbm1201resource:cluster_aluminium" at 108, -60, 8
+
+Placed "hbm1201resource:cluster_aluminium" at 109, -60, 8
+
+Failed to place feature
+
+Failed to place feature
+
+Failed to place feature
+
+Placed "hbm1201resource:cluster_aluminium" at 113, -60, 8
+
+Placed "hbm1201resource:cluster_aluminium" at 114, -60, 8
+
+Failed to place feature
+
+Placed "hbm1201resource:cluster_aluminium" at 116, -60, 8
+
+Successfully filled 1536 block(s)
+
+Placed "hbm1201resource:cluster_copper" at 124, -60, 8
+
+Failed to place feature
+
+Failed to place feature
+
+Placed "hbm1201resource:cluster_copper" at 127, -60, 8
+
+Placed "hbm1201resource:cluster_copper" at 128, -60, 8
+
+Placed "hbm1201resource:cluster_copper" at 129, -60, 8
+
+Placed "hbm1201resource:cluster_copper" at 130, -60, 8
+
+Placed "hbm1201resource:cluster_copper" at 131, -60, 8
+
+Failed to place feature
+
+Stopping the server
+

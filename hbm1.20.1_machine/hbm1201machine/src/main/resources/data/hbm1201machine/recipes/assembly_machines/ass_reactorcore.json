@@ -1,0 +1,34 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_cast_lead"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_beryllium"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_dura"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_asbestos"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:reactor_core"
+  },
+  "duration": 100,
+  "power": 100
+}

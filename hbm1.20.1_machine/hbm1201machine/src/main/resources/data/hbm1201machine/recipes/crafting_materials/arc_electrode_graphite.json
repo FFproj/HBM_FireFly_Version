@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C",
+    "T",
+    "C"
+  ],
+  "key": {
+    "C": {
+      "item": "hbm1201resource:ingot_graphite"
+    },
+    "T": {
+      "item": "hbm1201resource:bolt_steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:arc_electrode_graphite",
+    "count": 1
+  }
+}

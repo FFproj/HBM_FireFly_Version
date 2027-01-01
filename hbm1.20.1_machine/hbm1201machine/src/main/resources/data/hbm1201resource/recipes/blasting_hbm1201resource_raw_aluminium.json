@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "hbm1201resource:raw_aluminium"
+  },
+  "result": "hbm1201resource:chunk_ore_cryolite",
+  "experience": 2.5,
+  "cookingtime": 100
+}

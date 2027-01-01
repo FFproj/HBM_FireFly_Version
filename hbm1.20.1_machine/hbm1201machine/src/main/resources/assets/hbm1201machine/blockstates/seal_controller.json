@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hbm1201machine:block/seal_controller"
+    },
+    "facing=east": {
+      "model": "hbm1201machine:block/seal_controller",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hbm1201machine:block/seal_controller",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hbm1201machine:block/seal_controller",
+      "y": 270
+    }
+  }
+}

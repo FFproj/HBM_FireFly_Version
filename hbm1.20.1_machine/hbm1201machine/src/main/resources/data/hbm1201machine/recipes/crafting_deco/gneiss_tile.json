@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CC",
+    "CC"
+  ],
+  "key": {
+    "C": {
+      "item": "hbm1201resource:stone_gneiss"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:gneiss_tile",
+    "count": 4
+  }
+}

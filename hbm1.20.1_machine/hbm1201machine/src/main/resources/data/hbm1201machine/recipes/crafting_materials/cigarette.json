@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:ingot_asbestos"
+    },
+    {
+      "item": "hbm1201resource:oil_tar"
+    },
+    {
+      "item": "hbm1201resource:nugget_polonium"
+    },
+    {
+      "item": "hbm1201resource:plant_item_tobacco"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:cigarette",
+    "count": 16
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["B B", "I I", "BSB"],
+  "key": {
+    "B": { "tag": "forge:ingots/firebrick" },
+    "I": { "tag": "forge:ingots/steel" },
+    "S": { "item": "minecraft:stone_slab" }
+  },
+  "result": { "item": "hbm1201machine:foundry_tank", "count": 1 }
+}

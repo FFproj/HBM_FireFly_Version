@@ -1,0 +1,6 @@
+Changed the block at 20, 150, 20
+
+Modified block data of 20, 150, 20
+
+20, 150, 20 has the following block data: {x: 20, y: 150, z: 20, id: "hbm1201machine:machine", behavior: {o1_p: 0s, o2_type: "hbm1201resource:petroleum", side_down: "BOTH", o1: {FluidName: "hbm1201resource:reformate", Amount: 500}, o2: {FluidName: "hbm1201resource:petroleum", Amount: 150}, side_west: "BOTH", o3: {FluidName: "hbm1201resource:hydrogen", Amount: 100}, side_north: "BOTH", o3_p: 0s, o2_p: 0s, input_type: "hbm1201resource:naphtha", side_up: "BOTH", inventory: {Size: 11, Items: [{Slot: 0, id: "hbm1201resource:battery_creative", Count: 1b}, {Slot: 10, id: "hbm1201resource:catalytic_converter", Count: 1b}]}, side_east: "BOTH", o1_type: "hbm1201resource:reformate", o3_type: "hbm1201resource:hydrogen", side_south: "BOTH", input_p: 0s}, formed: 1b, energy: 42000L, energyPriority: 2b}
+

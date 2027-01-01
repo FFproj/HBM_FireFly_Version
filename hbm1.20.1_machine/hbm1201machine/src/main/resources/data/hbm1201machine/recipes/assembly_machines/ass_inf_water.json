@@ -1,0 +1,27 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/aluminium"
+      },
+      "count": 6
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:diamond"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:inf_water",
+    "count": 1
+  },
+  "duration": 100,
+  "power": 100,
+  "fluid_input": {
+    "fluid": "minecraft:water",
+    "amount": 1000
+  }
+}

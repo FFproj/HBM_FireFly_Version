@@ -1,0 +1,7 @@
+{
+  "type": "hbm1201machine:pyrooven",
+  "input_item": { "ingredient": { "item": "hbm1201resource:oil_tar" }, "count": 4 },
+  "output_fluid": { "fluid": "hbm1201resource:hydrogen", "amount": 250 },
+  "output_item": { "item": "hbm1201resource:coke_petroleum", "count": 1 },
+  "duration": 40
+}

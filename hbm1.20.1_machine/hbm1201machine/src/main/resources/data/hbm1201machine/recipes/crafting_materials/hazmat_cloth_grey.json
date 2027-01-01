@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "ICI",
+    " L "
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:plate_iron"
+    },
+    "I": {
+      "item": "hbm1201resource:ingot_rubber"
+    },
+    "C": {
+      "item": "hbm1201resource:hazmat_cloth_red"
+    },
+    "L": {
+      "item": "hbm1201resource:plate_lead"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:hazmat_cloth_grey",
+    "count": 1
+  }
+}

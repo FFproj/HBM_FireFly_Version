@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "hbm1201nuclear:block/anvil_lead"
+    },
+    "facing=west": {
+      "model": "hbm1201nuclear:block/anvil_lead",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "hbm1201nuclear:block/anvil_lead",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "hbm1201nuclear:block/anvil_lead",
+      "y": 270
+    }
+  }
+}

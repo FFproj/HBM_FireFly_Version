@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:mixer",
+  "output": {
+    "fluid": "hbm1201resource:bitumen",
+    "amount": 50,
+    "duration": 20
+  },
+  "solid": {
+    "item": "hbm1201resource:oil_tar"
+  },
+  "solidCount": 1
+}

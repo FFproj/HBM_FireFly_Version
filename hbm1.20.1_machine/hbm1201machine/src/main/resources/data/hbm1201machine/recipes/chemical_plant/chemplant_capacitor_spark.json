@@ -1,0 +1,49 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 100,
+  "power": 100000,
+  "item_inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_cmb"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:powder_spark_mix"
+      },
+      "count": 32
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:pellet_charged"
+      },
+      "count": 32
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_chip_quantum"
+      },
+      "count": 16
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:perfluoromethyl_cold",
+      "amount": 8000
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201resource:capacitor_spark",
+      "count": 1
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "fluid": "hbm1201resource:perfluoromethyl",
+      "amount": 8000
+    }
+  ]
+}

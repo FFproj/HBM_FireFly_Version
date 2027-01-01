@@ -1,0 +1,28 @@
+{
+  "type": "hbm1201machine:electrolysis",
+  "input": "hbm1201resource:redmud",
+  "inputAmount": 450,
+  "duration": 20,
+  "output1": {
+    "fluid": "hbm1201resource:mercury",
+    "amount": 150
+  },
+  "output2": {
+    "fluid": "hbm1201resource:lye",
+    "amount": 50
+  },
+  "byproducts": [
+    {
+      "item": "hbm1201resource:powder_titanium",
+      "count": 3
+    },
+    {
+      "item": "hbm1201resource:powder_iron",
+      "count": 3
+    },
+    {
+      "item": "hbm1201resource:powder_aluminium",
+      "count": 2
+    }
+  ]
+}

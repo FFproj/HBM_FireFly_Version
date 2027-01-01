@@ -1,0 +1,20 @@
+{
+  "name": "Chlorocalcite Solution",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Chlorocalcite solution can be obtained by $(l:machines/chemplant)processing$() chlorocalcite into a liquid. It is used in a long process to produce $(l:fluids/chlorine_gas)chlorine gas$() and calcium powder."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "This process requires converting mixing chlorocalcite solution with $(l:fluids/sulfuric_acid)sulfuric acid$() and flux to obtain mixed chlorocalcite solution. It can then be $(l:machines/fractioning)fractioned$() into colloid and cleaned chlorocalcite solution. By $(l:machines/chemplant)processing$() the cleaned chlorocalcite solution with $(l:fluids/sulfuric_acid)sulfuric acid$() it will produce potassium chloride solution and calcium chloride solution. The potassium chloride solution can be electrolyzed into $(l:fluids/chlorine_gas)chlorine gas$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The calcium chloride is also electrolyzed to produce $(l:fluids/chlorine_gas)chlorine gas$() as well as calcium solution. Lastly, the calcium solution may be $(l:machines/coker)coked$() to produce calcium powder and $(l:fluids/steam)low-pressure steam$()."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Biofuel",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Biofuel can be obtained by combining $(l:fluids/biogas)biogas$() and ethanol in a $(l:machines/chemplant)chemical plant$(). It is primarily used as a combustion $(l:fluids/type_fuels)fuel$() for supplemental power production."
+    }
+  ]
+}

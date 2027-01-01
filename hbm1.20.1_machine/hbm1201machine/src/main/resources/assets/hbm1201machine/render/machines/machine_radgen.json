@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_radgen",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_radgen.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_radgen",
+      "render_type": "cutout",
+      "cull": false
+    }
+  },
+  "static_groups": [
+    "Base",
+    "Glass"
+  ],
+  "animated_groups": [
+    {
+      "group": "Rotor",
+      "pivot": [0.5, 1.5, 0.5],
+      "axis": "Z",
+      "mode": "continuous",
+      "state": "working",
+      "speed": -0.8333
+    },
+    {
+      "group": "Light",
+      "mode": "conditional",
+      "visible_if": "always"
+    }
+  ],
+  "passes": [
+    {
+      "group": "Light",
+      "lighting": "FULLBRIGHT",
+      "emissive": true,
+      "cull": false,
+      "color_state": "aux0"
+    }
+  ],
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

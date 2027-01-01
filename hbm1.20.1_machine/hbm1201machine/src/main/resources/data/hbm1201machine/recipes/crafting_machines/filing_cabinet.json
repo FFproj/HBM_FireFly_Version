@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "PIP",
+    " P "
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:plate_steel"
+    },
+    "I": {
+      "item": "hbm1201resource:plate_polymer"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:filing_cabinet",
+    "count": 1
+  }
+}

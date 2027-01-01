@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IWI",
+    "K K",
+    "W W"
+  ],
+  "key": {
+    "K": {
+      "item": "hbm1201resource:plate_kevlar"
+    },
+    "I": {
+      "item": "hbm1201resource:ingot_polymer"
+    },
+    "W": {
+      "item": "minecraft:white_wool"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:security_legs"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_radar",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_radar.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_radar",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Base"
+  ],
+  "animated_groups": [
+    {
+      "group": "Dish",
+      "pivot": [0.5, 1.6875, 0.5],
+      "axis": "Y",
+      "mode": "CONTINUOUS",
+      "state": "working",
+      "speed": -0.8333333
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_radar.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

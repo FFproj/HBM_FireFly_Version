@@ -1,0 +1,9 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": { "tag": "forge:ores/quartz" },
+  "results": [
+    { "item": "hbm1201resource:powder_quartz", "count": 1 },
+    { "item": "hbm1201resource:powder_quartz", "count": 1 },
+    { "item": "minecraft:gravel", "count": 1 }
+  ]
+}

@@ -1,0 +1,324 @@
+Compiled from "EntityMinerRocket.java"
+public class com.hbm.entity.missile.EntityMinerRocket extends net.minecraft.entity.Entity {
+  public int timer;
+
+  public com.hbm.entity.missile.EntityMinerRocket(net.minecraft.world.World);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #11                 // Method net/minecraft/entity/Entity."<init>":(Lnet/minecraft/world/World;)V
+       5: aload_0
+       6: iconst_0
+       7: putfield      #13                 // Field timer:I
+      10: aload_0
+      11: iconst_1
+      12: putfield      #17                 // Field field_70158_ak:Z
+      15: aload_0
+      16: fconst_1
+      17: ldc           #18                 // float 3.0f
+      19: invokevirtual #22                 // Method func_70105_a:(FF)V
+      22: return
+
+  protected void func_70088_a();
+    Code:
+       0: aload_0
+       1: getfield      #32                 // Field field_70180_af:Lnet/minecraft/entity/DataWatcher;
+       4: bipush        16
+       6: iconst_0
+       7: invokestatic  #38                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      10: invokevirtual #44                 // Method net/minecraft/entity/DataWatcher.func_75682_a:(ILjava/lang/Object;)V
+      13: aload_0
+      14: getfield      #32                 // Field field_70180_af:Lnet/minecraft/entity/DataWatcher;
+      17: bipush        17
+      19: iconst_0
+      20: invokestatic  #38                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      23: invokevirtual #44                 // Method net/minecraft/entity/DataWatcher.func_75682_a:(ILjava/lang/Object;)V
+      26: return
+
+  public void func_70071_h_();
+    Code:
+       0: aload_0
+       1: getfield      #32                 // Field field_70180_af:Lnet/minecraft/entity/DataWatcher;
+       4: bipush        16
+       6: invokevirtual #49                 // Method net/minecraft/entity/DataWatcher.func_75679_c:(I)I
+       9: ifne          19
+      12: aload_0
+      13: ldc2_w        #50                 // double -0.75d
+      16: putfield      #55                 // Field field_70181_x:D
+      19: aload_0
+      20: getfield      #32                 // Field field_70180_af:Lnet/minecraft/entity/DataWatcher;
+      23: bipush        16
+      25: invokevirtual #49                 // Method net/minecraft/entity/DataWatcher.func_75679_c:(I)I
+      28: iconst_1
+      29: if_icmpne     37
+      32: aload_0
+      33: dconst_0
+      34: putfield      #55                 // Field field_70181_x:D
+      37: aload_0
+      38: getfield      #32                 // Field field_70180_af:Lnet/minecraft/entity/DataWatcher;
+      41: bipush        16
+      43: invokevirtual #49                 // Method net/minecraft/entity/DataWatcher.func_75679_c:(I)I
+      46: iconst_2
+      47: if_icmpne     55
+      50: aload_0
+      51: dconst_1
+      52: putfield      #55                 // Field field_70181_x:D
+      55: aload_0
+      56: dconst_0
+      57: putfield      #58                 // Field field_70159_w:D
+      60: aload_0
+      61: dconst_0
+      62: putfield      #61                 // Field field_70179_y:D
+      65: aload_0
+      66: aload_0
+      67: getfield      #64                 // Field field_70165_t:D
+      70: aload_0
+      71: getfield      #58                 // Field field_70159_w:D
+      74: dadd
+      75: aload_0
+      76: getfield      #67                 // Field field_70163_u:D
+      79: aload_0
+      80: getfield      #55                 // Field field_70181_x:D
+      83: dadd
+      84: aload_0
+      85: getfield      #70                 // Field field_70161_v:D
+      88: aload_0
+      89: getfield      #61                 // Field field_70179_y:D
+      92: dadd
+      93: fconst_0
+      94: fconst_0
+      95: invokevirtual #74                 // Method func_70080_a:(DDDFF)V
+      98: aload_0
+      99: getfield      #32                 // Field field_70180_af:Lnet/minecraft/entity/DataWatcher;
+     102: bipush        16
+     104: invokevirtual #49                 // Method net/minecraft/entity/DataWatcher.func_75679_c:(I)I
+     107: ifne          181
+     110: aload_0
+     111: getfield      #77                 // Field field_70170_p:Lnet/minecraft/world/World;
+     114: aload_0
+     115: getfield      #64                 // Field field_70165_t:D
+     118: ldc2_w        #78                 // double 0.5d
+     121: dsub
+     122: d2i
+     123: aload_0
+     124: getfield      #67                 // Field field_70163_u:D
+     127: ldc2_w        #78                 // double 0.5d
+     130: dsub
+     131: d2i
+     132: aload_0
+     133: getfield      #70                 // Field field_70161_v:D
+     136: ldc2_w        #78                 // double 0.5d
+     139: dsub
+     140: d2i
+     141: invokevirtual #85                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     144: getstatic     #91                 // Field com/hbm/blocks/ModBlocks.sat_dock:Lnet/minecraft/block/Block;
+     147: if_acmpne     181
+     150: aload_0
+     151: getfield      #32                 // Field field_70180_af:Lnet/minecraft/entity/DataWatcher;
+     154: bipush        16
+     156: iconst_1
+     157: invokestatic  #38                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     160: invokevirtual #94                 // Method net/minecraft/entity/DataWatcher.func_75692_b:(ILjava/lang/Object;)V
+     163: aload_0
+     164: dconst_0
+     165: putfield      #55                 // Field field_70181_x:D
+     168: aload_0
+     169: aload_0
+     170: getfield      #67                 // Field field_70163_u:D
+     173: d2i
+     174: i2d
+     175: putfield      #67                 // Field field_70163_u:D
+     178: goto          281
+     181: aload_0
+     182: getfield      #77                 // Field field_70170_p:Lnet/minecraft/world/World;
+     185: aload_0
+     186: getfield      #64                 // Field field_70165_t:D
+     189: ldc2_w        #78                 // double 0.5d
+     192: dsub
+     193: d2i
+     194: aload_0
+     195: getfield      #67                 // Field field_70163_u:D
+     198: dconst_1
+     199: dadd
+     200: d2i
+     201: aload_0
+     202: getfield      #70                 // Field field_70161_v:D
+     205: ldc2_w        #78                 // double 0.5d
+     208: dsub
+     209: d2i
+     210: invokevirtual #85                 // Method net/minecraft/world/World.func_147439_a:(III)Lnet/minecraft/block/Block;
+     213: invokevirtual #100                // Method net/minecraft/block/Block.func_149688_o:()Lnet/minecraft/block/material/Material;
+     216: getstatic     #106                // Field net/minecraft/block/material/Material.field_151579_a:Lnet/minecraft/block/material/Material;
+     219: if_acmpeq     281
+     222: aload_0
+     223: getfield      #77                 // Field field_70170_p:Lnet/minecraft/world/World;
+     226: getfield      #109                // Field net/minecraft/world/World.field_72995_K:Z
+     229: ifne          281
+     232: aload_0
+     233: getfield      #32                 // Field field_70180_af:Lnet/minecraft/entity/DataWatcher;
+     236: bipush        16
+     238: invokevirtual #49                 // Method net/minecraft/entity/DataWatcher.func_75679_c:(I)I
+     241: iconst_1
+     242: if_icmpeq     281
+     245: aload_0
+     246: invokevirtual #112                // Method func_70106_y:()V
+     249: aload_0
+     250: getfield      #77                 // Field field_70170_p:Lnet/minecraft/world/World;
+     253: aload_0
+     254: getfield      #64                 // Field field_70165_t:D
+     257: ldc2_w        #78                 // double 0.5d
+     260: dsub
+     261: aload_0
+     262: getfield      #67                 // Field field_70163_u:D
+     265: aload_0
+     266: getfield      #70                 // Field field_70161_v:D
+     269: ldc2_w        #78                 // double 0.5d
+     272: dsub
+     273: ldc           #113                // float 10.0f
+     275: iconst_1
+     276: iconst_0
+     277: iconst_1
+     278: invokestatic  #119                // Method com/hbm/explosion/ExplosionLarge.explodeFire:(Lnet/minecraft/world/World;DDDFZZZ)V
+     281: aload_0
+     282: getfield      #32                 // Field field_70180_af:Lnet/minecraft/entity/DataWatcher;
+     285: bipush        16
+     287: invokevirtual #49                 // Method net/minecraft/entity/DataWatcher.func_75679_c:(I)I
+     290: iconst_1
+     291: if_icmpne     383
+     294: aload_0
+     295: getfield      #77                 // Field field_70170_p:Lnet/minecraft/world/World;
+     298: getfield      #109                // Field net/minecraft/world/World.field_72995_K:Z
+     301: ifne          351
+     304: aload_0
+     305: getfield      #122                // Field field_70173_aa:I
+     308: iconst_4
+     309: irem
+     310: ifne          351
+     313: aload_0
+     314: getfield      #77                 // Field field_70170_p:Lnet/minecraft/world/World;
+     317: aload_0
+     318: getfield      #64                 // Field field_70165_t:D
+     321: aload_0
+     322: getfield      #67                 // Field field_70163_u:D
+     325: aload_0
+     326: getfield      #70                 // Field field_70161_v:D
+     329: iconst_1
+     330: aload_0
+     331: getfield      #126                // Field field_70146_Z:Ljava/util/Random;
+     334: iconst_3
+     335: invokevirtual #131                // Method java/util/Random.nextInt:(I)I
+     338: iadd
+     339: dconst_1
+     340: aload_0
+     341: getfield      #126                // Field field_70146_Z:Ljava/util/Random;
+     344: invokevirtual #135                // Method java/util/Random.nextGaussian:()D
+     347: dadd
+     348: invokestatic  #139                // Method com/hbm/explosion/ExplosionLarge.spawnShock:(Lnet/minecraft/world/World;DDDID)V
+     351: aload_0
+     352: dup
+     353: getfield      #13                 // Field timer:I
+     356: iconst_1
+     357: iadd
+     358: putfield      #13                 // Field timer:I
+     361: aload_0
+     362: getfield      #13                 // Field timer:I
+     365: bipush        100
+     367: if_icmple     383
+     370: aload_0
+     371: getfield      #32                 // Field field_70180_af:Lnet/minecraft/entity/DataWatcher;
+     374: bipush        16
+     376: iconst_2
+     377: invokestatic  #38                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     380: invokevirtual #94                 // Method net/minecraft/entity/DataWatcher.func_75692_b:(ILjava/lang/Object;)V
+     383: aload_0
+     384: getfield      #32                 // Field field_70180_af:Lnet/minecraft/entity/DataWatcher;
+     387: bipush        16
+     389: invokevirtual #49                 // Method net/minecraft/entity/DataWatcher.func_75679_c:(I)I
+     392: iconst_1
+     393: if_icmpeq     443
+     396: aload_0
+     397: getfield      #77                 // Field field_70170_p:Lnet/minecraft/world/World;
+     400: getfield      #109                // Field net/minecraft/world/World.field_72995_K:Z
+     403: ifne          443
+     406: aload_0
+     407: getfield      #122                // Field field_70173_aa:I
+     410: iconst_2
+     411: irem
+     412: ifne          443
+     415: aload_0
+     416: getfield      #77                 // Field field_70170_p:Lnet/minecraft/world/World;
+     419: aload_0
+     420: getfield      #64                 // Field field_70165_t:D
+     423: aload_0
+     424: getfield      #67                 // Field field_70163_u:D
+     427: ldc2_w        #78                 // double 0.5d
+     430: dsub
+     431: aload_0
+     432: getfield      #70                 // Field field_70161_v:D
+     435: dconst_0
+     436: ldc2_w        #140                // double -1.0d
+     439: dconst_0
+     440: invokestatic  #147                // Method com/hbm/util/ParticleUtil.spawnGasFlame:(Lnet/minecraft/world/World;DDDDDD)V
+     443: aload_0
+     444: getfield      #32                 // Field field_70180_af:Lnet/minecraft/entity/DataWatcher;
+     447: bipush        16
+     449: invokevirtual #49                 // Method net/minecraft/entity/DataWatcher.func_75679_c:(I)I
+     452: iconst_2
+     453: if_icmpne     471
+     456: aload_0
+     457: getfield      #67                 // Field field_70163_u:D
+     460: ldc2_w        #148                // double 300.0d
+     463: dcmpl
+     464: ifle          471
+     467: aload_0
+     468: invokevirtual #112                // Method func_70106_y:()V
+     471: return
+
+  protected void func_70037_a(net.minecraft.nbt.NBTTagCompound);
+    Code:
+       0: aload_0
+       1: getfield      #32                 // Field field_70180_af:Lnet/minecraft/entity/DataWatcher;
+       4: bipush        16
+       6: aload_1
+       7: ldc           #153                // String mode
+       9: invokevirtual #159                // Method net/minecraft/nbt/NBTTagCompound.func_74762_e:(Ljava/lang/String;)I
+      12: invokestatic  #38                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      15: invokevirtual #94                 // Method net/minecraft/entity/DataWatcher.func_75692_b:(ILjava/lang/Object;)V
+      18: aload_0
+      19: getfield      #32                 // Field field_70180_af:Lnet/minecraft/entity/DataWatcher;
+      22: bipush        17
+      24: aload_1
+      25: ldc           #161                // String sat
+      27: invokevirtual #159                // Method net/minecraft/nbt/NBTTagCompound.func_74762_e:(Ljava/lang/String;)I
+      30: invokestatic  #38                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      33: invokevirtual #94                 // Method net/minecraft/entity/DataWatcher.func_75692_b:(ILjava/lang/Object;)V
+      36: aload_0
+      37: aload_1
+      38: ldc           #162                // String timer
+      40: invokevirtual #159                // Method net/minecraft/nbt/NBTTagCompound.func_74762_e:(Ljava/lang/String;)I
+      43: putfield      #13                 // Field timer:I
+      46: return
+
+  protected void func_70014_b(net.minecraft.nbt.NBTTagCompound);
+    Code:
+       0: aload_1
+       1: ldc           #153                // String mode
+       3: aload_0
+       4: getfield      #32                 // Field field_70180_af:Lnet/minecraft/entity/DataWatcher;
+       7: bipush        16
+       9: invokevirtual #49                 // Method net/minecraft/entity/DataWatcher.func_75679_c:(I)I
+      12: invokevirtual #169                // Method net/minecraft/nbt/NBTTagCompound.func_74768_a:(Ljava/lang/String;I)V
+      15: aload_1
+      16: ldc           #161                // String sat
+      18: aload_0
+      19: getfield      #32                 // Field field_70180_af:Lnet/minecraft/entity/DataWatcher;
+      22: bipush        17
+      24: invokevirtual #49                 // Method net/minecraft/entity/DataWatcher.func_75679_c:(I)I
+      27: invokevirtual #169                // Method net/minecraft/nbt/NBTTagCompound.func_74768_a:(Ljava/lang/String;I)V
+      30: aload_1
+      31: ldc           #162                // String timer
+      33: aload_0
+      34: getfield      #13                 // Field timer:I
+      37: invokevirtual #169                // Method net/minecraft/nbt/NBTTagCompound.func_74768_a:(Ljava/lang/String;I)V
+      40: return
+}

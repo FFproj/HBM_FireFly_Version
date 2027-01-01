@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IRI",
+    "CTC",
+    "IRI"
+  ],
+  "key": {
+    "I": {
+      "item": "hbm1201resource:plate_polymer"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "item": "hbm1201resource:wire_mingrade"
+    },
+    "T": {
+      "item": "hbm1201resource:coil_tungsten"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:machine_detector",
+    "count": 1
+  }
+}

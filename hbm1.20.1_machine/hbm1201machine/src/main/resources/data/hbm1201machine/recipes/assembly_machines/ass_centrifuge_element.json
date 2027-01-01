@@ -1,0 +1,28 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_dura"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_titanium"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:motor"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:centrifuge_element"
+  },
+  "duration": 100,
+  "power": 100
+}

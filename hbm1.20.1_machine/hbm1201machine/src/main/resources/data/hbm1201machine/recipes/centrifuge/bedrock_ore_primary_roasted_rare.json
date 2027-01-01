@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_primary_roasted_rare"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:fragment_cobalt",
+      "count": 5
+    },
+    {
+      "item": "hbm1201resource:fragment_rareearth",
+      "count": 5
+    }
+  ]
+}

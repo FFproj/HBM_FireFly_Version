@@ -1,0 +1,28 @@
+Changed the block at 0, -60, 4
+
+Test passed
+
+Changed the block at 4, -60, 4
+
+Test passed
+
+Changed the block at 8, -60, 4
+
+Test passed
+
+Changed the block at 12, -60, 4
+
+Changed the block at 13, -60, 4
+
+Test failed
+
+[hbm] recipe hbm1201machine:crafting_deco/fence_metal present=true
+
+[hbm] hbm1201machine:fence_metal visible=true
+
+[hbm] hbm1201machine:meteor_pillar visible=true
+
+[hbm] hbm1201machine:meteor_battery visible=true
+
+Stopping the server
+

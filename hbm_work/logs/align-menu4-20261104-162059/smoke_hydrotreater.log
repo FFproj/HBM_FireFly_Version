@@ -1,0 +1,20 @@
+[hydrotreater] starting dedicated server (log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/hydrotreater-server-smoke-20261104-162300.log)
+[hydrotreater] forceload + place machines
+[hydrotreater] with catalyst (20,150,20)
+20, 150, 20 has the following block data: {x: 20, FilterSlot: {Size: 1, Items: []}, y: 150, z: 20, id: "hbm1201machine:machine", behavior: {t3_p: 0s, inventory: {Size: 11, Items: [{Slot: 10, id: "hbm1201resource:catalytic_converter", Count: 1b}]}, t2_type: "hbm1201resource:oil_ds", t0_type: "hbm1201resource:oil", t3_type: "hbm1201resource:sourgas", t0_p: 0s, t2_p: 0s, t1_p: 1s, t0: {FluidName: "hbm1201resource:oil", Amount: 59900}, t1_type: "hbm1201resource:hydrogen", t1: {FluidName: "hbm1201resource:hydrogen", Amount: 63795}, t2: {FluidName: "hbm1201resource:oil_ds", Amount: 3690}, t3: {FluidName: "hbm1201resource:sourgas", Amount: 615}}, formed: 1b, energy: 180000L, energyPriority: 2b}
+[hydrotreater] without catalyst (44,150,44)
+44, 150, 44 has the following block data: {x: 44, FilterSlot: {Size: 1, Items: []}, y: 150, z: 44, id: "hbm1201machine:machine", behavior: {t0_type: "hbm1201resource:oil", t3_type: "hbm1201resource:sourgas", t3_p: 0s, t0_p: 0s, t2_p: 0s, t1_p: 1s, inventory: {Size: 11, Items: []}, t0: {FluidName: "hbm1201resource:oil", Amount: 64000}, t1_type: "hbm1201resource:hydrogen", t1: {FluidName: "hbm1201resource:hydrogen", Amount: 64000}, t2_type: "hbm1201resource:oil_ds"}, formed: 1b, energy: 1000000L, energyPriority: 2b}
+[hydrotreater] checking server log
+  PASS  server reached Done (
+  PASS  no recipe parse errors
+  PASS  oil -> desulfated oil
+  PASS  oil -> sour gas
+  PASS  hydrogen consumed at pressure 1
+  PASS  catalyst machine consumed energy
+  PASS  no catalyst -> no desulfated oil
+  PASS  no catalyst -> no sour gas
+  PASS  no catalyst -> energy untouched
+  PASS  both machines formed
+  PASS  hydrotreater menu uses MenuDataBuilder
+[hydrotreater] log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/hydrotreater-server-smoke-20261104-162300.log
+[hydrotreater] PASS

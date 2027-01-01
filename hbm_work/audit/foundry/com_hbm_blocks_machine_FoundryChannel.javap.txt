@@ -1,0 +1,690 @@
+Compiled from "FoundryChannel.java"
+public class com.hbm.blocks.machine.FoundryChannel extends net.minecraft.block.BlockContainer implements api.hbm.block.ICrucibleAcceptor {
+  public net.minecraft.util.IIcon iconTop;
+
+  public net.minecraft.util.IIcon iconSide;
+
+  public net.minecraft.util.IIcon iconBottom;
+
+  public net.minecraft.util.IIcon iconInner;
+
+  public net.minecraft.util.IIcon iconLava;
+
+  public static int renderID;
+
+  public com.hbm.blocks.machine.FoundryChannel();
+    Code:
+       0: aload_0
+       1: getstatic     #35                 // Field net/minecraft/block/material/Material.field_151576_e:Lnet/minecraft/block/material/Material;
+       4: invokespecial #38                 // Method net/minecraft/block/BlockContainer."<init>":(Lnet/minecraft/block/material/Material;)V
+       7: return
+
+  public void func_149651_a(net.minecraft.client.renderer.texture.IIconRegister);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #44                 // Method net/minecraft/block/BlockContainer.func_149651_a:(Lnet/minecraft/client/renderer/texture/IIconRegister;)V
+       5: aload_0
+       6: aload_1
+       7: ldc           #46                 // String hbm:foundry_channel_top
+       9: invokeinterface #52,  2           // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      14: putfield      #54                 // Field iconTop:Lnet/minecraft/util/IIcon;
+      17: aload_0
+      18: aload_1
+      19: ldc           #56                 // String hbm:foundry_channel_side
+      21: invokeinterface #52,  2           // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      26: putfield      #58                 // Field iconSide:Lnet/minecraft/util/IIcon;
+      29: aload_0
+      30: aload_1
+      31: ldc           #60                 // String hbm:foundry_channel_bottom
+      33: invokeinterface #52,  2           // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      38: putfield      #62                 // Field iconBottom:Lnet/minecraft/util/IIcon;
+      41: aload_0
+      42: aload_1
+      43: ldc           #64                 // String hbm:foundry_channel_inner
+      45: invokeinterface #52,  2           // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      50: putfield      #66                 // Field iconInner:Lnet/minecraft/util/IIcon;
+      53: aload_0
+      54: aload_1
+      55: ldc           #68                 // String hbm:lava_gray
+      57: invokeinterface #52,  2           // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      62: putfield      #70                 // Field iconLava:Lnet/minecraft/util/IIcon;
+      65: return
+
+  public boolean func_149646_a(net.minecraft.world.IBlockAccess, int, int, int, int);
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public net.minecraft.tileentity.TileEntity func_149915_a(net.minecraft.world.World, int);
+    Code:
+       0: new           #84                 // class com/hbm/tileentity/machine/TileEntityFoundryChannel
+       3: dup
+       4: invokespecial #86                 // Method com/hbm/tileentity/machine/TileEntityFoundryChannel."<init>":()V
+       7: areturn
+
+  public void func_149743_a(net.minecraft.world.World, int, int, int, net.minecraft.util.AxisAlignedBB, java.util.List, net.minecraft.entity.Entity);
+    Code:
+       0: new           #92                 // class java/util/ArrayList
+       3: dup
+       4: invokespecial #93                 // Method java/util/ArrayList."<init>":()V
+       7: astore        8
+       9: aload         8
+      11: iload_2
+      12: i2d
+      13: ldc2_w        #94                 // double 0.3125d
+      16: dadd
+      17: iload_3
+      18: i2d
+      19: iload         4
+      21: i2d
+      22: ldc2_w        #94                 // double 0.3125d
+      25: dadd
+      26: iload_2
+      27: i2d
+      28: ldc2_w        #96                 // double 0.6875d
+      31: dadd
+      32: iload_3
+      33: i2d
+      34: ldc2_w        #98                 // double 0.5d
+      37: dadd
+      38: iload         4
+      40: i2d
+      41: ldc2_w        #96                 // double 0.6875d
+      44: dadd
+      45: invokestatic  #105                // Method net/minecraft/util/AxisAlignedBB.func_72330_a:(DDDDDD)Lnet/minecraft/util/AxisAlignedBB;
+      48: invokeinterface #111,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      53: pop
+      54: aload_0
+      55: aload_1
+      56: iload_2
+      57: iload_3
+      58: iload         4
+      60: getstatic     #117                // Field com/hbm/lib/Library.POS_X:Lnet/minecraftforge/common/util/ForgeDirection;
+      63: invokevirtual #121                // Method canConnectTo:(Lnet/minecraft/world/IBlockAccess;IIILnet/minecraftforge/common/util/ForgeDirection;)Z
+      66: ifeq          112
+      69: aload         8
+      71: iload_2
+      72: i2d
+      73: ldc2_w        #96                 // double 0.6875d
+      76: dadd
+      77: iload_3
+      78: i2d
+      79: iload         4
+      81: i2d
+      82: ldc2_w        #94                 // double 0.3125d
+      85: dadd
+      86: iload_2
+      87: i2d
+      88: dconst_1
+      89: dadd
+      90: iload_3
+      91: i2d
+      92: ldc2_w        #98                 // double 0.5d
+      95: dadd
+      96: iload         4
+      98: i2d
+      99: ldc2_w        #96                 // double 0.6875d
+     102: dadd
+     103: invokestatic  #105                // Method net/minecraft/util/AxisAlignedBB.func_72330_a:(DDDDDD)Lnet/minecraft/util/AxisAlignedBB;
+     106: invokeinterface #111,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     111: pop
+     112: aload_0
+     113: aload_1
+     114: iload_2
+     115: iload_3
+     116: iload         4
+     118: getstatic     #124                // Field com/hbm/lib/Library.NEG_X:Lnet/minecraftforge/common/util/ForgeDirection;
+     121: invokevirtual #121                // Method canConnectTo:(Lnet/minecraft/world/IBlockAccess;IIILnet/minecraftforge/common/util/ForgeDirection;)Z
+     124: ifeq          168
+     127: aload         8
+     129: iload_2
+     130: i2d
+     131: iload_3
+     132: i2d
+     133: iload         4
+     135: i2d
+     136: ldc2_w        #94                 // double 0.3125d
+     139: dadd
+     140: iload_2
+     141: i2d
+     142: ldc2_w        #94                 // double 0.3125d
+     145: dadd
+     146: iload_3
+     147: i2d
+     148: ldc2_w        #98                 // double 0.5d
+     151: dadd
+     152: iload         4
+     154: i2d
+     155: ldc2_w        #96                 // double 0.6875d
+     158: dadd
+     159: invokestatic  #105                // Method net/minecraft/util/AxisAlignedBB.func_72330_a:(DDDDDD)Lnet/minecraft/util/AxisAlignedBB;
+     162: invokeinterface #111,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     167: pop
+     168: aload_0
+     169: aload_1
+     170: iload_2
+     171: iload_3
+     172: iload         4
+     174: getstatic     #127                // Field com/hbm/lib/Library.POS_Z:Lnet/minecraftforge/common/util/ForgeDirection;
+     177: invokevirtual #121                // Method canConnectTo:(Lnet/minecraft/world/IBlockAccess;IIILnet/minecraftforge/common/util/ForgeDirection;)Z
+     180: ifeq          226
+     183: aload         8
+     185: iload_2
+     186: i2d
+     187: ldc2_w        #94                 // double 0.3125d
+     190: dadd
+     191: iload_3
+     192: i2d
+     193: iload         4
+     195: i2d
+     196: ldc2_w        #96                 // double 0.6875d
+     199: dadd
+     200: iload_2
+     201: i2d
+     202: ldc2_w        #96                 // double 0.6875d
+     205: dadd
+     206: iload_3
+     207: i2d
+     208: ldc2_w        #98                 // double 0.5d
+     211: dadd
+     212: iload         4
+     214: i2d
+     215: dconst_1
+     216: dadd
+     217: invokestatic  #105                // Method net/minecraft/util/AxisAlignedBB.func_72330_a:(DDDDDD)Lnet/minecraft/util/AxisAlignedBB;
+     220: invokeinterface #111,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     225: pop
+     226: aload_0
+     227: aload_1
+     228: iload_2
+     229: iload_3
+     230: iload         4
+     232: getstatic     #130                // Field com/hbm/lib/Library.NEG_Z:Lnet/minecraftforge/common/util/ForgeDirection;
+     235: invokevirtual #121                // Method canConnectTo:(Lnet/minecraft/world/IBlockAccess;IIILnet/minecraftforge/common/util/ForgeDirection;)Z
+     238: ifeq          282
+     241: aload         8
+     243: iload_2
+     244: i2d
+     245: ldc2_w        #94                 // double 0.3125d
+     248: dadd
+     249: iload_3
+     250: i2d
+     251: iload         4
+     253: i2d
+     254: iload_2
+     255: i2d
+     256: ldc2_w        #96                 // double 0.6875d
+     259: dadd
+     260: iload_3
+     261: i2d
+     262: ldc2_w        #98                 // double 0.5d
+     265: dadd
+     266: iload         4
+     268: i2d
+     269: ldc2_w        #94                 // double 0.3125d
+     272: dadd
+     273: invokestatic  #105                // Method net/minecraft/util/AxisAlignedBB.func_72330_a:(DDDDDD)Lnet/minecraft/util/AxisAlignedBB;
+     276: invokeinterface #111,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     281: pop
+     282: aload         8
+     284: invokeinterface #134,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     289: astore        9
+     291: aload         9
+     293: invokeinterface #140,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     298: ifeq          336
+     301: aload         9
+     303: invokeinterface #144,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     308: checkcast     #101                // class net/minecraft/util/AxisAlignedBB
+     311: astore        10
+     313: aload         5
+     315: aload         10
+     317: invokevirtual #148                // Method net/minecraft/util/AxisAlignedBB.func_72326_a:(Lnet/minecraft/util/AxisAlignedBB;)Z
+     320: ifeq          333
+     323: aload         6
+     325: aload         10
+     327: invokeinterface #111,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     332: pop
+     333: goto          291
+     336: return
+
+  public net.minecraft.util.AxisAlignedBB func_149668_a(net.minecraft.world.World, int, int, int);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: iload_3
+       4: iload         4
+       6: invokevirtual #163                // Method func_149719_a:(Lnet/minecraft/world/IBlockAccess;III)V
+       9: iload_2
+      10: i2d
+      11: aload_0
+      12: getfield      #167                // Field field_149759_B:D
+      15: dadd
+      16: iload_3
+      17: i2d
+      18: aload_0
+      19: getfield      #170                // Field field_149760_C:D
+      22: dadd
+      23: iload         4
+      25: i2d
+      26: aload_0
+      27: getfield      #173                // Field field_149754_D:D
+      30: dadd
+      31: iload_2
+      32: i2d
+      33: aload_0
+      34: getfield      #176                // Field field_149755_E:D
+      37: dadd
+      38: iload_3
+      39: i2d
+      40: aload_0
+      41: getfield      #179                // Field field_149756_F:D
+      44: dadd
+      45: iload         4
+      47: i2d
+      48: aload_0
+      49: getfield      #182                // Field field_149757_G:D
+      52: dadd
+      53: invokestatic  #105                // Method net/minecraft/util/AxisAlignedBB.func_72330_a:(DDDDDD)Lnet/minecraft/util/AxisAlignedBB;
+      56: areturn
+
+  public net.minecraft.util.AxisAlignedBB func_149633_g(net.minecraft.world.World, int, int, int);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: iload_3
+       4: iload         4
+       6: invokevirtual #163                // Method func_149719_a:(Lnet/minecraft/world/IBlockAccess;III)V
+       9: iload_2
+      10: i2d
+      11: aload_0
+      12: getfield      #167                // Field field_149759_B:D
+      15: dadd
+      16: iload_3
+      17: i2d
+      18: aload_0
+      19: getfield      #170                // Field field_149760_C:D
+      22: dadd
+      23: iload         4
+      25: i2d
+      26: aload_0
+      27: getfield      #173                // Field field_149754_D:D
+      30: dadd
+      31: iload_2
+      32: i2d
+      33: aload_0
+      34: getfield      #176                // Field field_149755_E:D
+      37: dadd
+      38: iload_3
+      39: i2d
+      40: aload_0
+      41: getfield      #179                // Field field_149756_F:D
+      44: dadd
+      45: iload         4
+      47: i2d
+      48: aload_0
+      49: getfield      #182                // Field field_149757_G:D
+      52: dadd
+      53: invokestatic  #105                // Method net/minecraft/util/AxisAlignedBB.func_72330_a:(DDDDDD)Lnet/minecraft/util/AxisAlignedBB;
+      56: areturn
+
+  public void func_149719_a(net.minecraft.world.IBlockAccess, int, int, int);
+    Code:
+       0: aload_0
+       1: aload_0
+       2: aload_1
+       3: iload_2
+       4: iload_3
+       5: iload         4
+       7: getstatic     #124                // Field com/hbm/lib/Library.NEG_X:Lnet/minecraftforge/common/util/ForgeDirection;
+      10: invokevirtual #121                // Method canConnectTo:(Lnet/minecraft/world/IBlockAccess;IIILnet/minecraftforge/common/util/ForgeDirection;)Z
+      13: ifeq          20
+      16: fconst_0
+      17: goto          22
+      20: ldc           #184                // float 0.3125f
+      22: fconst_0
+      23: aload_0
+      24: aload_1
+      25: iload_2
+      26: iload_3
+      27: iload         4
+      29: getstatic     #130                // Field com/hbm/lib/Library.NEG_Z:Lnet/minecraftforge/common/util/ForgeDirection;
+      32: invokevirtual #121                // Method canConnectTo:(Lnet/minecraft/world/IBlockAccess;IIILnet/minecraftforge/common/util/ForgeDirection;)Z
+      35: ifeq          42
+      38: fconst_0
+      39: goto          44
+      42: ldc           #184                // float 0.3125f
+      44: aload_0
+      45: aload_1
+      46: iload_2
+      47: iload_3
+      48: iload         4
+      50: getstatic     #117                // Field com/hbm/lib/Library.POS_X:Lnet/minecraftforge/common/util/ForgeDirection;
+      53: invokevirtual #121                // Method canConnectTo:(Lnet/minecraft/world/IBlockAccess;IIILnet/minecraftforge/common/util/ForgeDirection;)Z
+      56: ifeq          63
+      59: fconst_1
+      60: goto          65
+      63: ldc           #187                // float 0.6875f
+      65: ldc           #188                // float 0.5f
+      67: aload_0
+      68: aload_1
+      69: iload_2
+      70: iload_3
+      71: iload         4
+      73: getstatic     #127                // Field com/hbm/lib/Library.POS_Z:Lnet/minecraftforge/common/util/ForgeDirection;
+      76: invokevirtual #121                // Method canConnectTo:(Lnet/minecraft/world/IBlockAccess;IIILnet/minecraftforge/common/util/ForgeDirection;)Z
+      79: ifeq          86
+      82: fconst_1
+      83: goto          88
+      86: ldc           #187                // float 0.6875f
+      88: invokevirtual #192                // Method func_149676_a:(FFFFFF)V
+      91: return
+
+  public boolean canAcceptPartialPour(net.minecraft.world.World, int, int, int, double, double, double, net.minecraftforge.common.util.ForgeDirection, com.hbm.inventory.material.Mats$MaterialStack);
+    Code:
+       0: aload_1
+       1: iload_2
+       2: iload_3
+       3: iload         4
+       5: invokevirtual #200                // Method net/minecraft/world/World.func_147438_o:(III)Lnet/minecraft/tileentity/TileEntity;
+       8: checkcast     #6                  // class api/hbm/block/ICrucibleAcceptor
+      11: aload_1
+      12: iload_2
+      13: iload_3
+      14: iload         4
+      16: dload         5
+      18: dload         7
+      20: dload         9
+      22: aload         11
+      24: aload         12
+      26: invokeinterface #202,  13         // InterfaceMethod api/hbm/block/ICrucibleAcceptor.canAcceptPartialPour:(Lnet/minecraft/world/World;IIIDDDLnet/minecraftforge/common/util/ForgeDirection;Lcom/hbm/inventory/material/Mats$MaterialStack;)Z
+      31: ireturn
+
+  public com.hbm.inventory.material.Mats$MaterialStack pour(net.minecraft.world.World, int, int, int, double, double, double, net.minecraftforge.common.util.ForgeDirection, com.hbm.inventory.material.Mats$MaterialStack);
+    Code:
+       0: aload_1
+       1: iload_2
+       2: iload_3
+       3: iload         4
+       5: invokevirtual #200                // Method net/minecraft/world/World.func_147438_o:(III)Lnet/minecraft/tileentity/TileEntity;
+       8: checkcast     #6                  // class api/hbm/block/ICrucibleAcceptor
+      11: aload_1
+      12: iload_2
+      13: iload_3
+      14: iload         4
+      16: dload         5
+      18: dload         7
+      20: dload         9
+      22: aload         11
+      24: aload         12
+      26: invokeinterface #211,  13         // InterfaceMethod api/hbm/block/ICrucibleAcceptor.pour:(Lnet/minecraft/world/World;IIIDDDLnet/minecraftforge/common/util/ForgeDirection;Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/material/Mats$MaterialStack;
+      31: areturn
+
+  public boolean canAcceptPartialFlow(net.minecraft.world.World, int, int, int, net.minecraftforge.common.util.ForgeDirection, com.hbm.inventory.material.Mats$MaterialStack);
+    Code:
+       0: aload_1
+       1: iload_2
+       2: iload_3
+       3: iload         4
+       5: invokevirtual #200                // Method net/minecraft/world/World.func_147438_o:(III)Lnet/minecraft/tileentity/TileEntity;
+       8: checkcast     #6                  // class api/hbm/block/ICrucibleAcceptor
+      11: aload_1
+      12: iload_2
+      13: iload_3
+      14: iload         4
+      16: aload         5
+      18: aload         6
+      20: invokeinterface #215,  7          // InterfaceMethod api/hbm/block/ICrucibleAcceptor.canAcceptPartialFlow:(Lnet/minecraft/world/World;IIILnet/minecraftforge/common/util/ForgeDirection;Lcom/hbm/inventory/material/Mats$MaterialStack;)Z
+      25: ireturn
+
+  public com.hbm.inventory.material.Mats$MaterialStack flow(net.minecraft.world.World, int, int, int, net.minecraftforge.common.util.ForgeDirection, com.hbm.inventory.material.Mats$MaterialStack);
+    Code:
+       0: aload_1
+       1: iload_2
+       2: iload_3
+       3: iload         4
+       5: invokevirtual #200                // Method net/minecraft/world/World.func_147438_o:(III)Lnet/minecraft/tileentity/TileEntity;
+       8: checkcast     #6                  // class api/hbm/block/ICrucibleAcceptor
+      11: aload_1
+      12: iload_2
+      13: iload_3
+      14: iload         4
+      16: aload         5
+      18: aload         6
+      20: invokeinterface #219,  7          // InterfaceMethod api/hbm/block/ICrucibleAcceptor.flow:(Lnet/minecraft/world/World;IIILnet/minecraftforge/common/util/ForgeDirection;Lcom/hbm/inventory/material/Mats$MaterialStack;)Lcom/hbm/inventory/material/Mats$MaterialStack;
+      25: areturn
+
+  public boolean canConnectTo(net.minecraft.world.IBlockAccess, int, int, int, net.minecraftforge.common.util.ForgeDirection);
+    Code:
+       0: aload         5
+       2: getstatic     #224                // Field net/minecraftforge/common/util/ForgeDirection.UP:Lnet/minecraftforge/common/util/ForgeDirection;
+       5: if_acmpeq     24
+       8: aload         5
+      10: getstatic     #227                // Field net/minecraftforge/common/util/ForgeDirection.DOWN:Lnet/minecraftforge/common/util/ForgeDirection;
+      13: if_acmpeq     24
+      16: aload         5
+      18: getstatic     #230                // Field net/minecraftforge/common/util/ForgeDirection.UNKNOWN:Lnet/minecraftforge/common/util/ForgeDirection;
+      21: if_acmpne     26
+      24: iconst_0
+      25: ireturn
+      26: aload_1
+      27: iload_2
+      28: aload         5
+      30: getfield      #233                // Field net/minecraftforge/common/util/ForgeDirection.offsetX:I
+      33: iadd
+      34: iload_3
+      35: iload         4
+      37: aload         5
+      39: getfield      #236                // Field net/minecraftforge/common/util/ForgeDirection.offsetZ:I
+      42: iadd
+      43: invokeinterface #240,  4          // InterfaceMethod net/minecraft/world/IBlockAccess.func_147439_a:(III)Lnet/minecraft/block/Block;
+      48: astore        6
+      50: aload_1
+      51: iload_2
+      52: aload         5
+      54: getfield      #233                // Field net/minecraftforge/common/util/ForgeDirection.offsetX:I
+      57: iadd
+      58: iload_3
+      59: iload         4
+      61: aload         5
+      63: getfield      #236                // Field net/minecraftforge/common/util/ForgeDirection.offsetZ:I
+      66: iadd
+      67: invokeinterface #244,  4          // InterfaceMethod net/minecraft/world/IBlockAccess.func_72805_g:(III)I
+      72: istore        7
+      74: aload         6
+      76: getstatic     #250                // Field com/hbm/blocks/ModBlocks.foundry_outlet:Lnet/minecraft/block/Block;
+      79: if_acmpeq     90
+      82: aload         6
+      84: getstatic     #253                // Field com/hbm/blocks/ModBlocks.foundry_slagtap:Lnet/minecraft/block/Block;
+      87: if_acmpne     102
+      90: iload         7
+      92: aload         5
+      94: invokevirtual #259                // Method net/minecraftforge/common/util/ForgeDirection.ordinal:()I
+      97: if_icmpne     102
+     100: iconst_1
+     101: ireturn
+     102: aload         6
+     104: getstatic     #262                // Field com/hbm/blocks/ModBlocks.foundry_channel:Lnet/minecraft/block/Block;
+     107: if_acmpeq     118
+     110: aload         6
+     112: getstatic     #265                // Field com/hbm/blocks/ModBlocks.foundry_mold:Lnet/minecraft/block/Block;
+     115: if_acmpne     122
+     118: iconst_1
+     119: goto          123
+     122: iconst_0
+     123: ireturn
+
+  public int func_149645_b();
+    Code:
+       0: getstatic     #270                // Field renderID:I
+       3: ireturn
+
+  public boolean func_149662_c();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public boolean func_149686_d();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public boolean func_149727_a(net.minecraft.world.World, int, int, int, net.minecraft.entity.player.EntityPlayer, int, float, float, float);
+    Code:
+       0: aload_1
+       1: getfield      #278                // Field net/minecraft/world/World.field_72995_K:Z
+       4: ifeq          9
+       7: iconst_1
+       8: ireturn
+       9: aload_1
+      10: iload_2
+      11: iload_3
+      12: iload         4
+      14: invokevirtual #200                // Method net/minecraft/world/World.func_147438_o:(III)Lnet/minecraft/tileentity/TileEntity;
+      17: checkcast     #84                 // class com/hbm/tileentity/machine/TileEntityFoundryChannel
+      20: astore        10
+      22: aload         5
+      24: invokevirtual #284                // Method net/minecraft/entity/player/EntityPlayer.func_70694_bm:()Lnet/minecraft/item/ItemStack;
+      27: ifnull        194
+      30: aload         5
+      32: invokevirtual #284                // Method net/minecraft/entity/player/EntityPlayer.func_70694_bm:()Lnet/minecraft/item/ItemStack;
+      35: invokevirtual #290                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+      38: instanceof    #292                // class net/minecraft/item/ItemTool
+      41: ifeq          194
+      44: aload         5
+      46: invokevirtual #284                // Method net/minecraft/entity/player/EntityPlayer.func_70694_bm:()Lnet/minecraft/item/ItemStack;
+      49: invokevirtual #290                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+      52: checkcast     #292                // class net/minecraft/item/ItemTool
+      55: aload         5
+      57: invokevirtual #284                // Method net/minecraft/entity/player/EntityPlayer.func_70694_bm:()Lnet/minecraft/item/ItemStack;
+      60: invokevirtual #296                // Method net/minecraft/item/ItemTool.getToolClasses:(Lnet/minecraft/item/ItemStack;)Ljava/util/Set;
+      63: ldc_w         #298                // String shovel
+      66: invokeinterface #303,  2          // InterfaceMethod java/util/Set.contains:(Ljava/lang/Object;)Z
+      71: ifeq          194
+      74: aload         10
+      76: getfield      #306                // Field com/hbm/tileentity/machine/TileEntityFoundryChannel.amount:I
+      79: ifle          192
+      82: new           #12                 // class com/hbm/inventory/material/Mats$MaterialStack
+      85: dup
+      86: aload         10
+      88: getfield      #310                // Field com/hbm/tileentity/machine/TileEntityFoundryChannel.type:Lcom/hbm/inventory/material/NTMMaterial;
+      91: aload         10
+      93: getfield      #306                // Field com/hbm/tileentity/machine/TileEntityFoundryChannel.amount:I
+      96: invokespecial #313                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+      99: invokestatic  #319                // Method com/hbm/items/machine/ItemScraps.create:(Lcom/hbm/inventory/material/Mats$MaterialStack;)Lnet/minecraft/item/ItemStack;
+     102: astore        11
+     104: aload         5
+     106: getfield      #323                // Field net/minecraft/entity/player/EntityPlayer.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+     109: aload         11
+     111: invokevirtual #329                // Method net/minecraft/entity/player/InventoryPlayer.func_70441_a:(Lnet/minecraft/item/ItemStack;)Z
+     114: ifne          159
+     117: new           #331                // class net/minecraft/entity/item/EntityItem
+     120: dup
+     121: aload_1
+     122: iload_2
+     123: i2d
+     124: ldc2_w        #98                 // double 0.5d
+     127: dadd
+     128: iload_3
+     129: i2d
+     130: aload_0
+     131: getfield      #179                // Field field_149756_F:D
+     134: dadd
+     135: iload         4
+     137: i2d
+     138: ldc2_w        #98                 // double 0.5d
+     141: dadd
+     142: aload         11
+     144: invokespecial #334                // Method net/minecraft/entity/item/EntityItem."<init>":(Lnet/minecraft/world/World;DDDLnet/minecraft/item/ItemStack;)V
+     147: astore        12
+     149: aload_1
+     150: aload         12
+     152: invokevirtual #338                // Method net/minecraft/world/World.func_72838_d:(Lnet/minecraft/entity/Entity;)Z
+     155: pop
+     156: goto          167
+     159: aload         5
+     161: getfield      #342                // Field net/minecraft/entity/player/EntityPlayer.field_71069_bz:Lnet/minecraft/inventory/Container;
+     164: invokevirtual #347                // Method net/minecraft/inventory/Container.func_75142_b:()V
+     167: aload         10
+     169: iconst_0
+     170: putfield      #306                // Field com/hbm/tileentity/machine/TileEntityFoundryChannel.amount:I
+     173: aload         10
+     175: aconst_null
+     176: putfield      #310                // Field com/hbm/tileentity/machine/TileEntityFoundryChannel.type:Lcom/hbm/inventory/material/NTMMaterial;
+     179: aload         10
+     181: invokevirtual #350                // Method com/hbm/tileentity/machine/TileEntityFoundryChannel.func_70296_d:()V
+     184: aload_1
+     185: iload_2
+     186: iload_3
+     187: iload         4
+     189: invokevirtual #354                // Method net/minecraft/world/World.func_147471_g:(III)V
+     192: iconst_1
+     193: ireturn
+     194: iconst_0
+     195: ireturn
+
+  public void func_149749_a(net.minecraft.world.World, int, int, int, net.minecraft.block.Block, int);
+    Code:
+       0: aload_1
+       1: iload_2
+       2: iload_3
+       3: iload         4
+       5: invokevirtual #200                // Method net/minecraft/world/World.func_147438_o:(III)Lnet/minecraft/tileentity/TileEntity;
+       8: checkcast     #84                 // class com/hbm/tileentity/machine/TileEntityFoundryChannel
+      11: astore        7
+      13: aload         7
+      15: getfield      #306                // Field com/hbm/tileentity/machine/TileEntityFoundryChannel.amount:I
+      18: ifle          88
+      21: new           #12                 // class com/hbm/inventory/material/Mats$MaterialStack
+      24: dup
+      25: aload         7
+      27: getfield      #310                // Field com/hbm/tileentity/machine/TileEntityFoundryChannel.type:Lcom/hbm/inventory/material/NTMMaterial;
+      30: aload         7
+      32: getfield      #306                // Field com/hbm/tileentity/machine/TileEntityFoundryChannel.amount:I
+      35: invokespecial #313                // Method com/hbm/inventory/material/Mats$MaterialStack."<init>":(Lcom/hbm/inventory/material/NTMMaterial;I)V
+      38: invokestatic  #319                // Method com/hbm/items/machine/ItemScraps.create:(Lcom/hbm/inventory/material/Mats$MaterialStack;)Lnet/minecraft/item/ItemStack;
+      41: astore        8
+      43: new           #331                // class net/minecraft/entity/item/EntityItem
+      46: dup
+      47: aload_1
+      48: iload_2
+      49: i2d
+      50: ldc2_w        #98                 // double 0.5d
+      53: dadd
+      54: iload_3
+      55: i2d
+      56: aload_0
+      57: getfield      #179                // Field field_149756_F:D
+      60: dadd
+      61: iload         4
+      63: i2d
+      64: ldc2_w        #98                 // double 0.5d
+      67: dadd
+      68: aload         8
+      70: invokespecial #334                // Method net/minecraft/entity/item/EntityItem."<init>":(Lnet/minecraft/world/World;DDDLnet/minecraft/item/ItemStack;)V
+      73: astore        9
+      75: aload_1
+      76: aload         9
+      78: invokevirtual #338                // Method net/minecraft/world/World.func_72838_d:(Lnet/minecraft/entity/Entity;)Z
+      81: pop
+      82: aload         7
+      84: iconst_0
+      85: putfield      #306                // Field com/hbm/tileentity/machine/TileEntityFoundryChannel.amount:I
+      88: aload_0
+      89: aload_1
+      90: iload_2
+      91: iload_3
+      92: iload         4
+      94: aload         5
+      96: iload         6
+      98: invokespecial #370                // Method net/minecraft/block/BlockContainer.func_149749_a:(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)V
+     101: return
+
+  static {};
+    Code:
+       0: invokestatic  #378                // Method cpw/mods/fml/client/registry/RenderingRegistry.getNextAvailableRenderId:()I
+       3: putstatic     #270                // Field renderID:I
+       6: return
+}

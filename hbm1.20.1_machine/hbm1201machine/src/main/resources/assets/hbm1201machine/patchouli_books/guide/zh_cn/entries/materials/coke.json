@@ -1,0 +1,12 @@
+{
+  "name": "焦炭",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:coke_coal",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "高纯度的碳，其热值为煤炭的两倍。可被锻压为$(l:materials/graphite)石墨$()，也可用于多种炼$(l:materials/steel)钢$()配方或作为坩埚中碳的来源。$(br2)煤焦炭可通过在熔炉中烧炼煤球获取，或在复式炼焦炉中炼焦各种形式的煤炭获取。$(br2)褐煤焦炭可以以更廉价且品质更低的褐煤为原料，通过相同的方式获取， 尽管其特性与煤焦炭完全相同。$(br2)石油焦炭可通过在$(l:machines/comboven)复式炼焦炉$()中炼焦焦油（煤焦油除外）获取，也可通过在$(l:machines/coker)焦化装置$()中焦化多种油获取。"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 150,
+  "power": 5000,
+  "item_inputs": [
+    {
+      "item": "hbm1201resource:powder_iron",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:schrabidic",
+      "amount": 250
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201resource:powder_schrabidate",
+      "count": 1
+    }
+  ],
+  "fluid_outputs": []
+}

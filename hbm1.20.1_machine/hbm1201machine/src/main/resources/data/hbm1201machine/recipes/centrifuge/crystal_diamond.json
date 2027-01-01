@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:crystal_diamond"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:powder_diamond",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:powder_diamond",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:powder_diamond",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:powder_diamond",
+      "count": 1
+    }
+  ]
+}

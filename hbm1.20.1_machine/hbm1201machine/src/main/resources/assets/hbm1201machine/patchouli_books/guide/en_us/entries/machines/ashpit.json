@@ -1,0 +1,12 @@
+{
+  "name": "Ashpit",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_ashpit",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "An ashpit can be placed under certain machines to collect ashes. $(l:machines/firebox)Fireboxes$() and $(l:machines/heatingoven)heating ovens$() will produce types of ash depending on the fuel used. Smokestacks create fly ash, with industrial smokestacks in particular also producing small amounts of fine soot, the raw material used for making $(l:materials/cft)fullerite$()."
+    }
+  ]
+}

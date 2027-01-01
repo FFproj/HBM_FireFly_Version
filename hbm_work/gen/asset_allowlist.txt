@@ -1,0 +1,21 @@
+# Reviewed asset warnings (D1, 分析/913). These are intentional; they are counted as
+# "reviewed" by audit_assets.mjs instead of "issues". One entry per line, either
+# "<kind> <file>" or "<file>" (relative to src/main/resources). "#" starts a comment.
+#
+# Legacy block-form item icons: the item model intentionally parents a block model,
+# but the item is not a block, so no blockstate is expected.
+assets/hbm1201machine/models/item/machine_part_machine_autosaw.json
+assets/hbm1201machine/models/item/machine_part_machine_condenser.json
+assets/hbm1201machine/models/item/machine_part_machine_shredder.json
+assets/hbm1201machine/models/item/machine_part_rail_booster.json
+assets/hbm1201machine/models/item/machine_part_rail_highspeed.json
+assets/hbm1201machine/models/item/machine_part_rail_wood.json
+assets/hbm1201machine/models/item/machine_part_soyuz_capsule.json
+assets/hbm1201machine/models/item/mass_storage_desh.json
+assets/hbm1201machine/models/item/mass_storage_iron.json
+assets/hbm1201machine/models/item/mass_storage_steel.json
+assets/hbm1201machine/models/item/mass_storage_wood.json
+#
+# NML leaves intentionally drop nothing (dead vegetation).
+data/hbm1201nuclear/loot_tables/blocks/leaves_layer.json
+data/hbm1201nuclear/loot_tables/blocks/waste_leaves.json

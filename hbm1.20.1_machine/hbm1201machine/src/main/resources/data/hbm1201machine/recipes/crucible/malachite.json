@@ -1,0 +1,25 @@
+{
+  "type": "hbm1201machine:crucible",
+  "name": "crucible.malachite",
+  "frequency": 6,
+  "input": [
+    [
+      "malachite",
+      144
+    ],
+    [
+      "flux",
+      16
+    ]
+  ],
+  "output": [
+    [
+      "copper",
+      72
+    ],
+    [
+      "slag",
+      24
+    ]
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LRL",
+    "BRB",
+    "LRL"
+  ],
+  "key": {
+    "L": {
+      "item": "hbm1201resource:ingot_lead"
+    },
+    "B": {
+      "item": "minecraft:iron_bars"
+    },
+    "R": {
+      "item": "hbm1201nuclear:rod_quad_empty"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:machine_waste_drum"
+  }
+}

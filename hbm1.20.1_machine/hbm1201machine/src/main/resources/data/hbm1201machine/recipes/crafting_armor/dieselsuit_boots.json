@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "W W",
+    "S S"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:red_wool"
+    },
+    "S": {
+      "item": "hbm1201resource:ingot_steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:dieselsuit_boots"
+  }
+}

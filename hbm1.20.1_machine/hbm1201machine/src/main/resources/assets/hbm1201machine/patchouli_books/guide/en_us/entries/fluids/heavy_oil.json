@@ -1,0 +1,12 @@
+{
+  "name": "Heavy Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Obtained after $(l:machines/refinery)refining$() $(l:machines/boiler)heated$() $(l:fluids/crude_oil)crude oil$(). Heavy oil is a byproduct that is typically voided early on or $(l:machines/fractioning)fractioned$() and refined further to create asphalt. It may also be processed directly into $(l:fluids/engine_lubricant)engine lubricant$() or oil tar."
+    }
+  ]
+}

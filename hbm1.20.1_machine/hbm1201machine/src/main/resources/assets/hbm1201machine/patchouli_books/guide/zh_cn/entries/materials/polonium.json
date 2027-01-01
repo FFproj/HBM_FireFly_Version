@@ -1,0 +1,12 @@
+{
+  "name": "钋-210",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_polonium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "通过后处理$(l:materials/radium)镭-226$()中子源获得的放射性同位素。可用于 RTG，或与铍一起作为 RBMK 的 Po210Be 中子源。$(br2)高放射性，非常热。"
+    }
+  ]
+}

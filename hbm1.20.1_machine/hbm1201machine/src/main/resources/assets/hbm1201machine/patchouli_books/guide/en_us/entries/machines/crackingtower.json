@@ -1,0 +1,12 @@
+{
+  "name": "Catalytic Cracking Tower",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_catalytic_cracker",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Vital for $(l:oil/oil2)advanced oil processing$(). Right-click with a fluid identifier to set the input type. Requires $(l:fluids/steam)steam$() to work, outputs low-pressure steam in addition to its oil output. Mainly used for cracking $(l:fluids/crude_oil)crude oil$() into $(l:fluids/cracked_oil)cracked oil$(), but can also convert many other types of petrochemicals."
+    }
+  ]
+}

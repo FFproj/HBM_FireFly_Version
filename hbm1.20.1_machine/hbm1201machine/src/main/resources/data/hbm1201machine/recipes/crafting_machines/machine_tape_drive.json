@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "CCC",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:ingot_polymer"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_pcb"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:machine_tape_drive"
+  }
+}

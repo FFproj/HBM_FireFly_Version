@@ -1,0 +1,5 @@
+  PASS radar idle without targets
+  PASS addon drone detected through core RadarService
+  PASS signal drops after the drone is removed
+  PASS core buffer filters a same-Y target
+===== radar-api smoke: 0 failure(s) =====

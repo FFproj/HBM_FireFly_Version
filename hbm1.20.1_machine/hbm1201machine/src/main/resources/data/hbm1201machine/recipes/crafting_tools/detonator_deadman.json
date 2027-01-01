@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201nuclear:detonator"
+    },
+    {
+      "item": "hbm1201nuclear:defuser"
+    },
+    {
+      "item": "hbm1201resource:ducttape"
+    }
+  ],
+  "result": {
+    "item": "hbm1201nuclear:detonator_deadman"
+  }
+}

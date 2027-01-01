@@ -1,0 +1,36 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 0] to be force loaded
+
+Changed the block at 0, -60, 0
+
+Modified block data of 0, -60, 0
+
+Changed the block at 4, -60, 0
+
+Modified block data of 4, -60, 0
+
+Changed the block at 8, -60, 0
+
+Modified block data of 8, -60, 0
+
+Changed the block at 12, -60, 0
+
+Modified block data of 12, -60, 0
+
+Changed the block at 16, -60, 0
+
+Modified block data of 16, -60, 0
+
+0, -60, 0 has the following block data: {Size: 18, Items: [{Slot: 9, id: "minecraft:iron_block", Count: 1b}]}
+
+4, -60, 0 has the following block data: {Size: 18, Items: [{Slot: 9, id: "minecraft:crafting_table", Count: 1b}]}
+
+8, -60, 0 has the following block data: {Size: 18, Items: [{Slot: 0, id: "minecraft:oak_planks", Count: 4b}]}
+
+12, -60, 0 has the following block data: {Size: 18, Items: [{Slot: 0, id: "minecraft:iron_ingot", Count: 1b}, {Slot: 9, id: "minecraft:iron_trapdoor", Count: 2b}]}
+
+16, -60, 0 has the following block data: {Size: 18, Items: [{Slot: 9, id: "minecraft:iron_block", Count: 2b}]}
+
+8, -60, 0 has the following block data: 1
+
+Stopping the server
+

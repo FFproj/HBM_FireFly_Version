@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:mold_base"
+    },
+    {
+      "item": "hbm1201resource:wire_dense_copper"
+    },
+    {
+      "item": "hbm1201resource:wire_dense_copper"
+    },
+    {
+      "item": "hbm1201resource:wire_dense_copper"
+    },
+    {
+      "item": "hbm1201resource:wire_dense_copper"
+    },
+    {
+      "item": "hbm1201resource:wire_dense_copper"
+    },
+    {
+      "item": "hbm1201resource:wire_dense_copper"
+    },
+    {
+      "item": "hbm1201resource:wire_dense_copper"
+    },
+    {
+      "item": "hbm1201resource:wire_dense_copper"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:mold_wires_dense",
+    "count": 1
+  }
+}

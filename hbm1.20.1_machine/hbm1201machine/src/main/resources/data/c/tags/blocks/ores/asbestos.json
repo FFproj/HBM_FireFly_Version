@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:ore_asbestos",
+    "hbm1201resource:ore_asbestos_deepslate",
+    "hbm1201resource:ore_gneiss_asbestos"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Diesel Generator",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_diesel",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A simple, early way of making power out of combustible $(l:fluids/type_fuels)fuels$(), like $(l:fluids/diesel)diesel$() or $(l:fluids/gasoline)gasoline$(). Can be stopped using a redstone signal.$(br2)See also:$(br)$(l:machines/ice)Industrial Combustion Engine$()$(br)$(l:machines/turbofan)Turbofan$()$(br)Combined Cycle Gas Turbine"
+    }
+  ]
+}

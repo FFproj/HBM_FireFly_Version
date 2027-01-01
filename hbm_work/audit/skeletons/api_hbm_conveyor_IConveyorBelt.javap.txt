@@ -1,0 +1,8 @@
+Compiled from "IConveyorBelt.java"
+public interface api.hbm.conveyor.IConveyorBelt {
+  public abstract boolean canItemStay(net.minecraft.world.World, int, int, int, net.minecraft.util.Vec3);
+
+  public abstract net.minecraft.util.Vec3 getTravelLocation(net.minecraft.world.World, int, int, int, net.minecraft.util.Vec3, double);
+
+  public abstract net.minecraft.util.Vec3 getClosestSnappingPosition(net.minecraft.world.World, int, int, int, net.minecraft.util.Vec3);
+}

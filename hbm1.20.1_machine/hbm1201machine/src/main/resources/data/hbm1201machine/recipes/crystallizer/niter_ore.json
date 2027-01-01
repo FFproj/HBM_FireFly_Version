@@ -1,0 +1,7 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": { "tag": "forge:ores/niter" },
+  "result": { "item": "hbm1201resource:crystal_niter", "count": 1 },
+  "duration": 600,
+  "productivity": 0.05
+}

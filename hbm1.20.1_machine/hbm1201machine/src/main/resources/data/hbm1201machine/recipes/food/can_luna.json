@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:can_empty"
+    },
+    {
+      "item": "minecraft:potion"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "hbm1201resource:powder_meteorite_tiny"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:can_luna"
+  }
+}

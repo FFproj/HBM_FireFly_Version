@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "tag": "forge:ingots/lead" },
+    { "item": "minecraft:gunpowder" }
+  ],
+  "result": { "item": "hbm1201machine:ammo_9mm_sp", "count": 12 }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Boiler",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_boiler",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Use an $(l:machines/heatsource)external heat source$() to heat up fluids. The input type has to be set with a fluid identifier, with the output being automatically changed to the corresponding hot fluid.$(br2)Used early on for heating up water into $(l:fluids/steam)steam$(), to be used in a $(l:machines/steamengine)steam engine$().$(br2)Also required for oil refining, as $(l:machines/refinery)refineries$() require hot oil.$(br2)Standard copper boilers may explode when running full, while industrial boilers will simply stop. Destroyed boilers cannot be repaired."
+    }
+  ]
+}

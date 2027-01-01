@@ -1,0 +1,32 @@
+{
+  "type": "hbm1201machine:silex",
+  "input": {
+    "item": "hbm1201machine:rbmk_pellet_leaus"
+  },
+  "pellet_stage": 9,
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser": "VISIBLE",
+  "outputs": [
+    {
+      "item": "hbm1201resource:powder_xe135_tiny",
+      "count": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm1201resource:nugget_australium_lesser",
+      "count": 1,
+      "weight": 9
+    },
+    {
+      "item": "hbm1201resource:nugget_lead",
+      "count": 1,
+      "weight": 54
+    },
+    {
+      "item": "hbm1201resource:nugget_pb209",
+      "count": 1,
+      "weight": 36
+    }
+  ]
+}

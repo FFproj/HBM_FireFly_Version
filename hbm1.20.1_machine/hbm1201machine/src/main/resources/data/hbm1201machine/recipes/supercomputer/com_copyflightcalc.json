@@ -1,0 +1,13 @@
+{
+  "type": "hbm1201machine:supercomputer",
+  "duration": 18000,
+  "power": 10000,
+  "item_inputs": [
+    { "item": "hbm1201machine:drive_flash_flightsim", "count": 1 },
+    { "item": "hbm1201machine:drive_flash_empty", "count": 1 }
+  ],
+  "chance_outputs": [
+    { "item": "hbm1201machine:drive_flash_flightsim", "count": 2, "weight": 95 },
+    { "item": "hbm1201machine:drive_flash_broken", "count": 2, "weight": 5 }
+  ]
+}

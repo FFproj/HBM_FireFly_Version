@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "hbm1201resource:block/brick_fire",
+    "top": "hbm1201resource:block/brick_fire",
+    "side": "hbm1201resource:block/brick_fire"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:seg_10"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/aluminium"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/steel"
+      },
+      "count": 3
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:mp_fuselage_10_kerosene",
+    "count": 1
+  },
+  "duration": 100,
+  "power": 100
+}

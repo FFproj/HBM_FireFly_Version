@@ -1,0 +1,12 @@
+{
+  "name": "钚-239",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_pu239",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:materials/plutonium)钚$()的主要可裂变同位素。可从许多使用$(l:materials/uranium-238)铀-238$()的乏燃料中提取，或直接从$(l:materials/plutonium-rg)反应堆级钚$()提取。可用于各种反应堆的高浓缩燃料，与其他同位素混合用于低浓缩燃料，或作为许多核弹的裂变材料。$(br2)中等放射性。"
+    }
+  ]
+}

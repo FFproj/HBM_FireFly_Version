@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": { "tag": "forge:ores/emerald" },
+  "results": [
+    { "item": "hbm1201resource:powder_emerald", "count": 1 },
+    { "item": "hbm1201resource:powder_emerald", "count": 1 },
+    { "item": "hbm1201resource:powder_emerald", "count": 1 },
+    { "item": "minecraft:gravel", "count": 1 }
+  ]
+}

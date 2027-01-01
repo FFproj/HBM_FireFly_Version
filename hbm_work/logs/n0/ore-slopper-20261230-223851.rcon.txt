@@ -1,0 +1,35 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [6, 2] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+Changed the block at 24, -60, 4
+
+Modified block data of 24, -60, 4
+
+Changed the block at 44, -60, 4
+
+Modified block data of 44, -60, 4
+
+Changed the block at 64, -60, 4
+
+Modified block data of 64, -60, 4
+
+4, -60, 4 has the following block data: {Size: 11, Items: [{Slot: 0, id: "hbm1201resource:battery_creative", Count: 1b}, {Slot: 3, id: "hbm1201resource:bedrock_ore_base_light", Count: 4b}, {Slot: 9, id: "hbm1201resource:upgrade_speed_3", Count: 1b}]}
+
+[gui] custom menu OreSlopperMenu data=13:34464,1,0,0,4000,0,0,0,150,500,0,2,281
+
+24, -60, 4 has the following block data: {Size: 11, Items: [{Slot: 0, id: "hbm1201resource:battery_creative", Count: 1b}, {Slot: 2, id: "hbm1201resource:bedrock_ore_base", Count: 4b, tag: {Density: {nonmetal: 0.0d, light: 1.0d, crystal: 0.0d, rare: 0.0d, actinide: 0.0d, heavy: 0.0d}}}, {Slot: 9, id: "hbm1201resource:upgrade_speed_3", Count: 1b}]}
+
+44, -60, 4 has the following block data: {Size: 11, Items: [{Slot: 0, id: "hbm1201resource:battery_creative", Count: 1b}, {Slot: 3, id: "hbm1201resource:bedrock_ore_base_crystal", Count: 2b}, {Slot: 9, id: "hbm1201resource:upgrade_speed_3", Count: 1b}]}
+
+64, -60, 4 has the following block data: {Size: 11, Items: [{Slot: 0, id: "hbm1201resource:battery_creative", Count: 1b}, {Slot: 3, id: "hbm1201resource:bedrock_ore_base_light", Count: 5b}, {Slot: 9, id: "hbm1201resource:upgrade_speed_3", Count: 1b}, {Slot: 10, id: "hbm1201resource:upgrade_effect_3", Count: 1b}]}
+
+[gui] custom menu OreSlopperMenu data=13:34464,1,0,0,4000,0,0,0,150,1100,0,2,281
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

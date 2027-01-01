@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "hbm1201machine:block/block_meteor_broken"
+    }
+  }
+}

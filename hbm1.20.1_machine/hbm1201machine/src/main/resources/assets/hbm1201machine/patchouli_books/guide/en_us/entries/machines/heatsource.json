@@ -1,0 +1,16 @@
+{
+  "name": "External Heat Source",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:heater_firebox",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Many machines require TU - thermal units - to function. TU is transfered via copper contacts on the undersides of machines, they cannot be connected with pipes or cables.$(br2)Machines that can provide heat are:$(br)$(l:machines/firebox)Firebox$()$(br)$(l:machines/heatingoven)Heating Oven$()$(br)$(l:machines/oilburner)Fluid Burner$()$(br)$(l:machines/electricheater)Electric Heater$()$(br)$(l:machines/heatexchanger)Heat Exchanging Heater$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Machines that use TU include, but are not limited to:$(br)$(l:machines/stirling)Stirling Engine$()$(br)$(l:machines/comboven)Combination Oven$()$(br)$(l:machines/boiler)Boiler$()$(br)$(l:machines/steelfurnace)Steel Furnace$()$(br)Crucible"
+    }
+  ]
+}

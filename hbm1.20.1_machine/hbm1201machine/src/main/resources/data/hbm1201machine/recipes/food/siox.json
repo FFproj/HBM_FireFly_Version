@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:powder_coal"
+    },
+    {
+      "item": "hbm1201resource:powder_asbestos"
+    },
+    {
+      "item": "hbm1201resource:nugget_bismuth"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:siox",
+    "count": 8
+  }
+}

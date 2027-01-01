@@ -1,0 +1,12 @@
+{
+  "name": "Vacuum Heavy Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Vacuum heavy oil can be obtained by vacuum refinining $(l:machines/compressor)pressurized$() $(l:fluids/crude_oil)crude oil$(). It is primarily $(l:machines/fractioning)fractioned$() for $(l:fluids/heavy_heating_oil)heavy heating oil$() and $(l:fluids/industrial_oil)industrial oil$()."
+    }
+  ]
+}

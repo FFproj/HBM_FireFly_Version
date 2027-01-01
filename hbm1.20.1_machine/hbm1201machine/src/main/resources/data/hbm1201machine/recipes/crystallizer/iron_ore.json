@@ -1,0 +1,7 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": { "tag": "forge:ores/iron" },
+  "result": { "item": "hbm1201resource:crystal_iron", "count": 1 },
+  "duration": 600,
+  "productivity": 0.05
+}

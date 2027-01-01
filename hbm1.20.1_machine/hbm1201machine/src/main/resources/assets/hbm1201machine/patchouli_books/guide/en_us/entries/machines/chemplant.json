@@ -1,0 +1,12 @@
+{
+  "name": "Chemical Plant",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_chemical_plant",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Universal chemical processor, can be made right after the $(l:machines/assembler)assembly machine$(). Used in many processes, with the most important ones early on being $(l:materials/desh)desh$(), $(l:materials/polymer)polymer$(), $(l:fluids/hydrogen_peroxide)hydrogen peroxide$() and $(l:fluids/sulfuric_acid)sulfuric acid$()."
+    }
+  ]
+}

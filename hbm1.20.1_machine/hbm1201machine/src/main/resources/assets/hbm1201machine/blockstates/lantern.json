@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "facing=north,cell=false": {
+      "model": "hbm1201machine:block/lantern"
+    },
+    "facing=east,cell=false": {
+      "model": "hbm1201machine:block/lantern"
+    },
+    "facing=south,cell=false": {
+      "model": "hbm1201machine:block/lantern"
+    },
+    "facing=west,cell=false": {
+      "model": "hbm1201machine:block/lantern"
+    },
+    "facing=north,cell=true": {
+      "model": "hbm1201machine:block/lantern"
+    },
+    "facing=east,cell=true": {
+      "model": "hbm1201machine:block/lantern"
+    },
+    "facing=south,cell=true": {
+      "model": "hbm1201machine:block/lantern"
+    },
+    "facing=west,cell=true": {
+      "model": "hbm1201machine:block/lantern"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:rotary_furnace",
+  "inputs": [
+    { "tag": "forge:ingots/copper", "count": 3 },
+    { "tag": "c:ingots/aluminium" }
+  ],
+  "output": { "material": "gunmetal", "shape": "ingot", "count": 4 },
+  "duration": 200,
+  "steam": 100
+}

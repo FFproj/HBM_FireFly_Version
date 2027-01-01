@@ -1,0 +1,13 @@
+  PASS GUI texture present: processing/gui_ore_slopper.png
+  PASS no server/recipe exceptions
+  PASS light ore produced four fragment_iron (4 operations)
+  PASS all four bedrock ore consumed
+  PASS ore slopper menu uses MenuDataBuilder (data=13:34464,1,0,0,4000,0,0,0,150,500,0,2,281)
+  PASS 4 operations: water 0 / slop 4000 (menu)
+  PASS missing water left the input untouched
+  PASS crystal ore produced two fragment_redstone
+  PASS EFFECT III: 4 operations yielded 5 fragments (floor(4*1.3))
+  PASS upgrade formula (duration=150, usage=1100 FE/t)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/ore-slopper-20261108-124750.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/ore-slopper-20261108-124750.rcon.txt
+[ore-slopper] PASS

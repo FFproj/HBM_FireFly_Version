@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PSP",
+    "SCS",
+    "PSP"
+  ],
+  "key": {
+    "P": { "tag": "forge:ingots/steel" },
+    "S": { "tag": "forge:ingots/polymer" },
+    "C": { "item": "hbm1201machine:sat_chip" }
+  },
+  "result": {
+    "item": "hbm1201machine:machine_satlinker"
+  }
+}

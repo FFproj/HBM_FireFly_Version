@@ -1,0 +1,16 @@
+{
+  "name": "RBMK Steam Connector",
+  "category": "hbm1201machine:nuclear",
+  "icon": "hbm1201machine:rbmk_loader",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The RBMK steam connector allows both the input and output pipes of $(l:nuclear/boiler)steam channels$() and $(l:nuclear/heater)fluid heaters$() to be connected from the bottom, instead of having one at the top."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The placement of the connector is important: Directly below the component, place one pipe set to the type of the input fluid (e.g. water). Below it, place the steam connector. Then, place a pipe with the output fluid below that (e.g. steam). Finally, connect the previously placed pipes to the input and output lines of your setup. Failure to comply can cause the reactor to not receive cooling at all, or for steam to clog and slowly eat away the water supply, which will inevitably destroy the reactor."
+    }
+  ]
+}

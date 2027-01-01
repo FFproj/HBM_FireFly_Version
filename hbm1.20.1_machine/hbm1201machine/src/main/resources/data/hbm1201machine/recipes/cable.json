@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["P", "P", "P"],
+  "key": {
+    "P": { "tag": "forge:wires/copper" }
+  },
+  "result": { "item": "hbm1201machine:cable", "count": 3 }
+}

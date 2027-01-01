@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:mixer",
+  "output": {
+    "fluid": "hbm1201resource:solvent",
+    "amount": 1000,
+    "duration": 50
+  },
+  "input1": {
+    "fluid": "hbm1201resource:naphtha",
+    "amount": 500
+  },
+  "input2": {
+    "fluid": "hbm1201resource:aromatics",
+    "amount": 500
+  }
+}

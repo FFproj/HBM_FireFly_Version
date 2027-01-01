@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GBG",
+    "BFB",
+    "GBG"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:nuggets/au198"
+    },
+    "B": {
+      "tag": "forge:ingots/boron"
+    },
+    "F": {
+      "item": "hbm1201nuclear:debris_fuel"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:medal_liquidator"
+  }
+}

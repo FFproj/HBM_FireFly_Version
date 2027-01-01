@@ -1,0 +1,91 @@
+Compiled from "ItemSatInterface.java"
+public class com.hbm.items.tool.ItemSatInterface extends com.hbm.items.machine.ItemSatChip implements com.hbm.tileentity.IGUIProvider {
+  public static com.hbm.saveddata.satellites.Satellite currentSat;
+
+  public com.hbm.items.tool.ItemSatInterface();
+    Code:
+       0: aload_0
+       1: invokespecial #17                 // Method com/hbm/items/machine/ItemSatChip."<init>":()V
+       4: return
+
+  public net.minecraft.item.ItemStack func_77659_a(net.minecraft.item.ItemStack, net.minecraft.world.World, net.minecraft.entity.player.EntityPlayer);
+    Code:
+       0: aload_2
+       1: getfield      #27                 // Field net/minecraft/world/World.field_72995_K:Z
+       4: ifeq          19
+       7: aload_3
+       8: getstatic     #33                 // Field com/hbm/main/MainRegistry.instance:Lcom/hbm/main/MainRegistry;
+      11: iconst_0
+      12: aload_2
+      13: iconst_0
+      14: iconst_0
+      15: iconst_0
+      16: invokevirtual #39                 // Method net/minecraft/entity/player/EntityPlayer.openGui:(Ljava/lang/Object;ILnet/minecraft/world/World;III)V
+      19: aload_1
+      20: areturn
+
+  public void func_77663_a(net.minecraft.item.ItemStack, net.minecraft.world.World, net.minecraft.entity.Entity, int, boolean);
+    Code:
+       0: aload_2
+       1: getfield      #27                 // Field net/minecraft/world/World.field_72995_K:Z
+       4: ifne          14
+       7: aload_3
+       8: instanceof    #49                 // class net/minecraft/entity/player/EntityPlayerMP
+      11: ifne          15
+      14: return
+      15: aload_3
+      16: checkcast     #49                 // class net/minecraft/entity/player/EntityPlayerMP
+      19: invokevirtual #53                 // Method net/minecraft/entity/player/EntityPlayerMP.func_70694_bm:()Lnet/minecraft/item/ItemStack;
+      22: aload_1
+      23: if_acmpeq     27
+      26: return
+      27: aload_2
+      28: invokestatic  #59                 // Method com/hbm/saveddata/SatelliteSavedData.getData:(Lnet/minecraft/world/World;)Lcom/hbm/saveddata/SatelliteSavedData;
+      31: aload_0
+      32: aload_1
+      33: invokevirtual #63                 // Method getFreq:(Lnet/minecraft/item/ItemStack;)I
+      36: invokevirtual #67                 // Method com/hbm/saveddata/SatelliteSavedData.getSatFromFreq:(I)Lcom/hbm/saveddata/satellites/Satellite;
+      39: astore        6
+      41: aload         6
+      43: ifnull        74
+      46: aload_3
+      47: getfield      #73                 // Field net/minecraft/entity/Entity.field_70173_aa:I
+      50: iconst_2
+      51: irem
+      52: ifne          74
+      55: getstatic     #79                 // Field com/hbm/packet/PacketDispatcher.wrapper:Lcom/hbm/main/NetworkHandler;
+      58: new           #81                 // class com/hbm/packet/toclient/SatPanelPacket
+      61: dup
+      62: aload         6
+      64: invokespecial #84                 // Method com/hbm/packet/toclient/SatPanelPacket."<init>":(Lcom/hbm/saveddata/satellites/Satellite;)V
+      67: aload_3
+      68: checkcast     #49                 // class net/minecraft/entity/player/EntityPlayerMP
+      71: invokevirtual #90                 // Method com/hbm/main/NetworkHandler.sendTo:(Lcpw/mods/fml/common/network/simpleimpl/IMessage;Lnet/minecraft/entity/player/EntityPlayerMP;)V
+      74: return
+
+  public net.minecraft.inventory.Container provideContainer(int, net.minecraft.entity.player.EntityPlayer, net.minecraft.world.World, int, int, int);
+    Code:
+       0: aconst_null
+       1: areturn
+
+  public java.lang.Object provideGUI(int, net.minecraft.entity.player.EntityPlayer, net.minecraft.world.World, int, int, int);
+    Code:
+       0: aload_0
+       1: getstatic     #111                // Field com/hbm/items/ModItems.sat_interface:Lnet/minecraft/item/Item;
+       4: if_acmpne     16
+       7: new           #113                // class com/hbm/inventory/gui/GUIScreenSatInterface
+      10: dup
+      11: aload_2
+      12: invokespecial #116                // Method com/hbm/inventory/gui/GUIScreenSatInterface."<init>":(Lnet/minecraft/entity/player/EntityPlayer;)V
+      15: areturn
+      16: aload_0
+      17: getstatic     #119                // Field com/hbm/items/ModItems.sat_coord:Lnet/minecraft/item/Item;
+      20: if_acmpne     32
+      23: new           #121                // class com/hbm/inventory/gui/GUIScreenSatCoord
+      26: dup
+      27: aload_2
+      28: invokespecial #122                // Method com/hbm/inventory/gui/GUIScreenSatCoord."<init>":(Lnet/minecraft/entity/player/EntityPlayer;)V
+      31: areturn
+      32: aconst_null
+      33: areturn
+}

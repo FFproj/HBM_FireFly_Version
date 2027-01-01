@@ -1,0 +1,10 @@
+[food] hbm1201resource:bottle_nuka nutrition=0 saturation=0.0 alwaysEat=true effects=0 drink=NUKA
+
+[food] hbm1201resource:bottle_quantum nutrition=0 saturation=0.0 alwaysEat=true effects=0 drink=QUANTUM
+
+[food] hbm1201resource:bottle2_fritz nutrition=0 saturation=0.0 alwaysEat=true effects=0 drink=FRITZ
+
+[food] hbm1201resource:bottle_empty is not food
+
+Stopping the server
+

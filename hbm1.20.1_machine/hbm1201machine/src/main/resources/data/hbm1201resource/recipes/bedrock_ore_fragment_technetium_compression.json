@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "hbm1201resource:fragment_technetium"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:ingot_technetium",
+    "count": 1
+  }
+}

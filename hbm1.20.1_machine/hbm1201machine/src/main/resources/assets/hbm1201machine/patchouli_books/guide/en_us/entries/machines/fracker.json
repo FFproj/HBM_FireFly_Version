@@ -1,0 +1,16 @@
+{
+  "name": "Hydraulic Fracking Tower",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_fracking_tower",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The fastest and most efficient way of collecting $(l:fluids/crude_oil)oil$() from an $(l:oil/oil)oil deposit$(), compared to a $(l:machines/derrick)derrick$() or $(l:machines/pumpjack)pumpjack$().$(br2)Using it like this is not advised though, as the fracking tower's main advantage is being able to access bedrock oil deposits. Pumping oil out of bedrock deposits is slower, but these deposits will never deplete.$(br2)Requires fracking solution in addition to large amounts of power to work, even when using it on regular oil deposits.$(br2)Caution: May alter the landscape a little bit."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "See also:$(br)$(l:oil/oil1)Basic Oil Processing$()$(br)$(l:oil/oil2)Advanced Oil Processing$()$(br)$(l:oil/oil3)Vacuum Oil Processing$()"
+    }
+  ]
+}

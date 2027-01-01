@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:block",
+  "pools": [{
+    "rolls": 1,
+    "entries": [{"type": "minecraft:item", "name": "hbm1201machine:deco_red_copper"}],
+    "conditions": [{"condition": "minecraft:survives_explosion"}]
+  }]
+}

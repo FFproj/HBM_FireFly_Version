@@ -1,0 +1,12 @@
+{
+  "name": "Coker Oil",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Coker oil can be obtained by $(l:machines/coker)coking$() various oils. It can be used to produce additional $(l:fluids/cracked_oil)cracked oil$() and $(l:fluids/heating_oil)heating oil$()."
+    }
+  ]
+}

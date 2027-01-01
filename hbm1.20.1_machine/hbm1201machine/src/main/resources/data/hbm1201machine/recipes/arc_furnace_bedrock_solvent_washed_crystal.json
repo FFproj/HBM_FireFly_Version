@@ -1,0 +1,14 @@
+{
+  "type": "hbm1201machine:arc_furnace",
+  "ingredient": {
+    "item": "hbm1201resource:bedrock_ore_solvent_washed_crystal"
+  },
+  "molten_outputs": [
+    {
+      "material": "asbestos",
+      "amount": 120
+    }
+  ],
+  "energy": 1000,
+  "processingTime": 400
+}

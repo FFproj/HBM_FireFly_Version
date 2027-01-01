@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_liquefactor",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_liquefactor.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_liquefactor",
+      "render_type": "cutout",
+      "cull": true
+    },
+    "fluid": {
+      "texture": "minecraft:block/white_concrete",
+      "render_type": "cutout",
+      "cull": true
+    },
+    "glass": {
+      "texture": "minecraft:block/glass",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Main"
+  ],
+  "animated_groups": [
+    {
+      "group": "Fluid",
+      "pivot": [0.0, 1.0, 0.0],
+      "axis": "Y",
+      "mode": "fluid",
+      "state": "fill",
+      "visible_if": "fill"
+    },
+    {
+      "group": "Glass",
+      "mode": "conditional",
+      "visible_if": "always"
+    }
+  ],
+  "passes": [
+    {
+      "group": "Glass",
+      "blend": "translucent",
+      "cull": false,
+      "color": [1.0, 1.0, 1.0],
+      "alpha": 1.0
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_liquefactor.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

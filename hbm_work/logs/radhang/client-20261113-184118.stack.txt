@@ -1,0 +1,353 @@
+[5s] samples=0 last=
+#### t=5s pid=21012
+#### t=5s pid=5540
+#### t=5s pid=7908
+"Server thread" #83 prio=8 os_prio=1 cpu=3890.62ms elapsed=23.82s tid=0x000002a21f604890 nid=0x6aa8 runnable  [0x000000df8fffe000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.20.1/Native Method)
+	- parking to wait for  <0x000000070da95630> (a java.lang.String)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.20.1/LockSupport.java:252)
+	at net.minecraft.util.thread.BlockableEventLoop.waitForTasks(minecraft@1.20.1/BlockableEventLoop.java:138)
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(minecraft@1.20.1/BlockableEventLoop.java:127)
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(minecraft@1.20.1/MinecraftServer.java:733)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:665)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9185/0x000002a13a115178.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+[10s] samples=0 last=
+#### t=10s pid=21012
+#### t=10s pid=5540
+#### t=10s pid=7908
+"Server thread" #83 prio=8 os_prio=1 cpu=4000.00ms elapsed=29.84s tid=0x000002a21f604890 nid=0x6aa8 runnable  [0x000000df8fffe000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.20.1/Native Method)
+	- parking to wait for  <0x000000070da95630> (a java.lang.String)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.20.1/LockSupport.java:252)
+	at net.minecraft.util.thread.BlockableEventLoop.waitForTasks(minecraft@1.20.1/BlockableEventLoop.java:138)
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(minecraft@1.20.1/BlockableEventLoop.java:127)
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(minecraft@1.20.1/MinecraftServer.java:733)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:665)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9185/0x000002a13a115178.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+[15s] samples=0 last=
+#### t=15s pid=21012
+#### t=15s pid=5540
+#### t=15s pid=7908
+"Server thread" #83 prio=8 os_prio=1 cpu=4062.50ms elapsed=35.74s tid=0x000002a21f604890 nid=0x6aa8 waiting on condition  [0x000000df8fffe000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.20.1/Native Method)
+	- parking to wait for  <0x000000070da95630> (a java.lang.String)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.20.1/LockSupport.java:252)
+	at net.minecraft.util.thread.BlockableEventLoop.waitForTasks(minecraft@1.20.1/BlockableEventLoop.java:138)
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(minecraft@1.20.1/BlockableEventLoop.java:127)
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(minecraft@1.20.1/MinecraftServer.java:733)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:665)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9185/0x000002a13a115178.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+[20s] samples=0 last=
+#### t=20s pid=21012
+#### t=20s pid=5540
+#### t=20s pid=7908
+"Server thread" #83 prio=8 os_prio=1 cpu=4187.50ms elapsed=41.68s tid=0x000002a21f604890 nid=0x6aa8 waiting on condition  [0x000000df8fffe000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.20.1/Native Method)
+	- parking to wait for  <0x000000070da95630> (a java.lang.String)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.20.1/LockSupport.java:252)
+	at net.minecraft.util.thread.BlockableEventLoop.waitForTasks(minecraft@1.20.1/BlockableEventLoop.java:138)
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(minecraft@1.20.1/BlockableEventLoop.java:127)
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(minecraft@1.20.1/MinecraftServer.java:733)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:665)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9185/0x000002a13a115178.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+[25s] samples=0 last=
+#### t=25s pid=21012
+#### t=25s pid=5540
+#### t=25s pid=7908
+"Server thread" #83 prio=8 os_prio=1 cpu=4203.12ms elapsed=47.66s tid=0x000002a21f604890 nid=0x6aa8 waiting on condition  [0x000000df8fffe000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.20.1/Native Method)
+	- parking to wait for  <0x000000070da95630> (a java.lang.String)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.20.1/LockSupport.java:252)
+	at net.minecraft.util.thread.BlockableEventLoop.waitForTasks(minecraft@1.20.1/BlockableEventLoop.java:138)
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(minecraft@1.20.1/BlockableEventLoop.java:127)
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(minecraft@1.20.1/MinecraftServer.java:733)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:665)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9185/0x000002a13a115178.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+[30s] samples=0 last=
+#### t=30s pid=21012
+#### t=30s pid=5540
+#### t=30s pid=7908
+"Server thread" #83 prio=8 os_prio=1 cpu=4234.38ms elapsed=53.60s tid=0x000002a21f604890 nid=0x6aa8 runnable  [0x000000df8fffe000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.20.1/Native Method)
+	- parking to wait for  <0x000000070da95630> (a java.lang.String)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.20.1/LockSupport.java:252)
+	at net.minecraft.util.thread.BlockableEventLoop.waitForTasks(minecraft@1.20.1/BlockableEventLoop.java:138)
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(minecraft@1.20.1/BlockableEventLoop.java:127)
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(minecraft@1.20.1/MinecraftServer.java:733)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:665)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9185/0x000002a13a115178.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+[35s] samples=0 last=
+#### t=35s pid=21012
+#### t=35s pid=5540
+#### t=35s pid=7908
+"Server thread" #83 prio=8 os_prio=1 cpu=4296.88ms elapsed=59.55s tid=0x000002a21f604890 nid=0x6aa8 runnable  [0x000000df8fffe000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.20.1/Native Method)
+	- parking to wait for  <0x000000070da95630> (a java.lang.String)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.20.1/LockSupport.java:252)
+	at net.minecraft.util.thread.BlockableEventLoop.waitForTasks(minecraft@1.20.1/BlockableEventLoop.java:138)
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(minecraft@1.20.1/BlockableEventLoop.java:127)
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(minecraft@1.20.1/MinecraftServer.java:733)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:665)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9185/0x000002a13a115178.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+[40s] samples=0 last=
+#### t=40s pid=21012
+#### t=40s pid=5540
+#### t=40s pid=7908
+"Server thread" #83 prio=8 os_prio=1 cpu=4359.38ms elapsed=65.72s tid=0x000002a21f604890 nid=0x6aa8 waiting on condition  [0x000000df8fffe000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.20.1/Native Method)
+	- parking to wait for  <0x000000070da95630> (a java.lang.String)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.20.1/LockSupport.java:252)
+	at net.minecraft.util.thread.BlockableEventLoop.waitForTasks(minecraft@1.20.1/BlockableEventLoop.java:138)
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(minecraft@1.20.1/BlockableEventLoop.java:127)
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(minecraft@1.20.1/MinecraftServer.java:733)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:665)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9185/0x000002a13a115178.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+[45s] samples=0 last=
+#### t=45s pid=21012
+#### t=45s pid=5540
+#### t=45s pid=7908
+"Server thread" #83 prio=8 os_prio=1 cpu=4453.12ms elapsed=71.70s tid=0x000002a21f604890 nid=0x6aa8 runnable  [0x000000df8fffe000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.20.1/Native Method)
+	- parking to wait for  <0x000000070da95630> (a java.lang.String)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.20.1/LockSupport.java:252)
+	at net.minecraft.util.thread.BlockableEventLoop.waitForTasks(minecraft@1.20.1/BlockableEventLoop.java:138)
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(minecraft@1.20.1/BlockableEventLoop.java:127)
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(minecraft@1.20.1/MinecraftServer.java:733)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:665)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9185/0x000002a13a115178.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+[50s] samples=0 last=
+#### t=50s pid=21012
+#### t=50s pid=5540
+#### t=50s pid=7908
+"Server thread" #83 prio=8 os_prio=1 cpu=4562.50ms elapsed=77.67s tid=0x000002a21f604890 nid=0x6aa8 waiting on condition  [0x000000df8fffe000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.20.1/Native Method)
+	- parking to wait for  <0x000000070da95630> (a java.lang.String)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.20.1/LockSupport.java:252)
+	at net.minecraft.util.thread.BlockableEventLoop.waitForTasks(minecraft@1.20.1/BlockableEventLoop.java:138)
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(minecraft@1.20.1/BlockableEventLoop.java:127)
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(minecraft@1.20.1/MinecraftServer.java:733)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:665)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9185/0x000002a13a115178.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+[55s] samples=0 last=
+#### t=55s pid=21012
+#### t=55s pid=5540
+#### t=55s pid=7908
+"Server thread" #83 prio=8 os_prio=1 cpu=4656.25ms elapsed=83.72s tid=0x000002a21f604890 nid=0x6aa8 runnable  [0x000000df8fffe000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.20.1/Native Method)
+	- parking to wait for  <0x000000070da95630> (a java.lang.String)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.20.1/LockSupport.java:252)
+	at net.minecraft.util.thread.BlockableEventLoop.waitForTasks(minecraft@1.20.1/BlockableEventLoop.java:138)
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(minecraft@1.20.1/BlockableEventLoop.java:127)
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(minecraft@1.20.1/MinecraftServer.java:733)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:665)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9185/0x000002a13a115178.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+[60s] samples=0 last=
+#### t=60s pid=21012
+#### t=60s pid=5540
+#### t=60s pid=7908
+"Server thread" #83 prio=8 os_prio=1 cpu=4718.75ms elapsed=89.65s tid=0x000002a21f604890 nid=0x6aa8 waiting on condition  [0x000000df8fffe000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.20.1/Native Method)
+	- parking to wait for  <0x000000070da95630> (a java.lang.String)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.20.1/LockSupport.java:252)
+	at net.minecraft.util.thread.BlockableEventLoop.waitForTasks(minecraft@1.20.1/BlockableEventLoop.java:138)
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(minecraft@1.20.1/BlockableEventLoop.java:127)
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(minecraft@1.20.1/MinecraftServer.java:733)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:665)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9185/0x000002a13a115178.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+[65s] samples=0 last=
+#### t=65s pid=21012
+#### t=65s pid=5540
+#### t=65s pid=7908
+"Server thread" #83 prio=8 os_prio=1 cpu=4781.25ms elapsed=95.52s tid=0x000002a21f604890 nid=0x6aa8 waiting on condition  [0x000000df8fffe000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.20.1/Native Method)
+	- parking to wait for  <0x000000070da95630> (a java.lang.String)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.20.1/LockSupport.java:252)
+	at net.minecraft.util.thread.BlockableEventLoop.waitForTasks(minecraft@1.20.1/BlockableEventLoop.java:138)
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(minecraft@1.20.1/BlockableEventLoop.java:127)
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(minecraft@1.20.1/MinecraftServer.java:733)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:665)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9185/0x000002a13a115178.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+[70s] samples=0 last=
+#### t=70s pid=21012
+#### t=70s pid=5540
+#### t=70s pid=7908
+"Server thread" #83 prio=8 os_prio=1 cpu=4859.38ms elapsed=101.40s tid=0x000002a21f604890 nid=0x6aa8 runnable  [0x000000df8fffe000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.20.1/Native Method)
+	- parking to wait for  <0x000000070da95630> (a java.lang.String)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.20.1/LockSupport.java:252)
+	at net.minecraft.util.thread.BlockableEventLoop.waitForTasks(minecraft@1.20.1/BlockableEventLoop.java:138)
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(minecraft@1.20.1/BlockableEventLoop.java:127)
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(minecraft@1.20.1/MinecraftServer.java:733)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:665)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9185/0x000002a13a115178.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+[75s] samples=0 last=
+#### t=75s pid=21012
+#### t=75s pid=5540
+#### t=75s pid=7908
+"Server thread" #83 prio=8 os_prio=1 cpu=4984.38ms elapsed=107.37s tid=0x000002a21f604890 nid=0x6aa8 waiting on condition  [0x000000df8fffe000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.20.1/Native Method)
+	- parking to wait for  <0x000000070da95630> (a java.lang.String)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.20.1/LockSupport.java:252)
+	at net.minecraft.util.thread.BlockableEventLoop.waitForTasks(minecraft@1.20.1/BlockableEventLoop.java:138)
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(minecraft@1.20.1/BlockableEventLoop.java:127)
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(minecraft@1.20.1/MinecraftServer.java:733)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:665)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9185/0x000002a13a115178.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+[80s] samples=0 last=
+#### t=80s pid=21012
+#### t=80s pid=5540
+#### t=80s pid=7908
+"Server thread" #83 prio=8 os_prio=1 cpu=5140.62ms elapsed=113.59s tid=0x000002a21f604890 nid=0x6aa8 waiting on condition  [0x000000df8fffe000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.20.1/Native Method)
+	- parking to wait for  <0x000000070da95630> (a java.lang.String)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.20.1/LockSupport.java:252)
+	at net.minecraft.util.thread.BlockableEventLoop.waitForTasks(minecraft@1.20.1/BlockableEventLoop.java:138)
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(minecraft@1.20.1/BlockableEventLoop.java:127)
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(minecraft@1.20.1/MinecraftServer.java:733)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:665)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9185/0x000002a13a115178.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+[85s] samples=0 last=
+#### t=85s pid=21012
+#### t=85s pid=5540
+#### t=85s pid=7908
+"Server thread" #83 prio=8 os_prio=1 cpu=5234.38ms elapsed=119.52s tid=0x000002a21f604890 nid=0x6aa8 waiting on condition  [0x000000df8fffe000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.20.1/Native Method)
+	- parking to wait for  <0x000000070da95630> (a java.lang.String)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.20.1/LockSupport.java:252)
+	at net.minecraft.util.thread.BlockableEventLoop.waitForTasks(minecraft@1.20.1/BlockableEventLoop.java:138)
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(minecraft@1.20.1/BlockableEventLoop.java:127)
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(minecraft@1.20.1/MinecraftServer.java:733)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:665)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9185/0x000002a13a115178.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+[90s] samples=0 last=
+#### t=90s pid=21012
+#### t=90s pid=5540
+#### t=90s pid=7908
+"Server thread" #83 prio=8 os_prio=1 cpu=5531.25ms elapsed=125.49s tid=0x000002a21f604890 nid=0x6aa8 runnable  [0x000000df8fffe000]
+   java.lang.Thread.State: RUNNABLE
+	at net.minecraft.world.level.chunk.PalettedContainer.pack(minecraft@1.20.1/PalettedContainer.java:234)
+	at net.minecraft.world.level.chunk.PalettedContainer.lambda$codec$5(minecraft@1.20.1/PalettedContainer.java:65)
+	at net.minecraft.world.level.chunk.PalettedContainer$$Lambda$9429/0x000002a13a17b388.apply(minecraft@1.20.1/Unknown Source)
+	at com.mojang.serialization.Encoder$1.encode(datafixerupper@6.0.8/Encoder.java:25)
+	at com.mojang.serialization.Codec$2.encode(datafixerupper@6.0.8/Codec.java:76)
+	at com.mojang.serialization.Encoder.encodeStart(datafixerupper@6.0.8/Encoder.java:14)
+	at net.minecraft.world.level.chunk.storage.ChunkSerializer.write(minecraft@1.20.1/ChunkSerializer.java:297)
+	at net.minecraft.server.level.ChunkMap.save(minecraft@1.20.1/ChunkMap.java:829)
+	at net.minecraft.server.level.ChunkMap.lambda$scheduleUnload$14(minecraft@1.20.1/ChunkMap.java:510)
+	at net.minecraft.server.level.ChunkMap$$Lambda$10781/0x000002a13a3bef88.accept(minecraft@1.20.1/Unknown Source)
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(java.base@17.0.20.1/CompletableFuture.java:718)
+	at java.util.concurrent.CompletableFuture$Completion.run(java.base@17.0.20.1/CompletableFuture.java:482)
+	at net.minecraft.server.level.ChunkMap.processUnloads(minecraft@1.20.1/ChunkMap.java:483)
+	at net.minecraft.server.level.ChunkMap.tick(minecraft@1.20.1/ChunkMap.java:454)
+	at net.minecraft.server.level.ServerChunkCache.tick(minecraft@1.20.1/ServerChunkCache.java:316)
+	at net.minecraft.server.MinecraftServer.stopServer(minecraft@1.20.1/MinecraftServer.java:576)
+	at net.minecraft.client.server.IntegratedServer.stopServer(minecraft@1.20.1/IntegratedServer.java:187)
+	at net.minecraft.server.MinecraftServer.runServer(minecraft@1.20.1/MinecraftServer.java:689)
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(minecraft@1.20.1/MinecraftServer.java:251)
+	at net.minecraft.server.MinecraftServer$$Lambda$9185/0x000002a13a115178.run(minecraft@1.20.1/Unknown Source)
+	at java.lang.Thread.run(java.base@17.0.20.1/Thread.java:840)
+
+[95s] samples=0 last=
+#### t=95s pid=21012
+[100s] samples=0 last=
+#### t=100s pid=21012
+[105s] samples=0 last=
+#### t=105s pid=21012
+[110s] samples=0 last=
+#### t=110s pid=21012
+[115s] samples=0 last=
+#### t=115s pid=21012
+[120s] samples=0 last=
+#### t=120s pid=21012
+[125s] samples=0 last=
+#### t=125s pid=21012
+[130s] samples=0 last=
+#### t=130s pid=21012
+[135s] samples=0 last=
+#### t=135s pid=21012
+[140s] samples=0 last=
+#### t=140s pid=21012
+[145s] samples=0 last=
+#### t=145s pid=21012
+[150s] samples=0 last=
+#### t=150s pid=21012
+[155s] samples=0 last=
+#### t=155s pid=21012
+[160s] samples=0 last=
+#### t=160s pid=21012
+[165s] samples=0 last=
+#### t=165s pid=21012
+[170s] samples=0 last=
+#### t=170s pid=21012
+[175s] samples=0 last=
+#### t=175s pid=21012
+[180s] samples=0 last=
+#### t=180s pid=21012

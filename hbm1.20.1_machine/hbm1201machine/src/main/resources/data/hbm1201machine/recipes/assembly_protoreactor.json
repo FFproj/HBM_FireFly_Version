@@ -1,0 +1,35 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:shell_steel"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_lead"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201nuclear:rod_quad_empty"
+      },
+      "count": 10
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:brown_dye"
+      },
+      "count": 3
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:dysfunctional_reactor",
+    "count": 1
+  },
+  "duration": 200,
+  "power": 100
+}

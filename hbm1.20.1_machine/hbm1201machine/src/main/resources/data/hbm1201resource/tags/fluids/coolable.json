@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "hbm1201resource:steam",
+    "hbm1201resource:hotsteam",
+    "hbm1201resource:superhotsteam",
+    "hbm1201resource:ultrahotsteam",
+    "hbm1201resource:hotoil",
+    "hbm1201resource:hotcrackoil",
+    "hbm1201resource:coolant_hot",
+    "hbm1201resource:mug_hot",
+    "hbm1201resource:blood_hot",
+    "hbm1201resource:heavywater_hot",
+    "hbm1201resource:sodium_hot",
+    "hbm1201resource:thorium_salt_hot",
+    "hbm1201resource:hotoil_ds",
+    "hbm1201resource:hotcrackoil_ds",
+    "hbm1201resource:lead_hot",
+    "hbm1201resource:perfluoromethyl_hot"
+  ]
+}

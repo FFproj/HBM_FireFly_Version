@@ -1,0 +1,55 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 5,
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/cast_schrabidate"
+      },
+      "count": 128
+    },
+    {
+      "ingredient": {
+        "tag": "forge:wires/dense_bscco"
+      },
+      "count": 128
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201nuclear:det_nuke"
+      },
+      "count": 64
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:part_generic_heavy_duty_element"
+      },
+      "count": 256
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_controller_quantum"
+      },
+      "count": 64
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_crystal"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:drive_disk_orbitdata_processed"
+      },
+      "count": 16
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201machine:sat_gerald",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

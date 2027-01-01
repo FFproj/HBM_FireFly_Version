@@ -1,0 +1,12 @@
+  PASS GUI texture present: machine/gui_mining_drill.png
+  PASS no server/recipe exceptions
+  PASS 3x3 stone layer produced 9 cobblestone
+  PASS drill auto-switched off after reaching the world bottom
+  PASS crusher mode turned cobblestone into 9 gravel
+  PASS vein miner broke the whole 7x7 cluster (49 raw iron)
+  PASS silk touch dropped 9 stone blocks
+  PASS bedrock ore emitted with Material light / Tier 1
+  PASS excavator menu uses MenuDataBuilder (data=18:16960,15,0,0,-1,0,0,0,0,0,0,0,0,1,100,0,0,10000)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/excavator-20261108-124902.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/excavator-20261108-124902.rcon.txt
+[excavator] PASS

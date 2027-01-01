@@ -1,0 +1,12 @@
+{
+  "name": "不饱和烃",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "对$(l:machines/boiler)加热$()后的裂化原油进行$(l:machines/refinery)精炼$()获得。不饱和烃同时用于生产$(l:materials/rubber)橡胶$()和四氟甲烷，也直接用于 PVC，以及通过生产光气用于硬质塑料。"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+#!/usr/bin/env node
+// Mixer Fluid group: the old renderer disabled texturing for the fluid, so its UVs are a single
+// constant. Project each Fluid face onto its dominant axis and normalize over the group bbox so a
+// real liquid sprite (water_still) is visible.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const FILE = path.join(ROOT,
+  'hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/models/machines/machine_mixer.obj');
+const GROUP = 'Fluid';
+
+const lines = fs.readFileSync(FILE, 'utf8').split(/\r?\n/);
+const verts = [];
+const vts = [];
+const faces = [];
+let group = null;
+for (const line of lines) {
+  const t = line.trim();
+  if (t.startsWith('v ')) verts.push(t.slice(2).trim().split(/\s+/).map(Number));
+  else if (t.startsWith('vt ')) vts.push(t.slice(3).trim());
+  if (t.startsWith('o ') || t.startsWith('g ')) group = t.slice(2).trim();
+  if (t.startsWith('f ')) {
+    const tokens = t.slice(2).trim().split(/\s+/).map((tok) => {
+      const [v, vt, vn] = tok.split('/');
+      return { v: Number(v), vt: vt ? Number(vt) : null, vn: vn ? Number(vn) : null };
+    });
+    faces.push({ group, tokens });
+  }
+}
+
+const gv = [];
+for (const face of faces) {
+  if (face.group !== GROUP) continue;
+  for (const tok of face.tokens) gv.push(verts[tok.v - 1]);
+}
+if (gv.length === 0) { console.error('no Fluid group'); process.exit(1); }
+const min = [Infinity, Infinity, Infinity];
+const max = [-Infinity, -Infinity, -Infinity];
+for (const p of gv) for (let k = 0; k < 3; k++) {
+  min[k] = Math.min(min[k], p[k]); max[k] = Math.max(max[k], p[k]);
+}
+const span = [0, 1, 2].map((k) => Math.max(1e-6, max[k] - min[k]));
+
+const newVts = [...vts];
+for (const face of faces) {
+  if (face.group !== GROUP) continue;
+  const p0 = verts[face.tokens[0].v - 1];
+  const p1 = verts[face.tokens[1].v - 1];
+  const p2 = verts[face.tokens[2].v - 1];
+  const ux = p1[0] - p0[0], uy = p1[1] - p0[1], uz = p1[2] - p0[2];
+  const wx = p2[0] - p0[0], wy = p2[1] - p0[1], wz = p2[2] - p0[2];
+  const nx = uy * wz - uz * wy;
+  const ny = uz * wx - ux * wz;
+  const nz = ux * wy - uy * wx;
+  const ax = Math.abs(nx), ay = Math.abs(ny), az = Math.abs(nz);
+  let axis = 2;
+  if (ax >= ay && ax >= az) axis = 0;
+  else if (ay >= ax && ay >= az) axis = 1;
+  for (const tok of face.tokens) {
+    const p = verts[tok.v - 1];
+    let u, v;
+    if (axis === 0) { u = (p[2] - min[2]) / span[2]; v = (p[1] - min[1]) / span[1]; }
+    else if (axis === 1) { u = (p[0] - min[0]) / span[0]; v = (p[2] - min[2]) / span[2]; }
+    else { u = (p[0] - min[0]) / span[0]; v = (p[1] - min[1]) / span[1]; }
+    tok.vt = newVts.length + 1;
+    newVts.push(`${u.toFixed(6)} ${v.toFixed(6)}`);
+  }
+}
+
+const out = [];
+let faceIndex = 0;
+for (const line of lines) {
+  const t = line.trim();
+  if (t.startsWith('vt ')) continue;
+  if (t.startsWith('f ')) {
+    const face = faces[faceIndex++];
+    if (face.group === GROUP) {
+      out.push('f ' + face.tokens.map((tok) =>
+        `${tok.v}/${tok.vt}${tok.vn ? '/' + tok.vn : ''}`).join(' '));
+      continue;
+    }
+  }
+  out.push(line);
+}
+const firstFace = out.findIndex((l) => l.trim().startsWith('f '));
+out.splice(firstFace < 0 ? out.length : firstFace, 0, ...newVts.map((vt) => `vt ${vt}`));
+fs.writeFileSync(FILE, out.join('\n'));
+console.log(`mixer Fluid UVs remapped (${gv.length} vertices)`);

@@ -1,0 +1,99 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/machine_arc_furnace.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_arc_furnace.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": {
+    "particle": "hbm1201machine:block/machine_arc_furnace"
+  },
+  "render_type": "cutout",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.5548,
+        -4.7056,
+        -3.3574
+      ],
+      "scale": [
+        0.1308,
+        0.1308,
+        0.1308
+      ]
+    },
+    "ground": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.5548,
+        -4.7056,
+        -3.3574
+      ],
+      "scale": [
+        0.1308,
+        0.1308,
+        0.1308
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.5548,
+        -4.7056,
+        -3.3574
+      ],
+      "scale": [
+        0.1308,
+        0.1308,
+        0.1308
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.5548,
+        -4.7056,
+        -3.3574
+      ],
+      "scale": [
+        0.1308,
+        0.1308,
+        0.1308
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.5548,
+        -4.7056,
+        -3.3574
+      ],
+      "scale": [
+        0.1308,
+        0.1308,
+        0.1308
+      ]
+    }
+  }
+}

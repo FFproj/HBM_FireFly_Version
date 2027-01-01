@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  W",
+    "PCP",
+    "PIP"
+  ],
+  "key": {
+    "W": {
+      "item": "hbm1201resource:wire_copper"
+    },
+    "P": {
+      "item": "hbm1201resource:plate_steel"
+    },
+    "C": {
+      "item": "hbm1201resource:circuit_vacuum_tube"
+    },
+    "I": {
+      "item": "hbm1201resource:ingot_pc"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:radiorec",
+    "count": 1
+  }
+}

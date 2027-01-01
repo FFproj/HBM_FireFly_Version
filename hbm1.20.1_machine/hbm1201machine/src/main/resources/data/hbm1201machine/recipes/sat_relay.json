@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201machine:sat_chip"
+    },
+    {
+      "item": "hbm1201resource:ducttape"
+    },
+    {
+      "item": "hbm1201machine:radar_linker"
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:sat_relay",
+    "count": 1
+  }
+}

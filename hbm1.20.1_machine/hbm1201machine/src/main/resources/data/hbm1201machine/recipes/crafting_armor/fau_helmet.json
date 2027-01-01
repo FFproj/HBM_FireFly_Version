@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PWP",
+    "PBP",
+    "FSF"
+  ],
+  "key": {
+    "P": {
+      "item": "hbm1201resource:plate_armor_fau"
+    },
+    "W": {
+      "item": "minecraft:red_wool"
+    },
+    "B": {
+      "item": "hbm1201nuclear:starmetal_helmet"
+    },
+    "F": {
+      "item": "hbm1201nuclear:gas_mask_filter"
+    },
+    "S": {
+      "item": "hbm1201resource:pipe_steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:fau_helmet"
+  }
+}

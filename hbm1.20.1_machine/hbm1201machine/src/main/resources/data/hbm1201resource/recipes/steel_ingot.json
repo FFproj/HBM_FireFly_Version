@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:iron_ingot" },
+    { "item": "minecraft:coal" }
+  ],
+  "result": { "item": "hbm1201resource:steel_ingot", "count": 1 }
+}

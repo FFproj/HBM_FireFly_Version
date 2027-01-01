@@ -1,0 +1,15 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "model": "hbm1201machine:models/machines/machine_stirling_creative.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_stirling_creative.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201machine:block/machine_stirling_creative"
+  },
+  "ambientocclusion": false,
+  "render_type": "cutout",
+  "mode": "whole",
+  "machine": "machine_stirling_creative",
+  "namespace": "hbm1201machine"
+}

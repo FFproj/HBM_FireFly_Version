@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "hbm1201resource:fragment_chlorocalcite"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:powder_chlorocalcite",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Radar Satellite",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The radar satellite can detect all radar-detectable entities like players and missiles in a 1,000 block radius around its target position. It can compile, filter, and provide a list of detected objects, along with their type and exact position."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "* '$(e)survey$()' scans the area and saves the results to a base list and a filtered list. These two lists are now the same, and stored within the satellite.$(br)* '$(e)filter $(e)<name>$()' will overwrite the filtered list with a new list, containing only entries from the original list that match that name filter. Since the original list is retained, the filter operation can be run multiple times for multiple types without needing a survey operation.$(br)* '$(e)count$()' writes the amount of entries on the filterd list to RX."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "* '$(e)gettargetid $(e)<index>$()' retrieves the unique entity ID from that entry on the list. This ID can be used for precise entity targeting by other satellites.$(br)* '$(e)getposition $(e)<index>$()' retrieves the exact x/y/z position of the specified entry. The coordinates are separated by semicolons.$(br)* '$(e)getname $(e)<index>$()' retrieves the class name of that entry, this name is what's used for filtering."
+    }
+  ]
+}

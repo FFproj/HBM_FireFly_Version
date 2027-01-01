@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:rotary_furnace",
+  "inputs": [
+    { "tag": "c:dusts/dura", "count": 4 },
+    { "tag": "c:dusts/copper" }
+  ],
+  "fluid": { "id": "reformgas", "amount": 250 },
+  "output": { "material": "saturn", "shape": "ingot", "count": 2 },
+  "duration": 200,
+  "steam": 400
+}

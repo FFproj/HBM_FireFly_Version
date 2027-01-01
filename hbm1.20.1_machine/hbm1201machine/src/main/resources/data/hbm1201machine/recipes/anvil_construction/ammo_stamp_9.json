@@ -1,0 +1,25 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 2,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:stamp_iron_flat"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_gunmetal"
+      },
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201resource:stamp_9",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

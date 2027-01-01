@@ -1,0 +1,124 @@
+{
+  "parent": "hbm1201nuclear:block/mine_naval",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.5,
+        -0.4505,
+        -0.5
+      ],
+      "scale": [
+        0.3723,
+        0.3723,
+        0.3723
+      ]
+    },
+    "ground": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.5,
+        -0.4505,
+        -0.5
+      ],
+      "scale": [
+        0.2234,
+        0.2234,
+        0.2234
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        -0.5,
+        -0.4505,
+        -0.5
+      ],
+      "scale": [
+        0.2978,
+        0.2978,
+        0.2978
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        -0.5,
+        -0.4505,
+        -0.5
+      ],
+      "scale": [
+        0.2457,
+        0.2457,
+        0.2457
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        -0.5,
+        -0.4505,
+        -0.5
+      ],
+      "scale": [
+        0.2457,
+        0.2457,
+        0.2457
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        -0.5,
+        -0.4505,
+        -0.5
+      ],
+      "scale": [
+        0.2606,
+        0.2606,
+        0.2606
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        -0.5,
+        -0.4505,
+        -0.5
+      ],
+      "scale": [
+        0.2606,
+        0.2606,
+        0.2606
+      ]
+    }
+  }
+}

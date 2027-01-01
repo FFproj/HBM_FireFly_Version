@@ -1,0 +1,19 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "model": "hbm1201machine:models/machines/items/machine_rotary_furnace.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_rotary_furnace.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": { "particle": "hbm1201machine:block/machine_rotary_furnace" },
+  "render_type": "cutout",
+  "display": {
+    "gui": { "rotation": [20, 45, 0], "translation": [0, -4, 0], "scale": [0.09, 0.09, 0.09] },
+    "ground": { "rotation": [20, 45, 0], "translation": [0, -4, 0], "scale": [0.07, 0.07, 0.07] },
+    "fixed": { "rotation": [0, 45, 0], "translation": [0, -4, 0], "scale": [0.09, 0.09, 0.09] },
+    "thirdperson_righthand": { "rotation": [75, 45, 0], "translation": [0, -4, 0], "scale": [0.07, 0.07, 0.07] },
+    "thirdperson_lefthand": { "rotation": [75, 45, 0], "translation": [0, -4, 0], "scale": [0.07, 0.07, 0.07] },
+    "firstperson_righthand": { "rotation": [0, 45, 0], "translation": [0, -4, 0], "scale": [0.09, 0.09, 0.09] },
+    "firstperson_lefthand": { "rotation": [0, 45, 0], "translation": [0, -4, 0], "scale": [0.09, 0.09, 0.09] }
+  }
+}

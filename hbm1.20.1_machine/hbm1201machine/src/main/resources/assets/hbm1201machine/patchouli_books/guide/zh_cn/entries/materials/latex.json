@@ -1,0 +1,12 @@
+{
+  "name": "乳胶",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_biorubber",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "橡胶的天然形态，可用蒲公英合成获得或锻压丛林木获得。可在所有配方中被$(l:materials/rubber)橡胶$()替代，反之则不行。"
+    }
+  ]
+}

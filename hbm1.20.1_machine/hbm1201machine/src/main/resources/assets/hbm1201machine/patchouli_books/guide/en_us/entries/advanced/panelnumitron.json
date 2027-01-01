@@ -1,0 +1,12 @@
+{
+  "name": "Redstone-over-Radio Numeric Display",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:rbmk_numitron",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Aesthetic $(l:advanced/redstoneoverradio)redstone over radio$() receiving device, needs to be configured with a scredriver first. Can represent numeric RoR values using a seven segment number display. Up to two displays can be enabled using the red buttons, each display can receive one value over its own RoR channel. Large values displayed will be shortened, using SI suffixes. Also useful for displaying item counts provided by an $(l:advanced/rorcounter)RoR item counter$()."
+    }
+  ]
+}

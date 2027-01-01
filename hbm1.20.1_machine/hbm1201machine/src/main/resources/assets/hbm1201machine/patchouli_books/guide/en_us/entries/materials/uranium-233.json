@@ -1,0 +1,12 @@
+{
+  "name": "Uranium-233",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_u233",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Artificial type of fissile uranium (i.e. reactor capable), created by reprocessing thorium-based fuels. High enriched uranium-233 fuel is generally more powerful than fuel derived from $(l:materials/uranium-235)uranium-235$().$(br2)Moderately radioactive."
+    }
+  ]
+}

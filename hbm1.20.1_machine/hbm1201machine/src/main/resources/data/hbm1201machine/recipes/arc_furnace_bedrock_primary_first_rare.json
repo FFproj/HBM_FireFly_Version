@@ -1,0 +1,14 @@
+{
+  "type": "hbm1201machine:arc_furnace",
+  "ingredient": {
+    "item": "hbm1201resource:bedrock_ore_primary_first_rare"
+  },
+  "molten_outputs": [
+    {
+      "material": "cobalt",
+      "amount": 200
+    }
+  ],
+  "energy": 1000,
+  "processingTime": 400
+}

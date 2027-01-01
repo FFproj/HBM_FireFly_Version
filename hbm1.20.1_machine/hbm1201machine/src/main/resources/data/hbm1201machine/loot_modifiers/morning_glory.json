@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:add_item",
+  "conditions": [],
+  "tables": [
+    "minecraft:chests/woodland_mansion",
+    "minecraft:chests/stronghold_library"
+  ],
+  "item": "hbm1201nuclear:morning_glory",
+  "min": 1,
+  "max": 1,
+  "chance": 0.05
+}

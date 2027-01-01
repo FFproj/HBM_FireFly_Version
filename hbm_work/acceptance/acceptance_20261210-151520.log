@@ -1,0 +1,398 @@
+acceptance 20261210-151520
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :buildSrc:compileJava UP-TO-DATE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+
+> Configure project :
+Java: 17.0.20.1, JVM: 17.0.20.1+1-LTS (Microsoft), Arch: amd64
+
+> Task :compileJava UP-TO-DATE
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 10s
+3 actionable tasks: 3 up-to-date
+
+===== machine compileJava processResources
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :buildSrc:compileJava UP-TO-DATE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+
+> Configure project :
+Java: 17.0.20.1, JVM: 17.0.20.1+1-LTS (Microsoft), Arch: amd64
+
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 16s
+4 actionable tasks: 4 up-to-date
+
+===== render audit
+render audit: policy=167 static_models=1633 descriptors=197
+FAIL=0 WARN=45
+
+===== multiblock audit
+machines=65 ports=104 directions=91 FAIL=0
+
+===== resource path audit
+resource paths: checked=2458 FAIL=0
+
+===== coverage
+registry=167 implemented=167 skeleton=0
+
+===== jei coverage audit
+registered types:   38
+jei-covered types:  38
+custom recipe json: 974
+vanilla json:       691 (minecraft:crafting_shaped, minecraft:crafting_shapeless, minecraft:smelting)
+recipe transfer:     anvil_smithing(AnvilMenu), arc_furnace(ArcFurnaceMenu), assembly_machine(AssemblyFactoryMenu), blast_furnace(BlastFurnaceMenu), breeder(BreederMenu), centrifuge(CentrifugeMenu), chemical_plant(ChemicalFactoryMenu), combination(FurnaceCombinationMenu), crystallizer(CrystallizerMenu), electrolyser_metal(ElectrolyserMetalMenu), precass(PrecAssMenu), press(MachinePressMenu), shredder(ShredderMenu), soldering(SolderingStationMenu)
+jei coverage audit PASS (audit/jei_coverage.tsv)
+
+===== api alignment
+[api-align] registry=167 implemented=167 skeleton=0
+[api-align] kit: first-party=0/167 addon=1/13
+[api-align] behavior: classes=147 MachineBehavior=129/147 Processing=16/147
+[api-align] status: coreText=0/147 structured=85/147 semantic=84/1092
+[api-align] upgrade: core=52/294 scanner=23/147 legacy=1/1092
+[api-align] menu: classes=147 BaseMenu=135/147 quickMove=129/147 MenuDataBuilder=109/147
+[api-align] gui: first-party=0/1092 addon=1/13
+[api-align] render: stateSource=48/147 codeSpec=0/1092
+[api-align] helpers: autoOutput=0/147 itemInteractions=41/147
+[api-align] datagen: machine=1/1105 recipe=1/1105
+[api-align] report: hbm_work/audit/api_alignment.tsv
+
+===== port config audit
+FAIL=0
+
+===== fluid port audit
+risk=0 allowed=10
+
+===== fluid topology audit
+fluid topology audit: checks=17 FAIL=0
+
+===== port type audit
+port types: 66 typed machines, 95 checked (incl. ALL/SAME_BOTH verified as BOTH)
+FAIL=0 WARN=0
+
+===== port position audit
+issues=0
+
+===== port attach audit
+port attach audit: 0 machines with P+d inside their own slice (FAIL=0)
+
+===== tag generator drift check
+[tag-check] OK files=1099
+
+===== duplicate name audit
+duplicate name groups: 0
+
+===== tag coverage audit
+tag coverage: groups=0 tags=0 covered=0 partial=0 missing=0
+family coverage: families=21 tags=21 covered=42 missing=0
+recipe tags: referenced=145 unresolved=0 empty=0 platform=12 external=0
+hardcoded inputs: 0 occurrences in 0 files (whitelisted=0, blocking=0)
+P0 issues: 0
+blocking hardcoded inputs: 0
+
+[dev-gate] PASS
+=== smoke_power 15:15:56 ===
+  PASS FEnSU formed its sliced shell
+  PASS FEnSU stores energy
+  PASS industrial generator memorial has a BE
+  PASS old boiler has a BE
+===== power smoke: 0 failure(s) =====
+=== smoke_p0g 15:17:01 ===
+  PASS gneiss host step
+  PASS depth host step
+  PASS nether depth host step
+  PASS capability views rebuild
+  PASS fuel solid_fuel
+  PASS fuel lignite
+  PASS fuel vanilla_coal
+  PASS ore_oil placed (Successfully filled 16 block(s))
+  PASS ore_oil_sand placed (Successfully filled 4 block(s))
+  PASS ore_bedrock_oil placed (Successfully filled 205 block(s))
+===== p0g smoke: 0 failure(s) =====
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/p0g-20261210-151701.log
+=== smoke_processing_batch 15:18:04 ===
+  PASS no server exceptions
+  PASS microwave smelted potato -> baked_potato
+  PASS autocrafter produced oak_planks
+  PASS microwave menu uses MenuDataBuilder (power=33100)
+  PASS autocrafter menu uses MenuDataBuilder (power=9600, recipes=1)
+  PASS arc-welder menu uses MenuDataBuilder (power=1252000, recipes=30)
+  PASS arc welder produced motor
+  PASS arc welder accepts a split ingredient stack (1+1 steel)
+  PASS arc welder footprint parts exist (west lower cell)
+  PASS arc welder charges through a part-side cable
+  PASS welder tag matches the explicit steel_plate id
+  PASS welder mingrade-wire variant produced motor
+  PASS welder status: wrong item -> NO_RECIPE(2)
+  PASS welder status: empty -> IDLE(0)
+  PASS welder status: matching items -> RUNNING(1)
+  PASS welder recipes loaded (>=5)
+  PASS arc welder serialises its processing state
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/processing-batch-20261210-151804.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/processing-batch-20261210-151804.rcon.txt
+[processing-batch] PASS
+=== smoke_machine_recipes 15:19:58 ===
+  PASS recipe hbm1201machine:cable_mv = hbm1201machine:cable_mv x3
+  PASS recipe hbm1201machine:cable_hv = hbm1201machine:cable_hv x3
+  PASS recipe hbm1201machine:cable_ev = hbm1201machine:cable_ev x3
+  PASS recipe hbm1201machine:flow_control_pump = hbm1201machine:flow_control_pump x1
+  PASS recipe hbm1201machine:pole_satellite_receiver = hbm1201machine:pole_satellite_receiver x1
+  PASS recipe hbm1201machine:rail_narrow = hbm1201machine:rail_narrow x64
+  PASS recipe hbm1201machine:rail_booster = hbm1201machine:rail_booster x6
+  PASS recipe hbm1201machine:item_pipe = hbm1201machine:item_pipe x8
+  PASS recipe hbm1201machine:item_endpoint = hbm1201machine:item_endpoint x1
+  PASS recipe hbm1201machine:conveyor = hbm1201machine:conveyor x8
+  PASS recipe hbm1201machine:crusher = hbm1201machine:crusher x1
+  PASS recipe hbm1201machine:assembly_pwr_fuel = hbm1201machine:pwr_fuel x4
+  PASS recipe hbm1201machine:assembly_pwr_control = hbm1201machine:pwr_control x4
+  PASS recipe hbm1201machine:assembly_pwr_channel = hbm1201machine:pwr_channel x4
+  PASS recipe hbm1201machine:assembly_pwr_heatex = hbm1201machine:pwr_heatex x4
+  PASS recipe hbm1201machine:assembly_pwr_heatsink = hbm1201machine:pwr_heatsink x4
+  PASS recipe hbm1201machine:assembly_pwr_reflector = hbm1201machine:pwr_reflector x4
+  PASS recipe hbm1201machine:assembly_pwr_reflector_alt = hbm1201machine:pwr_reflector x4
+  PASS recipe hbm1201machine:assembly_pwr_casing = hbm1201machine:pwr_casing x4
+  PASS recipe hbm1201machine:assembly_pwr_controller = hbm1201machine:pwr_controller x1
+  PASS recipe hbm1201machine:assembly_pwr_port = hbm1201machine:pwr_port x4
+  PASS recipe hbm1201machine:assembly_pwr_neutron_source = hbm1201machine:pwr_neutron_source x1
+===== machine recipes smoke: 0 failure(s) =====
+=== smoke_port_types 15:20:54 ===
+  PASS no server exceptions
+  PASS steam port rejects cable
+  PASS steam port accepts pipe
+  PASS power port accepts cable
+  PASS power port rejects pipe
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/port-types-20261210-152054.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/port-types-20261210-152054.rcon.txt
+[port-types] PASS
+=== smoke_pipe_filter 15:21:58 ===
+  PASS initial pipe 0 links east
+  PASS initial pipe 1 links west
+  PASS pipe 0 filter oil
+  PASS pipe 1 filter water
+  PASS different filters split
+  PASS different filters split (other side)
+  PASS same filter reconnects
+  PASS clear restores universal skin/link
+===== pipe filter smoke: 0 failure(s) =====
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/pipe-filter-20261210-152158.log
+=== smoke_boxduct 15:23:17 ===
+  PASS 15 box ducts place with pipe BE
+  PASS box duct connects
+  PASS box duct filter split
+===== boxduct smoke: 0 failure(s) =====
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/boxduct-20261210-152317.log
+=== smoke_exhaust 15:24:24 ===
+  PASS 5 exhaust ducts default to smoke tag
+  PASS exhaust ducts connect
+  PASS exhaust/water split
+===== exhaust smoke: 0 failure(s) =====
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/exhaust-20261210-152424.log
+=== smoke_anchor 15:25:21 ===
+  PASS anchor open side down
+  PASS pipe below connects
+  PASS anchor top is closed
+  PASS exhaust anchor smoke filter
+===== anchor smoke: 0 failure(s) =====
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/anchor-20261210-152521.log
+=== smoke_gauge_paint 15:26:16 ===
+  PASS gauge duct BE
+  PASS gauge cable BE
+  PASS paintable duct BE
+  PASS paintable cable BE
+  PASS duct paint stored
+  PASS duct paint cleared
+  INFO paint NBT after clear: Found no elements matching Paint
+===== gauge/paint smoke: 0 failure(s) =====
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/gauge-paint-20261210-152616.log
+=== smoke_cable_variants 15:27:11 ===
+  PASS classic cable east
+  PASS classic cable west
+  PASS five box cables carry LV cable BE
+===== cable variants smoke: 0 failure(s) =====
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/cable-variants-20261210-152711.log
+=== smoke_tag_compat 15:28:09 ===
+  PASS cable.json uses forge:wires/copper
+  PASS electric_furnace.json uses forge:wires/copper
+  PASS generator.json uses forge:wires/copper
+  PASS assembly_basic_circuit.json no longer hardcodes wire_copper
+  PASS tag forge/tags/items/wires/copper.json contains:copper_wire wire_copper
+  PASS tag forge/tags/items/dusts/uranium.json contains:dust_uranium powder_uranium
+  PASS tag forge/tags/items/dusts/thorium.json contains:dust_thorium powder_thorium
+  PASS no server/recipe exceptions
+  PASS assembly: copper_wire -> circuit_basic
+  PASS assembly: wire_copper -> circuit_basic
+  PASS furnace: dust_uranium -> ingot_uranium
+  PASS furnace: powder_uranium -> ingot_uranium
+  PASS furnace: dust_thorium -> ingot_thorium
+  PASS furnace: powder_thorium -> ingot_thorium
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/tagcompat-20261210-152809.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/tagcompat-20261210-152809.rcon.txt
+[tag-compat] PASS
+=== smoke_mass_storage 15:29:49 ===
+  PASS mass_storage: 64 iron ingots stored
+  PASS mass_storage: output slot filled 64 and stock cleared
+  PASS mass_storage: wood variant capped at 100
+  PASS mass_storage: mismatched item rejected
+===== mass storage smoke: 0 failure(s) =====
+=== smoke_foundry 15:31:12 ===
+  PASS GUI texture present: processing/gui_crucible.png
+  PASS GUI texture present: processing/gui_strand_caster.png
+  PASS crucible melted iron into waste stack
+  PASS crucible consumed heat
+  PASS crucible poured through the channel into the tank
+  PASS strand caster cast iron ingots
+  PASS strand caster produced steam
+  FAIL strand caster overfill: 14, -62, 4 has the following block data: 720 / Test failed
+  PASS outlet fed the basin
+  PASS slag tap created a slag pool
+  PASS slag pool holds material
+  PASS channel connections (channel+mold+outlet, wrong-facing outlet ignored)
+  PASS neighbour channel mirrored the connection
+  PASS rotated channel maps local north to world east
+  PASS rotated channel neighbour sees world west
+  PASS removed channel cleared its neighbour connection
+  PASS crucible collision covers the full 3x3 base
+  PASS foundry outlet collision is the 0.375x0.5 chute (not a full cube)
+  PASS isolated channel collision is the 0.5-high square
+  PASS crucible recipe catalog builds (14 alloy recipes, auto selection)
+  PASS crucible menu builds with the new catalog wiring
+  PASS crucible selection locks a recipe by id
+  PASS crucible Auto clears the alloy recipe
+  PASS steel alloy recipe converted iron+carbon into steel
+  PASS basin accepts a large mold through the use path
+  PASS basin rejects a small mold with feedback (no insert)
+  PASS crucible poured into the basin and it cast 3 steel cast plates
+  PASS tank pushed through the outlet into the basin (core FoundryFlow)
+  PASS outlet filter blocked a mismatching material
+  PASS outlet filter allowed the matching material
+  PASS shovel scooped a channel buffer into scrap
+  PASS same-level basin received the pour (spout fallback)
+  PASS gauge contents snapshot (648 steel, no craftable recipe)
+  PASS shovel scooped the casting buffer into scrap
+  PASS crucible parts placed (3x3 base + upper rim)
+  PASS crucible waste poured toward the back of FACING
+  PASS waste did not pour toward FACING
+  debug slag_channel=24, -60, 3 has the following block data: {amount: 0}
+  debug slag_target=Test failed
+  debug shape_crucible=[shape] 4, -60, 4 Crucible shape=[-1.000,0.000,-1.000..2.000,0.500,2.000 -0.750,0.500,-0.750..-0.500,1.500,1.750 -0.500,0.500,-0.750..1.750,1.500,-0.500 -0.500,0.500,1.500..1.750,1.500,1.750 1.500,0.500,-0.500..1.750,1.500,1.500] collision=[-1.000,0.000,-1.000..2.000,0.500,2.000 -0.750,0.500,-0.750..-0.500,1.500,1.750 -0.500,0.500,-0.750..1.750,1.500,-0.500 -0.500,0.500,1.500..1.750,1.500,1.750 1.500,0.500,-0.500..1.750,1.500,1.500]
+  debug shape_outlet=[shape] 20, -61, 4 Foundry Outlet shape=[0.313,0.000,0.625..0.688,0.500,1.000] collision=[0.313,0.000,0.625..0.688,0.500,1.000]
+  debug shape_channel=[shape] 40, -60, 10 Foundry Channel shape=[0.313,0.000,0.313..0.688,0.500,0.688] collision=[0.313,0.000,0.313..0.688,0.500,0.688]
+  debug catalog=[catalog] choices=14 mode=FIRST_MATCH selected=null first=hbm1201machine:crucible/aa|Alloy
+  debug gui_probe=[gui] custom menu CrucibleMenu data=8:0,18925,0,72,16777215,16753241,-1,14
+  debug alloy=50, -60, 4 has the following block data: {Count: 3, S0: {Amount: 8, Material: "hbm1201resource:iron"}, S1: {Amount: 4, Material: "hbm1201resource:carbon"}, S2: {Amount: 64, Material: "hbm1201resource:steel"}}
+  debug use_basin=[use] result=CONSUME inv=0=1xhbm1201resource:mold_ingots
+  debug use_bad=[use] result=CONSUME inv=empty
+  debug basin_cast=70, -61, 6 has the following block data: {Size: 2, Items: [{Slot: 0, id: "hbm1201resource:mold_plates_cast", Count: 1b}, {Slot: 1, id: "hbm1201resource:plate_cast_steel", Count: 3b}]}
+===== foundry smoke: 1 failure(s) =====
+=== smoke_foundry_recipes 15:33:54 ===
+  PASS recipe foundry_basin.json -> hbm1201machine:foundry_basin
+  PASS recipe foundry_mold.json -> hbm1201machine:foundry_mold
+  PASS recipe foundry_channel.json -> hbm1201machine:foundry_channel
+  PASS recipe foundry_tank.json -> hbm1201machine:foundry_tank
+  PASS recipe foundry_outlet.json -> hbm1201machine:foundry_outlet
+  PASS recipe foundry_slagtap.json -> hbm1201machine:foundry_slagtap
+  PASS recipe fireclay_ball.json -> hbm1201resource:ball_fireclay
+  PASS recipe smelt_firebrick.json -> hbm1201resource:ingot_firebrick
+  PASS recipe mold_base.json -> hbm1201resource:mold_base
+  PASS recipe craft_mold_ingot.json -> hbm1201resource:mold_ingot
+  PASS recipe machine_crucible.json -> hbm1201machine:machine_crucible
+  PASS recipe machine_strand_caster.json -> hbm1201machine:machine_strand_caster
+  PASS crafted foundry_basin
+  PASS crafted foundry_mold
+  PASS crafted foundry_channel
+  PASS crafted foundry_tank
+  PASS crafted foundry_outlet
+  PASS crafted foundry_slagtap
+  PASS channel recipe crafted 4 items
+  PASS survival crafted ball_fireclay
+  PASS survival crafted mold_base
+  PASS survival crafted mold_ingot
+  PASS survival crafted machine_crucible
+  PASS survival crafted machine_strand_caster
+  PASS survival crafted brick_fire
+  PASS furnace smelted fireclay into firebrick
+  PASS no recipe parse errors
+===== foundry recipe smoke: 0 failure(s) =====
+=== smoke_radar_api 15:35:50 ===
+  PASS radar idle without targets
+  PASS addon drone detected through core RadarService
+  PASS signal drops after the drone is removed
+  PASS core buffer filters a same-Y target
+===== radar-api smoke: 0 failure(s) =====
+=== smoke_satellite_data 15:36:44 ===
+  PASS no server/recipe exceptions
+  PASS empty disk filled with satellite flight data
+  PASS no-data satellite left the disk empty
+  PASS science satellite is registered in the level
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/satdata-20261210-153644.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/satdata-20261210-153644.rcon.txt
+[satdata] PASS
+=== smoke_soyuz_core 15:38:12 ===
+  PASS soyuz: launcher item placement built the pad
+  PASS soyuz: launcher placed at y+4
+  PASS soyuz: struct core consumed
+  PASS soyuz: launcher multiblock parts placed (bottom leg has collision)
+  PASS soyuz: launcher has 27 slots + kerosene tank
+===== soyuz core smoke: 0 failure(s) =====
+=== smoke_soyuz_launch 15:39:15 ===
+  PASS soyuz: countdown running (no rocket yet)
+  PASS soyuz: lift-off after the 600-tick countdown
+  PASS soyuz: satellite deployed above y=600
+  PASS soyuz: rocket discarded after deployment
+===== soyuz launch smoke: 0 failure(s) =====
+=== smoke_rtg_furnaces 15:41:06 ===
+  PASS GUI texture present: gui_rtg_furnace.png
+  PASS GUI texture present: gui_rtg_difurnace.png
+  PASS no server/recipe exceptions
+  PASS RTG furnace smelted iron ore
+  PASS no pellets left the input untouched
+  PASS RTG blast furnace produced steel
+  PASS sub-15 heat left the inputs untouched
+  PASS RTG furnace menu uses MenuDataBuilder (data=3:0,150,0)
+  PASS RTG blast furnace menu uses MenuDataBuilder (data=3:0,300,0)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/rtg-furnace-20261210-154106.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/rtg-furnace-20261210-154106.rcon.txt
+[rtg-furnaces] PASS
+=== smoke_rockmill 15:42:18 ===
+  PASS GUI texture present: gui_rockmill.png
+  PASS no server/recipe exceptions
+  PASS cobble was crushed into a chance output
+  PASS water consumed and 250 mB colloid produced
+  PASS no water left the input untouched
+  PASS clay recipe consumed sand and produced 4 clay balls
+  PASS rock mill menu uses MenuDataBuilder (data=11:2500,0,0,0,0,0,-1,250,0,199,0)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/rockmill-20261210-154219.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/rockmill-20261210-154219.rcon.txt
+[rockmill] PASS
+=== smoke_thresher 15:43:32 ===
+  PASS no server/recipe exceptions
+  PASS thresher harvested and replanted all sampled wheat
+  PASS thresher consumed wood oil
+  PASS unfueled thresher left the crop mature
+  PASS water rejected by the fuel-only tank (tank held 50 mB, machine stayed idle)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/thresher-20261210-154332.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/thresher-20261210-154332.rcon.txt
+[thresher] PASS
+=== smoke_annihilator 15:44:44 ===

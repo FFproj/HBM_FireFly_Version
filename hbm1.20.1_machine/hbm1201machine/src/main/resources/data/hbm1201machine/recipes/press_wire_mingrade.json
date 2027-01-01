@@ -1,0 +1,11 @@
+{
+  "type": "hbm1201machine:press",
+  "stamp": "WIRE",
+  "ingredient": {
+    "tag": "forge:ingots/red_copper"
+  },
+  "result": {
+    "item": "hbm1201resource:wire_mingrade",
+    "count": 8
+  }
+}

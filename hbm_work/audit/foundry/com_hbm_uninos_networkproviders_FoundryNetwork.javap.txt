@@ -1,0 +1,12 @@
+Compiled from "FoundryNetwork.java"
+public class com.hbm.uninos.networkproviders.FoundryNetwork extends com.hbm.uninos.NodeNet {
+  public com.hbm.uninos.networkproviders.FoundryNetwork();
+    Code:
+       0: aload_0
+       1: invokespecial #9                  // Method com/hbm/uninos/NodeNet."<init>":()V
+       4: return
+
+  public void update();
+    Code:
+       0: return
+}

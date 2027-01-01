@@ -1,0 +1,18 @@
+{
+  "type": "hbm1201machine:soldering",
+  "toppings": [
+    { "ingredient": { "item": "hbm1201resource:circuit_chip" }, "count": 16 },
+    { "ingredient": { "item": "hbm1201resource:circuit_capacitor" }, "count": 4 }
+  ],
+  "pcb": [
+    { "ingredient": { "item": "hbm1201resource:circuit_pcb" }, "count": 8 },
+    { "ingredient": { "item": "hbm1201resource:ingot_rubber" }, "count": 2 }
+  ],
+  "solder": [
+    { "ingredient": { "tag": "forge:wires/lead" }, "count": 8 }
+  ],
+  "fluid": { "fluid": "hbm1201resource:sulfuric_acid", "amount": 1000 },
+  "result": { "item": "hbm1201resource:circuit_advanced" },
+  "duration": 300,
+  "consumption": 1000
+}

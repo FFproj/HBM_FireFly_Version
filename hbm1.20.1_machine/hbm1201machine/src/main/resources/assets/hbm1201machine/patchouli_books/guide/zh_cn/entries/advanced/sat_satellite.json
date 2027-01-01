@@ -1,0 +1,24 @@
+{
+  "name": "卫星",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "卫星可以通过联盟号火箭发射到地球轨道。卫星通过频率与地面上的物品和方块通信，因此要实际使用一颗卫星，需要在卫星 ID 管理器中设置一个随机频率，然后把该 ID 复制到其他物品（例如卫星芯片）上。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "某些卫星在与特定物品连接时可以执行一些小任务，例如$(l:advanced/sat_scansat)深度扫描卫星$()启用中微子透镜，或连接到卫星激光指示器的$(l:advanced/sat_xenrelay)氙共振器卫星$()实现短距离视线传送。不过，将卫星连接到$(l:advanced/sat_satlink)地面站$()并与$(l:advanced/redstoneoverradio)无线红石$()配合使用时，卫星才能发挥最大作用。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "使用$(l:advanced/rorreader)无线红石读取器$()，地面站可以读取 RX 值，该值来自所连接的卫星。每颗卫星一次只能提供一个 RX 值，并且该值会保持到下次改变。RX 的内容取决于卫星此前执行的功能。$(br2)通过地面站的 TX 命令，可以将命令转发给所连接的卫星。大多数命令因卫星类型而异，但所有卫星都有一个地面目标，即它们瞄准的地表位置。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "常用目标命令如下：$(br)* '$(e)settarget $(e)<x> $(e)<z>$()'（无线红石示例：'$(6)tx!settarget $(6)200 $(6)300$()'）$(br)* '$(e)gettarget$()'（无线红石示例：'$(6)tx!gettarget$()'），将当前目标 X/Z 用分号分隔写入地面站的 RX$(br)* '$(e)gettargetx$()'$(br)* '$(e)gettargetz$()'"
+    }
+  ]
+}

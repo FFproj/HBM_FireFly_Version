@@ -1,0 +1,12 @@
+{
+  "name": "氢氧混合气",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "将液氢与液氧或压缩空气混合可制得氢氧混合气。可作为$(l:fluids/type_fuels)燃料$()用于补充发电，但能量较少。"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "无线红石按键面板",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:rbmk_key_pad",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "交互式$(l:advanced/redstoneoverradio)无线红石$()发射设备，需要先用螺丝刀配置。最多可用红色按钮启用四个按键，每个按键可以通过自己的无线红石频道发送一个值。适合与$(l:advanced/rorcontroller)无线红石控制器$()配合，例如按一下按钮调整 RBMK 设置。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "颜色设置接受十六进制值，最多六个字符，每两个字符分别表示红、绿、蓝分量。经验规则：FF 为满值，80 为半值，00 为无；例如 FF8000（全红、半绿、无蓝）就是橙色。$(br2)面板上的轮询设置会把按键变为锁定式：按钮保持按下状态，并每 tick 发送一次无线红石信号，直到被松开。状态改变按钮只会在初次按下时发送一次命令。"
+    }
+  ]
+}

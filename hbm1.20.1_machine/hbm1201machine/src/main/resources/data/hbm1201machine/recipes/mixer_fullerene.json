@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:mixer",
+  "output": {
+    "fluid": "hbm1201resource:fullerene",
+    "amount": 250,
+    "duration": 50
+  },
+  "input1": {
+    "fluid": "hbm1201resource:radiosolvent",
+    "amount": 500
+  },
+  "solid": {
+    "item": "hbm1201resource:powder_ash_soot"
+  },
+  "solidCount": 1
+}

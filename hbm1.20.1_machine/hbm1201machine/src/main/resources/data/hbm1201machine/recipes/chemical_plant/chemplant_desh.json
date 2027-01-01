@@ -1,0 +1,28 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 100,
+  "power": 100,
+  "item_inputs": [
+    {
+      "item": "hbm1201resource:powder_desh_mix",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:lightoil",
+      "amount": 200
+    },
+    {
+      "fluid": "hbm1201resource:mercury",
+      "amount": 200
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201resource:ingot_desh",
+      "count": 1
+    }
+  ],
+  "fluid_outputs": []
+}

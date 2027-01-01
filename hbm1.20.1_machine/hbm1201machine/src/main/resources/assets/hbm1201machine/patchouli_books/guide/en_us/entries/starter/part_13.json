@@ -1,0 +1,12 @@
+{
+  "name": "Uranium Enrichment",
+  "category": "hbm1201machine:starter",
+  "icon": "hbm1201machine:machine_gascent",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "There are a few, easy options for fuels to use for a nuclear reactor; for instance, $(l)Natural Uranium$() or $(l)Thorium Fuel$(). However, if you're looking for something more powerful, you can set up an enrichment cascade of two $(l)Gas Centrifuges$() to produce $(l)Uranium Fuel$() with leftover $(l)Uranium-238$(). You will have to transmute the natural uranium into $(l)Yellowcake$(), then $(l)Uranium $(l)Hexafluoride$() to do so."
+    }
+  ]
+}

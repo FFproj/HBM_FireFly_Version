@@ -1,0 +1,12 @@
+{
+  "name": "Mercury",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Mercury can first be obtained by $(l:machines/centrifuge)centrifuging$() redstone ore. It is primarily used in the production of $(l:materials/desh)desh$(). It is also used in $(l:fluids/nitan100_octane_super_fuel)NITAN© 100 octane super fuel$(). Additionally, it is commonly made by inserting cinnabar into a $(l:machines/comboven)combination over$() or through red mud processing."
+    }
+  ]
+}

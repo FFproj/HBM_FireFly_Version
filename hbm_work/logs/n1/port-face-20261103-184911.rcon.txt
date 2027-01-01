@@ -1,0 +1,47 @@
+Marked chunk [0, 0] in minecraft:overworld to be force loaded
+
+Changed the block at 4, -60, 4
+
+Changed the block at 1, -60, 5
+
+Changed the block at 2, -60, 5
+
+Changed the block at 6, -60, 5
+
+Changed the block at 7, -60, 5
+
+Changed the block at 4, -60, 7
+
+Modified block data of 7, -60, 5
+
+Modified block data of 4, -60, 4
+
+Modified block data of 1, -60, 5
+
+Found no elements matching behavior.tank
+
+4, -60, 4 has the following block data: {"-1,0,1|west": {fluid: "NONE"}, "0,0,2|south": {energy: "NONE"}}
+
+Modified block data of 4, -60, 4
+
+Found no elements matching behavior.tank
+
+7, -60, 5 has the following block data: {FluidName: "hbm1201resource:spentsteam", Amount: 160}
+
+Modified block data of 4, -60, 4
+
+Expected integer
+...eSettings["-1,0,1|west"]<--[HERE]
+
+Expected integer
+...eSettings["0,0,2|south"]<--[HERE]
+
+Modified block data of 1, -60, 5
+
+Found no elements matching behavior.tank
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

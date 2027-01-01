@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_mixer",
+  "backend": "HYBRID",
+  "model": "hbm1201machine:models/machines/machine_mixer.obj",
+  "anchor": "MASTER",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_mixer",
+      "render_type": "cutout",
+      "cull": true
+    },
+    "fluid": {
+      "texture": "minecraft:block/water_still",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Main"
+  ],
+  "animated_groups": [
+    {
+      "group": "Mixer",
+      "pivot": [0.5, 0.0, 0.5],
+      "axis": "Y",
+      "mode": "continuous",
+      "state": "working",
+      "speed": 3.333333
+    },
+    {
+      "group": "Fluid",
+      "pivot": [0.5, 1.0, 0.5],
+      "axis": "Y",
+      "mode": "fluid",
+      "state": "fill",
+      "visible_if": "fill"
+    }
+  ],
+  "item_model": "hbm1201machine:models/item/machine_mixer.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

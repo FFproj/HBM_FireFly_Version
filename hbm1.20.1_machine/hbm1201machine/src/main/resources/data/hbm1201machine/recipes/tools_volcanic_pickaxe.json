@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " BM",
+    "BPB",
+    "TB "
+  ],
+  "key": {
+    "B": {
+      "tag": "forge:gems/volcanic"
+    },
+    "M": {
+      "tag": "forge:ingots/meteorite"
+    },
+    "P": {
+      "item": "hbm1201machine:starmetal_pickaxe"
+    },
+    "T": {
+      "tag": "forge:bolts/steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:volcanic_pickaxe",
+    "count": 1
+  }
+}

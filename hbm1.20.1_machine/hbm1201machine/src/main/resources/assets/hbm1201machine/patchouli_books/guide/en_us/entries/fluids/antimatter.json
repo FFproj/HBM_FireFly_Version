@@ -1,0 +1,12 @@
+{
+  "name": "Antimatter",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Antimatter can be produced using a $(l:advanced/pa_detector)particle accelerator$() or as a byproduct from the cyclotron. It can be used to produce some RBMK fuels, or as a component of balefire plasma to be used in a $(l:power/torus)fusion reactor vessel$().$(br2)See also:$(br)$(l:advanced/pa_particleaccelerator)Particle Accelerator$()$(br)$(l:power/fusionreactor)Fusion Reactor$()"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "facing=east,open=false": {
+      "model": "hbm1201machine:block/legacy_door_part"
+    },
+    "facing=east,open=true": {
+      "model": "hbm1201machine:block/legacy_door_part"
+    },
+    "facing=south,open=false": {
+      "model": "hbm1201machine:block/legacy_door_part"
+    },
+    "facing=south,open=true": {
+      "model": "hbm1201machine:block/legacy_door_part"
+    },
+    "facing=west,open=false": {
+      "model": "hbm1201machine:block/legacy_door_part"
+    },
+    "facing=west,open=true": {
+      "model": "hbm1201machine:block/legacy_door_part"
+    },
+    "facing=north,open=false": {
+      "model": "hbm1201machine:block/legacy_door_part"
+    },
+    "facing=north,open=true": {
+      "model": "hbm1201machine:block/legacy_door_part"
+    }
+  }
+}

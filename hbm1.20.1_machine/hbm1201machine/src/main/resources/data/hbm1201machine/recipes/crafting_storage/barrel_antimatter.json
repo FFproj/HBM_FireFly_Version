@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IPI",
+    "I I",
+    "IPI"
+  ],
+  "key": {
+    "I": {
+      "item": "hbm1201resource:plate_saturnite"
+    },
+    "P": {
+      "item": "hbm1201resource:wire_dense_bscco"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:barrel_antimatter"
+  }
+}

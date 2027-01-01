@@ -1,0 +1,12 @@
+{
+  "name": "钽",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_tantalium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "钽（Tantalum）可从钶钽矿中提取，而钶钽矿只存在于世界上的一个特定区域。主要用于制造钽电容，这是大多数核弹所用控制单元的关键部件。"
+    }
+  ]
+}

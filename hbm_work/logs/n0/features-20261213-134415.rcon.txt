@@ -1,0 +1,17 @@
+[hbm] features (config/hbm1201machine-features.toml)
+  space.enabled=true soyuz=true satellites=true mining=true science=true strikes=true
+  effective: soyuz=true satellites=true mining=true science=true strikes=true
+  systems.gasHazards=true meteors=true
+  core masters (config/fireflytechcore-common.toml): radiation=true pollution=true explosion=true
+
+[hbm] features (config/hbm1201machine-features.toml)
+  space.enabled=false soyuz=true satellites=true mining=true science=true strikes=true
+  effective: soyuz=false satellites=false mining=false science=false strikes=false
+  systems.gasHazards=false meteors=false
+  core masters (config/fireflytechcore-common.toml): radiation=true pollution=true explosion=true
+
+Meteors are disabled in the feature config
+
+Incorrect argument for command
+hbm satellite list<--[HERE]
+

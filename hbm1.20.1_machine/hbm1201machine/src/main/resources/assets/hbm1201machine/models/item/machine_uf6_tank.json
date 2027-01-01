@@ -1,0 +1,19 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "model": "hbm1201machine:models/machines/machine_uf6_tank.obj",
+  "mtl_override": "hbm1201machine:models/machines/machine_uf6_tank.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "textures": { "particle": "hbm1201machine:block/machine_uf6_tank" },
+  "render_type": "cutout",
+  "display": {
+    "gui": { "rotation": [20, 45, 0], "translation": [0, -8, 0], "scale": [0.25, 0.25, 0.25] },
+    "ground": { "rotation": [20, 45, 0], "translation": [0, -8, 0], "scale": [0.2, 0.2, 0.2] },
+    "fixed": { "rotation": [0, 45, 0], "translation": [0, -8, 0], "scale": [0.25, 0.25, 0.25] },
+    "thirdperson_righthand": { "rotation": [75, 45, 0], "translation": [0, -8, 0], "scale": [0.2, 0.2, 0.2] },
+    "thirdperson_lefthand": { "rotation": [75, 45, 0], "translation": [0, -8, 0], "scale": [0.2, 0.2, 0.2] },
+    "firstperson_righthand": { "rotation": [0, 45, 0], "translation": [0, -8, 0], "scale": [0.25, 0.25, 0.25] },
+    "firstperson_lefthand": { "rotation": [0, 45, 0], "translation": [0, -8, 0], "scale": [0.25, 0.25, 0.25] }
+  }
+}

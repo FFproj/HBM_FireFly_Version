@@ -1,0 +1,12 @@
+{
+  "name": "反应堆级钚",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_pu_mix",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:materials/plutonium-239)钚-239$()和$(l:materials/plutonium-240)钚-240$()的混合物。是后处理许多$(l:materials/uranium)铀$()基燃料的常见产物，也可在$(l:nuclear/pile)芝加哥反应堆$()中增殖铀得到。可作为中等浓缩钚燃料用于许多反应堆。$(br2)中等放射性。"
+    }
+  ]
+}

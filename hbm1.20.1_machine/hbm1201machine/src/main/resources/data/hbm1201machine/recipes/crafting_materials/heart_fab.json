@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GHG",
+    "MCM",
+    "GHG"
+  ],
+  "key": {
+    "G": {
+      "item": "hbm1201resource:billet_polonium"
+    },
+    "H": {
+      "item": "hbm1201nuclear:heart_booster"
+    },
+    "M": {
+      "item": "hbm1201resource:coke_coal"
+    },
+    "C": {
+      "item": "hbm1201resource:coin_worm"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:heart_fab",
+    "count": 1
+  }
+}

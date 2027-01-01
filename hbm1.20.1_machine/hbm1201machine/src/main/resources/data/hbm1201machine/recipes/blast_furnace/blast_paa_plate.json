@@ -1,0 +1,8 @@
+{
+  "type": "hbm1201machine:blast_furnace",
+  "inputs": [
+    { "tag": "forge:plates/gold" },
+    { "item": "hbm1201resource:plate_mixed" }
+  ],
+  "result": { "item": "hbm1201resource:plate_paa", "count": 2 }
+}

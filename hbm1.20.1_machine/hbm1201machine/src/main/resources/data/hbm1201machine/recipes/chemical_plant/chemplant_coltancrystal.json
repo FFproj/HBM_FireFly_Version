@@ -1,0 +1,32 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 80,
+  "power": 100,
+  "item_inputs": [],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:pain",
+      "amount": 1000
+    },
+    {
+      "fluid": "hbm1201resource:peroxide",
+      "amount": 500
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "hbm1201resource:gem_tantalium",
+      "count": 1
+    },
+    {
+      "item": "hbm1201resource:dust",
+      "count": 3
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 250
+    }
+  ]
+}

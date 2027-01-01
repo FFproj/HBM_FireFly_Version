@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:rotary_furnace",
+  "inputs": [
+    { "tag": "forge:ingots/iron" },
+    { "item": "minecraft:coal" }
+  ],
+  "output": { "material": "steel", "shape": "ingot", "count": 1 },
+  "duration": 100,
+  "steam": 100
+}

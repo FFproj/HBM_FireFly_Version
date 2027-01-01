@@ -1,0 +1,44 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_welded_steel"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_welded_tcalloy"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_copper"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:motor_desh"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:pipe_steel"
+      },
+      "count": 24
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:machine_condenser_powered"
+  },
+  "duration": 600,
+  "power": 100,
+  "fluid_input": {
+    "fluid": "hbm1201resource:lubricant",
+    "amount": 1000
+  }
+}

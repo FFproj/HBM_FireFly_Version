@@ -1,0 +1,27 @@
+Marked [-1, -1] chunks in minecraft:overworld from [-1, -1] to [0, 0] to be force loaded
+
+Changed the block at 4, -60, 4
+
+Successfully filled 225 block(s)
+
+Modified block data of 4, -60, 4
+
+4, -60, 4 has the following block data: {output: {FluidName: "hbm1201resource:hotoil", Amount: 13664}, input: {FluidName: "hbm1201resource:oil", Amount: 10336}, output_type: "hbm1201resource:hotoil", input_type: "hbm1201resource:oil", output_p: 0s, input_p: 0s}
+
+[renderstate] hbm1201machine:machine_hephaestus @ 4, -60, 4 working=true progress=0/0 lid=0.00 speed=0 aux=[] display=-
+
+4, -60, 4 has the following block data: {output: {FluidName: "hbm1201resource:hotoil", Amount: 13888}, input: {FluidName: "hbm1201resource:oil", Amount: 10112}, output_type: "hbm1201resource:hotoil", input_type: "hbm1201resource:oil", output_p: 0s, input_p: 0s}
+
+4, -60, 4 has the following block data: {output: {FluidName: "hbm1201resource:hotoil", Amount: 14000}, input: {FluidName: "hbm1201resource:oil", Amount: 10000}, output_type: "hbm1201resource:hotoil", input_type: "hbm1201resource:oil", output_p: 0s, input_p: 0s}
+
+4, -60, 4 has the following block data: {output: {FluidName: "hbm1201resource:hotoil", Amount: 14224}, input: {FluidName: "hbm1201resource:oil", Amount: 9776}, output_type: "hbm1201resource:hotoil", input_type: "hbm1201resource:oil", output_p: 0s, input_p: 0s}
+
+4, -60, 4 has the following block data: {output: {FluidName: "hbm1201resource:hotoil", Amount: 14336}, input: {FluidName: "hbm1201resource:oil", Amount: 9664}, output_type: "hbm1201resource:hotoil", input_type: "hbm1201resource:oil", output_p: 0s, input_p: 0s}
+
+4, -60, 4 has the following block data: {output: {FluidName: "hbm1201resource:hotoil", Amount: 14448}, input: {FluidName: "hbm1201resource:oil", Amount: 9552}, output_type: "hbm1201resource:hotoil", input_type: "hbm1201resource:oil", output_p: 0s, input_p: 0s}
+
+Saving the game (this may take a moment!)
+Saved the game
+
+Stopping the server
+

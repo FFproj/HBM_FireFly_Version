@@ -1,0 +1,12 @@
+{
+  "name": "Neptunium",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_neptunium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fissile isotope, usually found in spent $(l:materials/uranium-235)uranium-235$() fuel. Mostly used for nuclear reactors, either pure as high enriched neptunium fuel, or combined with $(l:materials/uranium-238)uranium-238$() as medium enriched neptunium fuel. Usable in the PWR and RBMK."
+    }
+  ]
+}

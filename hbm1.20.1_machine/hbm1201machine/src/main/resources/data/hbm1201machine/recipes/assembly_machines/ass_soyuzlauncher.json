@@ -1,0 +1,46 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:concrete_rebar"
+      },
+      "count": 64
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_welded_steel"
+      },
+      "count": 48
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:plate_welded_tcalloy"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_polymer"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:motor"
+      },
+      "count": 24
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_controller_advanced"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:soyuz_launcher"
+  },
+  "duration": 1200,
+  "power": 5000
+}

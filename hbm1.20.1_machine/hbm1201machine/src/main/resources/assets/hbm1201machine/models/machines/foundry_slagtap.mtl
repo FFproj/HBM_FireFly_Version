@@ -1,0 +1,20 @@
+newmtl foundry_slagtap_top
+map_Kd hbm1201machine:block/foundry_slagtap_top
+
+newmtl foundry_slagtap_bottom
+map_Kd hbm1201machine:block/foundry_slagtap_bottom
+
+newmtl foundry_slagtap_side
+map_Kd hbm1201machine:block/foundry_slagtap_side
+
+newmtl foundry_slagtap_inner
+map_Kd hbm1201machine:block/foundry_slagtap_inner
+
+newmtl foundry_slagtap_front
+map_Kd hbm1201machine:block/foundry_slagtap_front
+
+newmtl foundry_outlet_filter
+map_Kd hbm1201machine:block/foundry_outlet_filter
+
+newmtl foundry_outlet_lock
+map_Kd hbm1201machine:block/foundry_outlet_lock

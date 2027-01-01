@@ -1,0 +1,37 @@
+Compiled from "ItemMold.java"
+public class com.hbm.items.machine.ItemMold$MoldBlock extends com.hbm.items.machine.ItemMold$MoldShape {
+  final com.hbm.items.machine.ItemMold this$0;
+
+  public com.hbm.items.machine.ItemMold$MoldBlock(com.hbm.items.machine.ItemMold, int, int, java.lang.String, com.hbm.inventory.material.MaterialShapes);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #15                 // Field this$0:Lcom/hbm/items/machine/ItemMold;
+       5: aload_0
+       6: aload_1
+       7: iload_2
+       8: iload_3
+       9: aload         4
+      11: aload         5
+      13: invokespecial #17                 // Method com/hbm/items/machine/ItemMold$MoldShape."<init>":(Lcom/hbm/items/machine/ItemMold;IILjava/lang/String;Lcom/hbm/inventory/material/MaterialShapes;)V
+      16: return
+
+  public net.minecraft.item.ItemStack getOutput(com.hbm.inventory.material.NTMMaterial);
+    Code:
+       0: aload_0
+       1: getfield      #15                 // Field this$0:Lcom/hbm/items/machine/ItemMold;
+       4: getfield      #32                 // Field com/hbm/items/machine/ItemMold.blockOverrides:Ljava/util/HashMap;
+       7: aload_1
+       8: invokevirtual #38                 // Method java/util/HashMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      11: checkcast     #40                 // class net/minecraft/item/ItemStack
+      14: astore_2
+      15: aload_2
+      16: ifnull        24
+      19: aload_2
+      20: invokevirtual #44                 // Method net/minecraft/item/ItemStack.func_77946_l:()Lnet/minecraft/item/ItemStack;
+      23: areturn
+      24: aload_0
+      25: aload_1
+      26: invokespecial #46                 // Method com/hbm/items/machine/ItemMold$MoldShape.getOutput:(Lcom/hbm/inventory/material/NTMMaterial;)Lnet/minecraft/item/ItemStack;
+      29: areturn
+}

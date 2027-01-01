@@ -1,0 +1,12 @@
+{
+  "name": "Polonium-210",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:billet_polonium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Radioisotope derived from reprocessing $(l:materials/radium)radium-226$() neutron sources. Usable for RTGs, or with beryllium in Po210Be neutron sources for RBMKs.$(br2)Highly radioactive, very hot."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Oil Collection",
+  "category": "hbm1201machine:oil",
+  "icon": "hbm1201resource:ore_oil",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Oil can be found in two forms: Oil deposits and bedrock oil.$(br2)Oil deposits spawn like ores but shouldn't be mined, rather they require a $(l:machines/derrick)derrick$() or $(l:machines/pumpjack)pumpjack$() on the surface to dig down and extract the oil. The deposits can be found either when mining, or from the surface by using an oil deposit detector. The detector scans a small radius for oil, and also gives a notification when there's a deposit directly below. Oil deposits will last a while, but are ultimately finite."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Bedrock oil cannot be located with the oil deposit detector, but it leaves surface clues such as oily dirt, dead dirt, oily sand or cracked stone. Right-click with a Survey Scanner to scan about 25 blocks around you; when bedrock oil is found the chat reports it and a marker is shown at the deposit. Bedrock oil is infinite, however it requires a specialized $(l:machines/fracker)hydraulic fracking tower$() to be extracted, which needs fracking solution to work."
+    }
+  ]
+}

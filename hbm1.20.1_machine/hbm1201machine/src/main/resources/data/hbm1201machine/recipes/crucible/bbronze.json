@@ -1,0 +1,29 @@
+{
+  "type": "hbm1201machine:crucible",
+  "name": "crucible.bbronze",
+  "frequency": 9,
+  "input": [
+    [
+      "copper",
+      64
+    ],
+    [
+      "bismuth",
+      8
+    ],
+    [
+      "flux",
+      24
+    ]
+  ],
+  "output": [
+    [
+      "bbronze",
+      72
+    ],
+    [
+      "slag",
+      24
+    ]
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "hbm1201machine:reforming",
+  "input": "hbm1201resource:cholesterol",
+  "inputAmount": 100,
+  "output1": {
+    "fluid": "hbm1201resource:estradiol",
+    "amount": 50
+  },
+  "output2": {
+    "fluid": "hbm1201resource:reformgas",
+    "amount": 35
+  },
+  "output3": {
+    "fluid": "hbm1201resource:hydrogen",
+    "amount": 15
+  }
+}

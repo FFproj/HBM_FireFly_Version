@@ -1,0 +1,16 @@
+{
+  "type": "hbm1201machine:anvil_smithing",
+  "tier": 3,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_weaponsteel"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:plate_weaponsteel",
+    "count": 1
+  }
+}

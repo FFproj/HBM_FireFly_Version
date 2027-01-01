@@ -1,0 +1,22 @@
+{
+  "type": "hbm1201machine:arc_furnace",
+  "ingredient": {
+    "item": "hbm1201resource:bedrock_ore_rad_washed_actinide"
+  },
+  "molten_outputs": [
+    {
+      "material": "technetium",
+      "amount": 24
+    },
+    {
+      "material": "technetium",
+      "amount": 24
+    },
+    {
+      "material": "u238",
+      "amount": 24
+    }
+  ],
+  "energy": 1000,
+  "processingTime": 400
+}

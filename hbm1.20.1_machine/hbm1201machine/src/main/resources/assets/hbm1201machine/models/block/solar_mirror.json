@@ -1,0 +1,13 @@
+{
+  "loader": "fireflytechcore:static_machine",
+  "model": "hbm1201machine:models/machines/solar_mirror.obj",
+  "mtl_override": "hbm1201machine:models/machines/solar_mirror.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "textures": {
+    "particle": "hbm1201machine:block/solar_mirror"
+  },
+  "ambientocclusion": false,
+  "render_type": "cutout",
+  "mode": "whole"
+}

@@ -1,0 +1,10 @@
+  PASS GUI texture present: processing/gui_assembly_factory.png
+  PASS no server/recipe exceptions
+  PASS module 0 produced a plate_iron
+  PASS coolant loop produced spent steam
+  PASS module 1 isolated output slot works
+  PASS coolant gate stopped the dry module
+  PASS assembly factory menu uses MenuDataBuilder (data=28:10960,15,0,30,0,1,0,1,0,1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1,1000,3000)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/assembly-factory-20261108-101051.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/assembly-factory-20261108-101051.rcon.txt
+[assembly-factory] PASS

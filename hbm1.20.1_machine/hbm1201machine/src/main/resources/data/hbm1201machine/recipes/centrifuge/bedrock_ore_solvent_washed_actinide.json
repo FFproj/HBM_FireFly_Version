@@ -1,0 +1,24 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": {
+    "item": "hbm1201resource:bedrock_ore_solvent_washed_actinide"
+  },
+  "results": [
+    {
+      "item": "hbm1201resource:fragment_radium",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:fragment_radium",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:fragment_polonium",
+      "count": 2
+    },
+    {
+      "item": "hbm1201resource:bedrock_ore_crumbs_actinide",
+      "count": 1
+    }
+  ]
+}

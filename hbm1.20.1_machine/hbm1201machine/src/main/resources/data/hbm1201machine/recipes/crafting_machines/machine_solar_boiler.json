@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SHS",
+    "DHD",
+    "SHS"
+  ],
+  "key": {
+    "S": {
+      "item": "hbm1201resource:ingot_steel"
+    },
+    "H": {
+      "item": "hbm1201resource:shell_steel"
+    },
+    "D": {
+      "item": "minecraft:black_dye"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:machine_solar_boiler",
+    "count": 1
+  }
+}

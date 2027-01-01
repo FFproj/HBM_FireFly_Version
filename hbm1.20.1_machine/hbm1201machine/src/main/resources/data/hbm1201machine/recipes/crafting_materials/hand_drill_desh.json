@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D",
+    "S ",
+    " S"
+  ],
+  "key": {
+    "D": {
+      "tag": "forge:ingots/desh"
+    },
+    "S": {
+      "item": "hbm1201resource:ingot_pc"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:hand_drill_desh"
+  }
+}

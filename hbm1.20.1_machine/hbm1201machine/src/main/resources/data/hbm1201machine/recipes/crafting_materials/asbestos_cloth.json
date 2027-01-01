@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SCS",
+    "CPC",
+    "SCS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:string"
+    },
+    "C": {
+      "item": "minecraft:white_wool"
+    },
+    "P": {
+      "item": "hbm1201resource:powder_boron"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:asbestos_cloth",
+    "count": 8
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "hbm1201resource:fragment_radium"
+    }
+  },
+  "result": {
+    "item": "hbm1201resource:powder_ra226",
+    "count": 1
+  }
+}

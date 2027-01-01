@@ -1,0 +1,9 @@
+{
+  "type": "hbm1201machine:arc_welder",
+  "inputs": [
+    { "ingredient": { "tag": "forge:plates/cast_iron" }, "count": 2 }
+  ],
+  "result": { "item": "hbm1201resource:plate_welded_iron" },
+  "duration": 100,
+  "consumption": 100
+}

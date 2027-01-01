@@ -1,0 +1,26 @@
+id	file	pattern	result
+BLOCK-six-props	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/CableBlock.java	BooleanProperty NORTH	PASS
+BLOCK-shapes	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/CableBlock.java	SHAPES\[	PASS
+BLOCK-arm-shape	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/CableBlock.java	VoxelShape arm\(	PASS
+BLOCK-capability	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/CableBlock.java	ForgeCapabilities.ENERGY	PASS
+BLOCK-no-occlusion	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/CableBlock.java	noOcclusion	PASS
+BLOCK-update	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/CableBlock.java	updateConnections	PASS
+BE-onload-update	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/CableBlockEntity.java	updateConnections	PASS
+MODEL-core	hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/models/block/cable_core.json	cable	PASS
+MODEL-arm-north	hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/models/block/cable_arm_north.json	cable	PASS
+MODEL-arm-south	hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/models/block/cable_arm_south.json	cable	PASS
+MODEL-arm-east	hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/models/block/cable_arm_east.json	cable	PASS
+MODEL-arm-west	hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/models/block/cable_arm_west.json	cable	PASS
+MODEL-arm-up	hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/models/block/cable_arm_up.json	cable	PASS
+MODEL-arm-down	hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/models/block/cable_arm_down.json	cable	PASS
+STATE-cable	hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/blockstates/cable.json	"multipart"	PASS
+STATE-cable_mv	hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/blockstates/cable_mv.json	"multipart"	PASS
+STATE-cable_hv	hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/blockstates/cable_hv.json	"multipart"	PASS
+STATE-cable_ev	hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/blockstates/cable_ev.json	"multipart"	PASS
+ITEM-cube	hbm1.20.1_machine/hbm1201machine/src/main/resources/assets/hbm1201machine/models/item/cable.json	block/cable	PASS
+SIZE-CableBlock	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/block/CableBlock.java	lines=188	PASS
+LOG-n3d-machine-compile.log	hbm_work/logs/n0/n3d-machine-compile.log	BUILD SUCCESSFUL	PASS
+LOG-n3d-machine-publish.log	hbm_work/logs/n0/n3d-machine-publish.log	BUILD SUCCESSFUL	PASS
+LOG-n3d-nuclear-compile.log	hbm_work/logs/n0/n3d-nuclear-compile.log	BUILD SUCCESSFUL	PASS
+LOG-n3d-client-smoke.log	hbm_work/logs/n0/n3d-client-smoke.log	BUILD SUCCESSFUL	PASS
+LOG-server-smoke	hbm_work/logs/n0/n3d-server-smoke.log	Done (startup)	PASS

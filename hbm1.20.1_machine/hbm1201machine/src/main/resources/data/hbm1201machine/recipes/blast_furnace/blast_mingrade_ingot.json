@@ -1,0 +1,17 @@
+{
+  "type": "hbm1201machine:blast_furnace",
+  "inputs": [
+    {
+      "tag": "forge:ingots/copper",
+      "count": 1
+    },
+    {
+      "tag": "forge:ingots/redstone",
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:ingot_red_copper",
+    "count": 2
+  }
+}

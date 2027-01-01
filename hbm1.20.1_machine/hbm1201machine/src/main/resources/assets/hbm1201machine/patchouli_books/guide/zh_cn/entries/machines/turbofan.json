@@ -1,0 +1,12 @@
+{
+  "name": "涡扇发动机",
+  "category": "hbm1201machine:machines",
+  "icon": "hbm1201machine:machine_turbofan",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "一种高级发电机，使用$(l:fluids/kerosene)煤油$()等航空级燃料发电。可通过对此机器的一个接口通入红石信号使之停机。$(br)注意本机器的进气口。$(br2)另见：$(br)$(l:machines/dieselgen)柴油发电机$()$(br)$(l:machines/ice)工业内燃机$()$(br)联合循环燃气轮机"
+    }
+  ]
+}

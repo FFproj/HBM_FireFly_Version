@@ -1,0 +1,12 @@
+{
+  "name": "Fullerite",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_cft",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Expensive lategame material, derived from fine soot, captured by industrial smokestacks and ash pits, processed in various ways, and finally $(l:machines/acidizer)acidized$() using $(l:fluids/btx)BTX$(), a derivative of vaccum oil."
+    }
+  ]
+}

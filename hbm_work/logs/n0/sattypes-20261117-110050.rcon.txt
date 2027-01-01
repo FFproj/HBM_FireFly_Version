@@ -1,0 +1,122 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [1, 1] to be force loaded
+
+[sattypes] PASS registered.mapper
+[sattypes] PASS create.mapper
+[sattypes] PASS item.mapper
+[sattypes] PASS registered.scanner
+[sattypes] PASS create.scanner
+[sattypes] PASS item.scanner
+[sattypes] PASS registered.radar
+[sattypes] PASS create.radar
+[sattypes] PASS item.radar
+[sattypes] PASS registered.laser
+[sattypes] PASS create.laser
+[sattypes] PASS item.laser
+[sattypes] PASS registered.resonator
+[sattypes] PASS create.resonator
+[sattypes] PASS item.resonator
+[sattypes] PASS registered.relay
+[sattypes] PASS create.relay
+[sattypes] PASS item.relay
+[sattypes] PASS registered.miner
+[sattypes] PASS create.miner
+[sattypes] PASS item.miner
+[sattypes] PASS registered.lunar_miner
+[sattypes] PASS create.lunar_miner
+[sattypes] PASS item.lunar_miner
+[sattypes] PASS registered.horizons
+[sattypes] PASS create.horizons
+[sattypes] PASS item.horizons
+[sattypes] PASS registered.detector
+[sattypes] PASS create.detector
+[sattypes] PASS item.detector
+[sattypes] PASS nbt.count
+[sattypes] PASS nbt.types
+[sattypes] PASS nbt.target
+[sattypes] PASS cmd.settarget
+[sattypes] PASS cmd.gettarget
+[sattypes] PASS cmd.gettargetx
+[sattypes] PASS cmd.gettargetz
+[sattypes] PASS cmd.settarget_xyz
+[sattypes] PASS cmd.radar_count
+[sattypes] PASS cmd.radar_index
+[sattypes] PASS flags.mapper
+[sattypes] PASS flags.scanner
+[sattypes] PASS flags.radar
+[sattypes] PASS flags.laser
+[sattypes] PASS flags.resonator
+[sattypes] PASS flags.relay
+[sattypes] PASS flags.miner
+[sattypes] PASS flags.lunar
+[sattypes] PASS flags.horizons
+[sattypes] PASS tests=49
+
+[satellite] launched hbm1201machine:mapper freq=200
+
+[satellite] launched hbm1201machine:scanner freq=201
+
+[satellite] launched hbm1201machine:radar freq=202
+
+[satellite] launched hbm1201machine:laser freq=203
+
+[satellite] launched hbm1201machine:resonator freq=204
+
+[satellite] launched hbm1201machine:relay freq=205
+
+[satellite] launched hbm1201machine:lunar_miner freq=206
+
+[satellite] launched hbm1201machine:horizons freq=207
+
+200 - hbm1201machine:mapper
+201 - hbm1201machine:scanner
+202 - hbm1201machine:radar
+203 - hbm1201machine:laser
+204 - hbm1201machine:resonator
+205 - hbm1201machine:relay
+206 - hbm1201machine:lunar_miner
+207 - hbm1201machine:horizons
+
+[satellite] click hbm1201machine:laser 0,0
+
+[satellite] coord hbm1201machine:resonator 0,100,0
+
+[satellite] hbm1201machine:radar result=''
+
+[satellite] hbm1201machine:radar result='100;200'
+
+[satellite] hbm1201machine:radar result='100;200'
+
+[satellite] hbm1201machine:radar result='0'
+
+[satellite] hbm1201machine:radar result=''
+
+Changed the block at 8, 60, 8
+
+[gui] custom menu RadarMenu data=12:0,0,34464,1,1,1,1,1,1,0,0,0
+
+[gui] button id=0 handled=true data=12 data0=0 data1=0 data2=34464 data3=1 data4=0 data5=1 data6=1 data7=1 data8=1 data9=0 data10=0 data11=0
+
+[gui] button id=5 handled=true data=12 data0=0 data1=0 data2=34464 data3=1 data4=0 data5=1 data6=1 data7=1 data8=1 data9=1 data10=0 data11=0
+
+[gui] button id=6 handled=true data=12 data0=0 data1=0 data2=34464 data3=1 data4=0 data5=1 data6=1 data7=1 data8=1 data9=1 data10=0 data11=0
+
+Modified block data of 8, 60, 8
+
+[radar] jammed for 400 ticks
+
+[radar] powered=true range=1000 entries=0 redstone=0 jammed=true
+
+Summoned new Radar Linker
+
+Radar Linker has the following entity data: "hbm1201machine:radar_linker"
+
+Changed the block at 12, 60, 12
+
+Modified block data of 12, 60, 12
+
+[satlink] freq=202 connected=true surface=true height=61 y=60 freqTaken=true info=1
+
+12, 60, 12 has the following block data: 1b
+
+12, 60, 12 has the following block data: ['{"translate":"item.hbm1201machine.sat_radar"}']
+

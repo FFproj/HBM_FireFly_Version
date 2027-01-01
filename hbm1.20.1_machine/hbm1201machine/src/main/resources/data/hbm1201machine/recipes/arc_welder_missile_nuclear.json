@@ -1,0 +1,29 @@
+{
+  "type": "hbm1201machine:arc_welder",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201machine:warhead_nuclear"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:fuel_tank_large"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:thruster_large"
+      },
+      "count": 3
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:missile_nuclear",
+    "count": 1
+  },
+  "duration": 600,
+  "consumption": 50000
+}

@@ -1,0 +1,14 @@
+  PASS OilWellBehavior.java present
+  PASS OilWellMenu.java present
+  PASS OilWellScreen.java present
+  PASS gui_well.png present
+  PASS behavior registered
+  PASS behaviour opens the oil-well menu
+  PASS no server/recipe exceptions
+  PASS deposit produced oil: 0, 40, 0 has the following block data: {FluidName: "hbm1201resource:oil", Amount: 2000}
+  PASS deposit produced gas: 0, 40, 0 has the following block data: {FluidName: "hbm1201resource:gas", Amount: 1043}
+  PASS stone below was drilled into oil_pipe
+  PASS oil-well menu uses MenuDataBuilder (oil=2000, indicator=0)
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/oilwell-20261108-125246.log
+rcon: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/n0/oilwell-20261108-125246.rcon.txt
+[oil-well] PASS

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "hbm1201resource:ore_nether_uranium_scorched"
+  },
+  "result": "hbm1201resource:ingot_uranium",
+  "experience": 12,
+  "cookingtime": 200
+}

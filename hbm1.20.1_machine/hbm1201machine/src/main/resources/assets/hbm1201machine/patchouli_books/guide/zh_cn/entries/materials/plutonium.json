@@ -1,0 +1,12 @@
+{
+  "name": "钚",
+  "category": "hbm1201machine:materials",
+  "icon": "hbm1201resource:ingot_plutonium",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "稀有形态的不纯钚，由钚-238、钚-239 和钚-240 组成。默认禁用矿石形态的钚。可以六氟化物形式在气体离心机中处理，或用于某些回旋加速器配方。$(br2)中等放射性。$(br2)另见：$(br)$(l:materials/plutonium-238)钚-238$()$(br)$(l:materials/plutonium-239)钚-239$()$(br)$(l:materials/plutonium-240)钚-240$()$(br)$(l:materials/plutonium-241)钚-241$()"
+    }
+  ]
+}

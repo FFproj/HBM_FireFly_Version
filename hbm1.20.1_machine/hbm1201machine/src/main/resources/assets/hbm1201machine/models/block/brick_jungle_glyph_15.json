@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "hbm1201machine:block/brick_jungle",
+    "up": "hbm1201machine:block/brick_jungle",
+    "north": "hbm1201machine:block/brick_jungle_glyph_15",
+    "south": "hbm1201machine:block/brick_jungle_glyph_15",
+    "east": "hbm1201machine:block/brick_jungle_glyph_15",
+    "west": "hbm1201machine:block/brick_jungle_glyph_15",
+    "particle": "hbm1201machine:block/brick_jungle_glyph_15"
+  }
+}

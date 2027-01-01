@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "hbm1201machine:cable_hv" },
+    { "item": "hbm1201machine:cable_hv" },
+    { "item": "hbm1201machine:cable_hv" },
+    { "tag": "forge:plates/cast_tungsten" }
+  ],
+  "result": { "item": "hbm1201machine:cable_ev", "count": 3 }
+}

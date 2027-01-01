@@ -1,0 +1,32 @@
+{
+  "type": "hbm1201machine:chemical_plant",
+  "duration": 60,
+  "power": 500,
+  "item_inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_ilmenite"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "tag": "hbm1201machine:chemplant/coke"
+      },
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "hbm1201resource:chlorine",
+      "amount": 500
+    }
+  ],
+  "item_outputs": [],
+  "fluid_outputs": [
+    {
+      "fluid": "hbm1201resource:titanium_tetrachloride",
+      "amount": 4000
+    }
+  ]
+}

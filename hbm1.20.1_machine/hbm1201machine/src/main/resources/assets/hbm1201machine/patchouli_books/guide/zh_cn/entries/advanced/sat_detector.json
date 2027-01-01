@@ -1,0 +1,20 @@
+{
+  "name": "宽带无线电辐射探测卫星",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "宽带无线电辐射探测卫星是一种$(l:advanced/sat_satellite)卫星$()，可以探测整张地图上的某些高能事件，但精度较低。该探测器只能大致判断事件发生的位置；若需要更精确的结果，应使用$(l:advanced/sat_spysat)间谍卫星$()或$(l:advanced/sat_rayscanner)窄带扫描卫星$()扫描区域。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "该卫星能探测的事件类型如下：$(br)* 小型核弹爆炸（低强度，精度 <10,000m）$(br)* 雷达（中强度，精度 <2,500m）$(br)* 粒子加速器运行（中强度，精度 <2,500m）$(br)* 核爆炸（高强度，精度 <500m）$(br2)事件具有时效性：中强度事件最短，只出现半秒，其他事件可持续数秒甚至一分钟。因此需要在短时间内多次扫描同一区域才能得到准确结果。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "* '$(e)survey$()' 报告尚未超时的近期事件。探测范围覆盖整张地图，没有距离限制；所有探测结果都会保存到内部列表。$(br)* '$(e)count$()' 将探测到的事件数量写入 RX。$(br)* '$(e)gettype $(e)<index>$()' 将指定事件的类型（LOW/MEDIUM/HIGH）写入 RX。$(br)* '$(e)getposition $(e)<index>$()' 将指定事件的估计 X/Z 坐标写入 RX，坐标用分号分隔。"
+    }
+  ]
+}

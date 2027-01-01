@@ -1,0 +1,347 @@
+Compiled from "BlockConveyorBendable.java"
+public abstract class com.hbm.blocks.network.BlockConveyorBendable extends com.hbm.blocks.network.BlockConveyorBase implements api.hbm.block.IToolable {
+  protected net.minecraft.util.IIcon curveLeft;
+
+  protected net.minecraft.util.IIcon curveRight;
+
+  public com.hbm.blocks.network.BlockConveyorBendable();
+    Code:
+       0: aload_0
+       1: invokespecial #21                 // Method com/hbm/blocks/network/BlockConveyorBase."<init>":()V
+       4: return
+
+  public void func_149651_a(net.minecraft.client.renderer.texture.IIconRegister);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #27                 // Method com/hbm/blocks/network/BlockConveyorBase.func_149651_a:(Lnet/minecraft/client/renderer/texture/IIconRegister;)V
+       5: aload_0
+       6: aload_1
+       7: new           #29                 // class java/lang/StringBuilder
+      10: dup
+      11: invokespecial #30                 // Method java/lang/StringBuilder."<init>":()V
+      14: aload_0
+      15: invokevirtual #34                 // Method func_149641_N:()Ljava/lang/String;
+      18: invokevirtual #38                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      21: ldc           #40                 // String _curve_left
+      23: invokevirtual #38                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      26: invokevirtual #43                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      29: invokeinterface #49,  2           // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      34: putfield      #51                 // Field curveLeft:Lnet/minecraft/util/IIcon;
+      37: aload_0
+      38: aload_1
+      39: new           #29                 // class java/lang/StringBuilder
+      42: dup
+      43: invokespecial #30                 // Method java/lang/StringBuilder."<init>":()V
+      46: aload_0
+      47: invokevirtual #34                 // Method func_149641_N:()Ljava/lang/String;
+      50: invokevirtual #38                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      53: ldc           #53                 // String _curve_right
+      55: invokevirtual #38                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      58: invokevirtual #43                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      61: invokeinterface #49,  2           // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      66: putfield      #55                 // Field curveRight:Lnet/minecraft/util/IIcon;
+      69: return
+
+  protected int getPathDirection(int);
+    Code:
+       0: iload_1
+       1: bipush        6
+       3: if_icmplt     14
+       6: iload_1
+       7: bipush        9
+       9: if_icmpgt     14
+      12: iconst_1
+      13: ireturn
+      14: iload_1
+      15: bipush        10
+      17: if_icmplt     28
+      20: iload_1
+      21: bipush        13
+      23: if_icmpgt     28
+      26: iconst_2
+      27: ireturn
+      28: iconst_0
+      29: ireturn
+
+  public net.minecraft.util.IIcon func_149691_a(int, int);
+    Code:
+       0: aload_0
+       1: iload_2
+       2: invokevirtual #65                 // Method getPathDirection:(I)I
+       5: istore_3
+       6: iload_3
+       7: ifle          20
+      10: iload_1
+      11: iconst_1
+      12: if_icmple     20
+      15: aload_0
+      16: getfield      #68                 // Field sideIcon:Lnet/minecraft/util/IIcon;
+      19: areturn
+      20: iload_2
+      21: iconst_2
+      22: if_icmpeq     30
+      25: iload_2
+      26: iconst_3
+      27: if_icmpne     45
+      30: iload_1
+      31: iconst_4
+      32: if_icmpeq     40
+      35: iload_1
+      36: iconst_5
+      37: if_icmpne     45
+      40: aload_0
+      41: getfield      #68                 // Field sideIcon:Lnet/minecraft/util/IIcon;
+      44: areturn
+      45: iload_2
+      46: iconst_4
+      47: if_icmpeq     55
+      50: iload_2
+      51: iconst_5
+      52: if_icmpne     70
+      55: iload_1
+      56: iconst_2
+      57: if_icmpeq     65
+      60: iload_1
+      61: iconst_3
+      62: if_icmpne     70
+      65: aload_0
+      66: getfield      #68                 // Field sideIcon:Lnet/minecraft/util/IIcon;
+      69: areturn
+      70: iload_3
+      71: iconst_1
+      72: if_icmpne     80
+      75: aload_0
+      76: getfield      #51                 // Field curveLeft:Lnet/minecraft/util/IIcon;
+      79: areturn
+      80: iload_3
+      81: iconst_2
+      82: if_icmpne     90
+      85: aload_0
+      86: getfield      #55                 // Field curveRight:Lnet/minecraft/util/IIcon;
+      89: areturn
+      90: aload_0
+      91: iload_1
+      92: iload_2
+      93: invokespecial #70                 // Method com/hbm/blocks/network/BlockConveyorBase.func_149691_a:(II)Lnet/minecraft/util/IIcon;
+      96: areturn
+
+  public net.minecraftforge.common.util.ForgeDirection getInputDirection(net.minecraft.world.World, int, int, int);
+    Code:
+       0: aload_1
+       1: iload_2
+       2: iload_3
+       3: iload         4
+       5: invokevirtual #81                 // Method net/minecraft/world/World.func_72805_g:(III)I
+       8: istore        5
+      10: aload_0
+      11: iload         5
+      13: invokevirtual #65                 // Method getPathDirection:(I)I
+      16: istore        6
+      18: iload         5
+      20: iload         6
+      22: iconst_4
+      23: imul
+      24: isub
+      25: invokestatic  #87                 // Method net/minecraftforge/common/util/ForgeDirection.getOrientation:(I)Lnet/minecraftforge/common/util/ForgeDirection;
+      28: areturn
+
+  public net.minecraftforge.common.util.ForgeDirection getOutputDirection(net.minecraft.world.World, int, int, int);
+    Code:
+       0: aload_1
+       1: iload_2
+       2: iload_3
+       3: iload         4
+       5: invokevirtual #81                 // Method net/minecraft/world/World.func_72805_g:(III)I
+       8: istore        5
+      10: aload_0
+      11: iload         5
+      13: invokevirtual #65                 // Method getPathDirection:(I)I
+      16: istore        6
+      18: iload         5
+      20: iload         6
+      22: iconst_4
+      23: imul
+      24: isub
+      25: istore        5
+      27: iload         5
+      29: invokestatic  #87                 // Method net/minecraftforge/common/util/ForgeDirection.getOrientation:(I)Lnet/minecraftforge/common/util/ForgeDirection;
+      32: invokevirtual #97                 // Method net/minecraftforge/common/util/ForgeDirection.getOpposite:()Lnet/minecraftforge/common/util/ForgeDirection;
+      35: astore        7
+      37: iload         6
+      39: iconst_2
+      40: if_icmpne     52
+      43: aload         7
+      45: getstatic     #101                // Field net/minecraftforge/common/util/ForgeDirection.UP:Lnet/minecraftforge/common/util/ForgeDirection;
+      48: invokevirtual #105                // Method net/minecraftforge/common/util/ForgeDirection.getRotation:(Lnet/minecraftforge/common/util/ForgeDirection;)Lnet/minecraftforge/common/util/ForgeDirection;
+      51: areturn
+      52: iload         6
+      54: iconst_1
+      55: if_icmpne     67
+      58: aload         7
+      60: getstatic     #108                // Field net/minecraftforge/common/util/ForgeDirection.DOWN:Lnet/minecraftforge/common/util/ForgeDirection;
+      63: invokevirtual #105                // Method net/minecraftforge/common/util/ForgeDirection.getRotation:(Lnet/minecraftforge/common/util/ForgeDirection;)Lnet/minecraftforge/common/util/ForgeDirection;
+      66: areturn
+      67: aload         7
+      69: areturn
+
+  public net.minecraftforge.common.util.ForgeDirection getTravelDirection(net.minecraft.world.World, int, int, int, net.minecraft.util.Vec3);
+    Code:
+       0: aload_1
+       1: iload_2
+       2: iload_3
+       3: iload         4
+       5: invokevirtual #81                 // Method net/minecraft/world/World.func_72805_g:(III)I
+       8: istore        6
+      10: aload_0
+      11: iload         6
+      13: invokevirtual #65                 // Method getPathDirection:(I)I
+      16: istore        7
+      18: iload         6
+      20: iload         7
+      22: iconst_4
+      23: imul
+      24: isub
+      25: istore        6
+      27: iload         6
+      29: invokestatic  #87                 // Method net/minecraftforge/common/util/ForgeDirection.getOrientation:(I)Lnet/minecraftforge/common/util/ForgeDirection;
+      32: astore        8
+      34: iload         7
+      36: ifle          181
+      39: iinc          7, -1
+      42: iload_2
+      43: i2d
+      44: ldc2_w        #112                // double 0.5d
+      47: dadd
+      48: dstore        9
+      50: iload         4
+      52: i2d
+      53: ldc2_w        #112                // double 0.5d
+      56: dadd
+      57: dstore        11
+      59: aload         8
+      61: getstatic     #101                // Field net/minecraftforge/common/util/ForgeDirection.UP:Lnet/minecraftforge/common/util/ForgeDirection;
+      64: invokevirtual #105                // Method net/minecraftforge/common/util/ForgeDirection.getRotation:(Lnet/minecraftforge/common/util/ForgeDirection;)Lnet/minecraftforge/common/util/ForgeDirection;
+      67: astore        13
+      69: dload         9
+      71: aload         8
+      73: getfield      #116                // Field net/minecraftforge/common/util/ForgeDirection.offsetX:I
+      76: ineg
+      77: i2d
+      78: ldc2_w        #112                // double 0.5d
+      81: dmul
+      82: aload         13
+      84: getfield      #116                // Field net/minecraftforge/common/util/ForgeDirection.offsetX:I
+      87: i2d
+      88: ldc2_w        #112                // double 0.5d
+      91: iload         7
+      93: i2d
+      94: dsub
+      95: dmul
+      96: dadd
+      97: dsub
+      98: dstore        9
+     100: dload         11
+     102: aload         8
+     104: getfield      #119                // Field net/minecraftforge/common/util/ForgeDirection.offsetZ:I
+     107: ineg
+     108: i2d
+     109: ldc2_w        #112                // double 0.5d
+     112: dmul
+     113: aload         13
+     115: getfield      #119                // Field net/minecraftforge/common/util/ForgeDirection.offsetZ:I
+     118: i2d
+     119: ldc2_w        #112                // double 0.5d
+     122: iload         7
+     124: i2d
+     125: dsub
+     126: dmul
+     127: dadd
+     128: dsub
+     129: dstore        11
+     131: aload         5
+     133: getfield      #125                // Field net/minecraft/util/Vec3.field_72450_a:D
+     136: dload         9
+     138: dsub
+     139: invokestatic  #131                // Method java/lang/Math.abs:(D)D
+     142: dstore        14
+     144: aload         5
+     146: getfield      #134                // Field net/minecraft/util/Vec3.field_72449_c:D
+     149: dload         11
+     151: dsub
+     152: invokestatic  #131                // Method java/lang/Math.abs:(D)D
+     155: dstore        16
+     157: dload         14
+     159: dload         16
+     161: dadd
+     162: dconst_1
+     163: dcmpl
+     164: iflt          181
+     167: iload         7
+     169: ifne          178
+     172: aload         13
+     174: invokevirtual #97                 // Method net/minecraftforge/common/util/ForgeDirection.getOpposite:()Lnet/minecraftforge/common/util/ForgeDirection;
+     177: areturn
+     178: aload         13
+     180: areturn
+     181: aload         8
+     183: areturn
+
+  public boolean onScrew(net.minecraft.world.World, net.minecraft.entity.player.EntityPlayer, int, int, int, int, float, float, float, api.hbm.block.IToolable$ToolType);
+    Code:
+       0: aload         10
+       2: getstatic     #147                // Field api/hbm/block/IToolable$ToolType.SCREWDRIVER:Lapi/hbm/block/IToolable$ToolType;
+       5: if_acmpeq     10
+       8: iconst_0
+       9: ireturn
+      10: aload_1
+      11: iload_3
+      12: iload         4
+      14: iload         5
+      16: invokevirtual #81                 // Method net/minecraft/world/World.func_72805_g:(III)I
+      19: istore        11
+      21: iload         11
+      23: istore        12
+      25: aload_0
+      26: iload         11
+      28: invokevirtual #65                 // Method getPathDirection:(I)I
+      31: istore        13
+      33: aload_2
+      34: invokevirtual #153                // Method net/minecraft/entity/player/EntityPlayer.func_70093_af:()Z
+      37: ifne          83
+      40: iload         11
+      42: bipush        9
+      44: if_icmple     50
+      47: iinc          11, -8
+      50: iload         11
+      52: iconst_5
+      53: if_icmple     59
+      56: iinc          11, -4
+      59: iload         11
+      61: invokestatic  #87                 // Method net/minecraftforge/common/util/ForgeDirection.getOrientation:(I)Lnet/minecraftforge/common/util/ForgeDirection;
+      64: getstatic     #101                // Field net/minecraftforge/common/util/ForgeDirection.UP:Lnet/minecraftforge/common/util/ForgeDirection;
+      67: invokevirtual #105                // Method net/minecraftforge/common/util/ForgeDirection.getRotation:(Lnet/minecraftforge/common/util/ForgeDirection;)Lnet/minecraftforge/common/util/ForgeDirection;
+      70: invokevirtual #157                // Method net/minecraftforge/common/util/ForgeDirection.ordinal:()I
+      73: iload         13
+      75: iconst_4
+      76: imul
+      77: iadd
+      78: istore        12
+      80: goto          98
+      83: iload         13
+      85: iconst_2
+      86: if_icmpge     95
+      89: iinc          12, 4
+      92: goto          98
+      95: iinc          12, -8
+      98: aload_1
+      99: iload_3
+     100: iload         4
+     102: iload         5
+     104: iload         12
+     106: iconst_3
+     107: invokevirtual #161                // Method net/minecraft/world/World.func_72921_c:(IIIII)Z
+     110: pop
+     111: iconst_1
+     112: ireturn
+}

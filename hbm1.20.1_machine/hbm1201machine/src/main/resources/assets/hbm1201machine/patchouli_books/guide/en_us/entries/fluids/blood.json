@@ -1,0 +1,12 @@
+{
+  "name": "Blood",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Blood can first be obtained by using an empty IV bag, however, this method will inflict damage. It can also be collected through a mob colliding with the $(l:machines/turbofan)turbofan$(). It is primarily used as an ICF coolant, turning into hot blood when heated. It may also be converted to $(l:fluids/heavy_oil)heavy oil$() by $(l:machines/compressor)compressing$() to '4PU'."
+    }
+  ]
+}

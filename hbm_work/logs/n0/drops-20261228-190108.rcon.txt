@@ -1,0 +1,222 @@
+Changed the block at 4, -60, 4
+
+Changed the block at 40, -60, 40
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Iron Furnace] from loot table hbm1201machine:blocks/furnace_iron
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Annihilator] from loot table hbm1201machine:blocks/machine_annihilator
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Electric Heater] from loot table hbm1201machine:blocks/heater_electric
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Fluid Pipe] from loot table hbm1201machine:blocks/fluid_pipe
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Telex Machine] from loot table hbm1201machine:blocks/radio_telex
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Iron Crate] from loot table hbm1201machine:blocks/crate_iron
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [File Cabinet] from loot table hbm1201machine:blocks/filing_cabinet
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Cage Lamp] from loot table hbm1201machine:blocks/spotlight_incandescent
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Broken Toaster] from loot table hbm1201machine:blocks/deco_toaster
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Steel Grate] from loot table hbm1201machine:blocks/steel_grate
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 2 [Asphalt Slab] from loot table hbm1201machine:blocks/asphalt_slab
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Asphalt Slab] from loot table hbm1201machine:blocks/asphalt_slab
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Concrete Tile Slab] from loot table hbm1201machine:blocks/concrete_slab
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Metal Door] from loot table hbm1201machine:blocks/door_metal
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 0 items from loot table hbm1201machine:blocks/door_metal
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Blast Door] from loot table hbm1201machine:blocks/blast_door
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 0 items from loot table hbm1201machine:blocks/blast_door
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Fire Door] from loot table hbm1201machine:blocks/fire_door
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 0 items from loot table hbm1201machine:blocks/fire_door
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Chlorine Seal] from loot table hbm1201machine:blocks/vent_chlorine_seal
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Mass Storage Unit] from loot table hbm1201machine:blocks/mass_storage
+
+Changed the block at 4, -60, 4
+
+Changed the block at 4, -60, 4
+
+Could not set the block
+
+Nothing changed. The specified properties already have these values
+
+Dropped 1 [Mass Storage Unit] from loot table hbm1201machine:blocks/mass_storage
+
+Changed the block at 4, -60, 4
+
+Stopping the server
+

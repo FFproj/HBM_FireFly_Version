@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P P",
+    "IDI",
+    "P P"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:ingots/rubber"
+    },
+    "I": {
+      "tag": "forge:plates/iron"
+    },
+    "D": {
+      "item": "hbm1201resource:ducttape"
+    }
+  },
+  "result": {
+    "item": "hbm1201nuclear:pads_rubber"
+  }
+}

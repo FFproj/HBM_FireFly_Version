@@ -1,0 +1,13 @@
+{
+  "loader": "forge:obj",
+  "model": "hbm1201machine:models/machines/satellite_receiver.obj",
+  "mtl_override": "hbm1201machine:models/machines/satellite_receiver.mtl",
+  "flip_v": true,
+  "automatic_culling": false,
+  "render_type": "cutout",
+  "textures": { "particle": "hbm1201machine:block/pole_satellite_receiver" },
+  "display": {
+    "gui": { "translation": [0, 0.15, 0], "scale": [0.7, 0.7, 0.7] },
+    "ground": { "translation": [0, 0.15, 0], "scale": [0.7, 0.7, 0.7] }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    " IA",
+    "I  "
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:ingots/aluminium"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:mirror_tool"
+  }
+}

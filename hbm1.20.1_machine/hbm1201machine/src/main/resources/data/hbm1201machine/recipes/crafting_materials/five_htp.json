@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201resource:powder_coal"
+    },
+    {
+      "item": "hbm1201resource:powder_euphemium"
+    },
+    {
+      "item": "hbm1201resource:canteen_vodka"
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:five_htp",
+    "count": 1
+  }
+}

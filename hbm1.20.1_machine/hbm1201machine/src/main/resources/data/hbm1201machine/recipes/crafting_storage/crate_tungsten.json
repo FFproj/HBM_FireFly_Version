@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BPB",
+    "PCP",
+    "BPB"
+  ],
+  "key": {
+    "B": {
+      "item": "hbm1201resource:block_tungsten"
+    },
+    "P": {
+      "item": "hbm1201resource:plate_cast_copper"
+    },
+    "C": {
+      "item": "hbm1201machine:crate_steel"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:crate_tungsten",
+    "count": 1
+  }
+}

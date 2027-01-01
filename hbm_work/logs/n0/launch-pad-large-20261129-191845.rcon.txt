@@ -1,0 +1,48 @@
+Marked [0, 0] chunks in minecraft:overworld from [0, 0] to [2, 2] to be force loaded
+
+No blocks were filled
+
+Changed the block at 8, 60, 8
+
+[launch-pad-large] canLaunch=false valid=false hasFuel=false energy=0 formFactor=-1 lift=1.0 erector=90.0 erected=false ready=false state=0 delay=20
+
+Modified block data of 8, 60, 8
+
+[launch-pad-large] canLaunch=false valid=true hasFuel=true energy=100000 formFactor=3 lift=1.0 erector=57.0 erected=false ready=true state=1 delay=0
+
+[launch-pad-large] canLaunch=true valid=true hasFuel=true energy=100000 formFactor=3 lift=1.0 erector=90.0 erected=true ready=true state=2 delay=16
+
+Changed the block at 8, 60, 3
+
+Test passed, count: 1
+
+8, 60, 8 has the following block data: 25000L
+
+[launch-pad-large] canLaunch=false valid=false hasFuel=false energy=25000 formFactor=-1 lift=1.0 erector=90.0 erected=false ready=false state=0 delay=20
+
+Changed the block at 8, 60, 3
+
+[launch-pad-large] canLaunch=false valid=false hasFuel=false energy=25000 formFactor=-1 lift=1.0 erector=90.0 erected=false ready=false state=0 delay=20
+
+No entity was found
+
+Modified block data of 8, 60, 8
+
+Changed the block at 24, 60, 8
+
+Modified block data of 24, 60, 8
+
+[radar] linker slot 0 -> 4, 60, 6
+
+[radar] spawned blip id=22 at 40,160,32
+
+[radar] fired=true slot=0 entity=22 target=40,687,32
+
+Killed 2 entities
+
+Modified block data of 8, 60, 8
+
+[launch-pad-large] canLaunch=false valid=true hasFuel=false energy=25000 formFactor=3 lift=1.0 erector=90.0 erected=false ready=true state=0 delay=20
+
+Changed the block at 8, 60, 8
+

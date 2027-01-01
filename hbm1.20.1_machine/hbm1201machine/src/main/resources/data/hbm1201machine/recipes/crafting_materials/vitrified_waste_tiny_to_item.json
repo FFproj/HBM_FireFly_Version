@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "hbm1201machine:nuclear_waste_vitrified_tiny"
+    }
+  },
+  "result": {
+    "item": "hbm1201machine:nuclear_waste_vitrified",
+    "count": 1
+  }
+}

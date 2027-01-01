@@ -1,0 +1,34 @@
+Changed the block at 4, -60, 4
+
+Modified block data of 4, -60, 4
+
+Changed the block at 12, -60, 4
+
+Modified block data of 12, -60, 4
+
+Changed the block at 20, -60, 4
+
+Modified block data of 20, -60, 4
+
+Changed the block at 28, -60, 4
+
+Modified block data of 28, -60, 4
+
+4, -60, 4 has the following block data: {inventory: {Size: 36, Items: [{Slot: 0, id: "minecraft:dirt", Count: 1b}]}}
+
+[gui] custom menu CrateMenu data=0:
+
+12, -60, 4 has the following block data: {inventory: {Size: 54, Items: [{Slot: 0, id: "minecraft:dirt", Count: 1b}]}}
+
+[gui] custom menu CrateMenu data=0:
+
+20, -60, 4 has the following block data: {inventory: {Size: 27, Items: [{Slot: 0, id: "minecraft:dirt", Count: 1b}]}}
+
+[gui] custom menu CrateMenu data=0:
+
+28, -60, 4 has the following block data: {inventory: {Size: 104, Items: [{Slot: 0, id: "minecraft:dirt", Count: 1b}]}}
+
+[gui] custom menu CrateMenu data=0:
+
+Stopping the server
+

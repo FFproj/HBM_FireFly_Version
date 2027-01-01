@@ -1,0 +1,25 @@
+id	frequency	inputs	outputs	source	notes
+crucible.steel	2	iron 16 + carbon 8	steel 16	CrucibleRecipes.registerDefaults	no flux; matches src/main/resources/data/hbm1201machine/recipes/crucible/steel.json
+crucible.hematite	6	hematite 144 + flux 16	iron 72 + slag 24	CrucibleRecipes.registerDefaults	icon stone_resource HEMATITE; 6 t
+crucible.malachite	6	malachite 144 + flux 16	copper 72 + slag 24	CrucibleRecipes.registerDefaults	icon stone_resource MALACHITE; 6 t
+crucible.redcopper	2	copper 8 + redstone 8	mingrade 16	CrucibleRecipes.registerDefaults	icon ingot_red_copper
+crucible.aa	2	steel 8 + mingrade 8	alloy 16	CrucibleRecipes.registerDefaults	icon ingot_advanced_alloy
+crucible.hss	9	steel 40 + tungsten 24 + cobalt 8	dura 72	CrucibleRecipes.registerDefaults	icon ingot_dura_steel
+crucible.ferro	3	steel 16 + u238 8	ferro 24	CrucibleRecipes.registerDefaults	icon ingot_ferrouranium
+crucible.tcalloy	9	steel 64 + technetium 8	tcalloy 72	CrucibleRecipes.registerDefaults	icon ingot_tcalloy
+crucible.cdalloy	9	steel 64 + cadmium 8	cdalloy 72	CrucibleRecipes.registerDefaults	icon ingot_cdalloy
+crucible.bbronze	9	copper 64 + bismuth 8 + flux 24	bbronze 72 + slag 24	CrucibleRecipes.registerDefaults	icon ingot_bismuth_bronze
+crucible.abronze	9	copper 64 + arsenic 8 + flux 24	abronze 72 + slag 24	CrucibleRecipes.registerDefaults	icon ingot_arsenic_bronze
+crucible.cmb	3	magtung 48 + mud 24	cmb 72	CrucibleRecipes.registerDefaults	icon ingot_combine_steel
+crucible.magtung	3	tungsten 72 + schrabidium 8	magtung 72	CrucibleRecipes.registerDefaults	icon ingot_magnetized_tungsten
+crucible.bscco	3	bismuth 16 + strontium 16 + calcium 16 + copper 24	bscco 72	CrucibleRecipes.registerDefaults	icon ingot_bscco
+crucible.steelWrought	2	wroughtiron 16 + carbon 8	steel 16	CrucibleRecipes.registerDefaults	GATED by Compat.isModLoaded("gregtech") - not part of base 14
+crucible.steelPig	2	pigiron 16 + carbon 8	steel 16	CrucibleRecipes.registerDefaults	GATED by gregtech
+crucible.steelMeteoric	2	meteoriciron 16 + carbon 8	steel 16	CrucibleRecipes.registerDefaults	GATED by gregtech
+anvil.mold_base	-	5 x ingot_firebrick + 1 iron (crafting)	mold_base	1.0.27 CraftingManager	needed to smith molds
+anvil.mold.<id>	-	mold_base + ore-dict shape stack (see foundry_baseline molds row)	ItemMold meta=<id>	1.0.27 AnvilSmithingMold	ids 0 nugget,1 billet,2 ingot,3 plate,19 plateTriple x1,13 plateTriple x3,4 wireFine,5 blade(s),6 blades,7 stamps,8 shell,9 pipe,10 ingot x9,11 plate x9,12 block,20 wireDense x1,21 wireDense x9
+firebrick	-	4 clay_ball + 1 aluminum dust (shapeless) -> 4 ball_fireclay; furnace smelt ball_fireclay -> 1 ingot_firebrick	ingot_firebrick	1.0.27 MineralRecipes + SmeltingRecipes	REAL 1.0.27 chain; BlastFurnaceRecipesNT does NOT exist in this jar (see F0 findings)
+brick_fire	-	4 ingot_firebrick (2x2) -> 1 brick_fire; 1 brick_fire -shapeless-> 4 ingot_firebrick	1 brick_fire / 4 ingot_firebrick	1.0.27 CraftingManager	confirmed both directions
+foundry_basin/mold/channel/tank/outlet/slagtap	-	crafting (1.0.27 CraftingManager)	1 block	1.0.27 CraftingManager	6 block recipes confirmed
+machine_strand_caster	-	NO crafting/assembly/anvil recipe in 1.0.27 jar (not found in CraftingManager/AssemblyMachineRecipes/AnvilRecipes)	1 block	1.0.27 jar scan	F7 must define a survival recipe for the new chain
+machine_crucible	-	NO crafting/assembly/anvil recipe in 1.0.27 jar (not found in CraftingManager/AssemblyMachineRecipes/AnvilRecipes)	1 block	1.0.27 jar scan	F7 must define a survival recipe for the new chain

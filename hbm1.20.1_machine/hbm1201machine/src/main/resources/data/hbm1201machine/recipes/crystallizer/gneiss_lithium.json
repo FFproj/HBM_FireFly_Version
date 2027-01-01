@@ -1,0 +1,12 @@
+{
+  "type": "hbm1201machine:crystallizer",
+  "input": {
+    "item": "hbm1201resource:stone_gneiss"
+  },
+  "result": {
+    "item": "hbm1201resource:powder_lithium",
+    "count": 1
+  },
+  "duration": 100,
+  "productivity": 0.25
+}

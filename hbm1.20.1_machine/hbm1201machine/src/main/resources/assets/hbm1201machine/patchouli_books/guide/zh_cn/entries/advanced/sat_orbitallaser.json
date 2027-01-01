@@ -1,0 +1,16 @@
+{
+  "name": "轨道精确激光",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:sat_base",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "轨道精确激光是一种低功率武器，吸收阳光为小型激光束充能。激光只需五秒即可充能，对块状地形的破坏略高于 TNT；但对被击中实体的直接伤害要高得多。配合$(l:advanced/sat_radarsat)雷达卫星$()的瞄准数据后，它还可能击落导弹。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "* 若激光已完成充能，'$(e)fire$()' 会向当前目标位置开火。如果卫星获得了实体目标数据，且该实体位于目标位置 1,000 格范围内，则会改为使用该实体的位置。开火一次后，实体目标数据会被消耗，卫星恢复使用目标位置。$(br)* '$(e)canfire$()' 根据冷却是否结束以及激光是否就绪，向 RX 写入 'TRUE' 或 'FALSE'。$(br)* '$(e)setentitytarget $(e)<id>$()' 提供用于精确瞄准的实体 ID，使用一次后消耗。该 ID 可从雷达卫星获取。"
+    }
+  ]
+}

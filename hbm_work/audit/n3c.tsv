@@ -1,0 +1,21 @@
+id	file	pattern	result
+PKT-class	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/network/NetworkAnalyzerPacket.java	record NetworkAnalyzerPacket	PASS
+PKT-encode	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/network/NetworkAnalyzerPacket.java	writeBlockPos	PASS
+PKT-decode	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/network/NetworkAnalyzerPacket.java	readBlockPos	PASS
+PKT-dist	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/network/NetworkAnalyzerPacket.java	DistExecutor.unsafeRunWhenOn	PASS
+PKT-client-handler	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/network/NetworkAnalyzerClientHandler.java	class NetworkAnalyzerClientHandler	PASS
+PKT-client-package	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/network/NetworkAnalyzerClientHandler.java	^package .*client\.network	PASS
+PKT-register	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/CommonSetupEvents.java	NetworkAnalyzerPacket.class	PASS
+ITEM-send	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/item/NetworkAnalyzerItem.java	NetworkAnalyzerPacket	PASS
+ITEM-cap	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/item/NetworkAnalyzerItem.java	MAX_HIGHLIGHT	PASS
+ITEM-color	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/item/NetworkAnalyzerItem.java	colorFor	PASS
+ITEM-serverplayer	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/item/NetworkAnalyzerItem.java	ServerPlayer	PASS
+SIZE-NetworkAnalyzerPacket	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/network/NetworkAnalyzerPacket.java	lines=40	PASS
+SIZE-NetworkAnalyzerClientHandler	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/network/NetworkAnalyzerClientHandler.java	lines=35	PASS
+SIZE-NetworkAnalyzerItem	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/item/NetworkAnalyzerItem.java	lines=114	PASS
+SIZE-CommonSetupEvents	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/event/CommonSetupEvents.java	lines=23	PASS
+LOG-n3c-machine-compile.log	hbm_work/logs/n0/n3c-machine-compile.log	BUILD SUCCESSFUL	PASS
+LOG-n3c-machine-publish.log	hbm_work/logs/n0/n3c-machine-publish.log	BUILD SUCCESSFUL	PASS
+LOG-n3c-nuclear-compile.log	hbm_work/logs/n0/n3c-nuclear-compile.log	BUILD SUCCESSFUL	PASS
+LOG-n3c-client-smoke.log	hbm_work/logs/n0/n3c-client-smoke.log	BUILD SUCCESSFUL	PASS
+LOG-server-smoke	hbm_work/logs/n0/n3c-server-smoke.log	Done (startup)	PASS

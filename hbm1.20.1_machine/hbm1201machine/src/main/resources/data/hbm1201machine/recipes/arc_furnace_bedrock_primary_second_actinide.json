@@ -1,0 +1,18 @@
+{
+  "type": "hbm1201machine:arc_furnace",
+  "ingredient": {
+    "item": "hbm1201resource:bedrock_ore_primary_second_actinide"
+  },
+  "molten_outputs": [
+    {
+      "material": "uranium",
+      "amount": 64
+    },
+    {
+      "material": "thorium",
+      "amount": 160
+    }
+  ],
+  "energy": 1000,
+  "processingTime": 400
+}

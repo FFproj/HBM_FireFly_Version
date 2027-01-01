@@ -1,0 +1,12 @@
+  PASS no skipped descriptor
+  PASS no duplicate descriptor
+  PASS no model bake failure
+  PASS no controller error
+  PASS no screen/setup crash
+  PASS  programmatic descriptor registered
+  PASS  code descriptor drove the static split
+  PASS  kit BER registered
+[12:58:36] [Worker-Main-7/INFO] [or.ff.hb.cl.ma.StaticMachineLoader/]: Grouped static model hbmaddontemplate:models/machines/demo_machine.obj (runtime split): static=[Base] animated=[Rotor]
+[12:58:38] [Render thread/INFO] [or.ff.hb.cl.re.de.RenderDescriptorReloadListener/]: Loaded 2 machine render descriptors
+log: /c/Users/Administrator/Desktop/HBM-1.20.1重置方案/hbm_work/logs/p3/kit-gui-client-20261108-125818.log
+[kit-gui-client] PASS

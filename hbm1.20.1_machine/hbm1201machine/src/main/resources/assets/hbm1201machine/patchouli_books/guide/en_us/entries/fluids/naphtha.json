@@ -1,0 +1,12 @@
+{
+  "name": "Naphtha",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Obtained after $(l:machines/refinery)refining$() $(l:machines/boiler)heated$() $(l:fluids/crude_oil)crude oil$(). Naphtha can be used to make early fuels such as $(l:fluids/gasoline)gasoline$() or $(l:fluids/diesel)diesel$(). Later, it may also be used to produce $(l:fluids/solvent)solvent$() for bedrock ore processing."
+    }
+  ]
+}

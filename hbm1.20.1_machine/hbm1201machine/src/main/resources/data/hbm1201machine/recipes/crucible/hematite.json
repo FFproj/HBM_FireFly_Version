@@ -1,0 +1,25 @@
+{
+  "type": "hbm1201machine:crucible",
+  "name": "crucible.hematite",
+  "frequency": 6,
+  "input": [
+    [
+      "hematite",
+      144
+    ],
+    [
+      "flux",
+      16
+    ]
+  ],
+  "output": [
+    [
+      "iron",
+      72
+    ],
+    [
+      "slag",
+      24
+    ]
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "machine": "hbm1201machine:machine_arc_welder",
+  "backend": "STATIC",
+  "model": "hbm1201machine:models/machines/machine_arc_welder.obj",
+  "materials": {
+    "hbm": {
+      "texture": "hbm1201machine:block/machine_arc_welder",
+      "render_type": "cutout",
+      "cull": true
+    }
+  },
+  "static_groups": [
+    "Plane"
+  ],
+  "animated_groups": [],
+  "display_item": {
+    "translation": [0.5, 1.3, 0.0],
+    "rotation": [-90, 90, 0],
+    "scale": 1.0
+  },
+  "item_model": "hbm1201machine:models/item/machine_arc_welder.json",
+  "item_pose": {
+    "pose": "static",
+    "groups": "all"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:plates/welded_tcalloy"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:ingot_polymer"
+      },
+      "count": 32
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:circuit_bismoid"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:drive_flash_particlesim"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "item": "hbm1201machine:struct_torus_core",
+    "count": 1
+  },
+  "duration": 600,
+  "power": 100
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "hbm1201nuclear:radaway_strong"
+    },
+    {
+      "tag": "forge:dusts/iodine"
+    }
+  ],
+  "result": {
+    "item": "hbm1201nuclear:radaway_flush"
+  }
+}

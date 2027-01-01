@@ -1,0 +1,36 @@
+id	file	pattern	result
+N1-range	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/ItemEndpointBlockEntity.java	TIER_RANGES	PASS
+N1-range-check	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/ItemEndpointBlockEntity.java	distSqr\(targetPos\)	PASS
+N1-send-order	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/ItemEndpointBlockEntity.java	enum SendOrder	PASS
+N1-receive-order	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/ItemEndpointBlockEntity.java	enum ReceiveOrder	PASS
+N1-order-nbt	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/ItemEndpointBlockEntity.java	sendOrder.*ordinal|putByte\("sendOrder"	PASS
+N1-tag-filter	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/ItemEndpointBlockEntity.java	getTags\(\).*anyMatch|filterMatches	PASS
+N1-ui-freeze	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/ItemEndpointBlockEntity.java	FILTERS_ENABLED = false	PASS
+N2-priority-api	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/FluidPriority.java	enum FluidPriority	PASS
+N2-priority-storage	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/HbmFluidStorage.java	getPriority	PASS
+N2-priority-settle	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidNetwork.java	groupByPriority	PASS
+N2-priority-scratch	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidScratch.java	demandByPriority	PASS
+N2-foreign-refs	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/NodeGraph.java	registerForeign	PASS
+N2-foreign-energy	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/EnergyNet.java	registerForeign	PASS
+N2-foreign-fluid	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidNet.java	registerForeign	PASS
+N2-foreign-cable	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/CableBlockEntity.java	refreshForeignNeighbors	PASS
+N2-foreign-pipe	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/FluidPipeBlockEntity.java	refreshForeignNeighbors	PASS
+N2-foreign-gate	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/FluidPipeBlockEntity.java	networkForeignInterop	PASS
+N2-bounded-probe	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidNetwork.java	new FluidStack\(fluid, speed\)	PASS
+N2-canonical-fluid	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/FluidIds.java	canonical\(	PASS
+N2-canonical-used	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidNetwork.java	FluidIds.isSame	PASS
+N0-no-static-maps	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/EnergyNet.java	static.*Map	PASS
+N0-no-static-maps-fluid	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidNet.java	static.*Map	PASS
+N0-no-static-maps-item	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/ItemNet.java	static.*Map	PASS
+SIZE-NodeGraph	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/NodeGraph.java	lines=268	PASS
+SIZE-FluidNetwork	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidNetwork.java	lines=191	PASS
+SIZE-FluidScratch	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/common/network/nodes/FluidScratch.java	lines=80	PASS
+SIZE-HbmFluidTank	hbm1.20.1_core/hbm1201core/src/main/java/com/fireflytech/core/api/fluid/HbmFluidTank.java	lines=232	PASS
+SIZE-ItemEndpointBlockEntity	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/ItemEndpointBlockEntity.java	lines=374	PASS
+SIZE-CableBlockEntity	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/CableBlockEntity.java	lines=96	PASS
+SIZE-FluidPipeBlockEntity	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/common/blockentity/FluidPipeBlockEntity.java	lines=115	PASS
+LOG-n1n2-core-publish.log	hbm_work/logs/n0/n1n2-core-publish.log	BUILD SUCCESSFUL	PASS
+LOG-n1n2-machine-publish.log	hbm_work/logs/n0/n1n2-machine-publish.log	BUILD SUCCESSFUL	PASS
+LOG-n1n2-nuclear-compile.log	hbm_work/logs/n0/n1n2-nuclear-compile.log	BUILD SUCCESSFUL	PASS
+LOG-n1n2-client-smoke.log	hbm_work/logs/n0/n1n2-client-smoke.log	BUILD SUCCESSFUL	PASS
+LOG-server-smoke	hbm_work/logs/n0/n1n2-server-smoke.log	Done (startup)	PASS

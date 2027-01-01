@@ -1,0 +1,43 @@
+{
+  "type": "hbm1201machine:anvil_construction",
+  "tier": 4,
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:deuterium_filter"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:shell_steel"
+      },
+      "count": 5
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201resource:pipe_steel"
+      },
+      "count": 12
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:concrete_asbestos"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "hbm1201machine:steel_scaffold_steel"
+      },
+      "count": 16
+    }
+  ],
+  "outputs": [
+    {
+      "item": "hbm1201machine:machine_deuterium_tower",
+      "count": 1,
+      "chance": 1
+    }
+  ]
+}

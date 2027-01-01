@@ -1,0 +1,12 @@
+{
+  "name": "Redstone-over-Radio Reader",
+  "category": "hbm1201machine:advanced",
+  "icon": "hbm1201machine:radio_torch_reader",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Advanced $(l:advanced/redstoneoverradio)redstone over radio$() transmitting device, can be connected to certain machines and configured to read up to eight different values and transmit them over separate fequencies. Supported values are listed when hovering over the [V] icon. Comparators, and therefore $(l:advanced/rorcounter)RoR transmitters$() are limited to interpreting single values as numbers 0 - 15, while the reader can send multiple values with exact precision. For example, connecting the reader to a barrel and reading the \"fill\" value will cause it to send the exact amount of millibuckets in that barrel."
+    }
+  ]
+}

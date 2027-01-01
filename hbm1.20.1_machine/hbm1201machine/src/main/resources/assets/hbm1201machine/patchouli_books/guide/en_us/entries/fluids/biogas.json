@@ -1,0 +1,12 @@
+{
+  "name": "Biogas",
+  "category": "hbm1201machine:fluids",
+  "icon": "hbm1201resource:fluid_icon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Biogas can be obtained by $(l:machines/chemplant)combining$() biomass with compressed air. Through $(l:machines/chemplant)mixing$() with ethanol it can be used to produce $(l:fluids/biofuel)biofuel$(). Addtionally, it may also be used to create additional $(l:fluids/petroleum_gas)petroleum gas$() and $(l:fluids/aromatic_hydrocarbons)aromatic hydrocarbons$(). It may also be produced by liquifying biomass."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+id	file	pattern	result
+PORT-KIND	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/PortOverlayRenderer.java	enum PortKind	PASS
+FLUID-FALLBACK	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/PortOverlayRenderer.java	FLUID_FALLBACK	PASS
+ENERGY-FALLBACK	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/PortOverlayRenderer.java	ENERGY_FALLBACK	PASS
+NONE-FALLBACK	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/PortOverlayRenderer.java	PortKind.NONE	PASS
+FLUID-CHECK	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/PortOverlayRenderer.java	MachineBehaviors\.fluidTypesOf	PASS
+ROLE-CHECK	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/PortOverlayRenderer.java	MachineRole\.PASSIVE	PASS
+HUD-EVENT	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/PortOverlayRenderer.java	RenderGuiOverlayEvent	PASS
+HUD-SUMMARY	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/PortOverlayRenderer.java	summaryAt	PASS
+FALLBACK-LIMIT	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/PortOverlayRenderer.java	FALLBACK_CELL_LIMIT	PASS
+EXPLICIT-PORTS	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/PortOverlayRenderer.java	MachinePorts\.of	PASS
+CACHE	hbm1.20.1_machine/hbm1201machine/src/main/java/org/ffp/hbm1201machine/client/render/PortOverlayRenderer.java	cachedPorts	PASS
+COUNT-total	hbm_work/audit/port_coverage.tsv	machines=135	PASS
+COUNT-explicit	hbm_work/audit/port_coverage.tsv	explicit=66	PASS
+COUNT-fluid	hbm_work/audit/port_coverage.tsv	fluid_fallback=0	PASS
+COUNT-energy	hbm_work/audit/port_coverage.tsv	energy_fallback=29	PASS
+COUNT-item	hbm_work/audit/port_coverage.tsv	item_heat=3	PASS
+COUNT-none	hbm_work/audit/port_coverage.tsv	skeleton_none=37	PASS
+LOG-port-overlay-compile.log	hbm_work/logs/n0/port-overlay-compile.log	BUILD SUCCESSFUL	PASS
+LOG-port-overlay-machine-publish.log	hbm_work/logs/n0/port-overlay-machine-publish.log	BUILD SUCCESSFUL	PASS
+LOG-port-overlay-nuclear-compile.log	hbm_work/logs/n0/port-overlay-nuclear-compile.log	BUILD SUCCESSFUL	PASS
+LOG-port-overlay-client-smoke.log	hbm_work/logs/n0/port-overlay-client-smoke.log	BUILD SUCCESSFUL	PASS
+LOG-server-smoke	hbm_work/logs/n0/port-overlay-server-smoke.log	Done (startup)	PASS
+LOG-client-assets	hbm_work/logs/n0/port-overlay-client-smoke.log	asset_missing=0	PASS
+DEVMONITOR	hbm1.20.1_machine/hbm1201machine/run/devmonitor-profile.json	0,0,0,0	PASS

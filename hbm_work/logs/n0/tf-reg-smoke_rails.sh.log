@@ -1,0 +1,10 @@
+  PASS rail_wood placed with its straight shape
+  PASS rail_narrow placed with its straight shape
+  PASS rail_highspeed placed with its straight shape
+  PASS rail_booster placed with its straight shape
+  PASS minecart rides the wooden rails (x=6.533940665671941)
+  INFO wood cart Motion after 2s: 0.0070467552909092 (Minecart has the following entity data: [0.0070467552909092d, 0.0d, 0.0d])
+  INFO booster cart exists: Test passed, count: 1; Motion: Minecart has the following entity data: [2.2079999999999997d, 0.0d, 0.0d]
+  PASS booster accelerated the cart (MotionX 2.2079999999999997 vs wood 0.0070467552909092)
+  PASS minecart rides the highspeed rails (x=6.533940665671941)
+===== rails smoke: 0 failure(s) =====

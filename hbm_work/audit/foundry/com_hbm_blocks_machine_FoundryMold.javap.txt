@@ -1,0 +1,276 @@
+Compiled from "FoundryMold.java"
+public class com.hbm.blocks.machine.FoundryMold extends com.hbm.blocks.machine.FoundryCastingBase {
+  public net.minecraft.util.IIcon iconTop;
+
+  public net.minecraft.util.IIcon iconSide;
+
+  public net.minecraft.util.IIcon iconBottom;
+
+  public net.minecraft.util.IIcon iconInner;
+
+  public static int renderID;
+
+  public com.hbm.blocks.machine.FoundryMold();
+    Code:
+       0: aload_0
+       1: invokespecial #20                 // Method com/hbm/blocks/machine/FoundryCastingBase."<init>":()V
+       4: return
+
+  public void func_149651_a(net.minecraft.client.renderer.texture.IIconRegister);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #26                 // Method com/hbm/blocks/machine/FoundryCastingBase.func_149651_a:(Lnet/minecraft/client/renderer/texture/IIconRegister;)V
+       5: aload_0
+       6: aload_1
+       7: ldc           #28                 // String hbm:foundry_mold_top
+       9: invokeinterface #34,  2           // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      14: putfield      #36                 // Field iconTop:Lnet/minecraft/util/IIcon;
+      17: aload_0
+      18: aload_1
+      19: ldc           #38                 // String hbm:foundry_mold_side
+      21: invokeinterface #34,  2           // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      26: putfield      #40                 // Field iconSide:Lnet/minecraft/util/IIcon;
+      29: aload_0
+      30: aload_1
+      31: ldc           #42                 // String hbm:foundry_mold_bottom
+      33: invokeinterface #34,  2           // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      38: putfield      #44                 // Field iconBottom:Lnet/minecraft/util/IIcon;
+      41: aload_0
+      42: aload_1
+      43: ldc           #46                 // String hbm:foundry_mold_inner
+      45: invokeinterface #34,  2           // InterfaceMethod net/minecraft/client/renderer/texture/IIconRegister.func_94245_a:(Ljava/lang/String;)Lnet/minecraft/util/IIcon;
+      50: putfield      #48                 // Field iconInner:Lnet/minecraft/util/IIcon;
+      53: return
+
+  public net.minecraft.tileentity.TileEntity func_149915_a(net.minecraft.world.World, int);
+    Code:
+       0: new           #54                 // class com/hbm/tileentity/machine/TileEntityFoundryMold
+       3: dup
+       4: invokespecial #55                 // Method com/hbm/tileentity/machine/TileEntityFoundryMold."<init>":()V
+       7: areturn
+
+  public void func_149743_a(net.minecraft.world.World, int, int, int, net.minecraft.util.AxisAlignedBB, java.util.List, net.minecraft.entity.Entity);
+    Code:
+       0: iconst_5
+       1: anewarray     #62                 // class net/minecraft/util/AxisAlignedBB
+       4: dup
+       5: iconst_0
+       6: iload_2
+       7: i2d
+       8: iload_3
+       9: i2d
+      10: iload         4
+      12: i2d
+      13: iload_2
+      14: i2d
+      15: dconst_1
+      16: dadd
+      17: iload_3
+      18: i2d
+      19: ldc2_w        #63                 // double 0.125d
+      22: dadd
+      23: iload         4
+      25: i2d
+      26: dconst_1
+      27: dadd
+      28: invokestatic  #68                 // Method net/minecraft/util/AxisAlignedBB.func_72330_a:(DDDDDD)Lnet/minecraft/util/AxisAlignedBB;
+      31: aastore
+      32: dup
+      33: iconst_1
+      34: iload_2
+      35: i2d
+      36: iload_3
+      37: i2d
+      38: iload         4
+      40: i2d
+      41: iload_2
+      42: i2d
+      43: dconst_1
+      44: dadd
+      45: iload_3
+      46: i2d
+      47: ldc2_w        #69                 // double 0.5d
+      50: dadd
+      51: iload         4
+      53: i2d
+      54: ldc2_w        #63                 // double 0.125d
+      57: dadd
+      58: invokestatic  #68                 // Method net/minecraft/util/AxisAlignedBB.func_72330_a:(DDDDDD)Lnet/minecraft/util/AxisAlignedBB;
+      61: aastore
+      62: dup
+      63: iconst_2
+      64: iload_2
+      65: i2d
+      66: iload_3
+      67: i2d
+      68: iload         4
+      70: i2d
+      71: iload_2
+      72: i2d
+      73: ldc2_w        #63                 // double 0.125d
+      76: dadd
+      77: iload_3
+      78: i2d
+      79: ldc2_w        #69                 // double 0.5d
+      82: dadd
+      83: iload         4
+      85: i2d
+      86: dconst_1
+      87: dadd
+      88: invokestatic  #68                 // Method net/minecraft/util/AxisAlignedBB.func_72330_a:(DDDDDD)Lnet/minecraft/util/AxisAlignedBB;
+      91: aastore
+      92: dup
+      93: iconst_3
+      94: iload_2
+      95: i2d
+      96: ldc2_w        #71                 // double 0.875d
+      99: dadd
+     100: iload_3
+     101: i2d
+     102: iload         4
+     104: i2d
+     105: iload_2
+     106: i2d
+     107: dconst_1
+     108: dadd
+     109: iload_3
+     110: i2d
+     111: ldc2_w        #69                 // double 0.5d
+     114: dadd
+     115: iload         4
+     117: i2d
+     118: dconst_1
+     119: dadd
+     120: invokestatic  #68                 // Method net/minecraft/util/AxisAlignedBB.func_72330_a:(DDDDDD)Lnet/minecraft/util/AxisAlignedBB;
+     123: aastore
+     124: dup
+     125: iconst_4
+     126: iload_2
+     127: i2d
+     128: iload_3
+     129: i2d
+     130: iload         4
+     132: i2d
+     133: ldc2_w        #71                 // double 0.875d
+     136: dadd
+     137: iload_2
+     138: i2d
+     139: dconst_1
+     140: dadd
+     141: iload_3
+     142: i2d
+     143: ldc2_w        #69                 // double 0.5d
+     146: dadd
+     147: iload         4
+     149: i2d
+     150: dconst_1
+     151: dadd
+     152: invokestatic  #68                 // Method net/minecraft/util/AxisAlignedBB.func_72330_a:(DDDDDD)Lnet/minecraft/util/AxisAlignedBB;
+     155: aastore
+     156: astore        8
+     158: aload         8
+     160: astore        9
+     162: aload         9
+     164: arraylength
+     165: istore        10
+     167: iconst_0
+     168: istore        11
+     170: iload         11
+     172: iload         10
+     174: if_icmpge     210
+     177: aload         9
+     179: iload         11
+     181: aaload
+     182: astore        12
+     184: aload         5
+     186: aload         12
+     188: invokevirtual #84                 // Method net/minecraft/util/AxisAlignedBB.func_72326_a:(Lnet/minecraft/util/AxisAlignedBB;)Z
+     191: ifeq          204
+     194: aload         6
+     196: aload         12
+     198: invokeinterface #88,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     203: pop
+     204: iinc          11, 1
+     207: goto          170
+     210: return
+
+  public void func_149719_a(net.minecraft.world.IBlockAccess, int, int, int);
+    Code:
+       0: aload_0
+       1: fconst_0
+       2: fconst_0
+       3: fconst_0
+       4: fconst_1
+       5: ldc           #102                // float 0.5f
+       7: fconst_1
+       8: invokevirtual #106                // Method func_149676_a:(FFFFFF)V
+      11: return
+
+  public net.minecraft.util.AxisAlignedBB func_149668_a(net.minecraft.world.World, int, int, int);
+    Code:
+       0: iload_2
+       1: i2d
+       2: iload_3
+       3: i2d
+       4: iload         4
+       6: i2d
+       7: iload_2
+       8: i2d
+       9: dconst_1
+      10: dadd
+      11: iload_3
+      12: i2d
+      13: ldc2_w        #69                 // double 0.5d
+      16: dadd
+      17: iload         4
+      19: i2d
+      20: dconst_1
+      21: dadd
+      22: invokestatic  #68                 // Method net/minecraft/util/AxisAlignedBB.func_72330_a:(DDDDDD)Lnet/minecraft/util/AxisAlignedBB;
+      25: areturn
+
+  public net.minecraft.util.AxisAlignedBB func_149633_g(net.minecraft.world.World, int, int, int);
+    Code:
+       0: iload_2
+       1: i2d
+       2: iload_3
+       3: i2d
+       4: iload         4
+       6: i2d
+       7: iload_2
+       8: i2d
+       9: dconst_1
+      10: dadd
+      11: iload_3
+      12: i2d
+      13: ldc2_w        #69                 // double 0.5d
+      16: dadd
+      17: iload         4
+      19: i2d
+      20: dconst_1
+      21: dadd
+      22: invokestatic  #68                 // Method net/minecraft/util/AxisAlignedBB.func_72330_a:(DDDDDD)Lnet/minecraft/util/AxisAlignedBB;
+      25: areturn
+
+  public int func_149645_b();
+    Code:
+       0: getstatic     #114                // Field renderID:I
+       3: ireturn
+
+  public boolean isSideSolid(net.minecraft.world.IBlockAccess, int, int, int, net.minecraftforge.common.util.ForgeDirection);
+    Code:
+       0: aload         5
+       2: getstatic     #122                // Field net/minecraftforge/common/util/ForgeDirection.DOWN:Lnet/minecraftforge/common/util/ForgeDirection;
+       5: if_acmpne     12
+       8: iconst_1
+       9: goto          13
+      12: iconst_0
+      13: ireturn
+
+  static {};
+    Code:
+       0: invokestatic  #129                // Method cpw/mods/fml/client/registry/RenderingRegistry.getNextAvailableRenderId:()I
+       3: putstatic     #114                // Field renderID:I
+       6: return
+}

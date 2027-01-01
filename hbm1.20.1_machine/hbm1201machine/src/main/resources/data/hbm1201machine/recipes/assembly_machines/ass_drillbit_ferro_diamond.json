@@ -1,0 +1,23 @@
+{
+  "type": "hbm1201machine:assembly_machine",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "hbm1201resource:drillbit_ferro"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "forge:dusts/diamond"
+      },
+      "count": 56
+    }
+  ],
+  "result": {
+    "item": "hbm1201resource:drillbit_ferro_diamond",
+    "count": 1
+  },
+  "duration": 100,
+  "power": 100
+}

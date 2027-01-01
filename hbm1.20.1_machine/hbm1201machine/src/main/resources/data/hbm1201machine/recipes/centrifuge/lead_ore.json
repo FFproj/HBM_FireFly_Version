@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:centrifuge",
+  "input": { "tag": "forge:ores/lead" },
+  "results": [
+    { "item": "hbm1201resource:powder_lead", "count": 1 },
+    { "item": "hbm1201resource:nugget_bismuth", "count": 1 },
+    { "item": "hbm1201resource:powder_gold", "count": 1 },
+    { "item": "minecraft:gravel", "count": 1 }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "hbm1201machine:block/block_fiberglass_top",
+    "side": "hbm1201machine:block/block_fiberglass_side"
+  }
+}

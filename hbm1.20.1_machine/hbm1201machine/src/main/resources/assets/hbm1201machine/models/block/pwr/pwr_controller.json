@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "hbm1201machine:block/pwr/pwr_casing_blank",
+    "bottom": "hbm1201machine:block/pwr/pwr_casing_blank",
+    "side": "hbm1201machine:block/pwr/pwr_casing_blank",
+    "front": "hbm1201machine:block/pwr/pwr_controller"
+  }
+}

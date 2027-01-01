@@ -1,0 +1,10 @@
+{
+  "type": "hbm1201machine:compressor",
+  "inputFluid": "hbm1201resource:perfluoromethyl",
+  "inputAmount": 1000,
+  "inputPressure": 0,
+  "outputFluid": "hbm1201resource:perfluoromethyl",
+  "outputAmount": 1000,
+  "outputPressure": 1,
+  "duration": 50
+}

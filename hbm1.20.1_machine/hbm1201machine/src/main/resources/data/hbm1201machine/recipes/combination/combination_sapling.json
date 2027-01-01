@@ -1,0 +1,6 @@
+{
+  "type": "hbm1201machine:combination",
+  "input": { "tag": "minecraft:saplings" },
+  "output": { "item": "hbm1201resource:powder_ash_wood", "count": 1 },
+  "fluid": { "fluid": "hbm1201resource:woodoil", "amount": 50 }
+}
